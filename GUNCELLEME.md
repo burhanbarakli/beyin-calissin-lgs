@@ -8,6 +8,22 @@ En yeni sürüm en üstte. Kurulu sürüm `VERSION` dosyasında ve arayüzde ba�
 
 ---
 
+## 2.10.3 · 19 Kasım 2026 · MEB Tekrar Fasikülü 1 soru bankasında
+
+**Yeni**
+- MEB'in (Temel Eğitim Genel Müdürlüğü, MEBİ Komisyonu) Kasım ara tatili için yayımladığı **8. Sınıf Tekrar Fasikülü 1 —
+  Matematik** soru bankasına eklendi: Çarpanlar ve Katlar, Üslü İfadeler, Kareköklü İfadeler, **46 soru, cevaplı**
+  (yeni tür `meb_fasikul`). Kaynak teyidi: dosya MEBİ'nin resmî sunucusundakiyle birebir aynı (https://ogm-large-cdn.eba.gov.tr/mebi/lgs-worksheet/0421970343.pdf);
+  cevap anahtarı fasikülün karekodundaki MEBİ sayfasından alındı.
+- Her soruya Claude kazanım, beceri, rol ve 1-5 zorluk verdi (16 Çarpanlar ve Katlar, 12 Üslü İfadeler, 18 Kareköklü
+  İfadeler; 37 zorlayıcı, 9 pekiştirme). Beyin bu soruları pekiştirme ve zorlayıcı adaylarına katar.
+- Soru bankası toplamı 1725 soru.
+
+**Yapmanız gereken:** Bir şey yapmanız gerekmez. Diğer derslerin fasikülleri (Türkçe, Fen, İnkılap, Din, İngilizce)
+şimdilik eklenmedi; sistemde yalnızca matematik var.
+
+---
+
 ## 2.10.2 · 4 Kasım 2026 · Kitaplığın tüm verisi Google Drive'da
 
 **Yeni**

@@ -16,6 +16,7 @@ Bu belge, Beyin Çalışsın'ın hangi kaynakları kullandığını, öğrenci v
 | Konu tarama testleri | kerimhoca.com | 172 | Pekiştirme, yeni nesil, cevaplı |
 | LGS çıkmış sorular 2018–2026 | kerimhoca.com | 180 | Zorlayıcı, cevaplı |
 | MEB LGS Çalışma Kitabı (6 ünite) | odsgm.meb.gov.tr | 504 | Pekiştirme ve zorlayıcı, cevaplı |
+| MEB 8. Sınıf Tekrar Fasikülü 1 (Kasım 2026) | mebi.eba.gov.tr (TEGM) | 46 | Pekiştirme ve zorlayıcı, cevaplı |
 | MEBİ LGS denemeleri 1–12 (matematik) | kerimhoca.com (MEB) | 240 | Pekiştirme ve zorlayıcı, cevaplı |
 
 - **İndeks:** `data/index/*.json`. Her sorunun sayfası, kırpma kutusu, konusu ve cevabı burada tutulur. PDF yolları program klasörüne göreli yazılır (`kaynaklar/...`), böylece aynı indeks Mac'te ve Windows'ta çalışır.

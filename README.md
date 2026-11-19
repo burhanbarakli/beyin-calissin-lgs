@@ -37,6 +37,7 @@ hazırlayan yerel web uygulaması. Şu an LGS matematik; fen sonra eklenecek.
 | Konu tarama testleri | kerimhoca.com | 172 | Pekiştirme — yeni nesil, cevaplı |
 | LGS çıkmış sorular 2018-2026 | kerimhoca.com | 180 | Zorlayıcı — cevaplı |
 | MEB LGS Çalışma Kitabı (6 ünite) | odsgm.meb.gov.tr | 504 | Pekiştirme / zorlayıcı — LGS tarzı, cevaplı |
+| MEB 8. Sınıf Tekrar Fasikülü 1 (Kasım 2026) | mebi.eba.gov.tr (TEGM) | 46 | Pekiştirme / zorlayıcı — en güncel MEB kalıbı, cevaplı |
 | MEBİ LGS denemeleri 1-12 (matematik) | kerimhoca.com (MEB) | 240 | Pekiştirme / zorlayıcı — cevaplı |
 
 Kazanım testi ve çalışma kâğıdı dışındaki soruların hepsi Claude tarafından kazanım, ölçtüğü beceri ve 1-5 zorlukla

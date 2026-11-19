@@ -27,9 +27,10 @@ Her soruda konu `"Ünite: Kazanım"` biçimindedir
 | `tarama` — Konu Tarama | Ünite sonu yeni nesil sorular, cevaplı. | 2-3 |
 | `lgs_cikmis` — LGS Çıkmış | 2018-2026 LGS matematik soruları, cevaplı. | 3 · zorlayıcı |
 | `meb_kitap` — MEB Çalışma Kitabı | MEB'in LGS tarzı örnek soruları (504 soru, 6 ünite), cevaplı. Çıkmış sorulara çok benzer kalıplar. | 2-3 · pekiştirme/zorlayıcı |
+| `meb_fasikul` — MEB Tekrar Fasikülü | MEB'in 2027 LGS'ye hazırlık tekrar fasikülleri (Kasım 2026, 1. fasikül: Çarpanlar ve Katlar, Üslü İfadeler, Kareköklü İfadeler; 46 soru), cevaplı. En güncel MEB kalıpları. | 2-3 · pekiştirme/zorlayıcı |
 | `deneme` — MEBİ Deneme | MEB'in 12 LGS denemesinin matematik testleri (240 soru), cevaplı (12. denemeninkini Claude çözdü). | 2-3 · pekiştirme/zorlayıcı |
 
-Tarama, çıkmış, MEB kitabı ve deneme sorularının hepsi Claude tarafından etiketlenmiştir: `beceri: ...` (ölçtüğü beceri) ve
+Tarama, çıkmış, MEB kitabı, MEB fasikülü ve deneme sorularının hepsi Claude tarafından etiketlenmiştir: `beceri: ...` (ölçtüğü beceri) ve
 `zorluk=x/5` (kendi puanı). Bu sorularda metin boş olabilir; içerik için `show` ile görsele bak.
 
 ## Konu takvimi ve çözüm yolu (teşhisten önce mutlaka uygula)
@@ -147,8 +148,8 @@ Görev dosyası: `<RUN_DIR>/task.json` (yolu prompt'ta verilir). İçinde:
    - Öğretici: `python -m app.qbank search --subject mat --topic "EBOB - EKOK Problemleri" --seviye kolay --limit 30`
      (çalışma kâğıdı alıştırmaları ve kazanım testinin temel soruları)
    - Pekiştirme: aynı komut `--seviye pekistirme`
-   - Zorlayıcı / benzer LGS sorusu: `--seviye zor`, ayrıca `--kind lgs_cikmis`, `--kind meb_kitap`, `--kind deneme`,
-     gerekirse `--text "kare,karo"` gibi fotoğraftaki bağlamın anahtar kelimeleriyle. MEB kitabı ve denemeler
+   - Zorlayıcı / benzer LGS sorusu: `--seviye zor`, ayrıca `--kind lgs_cikmis`, `--kind meb_kitap`, `--kind meb_fasikul`, `--kind deneme`,
+     gerekirse `--text "kare,karo"` gibi fotoğraftaki bağlamın anahtar kelimeleriyle. MEB kitabı, MEB fasikülü ve denemeler
      LGS kalıbında çok sayıda soru içerir: fotoğraftaki soruya en çok benzeyenler çoğu zaman oradadır.
    - `--topic` virgülle birden çok terim alır ve beceri (`beceri:`) alanında da arar: `--topic "ebob,ortak bölen"`.
    - Fotoğraftaki soruya **en çok benzeyen** soruları (aynı beceri, benzer bağlam ya da soru kalıbı) öne al.

@@ -24,8 +24,8 @@ Tek ekran, dört adım: **fotoğrafı yükle → Beyin Çalışsın → sorular�
    Pencere açık kalmalı; o sunucudur. Tarayıcıda `http://localhost:8765` açılır.
 4. Sağ üstte yeşil **"Claude Code hazır"** yazısını görüyorsanız hazırsınız.
 
-Soru bankası hazır gelir; indeksleme gerekmez: kerimhoca.com LGS matematik kaynakları, MEB LGS Çalışma Kitabı ve
-12 MEBİ deneme (toplam 1679 soru). Ayrıca öğrencinin elindeki basılı kitapların (Fenomen 8A/8B ve Ankara Güçlendiren
+Soru bankası hazır gelir; indeksleme gerekmez: kerimhoca.com LGS matematik kaynakları, MEB LGS Çalışma Kitabı, MEB Tekrar
+Fasikülü 1 ve 12 MEBİ deneme (toplam 1725 soru). Ayrıca öğrencinin elindeki basılı kitapların (Fenomen 8A/8B ve Ankara Güçlendiren
 Soru Bankası, toplam 2923 soru) sayfa ve soru numarası indeksi vardır. Bu kitapların PDF'leri öğretmen kitaplığında
 da olduğu için beyin önerdiği soruyu görselinden seçer; ekranda ve PDF'te sorunun görseli çıkar. Hangi verinin nerede tutulduğu: [Kaynaklar ve veri kullanımı](KAYNAKLAR_VE_VERI.md).
 

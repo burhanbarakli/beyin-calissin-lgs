@@ -26,6 +26,7 @@ KINDS = {
     "lgs_cikmis": ("LGS Çıkmış", "LGS", 3),
     "deneme": ("MEBİ Deneme", "LGS", 3),
     "meb_kitap": ("MEB Çalışma Kitabı", "LGS", 3),
+    "meb_fasikul": ("MEB Tekrar Fasikülü", "LGS", 3),
 }
 
 TP_FLAGS = pymupdf.TEXTFLAGS_DICT & ~pymupdf.TEXT_PRESERVE_IMAGES

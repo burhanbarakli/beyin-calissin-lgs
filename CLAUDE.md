@@ -1,8 +1,8 @@
 # Beyin Çalışsın — proje rehberi
 
 LGS (8. sınıf) öğrencisinin yapamadığı soruların fotoğraflarına göre, soru bankasından (kerimhoca.com
-çalışma kağıtları, kazanım testleri, konu tarama testleri, 2018-2026 LGS çıkmış soruları, MEB LGS Çalışma Kitabı
-ve MEBİ LGS denemeleri) benzer ve öğretici
+çalışma kağıtları, kazanım testleri, konu tarama testleri, 2018-2026 LGS çıkmış soruları, MEB LGS Çalışma Kitabı,
+MEB Tekrar Fasikülleri ve MEBİ LGS denemeleri) benzer ve öğretici
 sorular seçip PDF çalışma kâğıdı üreten yerel web uygulaması. Şu an yalnızca matematik var; fen sonra eklenecek.
 "Beyin" = bu bilgisayardaki Claude Code'un headless (`claude -p`) çalıştırılması.
 
@@ -76,7 +76,8 @@ adımları izle. Soru bankası komutları için: `python -m app.qbank --help`. K
 - `app/server.py` — FastAPI sunucusu + `app/static/` tek ekranlık arayüzü (Chrome'dan `http://localhost:8765`):
   fotoğraf yükle (`ogrenci/Sorular/<tarih>/`) → beyin → adayları seç → PDF; altta önceki çalışmalar
 - `kaynaklar/LGS_Matematik/` — kaynak PDF'ler (ünite klasörleri + `00_LGS_Cikmis_Sorular`, `13_MEBI_Denemeler`,
-  `14_MEB_Calisma_Kitabi` — MEB kitabı ünite ünite bölünmüş, s. 7-298); `katalog.json` her PDF'in türünü, ünitesini
+  `14_MEB_Calisma_Kitabi` — MEB kitabı ünite ünite bölünmüş, s. 7-298; `16_MEB_Tekrar_Fasikulleri` — MEBİ'nin
+  LGS tekrar fasikülleri, cevap anahtarı fasikülün karekodundaki MEBİ sayfasından); `katalog.json` her PDF'in türünü, ünitesini
   ve kazanımını verir (yeni PDF eklerken buraya da kayıt ekle). İsteğe bağlı alanlar: `id` (kitap kimliği),
   `key` (ayrı yerde duran cevap anahtarı `{"1": "C"}`), `ignore_rects` (kırpıma girmesin diye sayfa süsleri)
 - `kaynaklar/Fenomen/fenomen_8_mat_2026.tsv` + `app/fenomen.py` — öğrencinin basılı Fenomen 8A/8B soru bankalarının

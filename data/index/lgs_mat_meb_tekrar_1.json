@@ -1,0 +1,1411 @@
+{
+ "book": {
+  "id": "lgs_mat_meb_tekrar_1",
+  "path": "kaynaklar/LGS_Matematik/16_MEB_Tekrar_Fasikulleri/MEB_Tekrar_Fasikulu_1_Matematik.pdf",
+  "exam": "LGS",
+  "subject": "mat",
+  "subject_name": "Matematik",
+  "kind": "meb_fasikul",
+  "kind_name": "MEB Tekrar Fasikülü",
+  "unit": "Çarpanlar ve Katlar · Üslü İfadeler · Kareköklü İfadeler",
+  "code": "",
+  "title": "MEB 8. Sınıf Tekrar Fasikülü 1 (Kasım 2026)",
+  "level": "LGS",
+  "rank": 3
+ },
+ "pages": 23,
+ "key_pages": [],
+ "questions": [
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p2|q1",
+   "page": 2,
+   "n": 1,
+   "bbox": [
+    32.0,
+    84.7,
+    514.7,
+    346.4
+   ],
+   "num": [
+    36.0,
+    87.7,
+    43.7,
+    103.0
+   ],
+   "topic": "Çarpanlar ve Katlar: Aralarında Asal Sayılar",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "1. Kenar uzunlukları santimetre cinsinden aralarında asal olan üç özdeş dikdörtgenden ikisi mavi, biri sarı renktedir. Mavi dikdörtgenler, birer köşeleri sarı dikdörtgenin uzun kenarı üzerinde olacak biçimde Görsel 1’deki gibi yerleştirilmiştir. Görsel 1 Görsel 2 Bu dikdörtgenler, mavi dikdörtgenlerin kısa kenarları sarı dikdörtgenin uzun kenarıyla çakışacak biçimde Görsel 2’deki gibi yeniden yerleştiriliyor. Görsel 1’de oluşan şeklin çevresinin uzunluğu 84 cm olduğuna göre, Görsel 2’de oluşan şeklin çevresinin santimetre cinsinden uzunluğu aşağıdakilerden hangisi olamaz? A) 60 B) 64 C) 72 D) ",
+   "answer": "A",
+   "solved": false,
+   "skill": "Aralarında asal kenarlarla çevre denklemi kurup olası değerleri eleme",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p2|q2",
+   "page": 2,
+   "n": 2,
+   "bbox": [
+    32.0,
+    397.9,
+    521.4,
+    619.0
+   ],
+   "num": [
+    36.0,
+    400.9,
+    44.1,
+    416.2
+   ],
+   "topic": "Çarpanlar ve Katlar: Çarpanlar ve Asal Çarpanlar",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "2. Uzunlukları santimetre cinsinden tam sayı olan özdeş çubuklar uç uca eklenerek dikdörtgen biçimindeki bir panonun kenar uzunlukları aşağıdaki gibi ölçülmüştür. 2 cm 2 cm Panonun uzun kenarının santimetre cinsinden uzunluğu, üç farklı pozitif tam sayı çarpanı bulunan iki basamaklı bir sayıdır. Buna göre, panonun bir yüzünün alanı en az kaç santimetrekaredir? A) 108 B) 144 C) 225 D) 275",
+   "answer": "D",
+   "solved": false,
+   "skill": "Üç çarpanlı iki basamaklı sayıyı (asal karesi) bulup alan hesaplama",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p3|q3",
+   "page": 3,
+   "n": 3,
+   "bbox": [
+    30.0,
+    32.5,
+    544.8,
+    288.5
+   ],
+   "num": [
+    36.0,
+    39.5,
+    43.9,
+    54.8
+   ],
+   "topic": "Çarpanlar ve Katlar: Çarpanlar ve Asal Çarpanlar",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "3. Aşağıda, üzerinde birer sayının yazılı olduğu dokuz adet top ile sarı ve mavi renkli iki boş torba verilmiştir. 18 9 25 36 16 20 30 4 24 Sarı Mavi Üzerinde yazan sayının pozitif tam sayı çarpan sayısı tek sayı olan toplar sarı torbaya, kalan toplar ise mavi torbaya atılmıştır. Daha sonra mavi torbadan bir top alınarak sarı torbaya atılmıştır. Son durumda mavi torbada kalan topların üzerinde yazan sayıların toplamı, sarı torbadaki en büyük sayının 2 katına eşit olmuştur. Buna göre, mavi torbadan alınıp sarı torbaya atılan topun üzerinde yazan sayının asal çarpanlarının toplamı kaçtır? A) 5 B",
+   "answer": "B",
+   "solved": false,
+   "skill": "Çarpan sayısı tek olan tam kareleri ayırıp toplam koşulundan sayıyı bulma",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p3|q4",
+   "page": 3,
+   "n": 4,
+   "bbox": [
+    32.0,
+    356.1,
+    517.0,
+    604.4
+   ],
+   "num": [
+    36.0,
+    359.1,
+    44.0,
+    374.4
+   ],
+   "topic": "Çarpanlar ve Katlar: Çarpanlar ve Asal Çarpanlar",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "4. Aşağıda verilen dikdörtgen biçimindeki kartonun kenar uzunlukları santimetre cinsinden 100’den küçük birer doğal sayıdır. Bu kartonun üzerine her birinin alanı 108 cm 2 olan mavi renkli daireler ve her birinin alanı 147 cm 2 olan sarı renkli daireler; aralarında boşluk kalmayacak, birbirlerine ve kartonun uzun kenarlarına temas edecek şekilde görseldeki gibi yerleştirilmiştir. Bu kartonun kısa kenarının santimetre cinsinden uzunluğunun asal çarpanlarının toplamı 10 olduğuna göre, kısa kenar uzunluğu en fazla kaç santimetredir? (  yerine 3 alınız.) A) 90 B) 84 C) 70 D) 63",
+   "answer": "D",
+   "solved": false,
+   "skill": "Daire alanından yarıçapı bulup kenarı çarpan koşuluyla belirleme",
+   "topics2": [
+    "Kareköklü İfadeler: a kök b Şeklinde Yazma ve Katsayıyı Karekök İçine Alma"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p4|q5",
+   "page": 4,
+   "n": 5,
+   "bbox": [
+    30.0,
+    32.5,
+    544.8,
+    237.3
+   ],
+   "num": [
+    36.0,
+    39.5,
+    44.0,
+    54.8
+   ],
+   "topic": "Çarpanlar ve Katlar: EBOB - EKOK",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "5. Aşağıda verilen ip, uzunlukları santimetre cinsinden iki basamaklı doğal sayı olan üç parçaya ayrılmış ve bu parçalar uzunluklarına göre küçükten büyüğe doğru 1, 2 ve 3. parça olarak adlandırılmıştır. 1. parça 2. parça 3. parça 1 ve 2. parçaların santimetre cinsinden uzunluklarını gösteren sayıların EBOB’u 7’dir. 2 ve 3. parçaların santimetre cinsinden uzunluklarını gösteren sayıların EBOB’u 10’dur. Buna göre, 1 ve 3. parçanın uzunlukları toplamı en fazla kaç santimetredir? A) 143 B) 146 C) 153 D) 160",
+   "answer": "C",
+   "solved": false,
+   "skill": "İki EBOB koşuluna uyan iki basamaklı sayıların toplamını enbüyütme",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p4|q6",
+   "page": 4,
+   "n": 6,
+   "bbox": [
+    32.0,
+    356.1,
+    499.9,
+    688.8
+   ],
+   "num": [
+    36.0,
+    359.1,
+    44.0,
+    374.4
+   ],
+   "topic": "Çarpanlar ve Katlar: EBOB - EKOK Problemleri",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "6. Kenar uzunlukları 1 cm ve 120 cm olan dikdörtgen biçimindeki şerit, kısa kenarına paralel kesilerek kenar uzunlukları santimetre cinsinden tam sayı olan özdeş parçalara ayrılmıştır. 120 cm 1 cm Bu parçalardan biri zemine yerleştirilmiş, kalan parçalar 3 cm’lik kısımları çakışacak şekilde yerleştirilerek aşağıdaki merdiven modeli oluşturulmuştur. 3 cm 3 cm 3 cm Zemin x cm Merdivenin en üst noktasının yerden yüksekliği 6 cm’den fazla olduğuna göre, merdiven modelinin yatay uzunluğu (x) en fazla kaç santimetre olur? A) 93 B) 99 C) 105 D) 108",
+   "answer": "B",
+   "solved": false,
+   "skill": "120'nin bölenlerinden parça boyunu seçip merdiven uzunluğunu hesaplama",
+   "topics2": [
+    "Çarpanlar ve Katlar: Çarpanlar ve Asal Çarpanlar"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p5|q7",
+   "page": 5,
+   "n": 7,
+   "bbox": [
+    30.0,
+    32.5,
+    544.8,
+    252.5
+   ],
+   "num": [
+    36.0,
+    39.5,
+    43.4,
+    54.8
+   ],
+   "topic": "Çarpanlar ve Katlar: EBOB - EKOK Problemleri",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "7. Aşağıda kenar uzunlukları 168 cm ve 99 cm olan dikdörtgen biçiminde bir karton verilmiştir. 168 cm 99 cm Bu karton, kenarları boyunca kenarlarına paralel olacak şekilde doğru parçaları çizilerek eş bölgelere ayrılmıştır. Bu bölgelerin santimetre cinsinden kenar uzunluklarının asal çarpan sayısı bir adettir. Buna göre, elde edilen bölge sayısı en az kaçtır? A) 189 B) 216 C) 231 D) 264",
+   "answer": "A",
+   "solved": false,
+   "skill": "Ortak bölenlerden tek asal çarpanlısını seçip bölge sayısını bulma",
+   "topics2": [
+    "Çarpanlar ve Katlar: Çarpanlar ve Asal Çarpanlar"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p5|q8",
+   "page": 5,
+   "n": 8,
+   "bbox": [
+    32.0,
+    418.0,
+    519.2,
+    649.8
+   ],
+   "num": [
+    36.0,
+    421.0,
+    44.1,
+    436.3
+   ],
+   "topic": "Çarpanlar ve Katlar: Çarpanlar ve Asal Çarpanlar",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "8. Aşağıda verilen dikdörtgen biçimindeki bir panonun kenar uzunlukları santimetre cinsinden birer doğal sayıdır. 30 cm 60 cm Bu panonun her bir kenarının santimetre cinsinden uzunluğunun asal çarpanlarının toplamı 12’dir. Panoya, kenar uzunlukları 30 cm ve 60 cm olan dikdörtgen biçimindeki bir afiş, kenarları panonun kenarlarına paralel olacak ve panodan taşmayacak şekilde yapıştırılmıştır. Buna göre, panonun ön yüzünün afiş dışında kalan bölümünün alanı en az kaç santimetrekaredir? A) 5325 B) 4325 C) 1728 D) 1140",
+   "answer": "D",
+   "solved": false,
+   "skill": "Asal çarpan toplamı 12 olan en küçük kenarları bulup alan farkı",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p6|q9",
+   "page": 6,
+   "n": 9,
+   "bbox": [
+    30.0,
+    32.5,
+    544.8,
+    335.7
+   ],
+   "num": [
+    36.0,
+    39.5,
+    44.0,
+    54.8
+   ],
+   "topic": "Çarpanlar ve Katlar: EBOB - EKOK Problemleri",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "9. Yarıçapları 100 cm ve 40 cm olan iki dairesel pistin çevresi boyunca hareket eden mavi ve kırmızı cihazlar aşağıda gösterilmiştir. UYARI IŞIĞI Yay Yay Yarıçap: 40 cm Hız: 8 cm/sn. Yarıçap: 100 cm Hız: 12 cm/sn. Saniyede 12 cm sabit hızla hareket eden mavi cihaz ile saniyede 8 cm sabit hızla hareket eden kırmızı cihazlardan her biri, bir tam turunu tamamladığında uyarı ışığına bağlı olan yaylara çarpmaktadır. İki cihaz yaylara aynı anda çarptığında uyarı ışığı yanmaktadır. Cihazlar yay hizasında iken sistem saat 10.00’da çalıştırılmış ve başlangıçta uyarı ışığı yanmamıştır. Buna göre, uyarı ",
+   "answer": "A",
+   "solved": false,
+   "skill": "Tur sürelerinin EKOK'unu bulup uyarı ışığı zamanını hesaplama",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p6|q10",
+   "page": 6,
+   "n": 10,
+   "bbox": [
+    32.0,
+    418.0,
+    518.0,
+    670.5
+   ],
+   "num": [
+    36.0,
+    421.0,
+    49.1,
+    436.3
+   ],
+   "topic": "Çarpanlar ve Katlar: EBOB - EKOK Problemleri",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "10. Aşağıda kenar uzunlukları 180 cm ve 5 cm olan dikdörtgen biçimindeki sarı renkli şerit ile kenar uzunlukları 192 cm ve 7 cm olan dikdörtgen biçimindeki mavi renkli şerit verilmiştir. 5 cm 7 cm 180 cm 192 cm Şeritler, kısa kenarlarına paralel olarak kesilip uzunlukları santimetre cinsinden doğal sayı olan eşit uzunlukta parçalara ayrılıyor. Elde edilen parçalar, kenarları çakışacak şekilde görseldeki gibi yan yana dizilerek dikdörtgen biçiminde bir model oluşturuluyor. ? Artan mavi parçalar Bu parçalar, ilk ve son parça mavi olacak biçimde yan yana dizildiğinde iki mavi parça artıyor. Buna ",
+   "answer": "C",
+   "solved": false,
+   "skill": "İki şerit uzunluğunun ortak bölenlerinden artan parça sayısını bulma",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p7|q11",
+   "page": 7,
+   "n": 11,
+   "bbox": [
+    30.0,
+    33.2,
+    544.8,
+    313.9
+   ],
+   "num": [
+    36.0,
+    40.2,
+    48.5,
+    55.5
+   ],
+   "topic": "Çarpanlar ve Katlar: Aralarında Asal Sayılar",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "11. İçerisinde eşit miktarda bulgur bulunan 1’den 12’ye kadar numaralanmış 12 çekmece aşağıda gösterilmiştir. Her çekmece için çekmece numarası ile çekmecedeki bulgurun kilogram cinsinden kütlesi çarpılarak bir sayı elde edilmektedir. 8 ve 12 numaralı çekmeceler için elde edilen sayılar aralarında asal doğal sayılardır. Buna göre, çekmecelerin tamamında toplam kaç kilogram bulgur vardır? A) 12 B) 6 C) 4 D) 3",
+   "answer": "D",
+   "solved": false,
+   "skill": "8k ve 12k aralarında asal olma koşulundan kütleyi bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p7|q12",
+   "page": 7,
+   "n": 12,
+   "bbox": [
+    32.0,
+    397.6,
+    516.1,
+    619.3
+   ],
+   "num": [
+    36.0,
+    400.6,
+    49.2,
+    415.9
+   ],
+   "topic": "Çarpanlar ve Katlar: Aralarında Asal Sayılar",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "12. Aşağıda bir kenar uzunluğu a cm olan mavi renkli düzgün beşgen ile bir kenar uzunluğu b cm olan sarı renkli düzgün altıgen verilmiştir. a cm b cm Beşgenin çevresinin uzunluğu 112 cm’den, altıgenin çevresinin uzunluğu ise 174 cm’den küçüktür. a ve b doğal sayılarının her biri 42 ile aralarında asaldır. Buna göre, a + b işleminin sonucu en fazla kaçtır? A) 44 B) 46 C) 48 D) 50",
+   "answer": "A",
+   "solved": false,
+   "skill": "Çevre sınırlarından a ve b üst sınırı, 42 ile asal koşulu",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p8|q13",
+   "page": 8,
+   "n": 13,
+   "bbox": [
+    30.0,
+    32.5,
+    544.8,
+    253.5
+   ],
+   "num": [
+    36.0,
+    39.5,
+    49.1,
+    54.8
+   ],
+   "topic": "Çarpanlar ve Katlar: EBOB - EKOK Problemleri",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "13. Kenar uzunlukları santimetre cinsinden birer doğal sayı olan dikdörtgen biçimindeki özdeş iki panonun her birinin çevresinin uzunluğu 370 cm’den küçüktür. Bu panolardan birinin ön yüzü, kenar uzunluğu 9 cm olan kare biçiminde etiketlerle; diğerinin ön yüzü ise kenar uzunluğu 12 cm olan kare biçiminde etiketlerle aralarında boşluk kalmayacak, üst üste gelmeyecek ve panolardan taşmayacak şekilde tamamen kaplanmıştır. Buna göre, panolardan birinin santimetre cinsinden çevresinin uzunluğu aşağıdakilerden hangisi olamaz? A) 144 B) 180 C) 216 D) 288",
+   "answer": "B",
+   "solved": false,
+   "skill": "9 ve 12'nin EKOK katı kenarlardan çevre sınırıyla olası değerleri eleme",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p8|q14",
+   "page": 8,
+   "n": 14,
+   "bbox": [
+    32.0,
+    397.6,
+    513.9,
+    573.7
+   ],
+   "num": [
+    36.0,
+    400.6,
+    49.0,
+    415.9
+   ],
+   "topic": "Çarpanlar ve Katlar: EBOB - EKOK Problemleri",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "14. 108 adet kırmızı ve 144 adet mavi renkli boncuğun tamamı kullanılarak her birinde eşit sayıda ve tek renk boncuk bulunan bileklikler yapılmıştır. ... ... 9 kırmızı bileklik 8 mavi bileklik Kırmızı boncuklarla yapılan bileklikler, her kutuda 9 bileklik; mavi boncuklarla yapılan bileklikler ise her kutuda 8 bileklik olacak şekilde kutulara yerleştirildiğinde bileklik artmamıştır. Buna göre, kullanılan kutu sayısı en az kaçtır? A) 8 B) 7 C) 6 D) 5",
+   "answer": "D",
+   "solved": false,
+   "skill": "Boncuk sayılarının bölenlerinden bileklik sayısını bulup kutu sayısını enküçültme",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p9|q15",
+   "page": 9,
+   "n": 15,
+   "bbox": [
+    30.0,
+    32.5,
+    272.4,
+    161.8
+   ],
+   "num": [
+    36.0,
+    39.5,
+    49.1,
+    54.8
+   ],
+   "topic": "Çarpanlar ve Katlar: Aralarında Asal Sayılar",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "15. Kenar uzunlukları santimetre cinsinden tam sayı olan K, L, M ve N dikdörtgenlerinin çevrelerinin uzunluğu sırasıyla 24 cm, 30 cm, 34 cm ve 42 cm’dir. Bu dikdörtgenlerden hangisinin ardışık kenar uzunluklarının santimetre cinsinden değeri her zaman aralarında asaldır? A) K B) L C) M D) N",
+   "answer": "C",
+   "solved": false,
+   "skill": "Yarım çevre toplamlarından hangisinin her zaman aralarında asal olduğunu bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p9|q16",
+   "page": 9,
+   "n": 16,
+   "bbox": [
+    279.5,
+    32.5,
+    544.8,
+    185.8
+   ],
+   "num": [
+    283.5,
+    39.5,
+    296.6,
+    54.8
+   ],
+   "topic": "Çarpanlar ve Katlar: Aralarında Asal Sayılar",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "16. Kenar uzunlukları santimetre cinsinden tam sayı ve aralarında asal olmayan dikdörtgen biçimindeki özdeş fayansların her birinin çevresinin uzunluğu 30 cm’dir. Bu fayanslar kenarları çakışacak şekilde dizilerek kare biçiminde bir zemin oluşturulmuştur. Buna göre, bu zeminin santimetre cinsinden bir kenar uzunluğu aşağıdakilerden hangisi olamaz? A) 10 B) 12 C) 14 D) 18",
+   "answer": "C",
+   "solved": false,
+   "skill": "Aralarında asal olmayan kenar çiftlerinden kare kenarı için EKOK'u inceleme",
+   "topics2": [
+    "Çarpanlar ve Katlar: EBOB - EKOK"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p9|q17",
+   "page": 9,
+   "n": 17,
+   "bbox": [
+    32.0,
+    380.9,
+    471.6,
+    529.7
+   ],
+   "num": [
+    36.0,
+    383.9,
+    48.3,
+    399.2
+   ],
+   "topic": "Üslü İfadeler: Tam Sayıların Tam Sayı Kuvvetleri",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "17. Üzerlerinde birer üslü ifadenin yazılı olduğu dört kart aşağıda verilmiştir. - 2 4 ( - 2) 4 - 2 - 2 ( - 3) - 2 Bu üslü ifadelerin değerlerine karşılık gelen noktalar, bir sayı doğrusu üzerinde işaretleniyor. Buna göre, işaretlenen noktalardan herhangi ikisi arasındaki uzaklık en az kaç birimdir? A) 13 B) 1 C) 5 D) 13 36 2",
+   "answer": "A",
+   "solved": false,
+   "skill": "Negatif üslü ifadeleri hesaplayıp sayı doğrusunda en küçük farkı bulma",
+   "topics2": [
+    "Üslü İfadeler: Rasyonel Sayıların Kuvvetleri"
+   ],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p10|q18",
+   "page": 10,
+   "n": 18,
+   "bbox": [
+    30.0,
+    32.5,
+    544.8,
+    301.7
+   ],
+   "num": [
+    36.0,
+    39.5,
+    49.1,
+    54.8
+   ],
+   "topic": "Kareköklü İfadeler: Gerçek Sayılar",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "18. Sekiz eş dikdörtgen bölmeye ayrılmış 1 m uzunluğundaki bir şerit ile bu şerit üzerine bırakılan altı adet bilyenin başlangıç çizgisine olan uzaklıkları aşağıda verilmiştir. Başlangıç Çizgisi 1 m 5 - 1 m 3 - 2 m (3 · 5 - 3 ) m (2 · 3 - 2 ) m 6 - 1 m 3 - 1 m Buna göre, bir bölmede en çok kaç bilye vardır? A) 2 B) 3 C) 4 D) 5",
+   "answer": "B",
+   "solved": false,
+   "skill": "Karekök değerlerini tahmin edip bilyeleri bölmelere yerleştirme",
+   "topics2": [
+    "Kareköklü İfadeler: Kareköklü İfadelerle Çarpma ve Bölme İşlemi",
+    "Kareköklü İfadeler: Tam Kare Sayılar ve Kareköklü Sayılarda Tahmin"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p10|q19",
+   "page": 10,
+   "n": 19,
+   "bbox": [
+    32.0,
+    381.8,
+    517.5,
+    666.6
+   ],
+   "num": [
+    36.0,
+    384.8,
+    48.8,
+    400.1
+   ],
+   "topic": "Kareköklü İfadeler: Kareköklü İfadelerle Toplama ve Çıkarma İşlemi",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "19. Kare biçimindeki bir kâğıt, Görsel 1’de verilen dikey katlama çizgileri boyunca katlandığında Görsel 2’deki görünüm elde edilmiştir. 2 11 birim 8 3 birim Görsel 1 Görsel 2 Katlama sonucunda oluşan kâğıdın genişliği 2 11 birim, katlanan iki bölümün üst üste geldiği kısmın genişliği ise 8 3 birimdir. Buna göre, Görsel 1’de verilen kâğıdın bir yüzünün alanı kaç birimkaredir? A) 3 · 2 16 B) 3 2 · 2 18 C) 3 4 · 2 16 D) 3 4 · 2 18",
+   "answer": "D",
+   "solved": false,
+   "skill": "Katlanmış genişlikten kare kenarını bulup alanını üslü yazma",
+   "topics2": [
+    "Kareköklü İfadeler: a kök b Şeklinde Yazma ve Katsayıyı Karekök İçine Alma",
+    "Üslü İfadeler: Üslü İfadelerle İlgili Temel Kurallar ve Çözümleme"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p11|q20",
+   "page": 11,
+   "n": 20,
+   "bbox": [
+    30.0,
+    32.5,
+    544.8,
+    296.4
+   ],
+   "num": [
+    36.0,
+    39.5,
+    49.2,
+    54.8
+   ],
+   "topic": "Üslü İfadeler: 10'un Kuvvetleriyle İfade Etme ve Bilimsel Gösterim",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "20. Aşağıdaki tabloda, bir deneyde kullanılacak dört farklı kapsülün birer adetlerinin kütlelerinin çözümlenmiş hâli ve bu kapsüllerden kaçar adet bulunduğu verilmiştir. Tablo: Kapsüllerin Kütle ve Adet Bilgileri Kapsül 1 Adedinin Kütlesi (g) Adet A 1 · 10 0 + 5 · 10 - 2 100 B 2 · 10 -1 + 8 · 10 - 3 1000 C 3 · 10 0 + 4 · 10 - 1 10 D 5 · 10 -2 + 2 · 10 - 3 100 Kütlesi 4 · 10 1 + 9 · 10 0 + 8 · 10 - 1 + 5 · 10 - 2 gram olan boş deney tüpüne kapsüllerin tamamı atılarak tartılmıştır. Buna göre, tartım sonucunun gram cinsinden çözümlenmiş hâli aşağıdakilerden hangisidir? A) 4 · 10 2 + 2 · 10 1 + 5 ",
+   "answer": "C",
+   "solved": false,
+   "skill": "Çözümlenmiş ondalık sayıları adetle çarpıp toplamı yeniden çözümleme",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p11|q21",
+   "page": 11,
+   "n": 21,
+   "bbox": [
+    32.0,
+    392.3,
+    520.6,
+    611.4
+   ],
+   "num": [
+    36.0,
+    395.3,
+    49.0,
+    410.6
+   ],
+   "topic": "Üslü İfadeler: 10'un Kuvvetleriyle İfade Etme ve Bilimsel Gösterim",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "21. Bir göz hastanesinde miyop tedavisinde kullanılan üç farklı lazer cihazının saniyedeki atış sayıları, bir atışta göze aktardığı milijoule cinsinden enerji miktarları ve işlem süreleri aşağıdaki tabloda verilmiştir. Tablo: Lazer Cihazlarının Atış Özellikleri ve Kullanım Süreleri Saniyedeki Atış Bir Atıştaki İşlem Süresi Lazer Cihazı Sayısı Enerji (mJ) (dk.) K 0,5 · 10 5 16 · 10 - 4 2 L 300 · 10 2 0,03 · 10 - 2 1,5 M 400 · 10 1 0,02 · 10 - 1 1 Cihazlar verilen işlem sürelerinde aralıksız çalıştığına göre, bir işlem esnasında en az enerji aktaran cihazın aktardığı toplam enerjinin joule (J) c",
+   "answer": "A",
+   "solved": false,
+   "skill": "Tablodan enerjileri hesaplayıp en az olanı joule'e çevirme",
+   "topics2": [
+    "Üslü İfadeler: Üslü İfadelerle İlgili Temel Kurallar ve Çözümleme"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p12|q22",
+   "page": 12,
+   "n": 22,
+   "bbox": [
+    30.0,
+    32.5,
+    544.8,
+    262.3
+   ],
+   "num": [
+    36.0,
+    39.5,
+    49.4,
+    54.8
+   ],
+   "topic": "Üslü İfadeler: 10'un Kuvvetleriyle İfade Etme ve Bilimsel Gösterim",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "22. Bir uzay aracındaki iki farklı motorda yakıt olarak kullanılan bir gazın saniyede kullanılan atom sayısı aşağıdaki tabloda verilmiştir. Tablo: Motorlarda Kullanılan Gazın Atom Sayısı Motor Tipi Saniyede Kullanılan Gazın Atom Sayısı K 0,05 · 10 22 L 40 · 10 19 Bu uzay aracının yakıt deposunda 3,36 · 10 3 gram gaz bulunmaktadır. Uzay aracı önce K motorunu 200 dakika kesintisiz çalıştırıp kapatmıştır. Ardından L motorunu devreye sokarak deposunda kalan yakıtın tamamını bu motorla tüketmiştir. Kullanılan gazın bir atomunun kütlesi 16 · 10 - 20 mg olduğuna göre, L motorunun kesintisiz çalıştığı",
+   "answer": "B",
+   "solved": false,
+   "skill": "Atom sayısı ve kütle birimlerini çevirip kalan yakıt süresini bulma",
+   "topics2": [
+    "Üslü İfadeler: Üslü İfadelerle İlgili Temel Kurallar ve Çözümleme"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p12|q23",
+   "page": 12,
+   "n": 23,
+   "bbox": [
+    32.0,
+    392.3,
+    520.2,
+    605.5
+   ],
+   "num": [
+    36.0,
+    395.3,
+    49.5,
+    410.6
+   ],
+   "topic": "Kareköklü İfadeler: Kareköklü İfadelerle Çarpma ve Bölme İşlemi",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "23. Özdeş 36 daire, birbirlerine ve mavi renkli dikdörtgenin kenarlarına temas edecek şekilde, Görsel 1’deki gibi dikdörtgenin içerisine çizilmiştir. Görsel 1 Görsel 2 Daha sonra bu dikdörtgenin içerisine dairelere temas edecek şekilde Görsel 2’deki gibi gri renkli, çizilebilecek en büyük dikdörtgen çizilmiştir. Mavi dikdörtgenin alanı 4 7 birimkare olduğuna göre, gri dikdörtgenin çevresinin uzunluğu kaç birimdir? A) 2 11 B) 4 5 C) 8 3 D) 4 4",
+   "answer": "C",
+   "solved": false,
+   "skill": "Daire sayısından yarıçapı bulup iç dikdörtgenin çevresini hesaplama",
+   "topics2": [
+    "Kareköklü İfadeler: a kök b Şeklinde Yazma ve Katsayıyı Karekök İçine Alma"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p13|q24",
+   "page": 13,
+   "n": 24,
+   "bbox": [
+    30.0,
+    32.5,
+    544.8,
+    211.8
+   ],
+   "num": [
+    36.0,
+    39.5,
+    49.4,
+    54.8
+   ],
+   "topic": "Üslü İfadeler: Üslü İfadelerle İlgili Temel Kurallar ve Çözümleme",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "24. Aşağıda çubuklarla oluşturulmuş bir örüntünün ilk dört adımı verilmiştir. 1. adım 2. adım 3. adım 4. adım Buna göre, 4 7 . adımda kullanılan çubuk sayısı, 8 4 . adımda kullanılan çubuk sayısından kaç fazladır? A) 3 · 2 13 B) 2 14 C) 2 15 D) 3 · 2 14",
+   "answer": "A",
+   "solved": false,
+   "skill": "Çubuk örüntüsünün üslü genel terimini bulup iki adımı karşılaştırma",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p13|q25",
+   "page": 13,
+   "n": 25,
+   "bbox": [
+    32.0,
+    400.1,
+    521.4,
+    596.2
+   ],
+   "num": [
+    36.0,
+    403.1,
+    49.2,
+    418.4
+   ],
+   "topic": "Üslü İfadeler: Üslü İfadelerle İlgili Temel Kurallar ve Çözümleme",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "25. Kenar uzunlukları 8 6 birim ve 4 3 birim olan dikdörtgen biçimindeki bir kâğıt, aşağıdaki gibi üç dikdörtgensel bölgeye ayrılmıştır. 3 · 2 16 birim 7 · 2 15 birim Buna göre, elde edilen dikdörtgensel bölgelerden birinin alanı birimkare cinsinden aşağıdakilerden hangisi olamaz? A) 8 7 B) 4 11 C) 5 · 2 21 D) 32 4",
+   "answer": "D",
+   "solved": false,
+   "skill": "Üslü kenar çarpımlarından bölge alanlarını bulup olamayanı eleme",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p14|q26",
+   "page": 14,
+   "n": 26,
+   "bbox": [
+    30.0,
+    32.5,
+    544.8,
+    317.3
+   ],
+   "num": [
+    36.0,
+    39.5,
+    49.5,
+    54.8
+   ],
+   "topic": "Üslü İfadeler: 10'un Kuvvetleriyle İfade Etme ve Bilimsel Gösterim",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "26. Bir lojistik merkezindeki otomatik sistem, kütlesi 58,4 kg ile 66 kg arasında olan kolileri A bandına, diğer kolileri ise B bandına görseldeki gibi yönlendirmektedir. Bu merkezdeki bazı kolilerin kütlelerinin çözümlenmiş hâli tabloda verilmiştir. Tablo: Kolilerin Kütleleri Koli Kütle (kg) A BANDI B BANDI 58,4 kg - 66 kg Diğer koliler K 5 · 10 1 + 8 · 10 0 + 3 · 10 - 1 + 9 · 10 - 2 arası L 6 · 10 1 + 6 · 10 - 1 + 2 · 10 - 2 M 5 · 10 1 + 9 · 10 0 + 7 · 10 - 1 + 5 · 10 - 2 N 6 · 10 1 + 5 · 10 0 + 9 · 10 - 1 + 8 · 10 - 2 P 5 · 10 1 + 8 · 10 0 + 4 · 10 - 1 + 1 · 10 - 2 R 6 · 10 1 + 6 · 10 0 + 1",
+   "answer": "A",
+   "solved": false,
+   "skill": "Çözümlenmiş kütleleri ondalık yazıp aralığa göre bant sayma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p14|q27",
+   "page": 14,
+   "n": 27,
+   "bbox": [
+    32.0,
+    400.1,
+    522.4,
+    507.0
+   ],
+   "num": [
+    36.0,
+    403.1,
+    48.7,
+    418.4
+   ],
+   "topic": "Üslü İfadeler: 10'un Kuvvetleriyle İfade Etme ve Bilimsel Gösterim",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "27. Birer adet kırmızı, mavi, mor ve sarı renkli kare; kırmızı olan en dışta, sarı olan ise en içte olacak şekilde iç içe çizilmiştir. k bir tam sayı olmak üzere, çizilen bu karelerden kırmızı olanın alanı 1,45 · 10 k+1 cm 2 , sarı olanın alanı 0,082 · 10 k+2 cm 2 ve mor olanın alanı 1,1 · 10 16 cm 2 dir. Buna göre, mavi karenin alanının santimetrekare cinsinden değeri aşağıdakilerden hangisi olabilir? A) 75 · 10 14 B) 82 · 10 14 C) 0,124 · 10 17 D) 1,48 · 10 16",
+   "answer": "C",
+   "solved": false,
+   "skill": "Kare alanlarını sıralayıp mavi alan için k'ya göre aralık bulma",
+   "topics2": [
+    "Kareköklü İfadeler: Ondalık İfadelerin Karekökleri",
+    "Kareköklü İfadeler: Tam Kare Sayılar ve Kareköklü Sayılarda Tahmin"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p15|q28",
+   "page": 15,
+   "n": 28,
+   "bbox": [
+    30.0,
+    32.5,
+    544.8,
+    131.5
+   ],
+   "num": [
+    36.0,
+    39.5,
+    49.5,
+    54.8
+   ],
+   "topic": "Üslü İfadeler: Tam Sayıların Tam Sayı Kuvvetleri",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "28. Alanı 259 m 2 olan bir bahçe, alanları 2 m 2 ve 3 m 2 olan taşlarla tamamen kaplanacaktır. Alanı 2 m 2 olan taşların kapladığı alan metrekare cinsinden 2’nin pozitif tam sayı kuvvetine, alanı 3 m 2 olan taşların kapladığı alan ise metrekare cinsinden 3’ün pozitif tam sayı kuvvetine eşittir. Buna göre, bu bahçenin kaplanmasında kullanılan taş sayısı en az kaçtır? A) 81 B) 89 C) 97 D) 129",
+   "answer": "B",
+   "solved": false,
+   "skill": "259'u 2 ve 3'ün kuvvetlerinin toplamı yazıp taş sayısını bulma",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p15|q29",
+   "page": 15,
+   "n": 29,
+   "bbox": [
+    32.0,
+    343.1,
+    522.8,
+    595.4
+   ],
+   "num": [
+    36.0,
+    346.1,
+    49.4,
+    361.4
+   ],
+   "topic": "Üslü İfadeler: Üslü İfadelerle İlgili Temel Kurallar ve Çözümleme",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "29. Bir oyuncak fabrikasında üretilen 12 10 adet oyuncak arabanın yarısı kırmızı renge, diğer yarısı ise mavi renge boyanacaktır. 1. makine 5 saniyede 40 arabayı kırmızıya, 2. makine 3 saniyede 72 arabayı maviye boyamaktadır. 5 saniyede 40 adet araba 3 saniyede 72 adet araba Sabit hızla çalışan bu makinelerden her biri 4 9 saniyelik sürede 1 litre boya kullandığına göre, bu oyuncak arabaların tamamını boyayabilmek için kaç litre boyaya ihtiyaç vardır? A) 3 9 B) 3 14 C) 3 18 D) 3 20",
+   "answer": "A",
+   "solved": false,
+   "skill": "Makine hızlarından süreleri bulup boya miktarını üslü ifadeyle yazma",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p16|q30",
+   "page": 16,
+   "n": 30,
+   "bbox": [
+    30.0,
+    32.5,
+    544.8,
+    253.6
+   ],
+   "num": [
+    36.0,
+    39.5,
+    49.5,
+    54.8
+   ],
+   "topic": "Üslü İfadeler: Üslü İfadelerle İlgili Temel Kurallar ve Çözümleme",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "30. Kısa kenar uzunluğu 75 · 2 6 birim olan dikdörtgen biçimindeki bir zemine, bir kenar uzunluğu 2 10 birim olan kare biçimindeki 11 eş levha aşağıdaki gibi yerleştirilmiştir. 75 · 2 6 birim 2 9 2 9 2 9 2 9 . . . birim birim birim birim Ardışık iki levha arasındaki uzaklık 2 9 birim olup ilk ve son levhaların birer kenarı, zeminin kısa kenarlarıyla çakışmaktadır. Buna göre, zeminin levhalar dışında kalan kısmının alanı kaç birimkaredir? A) 2 14 B) 11 · 2 20 C) 2 26 D) 75 · 2 20",
+   "answer": "C",
+   "solved": false,
+   "skill": "Zemin alanından levha alanlarını çıkarıp üslü sadeleştirme",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p16|q31",
+   "page": 16,
+   "n": 31,
+   "bbox": [
+    32.0,
+    343.1,
+    263.3,
+    493.2
+   ],
+   "num": [
+    36.0,
+    346.1,
+    48.9,
+    361.4
+   ],
+   "topic": "Üslü İfadeler: 10'un Kuvvetleriyle İfade Etme ve Bilimsel Gösterim",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "31. Alanı 5,12 · 10 - 8 birimkare olan dikdörtgen biçimindeki bir afişten, kesilebilecek en büyük alanlı kare biçimindeki bölüm kesilerek atılmıştır. Afişin %12,5’i atıldığına göre, kalan dikdörtgen parçanın çevresinin uzunluğunun birim cinsinden bilimsel gösterimi aşağıdakilerden hangisidir? A) 1,28 · 10 - 5 B) 2,56 · 10 - 5 C) 1,28 · 10 - 3 D) 2,56 · 10 - 3",
+   "answer": "C",
+   "solved": false,
+   "skill": "Yüzdeden kare alanını bulup kalan dikdörtgen çevresini bilimsel yazma",
+   "topics2": [
+    "Kareköklü İfadeler: Ondalık İfadelerin Karekökleri"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p16|q32",
+   "page": 16,
+   "n": 32,
+   "bbox": [
+    279.5,
+    343.1,
+    515.8,
+    628.5
+   ],
+   "num": [
+    283.5,
+    346.1,
+    297.0,
+    361.4
+   ],
+   "topic": "Kareköklü İfadeler: Tam Kare Sayılar ve Kareköklü Sayılarda Tahmin",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "32. Bir kenar uzunluğu santimetre cinsinden doğal sayı olan kare biçimindeki bir kartonun ön yüzüne, kenarlarına paralel olacak şekilde aşağıdaki gibi bant çekilmiştir. 130 cm 2 240 cm 2 ? Bant, kartonun ön yüzünü alanları 130 cm 2 ve 240 cm 2 olan iki dikdörtgensel bölgeye ayırmıştır. Buna göre, bandın genişliği en az kaç santimetredir? A) 5 B) 3 C) 2,5 D) 1,5",
+   "answer": "D",
+   "solved": false,
+   "skill": "Toplam alanın tam kare olmasından kare kenarını bulup bant genişliği",
+   "topics2": [
+    "Çarpanlar ve Katlar: Çarpanlar ve Asal Çarpanlar"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p17|q33",
+   "page": 17,
+   "n": 33,
+   "bbox": [
+    30.0,
+    32.5,
+    544.8,
+    366.1
+   ],
+   "num": [
+    36.0,
+    39.5,
+    49.5,
+    54.8
+   ],
+   "topic": "Kareköklü İfadeler: Kareköklü İfadelerle Toplama ve Çıkarma İşlemi",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "33. Kalınlığı önemsiz dörder çubuğun uç uca eklenmesiyle oluşturulan karesel bölgeler ve bu bölgelerin alanları aşağıda gösterilmiştir. 75 cm 2 147 cm 2 192 cm 2 Her kareden birer çubuk alınmış ve bu çubuklar uç uca birleştirilerek aşağıdaki üçgensel bölge oluşturulmuştur. Buna göre, bu üçgensel bölgenin çevresinin uzunluğu kaç santimetredir? A) 1200 B) 1500 C) 1800 D) 2700",
+   "answer": "A",
+   "solved": false,
+   "skill": "Kare kenarlarını a√3 biçiminde yazıp toplayarak üçgen çevresini bulma",
+   "topics2": [
+    "Kareköklü İfadeler: a kök b Şeklinde Yazma ve Katsayıyı Karekök İçine Alma"
+   ],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p17|q34",
+   "page": 17,
+   "n": 34,
+   "bbox": [
+    32.0,
+    396.5,
+    504.7,
+    645.3
+   ],
+   "num": [
+    36.0,
+    399.5,
+    49.5,
+    414.8
+   ],
+   "topic": "Kareköklü İfadeler: a kök b Şeklinde Yazma ve Katsayıyı Karekök İçine Alma",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "34. Kenar uzunlukları desimetre cinsinden doğal sayı olan dikdörtgen biçiminde bir kapının üzerine, kenarlarına paralel olacak şekilde her birinin alanı 48 dm 2 olan kare biçiminde üç cam aşağıdaki gibi yerleştirilmiştir. 48 dm 2 48 dm 2 48 dm 2 Buna göre, kapının bir yüzünün alanı en az kaç desimetrekaredir? A) 145 B) 147 C) 154 D) 168",
+   "answer": "B",
+   "solved": false,
+   "skill": "Kenarı 4√3 camlardan kapının doğal sayı kenarlarını tahminle bulma",
+   "topics2": [
+    "Çarpanlar ve Katlar: Çarpanlar ve Asal Çarpanlar"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p18|q35",
+   "page": 18,
+   "n": 35,
+   "bbox": [
+    30.0,
+    40.2,
+    544.8,
+    286.4
+   ],
+   "num": [
+    36.0,
+    47.2,
+    49.5,
+    62.5
+   ],
+   "topic": "Kareköklü İfadeler: Ondalık İfadelerin Karekökleri",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "35. Kısa kenar uzunluğu 1,21 m olan dikdörtgen biçimindeki kartonun uzun kenarları üzerinde beş nokta belirlenip bu noktalar doğru parçaları ile birleştirilerek aşağıdaki gibi iki adet ikizkenar üçgen oluşturulmuştur. 1,44 m 0,81 m 1,21 m 0,04 m 0,04 m Üçgenlerin bazı köşe noktalarının dikdörtgenin kısa kenarlarına olan mesafeleri görselde verilmiştir. Buna göre, bu kartonun çevresinin uzunluğu kaç metredir? A) 9 B) 9,8 C) 10 D) 10,4",
+   "answer": "B",
+   "solved": false,
+   "skill": "Ondalık karekökleri alıp kartonun çevresini toplama",
+   "topics2": [
+    "Kareköklü İfadeler: Kareköklü İfadelerle Toplama ve Çıkarma İşlemi"
+   ],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p18|q36",
+   "page": 18,
+   "n": 36,
+   "bbox": [
+    32.0,
+    396.4,
+    518.8,
+    617.6
+   ],
+   "num": [
+    36.0,
+    399.4,
+    49.5,
+    414.7
+   ],
+   "topic": "Kareköklü İfadeler: Gerçek Sayılar",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "36. Aşağıda verilen tablodaki boş hücrelere, aynı satır ve sütunda bulunan mavi hücrelerde yazan sayıların çarpımı yazılacaktır. 28 50 27 3 8 2 18 5 20 Boş hücreler, o hücreye yazılan sayı irrasyonel ise sarıya; rasyonel ise kırmızıya boyanacaktır. Buna göre, sarıya boyanan hücre sayısı kırmızıya boyanan hücre sayısından kaç fazladır? A) 4 B) 6 C) 8 D) 10",
+   "answer": "D",
+   "solved": false,
+   "skill": "Çarpımlarda rasyonel-irrasyonel ayırıp hücreleri sayma",
+   "topics2": [
+    "Kareköklü İfadeler: Kareköklü İfadelerle Çarpma ve Bölme İşlemi"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p19|q37",
+   "page": 19,
+   "n": 37,
+   "bbox": [
+    30.0,
+    32.5,
+    544.8,
+    331.1
+   ],
+   "num": [
+    36.0,
+    39.5,
+    48.7,
+    54.8
+   ],
+   "topic": "Kareköklü İfadeler: Tam Kare Sayılar ve Kareköklü Sayılarda Tahmin",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "37. Bir yüzünün alanı santimetrekare cinsinden tam kare bir doğal sayı olan dikdörtgen biçimindeki bir kartonun kenar uzunlukları, bazı değerlerin gösterildiği bir cetvelle aşağıdaki gibi ölçülmüştür. 0 5 8 19 25 0 5 8 19 25 Bu kartonun tamamı, kenar uzunluğu santimetre cinsinden 1’den büyük bir doğal sayı olan eş karelere ayrılabilmektedir. Buna göre, kartonun bir yüzünün alanı kaç santimetrekaredir? A) 100 B) 144 C) 169 D) 196",
+   "answer": "B",
+   "solved": false,
+   "skill": "Cetvel okumasından kenarları bulup tam kare alan koşulunu sağlama",
+   "topics2": [
+    "Çarpanlar ve Katlar: EBOB - EKOK"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p19|q38",
+   "page": 19,
+   "n": 38,
+   "bbox": [
+    32.0,
+    405.0,
+    499.4,
+    635.3
+   ],
+   "num": [
+    36.0,
+    408.0,
+    49.6,
+    423.3
+   ],
+   "topic": "Kareköklü İfadeler: Kareköklü İfadelerle Toplama ve Çıkarma İşlemi",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "38. Köşeleri A, B, C ve D olan dikdörtgen biçiminde turuncu renkli karton üzerine, özdeş dikdörtgen biçimindeki mavi renkli kartonlar Görsel 1 ve Görsel 2’deki gibi yerleştirilmiştir. A D A D 48 cm B C B C Görsel 1 Görsel 2 Görsel 2’de yatay konumda yerleştirilen mavi kartonların çakışan kısımlarının uzunluğu 48 cm’dir. Turuncu kartonun çevresinin uzunluğu 72 3 cm olduğuna göre, BC kenarının uzunluğu kaç santimetredir? A) 24 3 B) 28 3 C) 32 3 D) 36 3",
+   "answer": "A",
+   "solved": false,
+   "skill": "Çakışma bilgisiyle kenar denklemi kurup kareköklü çevreden BC bulma",
+   "topics2": [
+    "Kareköklü İfadeler: a kök b Şeklinde Yazma ve Katsayıyı Karekök İçine Alma"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p20|q39",
+   "page": 20,
+   "n": 39,
+   "bbox": [
+    30.0,
+    38.5,
+    544.8,
+    131.8
+   ],
+   "num": [
+    36.0,
+    45.5,
+    49.4,
+    60.8
+   ],
+   "topic": "Kareköklü İfadeler: Tam Kare Sayılar ve Kareköklü Sayılarda Tahmin",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "39. Dikdörtgen biçimindeki bir karton, kenar uzunlukları 5 3 cm ve 6 5 cm olan bir dikdörtgensel bölgeye yerleştirildiğinde bu bölgenin tamamen içinde kalmaktadır. Kartonun kenar uzunlukları santimetre cinsinden birer tam sayı olduğuna göre, çevresinin uzunluğu en fazla kaç santimetredir? A) 38 B) 40 C) 42 D) 44",
+   "answer": "C",
+   "solved": false,
+   "skill": "Kök ifadelerini katsayıyı içeri alıp tahmin ederek en büyük tam kenarı bulma",
+   "topics2": [
+    "Kareköklü İfadeler: a kök b Şeklinde Yazma ve Katsayıyı Karekök İçine Alma"
+   ],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p20|q40",
+   "page": 20,
+   "n": 40,
+   "bbox": [
+    32.0,
+    405.0,
+    510.7,
+    594.2
+   ],
+   "num": [
+    36.0,
+    408.0,
+    49.5,
+    423.3
+   ],
+   "topic": "Kareköklü İfadeler: Tam Kare Sayılar ve Kareköklü Sayılarda Tahmin",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "40. Dikdörtgen biçimindeki özdeş etiketler, kenarları çakıştırılarak yan yana dizildiğinde ön yüzünün alanı santimetrekare cinsinden tam kare pozitif tam sayı olan bir dikdörtgensel yapı elde ediliyor. Bir etiketin kısa ve uzun kenarının santimetre cinsinden uzunluğunun değeri ile kullanılan etiket sayısı birbirinden farklı rakamlardır. Kullanılan etiket sayısı 2’den fazla olduğuna göre, bu sayı kaç farklı değer alabilir? A) 4 B) 5 C) 6 D) 7",
+   "answer": "B",
+   "solved": false,
+   "skill": "Tam kare alan ve farklı rakam koşullarıyla etiket sayısını sayma",
+   "topics2": [
+    "Çarpanlar ve Katlar: Çarpanlar ve Asal Çarpanlar"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p21|q41",
+   "page": 21,
+   "n": 41,
+   "bbox": [
+    30.0,
+    32.5,
+    544.8,
+    324.3
+   ],
+   "num": [
+    36.0,
+    39.5,
+    48.8,
+    54.8
+   ],
+   "topic": "Kareköklü İfadeler: a kök b Şeklinde Yazma ve Katsayıyı Karekök İçine Alma",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "41. Alanları toplamı 210 cm 2 olan daire biçimindeki sarı (s), mavi (m) ve kırmızı (k) renkli üç karton, birbirine tek noktada temas edecek biçimde dizilip merkezleri birleştirilerek Görsel 1’deki üçgen elde edilmiştir. Bu daireler merkezleri çakışacak şekilde Görsel 2’deki gibi üst üste konulmuştur. s m k Görsel 1 Görsel 2 Her iki görselde görünen sarı bölgelerin alanları farkı 60 cm 2 , mavi bölgelerin alanları farkı ise 15 cm 2 dir. Buna göre, Görsel 1’deki üçgenin çevresinin uzunluğu kaç santimetredir? ( π yerine 3 alınız.) A) 6 5 B) 6 15 C) 12 5 D) 12 15",
+   "answer": "C",
+   "solved": false,
+   "skill": "Alan farklarından yarıçapları bulup üçgen çevresini kareköklü yazma",
+   "topics2": [
+    "Kareköklü İfadeler: Kareköklü İfadelerle Toplama ve Çıkarma İşlemi"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p21|q42",
+   "page": 21,
+   "n": 42,
+   "bbox": [
+    32.0,
+    446.5,
+    518.1,
+    652.9
+   ],
+   "num": [
+    36.0,
+    449.5,
+    49.6,
+    464.8
+   ],
+   "topic": "Kareköklü İfadeler: Kareköklü İfadelerle Toplama ve Çıkarma İşlemi",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "42. Kısa kenar uzunlukları 2 dm, uzun kenar uzunlukları a dm ve b dm olan sarı ve mavi renkli dikdörtgen biçimindeki kartonlar, kısa kenarları çakışacak şekilde aşağıdaki gibi birleştirilerek uzunluğu 19 dm’den kısa bir şerit oluşturulmuştur. 2dm 2dm a dm b dm Bir sarı ve bir mavi kartonun birer yüzlerinin alanları farkı 2 dm 2 dir. a ve b birer doğal sayı olduğuna göre, bir sarı ve bir mavi kartonun çevrelerinin uzunlukları toplamı en fazla kaç desimetredir? A) 16 2 B) 18 2 C) 20 2 D) 22 2",
+   "answer": "D",
+   "solved": false,
+   "skill": "Alan farkı ve uzunluk sınırından a,b bulup çevreler toplamını enbüyütme",
+   "topics2": [
+    "Kareköklü İfadeler: a kök b Şeklinde Yazma ve Katsayıyı Karekök İçine Alma"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p22|q43",
+   "page": 22,
+   "n": 43,
+   "bbox": [
+    30.0,
+    41.3,
+    544.8,
+    379.5
+   ],
+   "num": [
+    36.0,
+    48.3,
+    49.6,
+    63.6
+   ],
+   "topic": "Kareköklü İfadeler: Kareköklü İfadelerle Çarpma ve Bölme İşlemi",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "43. Ali, kenar uzunluğu 2 cm olan kare biçimindeki etiketleri birleştirerek kısa kenar uzunluğu 2 cm olan dikdörtgen biçiminde bir şerit oluşturmuştur. Veli ise kısa kenar uzunluğu 2 cm olan dikdörtgen biçimindeki etiketleri birleştirerek kısa kenar uzunluğu 2 cm olan dikdörtgen biçiminde bir şerit oluşturmuştur. 2 cm 2 cm 2 cm Her iki şeridin alanı da santimetrekare cinsinden 20’den büyük tam kare bir doğal sayıdır. Buna göre, bu iki şeridin çevre uzunlukları toplamı en az kaç santimetredir? A) 61 2 B) 65 2 C) 78 2 D) 90 2",
+   "answer": "B",
+   "solved": false,
+   "skill": "Tam kare alan koşullu iki şeridin en küçük çevrelerini toplama",
+   "topics2": [
+    "Kareköklü İfadeler: Tam Kare Sayılar ve Kareköklü Sayılarda Tahmin",
+    "Kareköklü İfadeler: a kök b Şeklinde Yazma ve Katsayıyı Karekök İçine Alma"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p22|q44",
+   "page": 22,
+   "n": 44,
+   "bbox": [
+    32.0,
+    440.4,
+    511.0,
+    654.9
+   ],
+   "num": [
+    36.0,
+    447.4,
+    49.5,
+    462.6
+   ],
+   "topic": "Kareköklü İfadeler: Kareköklü İfadelerle Çarpma ve Bölme İşlemi",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "44. Aşağıdaki tablonun her bir hücresine, a ve b doğal sayı olmak üzere a , b , 8 , 12 gerçek sayıları yazılmıştır. 1. sütun 2. sütun a 8 b 12 1. sütundaki sayıların çarpımı 2. sütundaki sayıların çarpımına eşittir. Tablodaki dört sayının çarpımı tam kare bir pozitif tam sayıdır. Buna göre, a + b işleminin sonucu en az kaçtır? A) 10 B) 20 C) 30 D) 40",
+   "answer": "C",
+   "solved": false,
+   "skill": "Sütun çarpımı eşitliği ve tam kare koşuluyla a ile b'yi bulma",
+   "topics2": [
+    "Kareköklü İfadeler: a kök b Şeklinde Yazma ve Katsayıyı Karekök İçine Alma"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p23|q45",
+   "page": 23,
+   "n": 45,
+   "bbox": [
+    30.0,
+    32.5,
+    544.8,
+    268.9
+   ],
+   "num": [
+    36.0,
+    39.5,
+    49.5,
+    54.8
+   ],
+   "topic": "Kareköklü İfadeler: Tam Kare Sayılar ve Kareköklü Sayılarda Tahmin",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "45. Aşağıda verilen ABCD dikdörtgeninin içine D merkezli çeyrek daire çizilmiştir. A B D C E Dikdörtgenin alanının yarısına eşit olan bu daire diliminin alanı 36 cm 2 dir. Buna göre, EC doğru parçasının uzunluğu santimetre cinsinden hangi ardışık iki doğal sayı arasındadır? ( π yerine 3 alınız.) A) 2 ile 3 B) 3 ile 4 C) 4 ile 5 D) 5 ile 6",
+   "answer": "B",
+   "solved": false,
+   "skill": "Çeyrek daire alanından yarıçapı bulup karekökü iki sayı arasında tahmin etme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
+  },
+  {
+   "qid": "lgs_mat_meb_tekrar_1|p23|q46",
+   "page": 23,
+   "n": 46,
+   "bbox": [
+    32.0,
+    396.1,
+    523.2,
+    718.1
+   ],
+   "num": [
+    36.0,
+    399.1,
+    49.6,
+    414.3
+   ],
+   "topic": "Kareköklü İfadeler: Tam Kare Sayılar ve Kareköklü Sayılarda Tahmin",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "46. Dikdörtgen biçimindeki bir kartondan alanları 64 cm 2 ve 18 cm 2 olan kare biçiminde iki parça aşağıdaki gibi kesilerek atılıyor. 18 cm 2 64 cm 2 Buna göre, kalan parçanın kısa kenar uzunluğu santimetre cinsinden hangi ardışık iki doğal sayı arasındadır? A) 3 ile 4 B) 4 ile 5 C) 5 ile 6 D) 6 ile 7 Cevap anahtarı için karekodu okutunuz.",
+   "answer": "A",
+   "solved": false,
+   "skill": "Kare kenarlarını 8 ve 3√2 bulup farkı tahmin etme",
+   "topics2": [
+    "Kareköklü İfadeler: a kök b Şeklinde Yazma ve Katsayıyı Karekök İçine Alma"
+   ],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
+  }
+ ],
+ "answers_filled": true
+}
