@@ -1,0 +1,1103 @@
+{
+ "book": {
+  "id": "lgs_tur_fasikul_t3_bayburt",
+  "path": "kaynaklar/Turkce_Soru_Kitabim/03_Calisma_Fasikulleri/8_3_turk_bayburt.pdf",
+  "exam": "LGS",
+  "subject": "tur",
+  "subject_name": "Türkçe",
+  "kind": "fasikul",
+  "kind_name": "Çalışma Fasikülü",
+  "unit": "3. Tema: Bilim ve Teknoloji",
+  "code": "",
+  "title": "3. Tema Çalışma Fasikülü (Bayburt ÖDM)",
+  "level": "Öğretici",
+  "rank": 1
+ },
+ "pages": 29,
+ "key_pages": [
+  28
+ ],
+ "questions": [
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p2|q1",
+   "page": 2,
+   "n": 1,
+   "bbox": [
+    22.5,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    40.1,
+    37.9,
+    54.4
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "1. Aşağıdaki görselden hareketle bir sürücünün olumsuz hava ve yol durumlarında yaptığı davranışlardan doğru olanların başına \"D\", yanlış olanların başına \"Y\" yazınız. ( ) Öndeki araçla takip mesafesini azaltması ( ) Kaygan zeminde birden frene basmaması ( ) Yavaş giderken kemer takmaması ( ) Hız yapmaktan kaçınması ( ) Aracına kışlık lastik takması ( ) Araçta zincir ve ara kablo bulundurması ( ) Gece yolculuğunda uzun far kullanması ( ) Gideceği yere ivedi şekilde varma gayesi ( ) Bazen toplu taşıma araçlarını tercih etmesi ( ) Donmasın diye aracın yakıt deposunu boşaltması",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p3|q2",
+   "page": 3,
+   "n": 2,
+   "bbox": [
+    22.5,
+    33.1,
+    573.0,
+    239.7
+   ],
+   "num": [
+    28.5,
+    40.1,
+    37.9,
+    54.4
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "2. Göbeklitepe dünyanın bilinen en eski tapınaklarından biri olduğu gibi aynı zamanda bilinen en eski gözlemevidir. Bu cümleden, I. Göbeklitepe dünyanın ilk gözlemevidir. II. Göbeklitepe dışında bilinmeyen tapınak ve gözlemevi olabilir. III. Göbeklitepe'de insanlar tapınaklara ve gözlemevlerine ihtiyaç duymuşlardır. IV. Tapınaklar ve gözlemevleri dönemin ekonomik özelliğini ortaya koymuştur. ifadelerinden hangileri kesin olarak çıkarılabilir? Aşağıdaki kutucuğa yazınız.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p3|q3",
+   "page": 3,
+   "n": 3,
+   "bbox": [
+    24.5,
+    272.9,
+    565.2,
+    554.9
+   ],
+   "num": [
+    28.5,
+    275.9,
+    37.9,
+    290.2
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "3. Aşağıdaki cümleleri anlam ilişkilerine göre inceleyiniz. Cümlelerdeki anlam ilişkisine uygun olan harfleri yazınız. A B C Neden-Sonuç Amaç-Sonuç Koşul-Sonuç Cümlesi Cümlesi Cümlesi NASA Dünya’daki yaşamın nasıl ortaya çıktığını anlamak için gezegenleri keşfetmenin yollarını arıyor. Mars’ın ince atmosferi yüzünden astronotlar daha fazla güneş radyasyonuna maruz kalacak. Su altındaki deliklerden sızan gazlar hava depremlerini ortaya çıkarmıştır. Herhangi bir makineden uğultular geliyorsa o makinenin bozuk olduğunu hemen anlarız. Çok küçük nesneleri görüntülemek ve fotoğraflamak için mikroskop",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p3|q4",
+   "page": 3,
+   "n": 4,
+   "bbox": [
+    22.5,
+    589.5,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    592.5,
+    37.9,
+    606.8
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "4. Z Kuşağı diye adlandırılan yeni neslin en büyük sorunlarından biri teknoloji bağımlılığıdır. Gençlerimiz özellikle cep telefonları ile çok fazla zaman geçirmektedir. Çünkü akıllı telefonlar gençleri farklı uygulamalarla, oyunlarla ve sosyal medya ile kendine çekmektedir. Üstelik hayatı kolaylaştırması da en büyük cazibelerden biridir. Aslında gençlerin birçoğu akıllı telefonların artıları ile birlikte eksi yönlerini de çok iyi bilmektedir. Akıllı telefonlar yüzünden sosyal ilişkilerinin zarar gördüğünün ve sağlıklarının tehdit altında olduğunun çoğu kez farkındadırlar. Fakat bir türlü bu du",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p4|q5",
+   "page": 4,
+   "n": 5,
+   "bbox": [
+    22.5,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    40.1,
+    37.9,
+    54.4
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "5. Keskin dili olmadığı müddetçe duygunun kendisini ifade edebileceği en yetkin alan da yine dildir. Ama bu dil artık düşüncenin değil şiirin dilidir. Çünkü şair gündelik lisanda karşılığı bulunmayan hâllerin yeni karşılıklarını bulmakta mahir, eski kelimelerle olsa bile. Bu metinde geçen bazı sözcüklerin anlamları şunlardır: 1- Gerekli olgunluğa erişmiş, olgun, kâmil. 2- Becerikli, yetenekli. 3- Bir şeyin içinde bulunduğu şartların veya taşıdığı niteliklerin bütünü, durum, vaziyet. 4- Dil. 5- Süre. 6- Anlatım. Anlamları verilen sözcükleri metinden bularak aşağıdaki bulmacaya yerleştirin. 1 2 ",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p5|q6",
+   "page": 5,
+   "n": 6,
+   "bbox": [
+    22.5,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    40.1,
+    37.9,
+    54.4
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "6. Aşağıda büyük harflerin kullanımıyla ilgili bazı kurallar verilmiştir. Bu açıklamaları örnekleriyle eşleştiriniz. A Belli tarih bildiren ay ve gün adları büyük harfle başlar. Arkadaşlarla beştaş oynadık. Hz. Muhammed ( s.a.v ) 571 yılında Pazartesi B Akrabalık bildiren sözcükler büyük günü doğdu. harfle başlamaz. Murat Bey cuma günü tatile çıkacak. Yön bildiren kelimeler özel ismin C önüne gelirse büyük yazılır, özel isimden sonra gelirse küçük yazılır. Zeynep Öğretmen tiyatroya bizi de davet etti. Kişi adlarından sonra gelen saygı D Hasan amcam bize hediye getirmiş. sözleri, unvan, lakapla",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p6|q7",
+   "page": 6,
+   "n": 7,
+   "bbox": [
+    21.8,
+    33.1,
+    539.3,
+    522.8
+   ],
+   "num": [
+    27.8,
+    40.1,
+    37.2,
+    54.4
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "7. Dizelerdeki söz sanatlarını boş kutucuklara yazınız. (benzetme - konuşturma - kişileştirme - karşıtlık - abartma) Birgün dolu dizgin boşanan atlarımızla Yerden yedi kat Arş'a kanatlandık o hızla Zambaklar en ıssız yerlerde açar, Ve vardır her vahşi çiçekte gurur. Bir mumun ardında bekleyen rüzgâr, Işıksız ruhumu sallar da durur, Zambaklar en ıssız yerlerde açar. Gel benim sarı tamburam, Sen ne için inlersin? İçim oyuk, derdim büyük, Ben onun için inlerim. Yaşam bir odadır, insanın Yaşadığı yaşamadığı Penceresinden baktığı Anlayıp anlayamadığı Ne içindeyim zamanın, Ne de büsbütün dışında; Ye",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p6|q8",
+   "page": 6,
+   "n": 8,
+   "bbox": [
+    24.5,
+    534.5,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    537.5,
+    37.9,
+    551.9
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "8. Aşağıdaki cümleleri inceleyiniz. Yazım yanlışı olanların başına \"Y\", yazım yanlışı olmayanların başına \"D\" yazınız. (.....) Doktor Kemal Bey bütün sorularımızı cevapladı. (.....) Türk Dili Dergisinin özel sayısı çıkmış. (.....) Evimizin karısındaki Sokakta güzel bir çay bahçesi var. (.....) Sen de ben de bu yanlıştan dönmeliyiz. (.....) Bu olaya güler misin, ağlar mısın? (.....) Bu kötü günlerin geçmesi için sabır ediyor. (.....) Atatürk 19 Mayıs 1919’da Samsun’a çıktı. (.....) Küçük kedim minnoş hastalandı. (.....) Bu yıl tatile gidemedik, oysa ki bunu dört gözle bekliyordum. (.....) Adam ",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p7|q9",
+   "page": 7,
+   "n": 9,
+   "bbox": [
+    21.7,
+    33.1,
+    539.8,
+    276.6
+   ],
+   "num": [
+    28.5,
+    40.1,
+    37.9,
+    54.4
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "9. Aşağıda boş bırakılan kısımları, kutuda yer alan uygun ifadelerle doldurun. deneme - uzun - şahsi - millî - roman - güncel - öznel - bilimsel - ince - nesnel A) Romanı hikâyeden ayıran en temel nokta; romanın daha ............. olmasıdır. B) Makalelerde amaç bilgi vermek olduğu için .................... ifadeler kullanılmalıdır. C) ................... konular köşe yazarının kaynağıdır. D) Destanlarda ................. bir kahraman ve onun önderliğinde gerçekleşmiş olaylar anlatılır. E) .................. yazılırken okuyucuyu bilgilendirmekten ziyade kendine göre, kendi düşüncelerini aktarma",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p7|q10",
+   "page": 7,
+   "n": 10,
+   "bbox": [
+    24.5,
+    308.6,
+    559.9,
+    485.7
+   ],
+   "num": [
+    28.5,
+    311.6,
+    43.0,
+    326.0
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "10. Aşağıdaki cümleleri inceleyiniz. Fiilimsilerle ilgili verilen bilgilerden doğru olanların başına “D”, yanlış olanların başına “Y” yazınız. (.....) Fiilimsiler, ek eylem alarak cümlede yüklem olabilir. (.....) Fiilimsiler, fillere ait kip ve şahıs eklerini alabilir. (.....) Bir cümlede ne kadar fiilimsi varsa o kadar yan cümle (yan yargı) vardır. (.....) Fiilimsiler yapım eki aldıkları için yapıca türemiş sözcüklerdir. (.....) Sıfat-fiillerin nitelediği isimler düşerse sıfat-fiil olan sözcükler kalıcı isme dönüşür. (.....) “Çalışmalarını tamamlayan ekip dinlenmeye çekildi.” cümlesinde altı ",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p7|q11",
+   "page": 7,
+   "n": 11,
+   "bbox": [
+    23.7,
+    542.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    27.7,
+    545.2,
+    41.7,
+    559.5
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "11. Aşağıdaki parçada boş bırakılan yerlere uygun geçiş ve bağlantı ifadeleri ( kısacası, başka bir deyişle, ilk olarak, özellikle, oysaki, böylece ) getirerek metni tamamlayınız. Karda yürürken çıkardığım ayak seslerine kendimi öylesine kaptırmışım ki kafamı kaldırdığımda köye yaklaştığımı fark ettim. Yanlış mı geldim diye tereddüt ettim birden. Hayır, yeni görev yapacağım köyün tabelası tam karşımdaydı. Yapılacak çok şey vardı bu köyde. İşe - - - - - - - - lojmanı temizleyerek başlamak gerekiyordu. Temizlik yaparken buradan kim bilir kimler geldi geçti, demekten kendimi alamıyordum. - - - - ",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p8|q12",
+   "page": 8,
+   "n": 12,
+   "bbox": [
+    22.5,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    40.1,
+    43.4,
+    54.4
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "12. Aşağıdaki paragraflarda hangi düşünceyi geliştirme yolunun kullanıldığını bularak boşluklara yazınız. (Tanımlama, Sayısal Verilerden Yararlanma, Örneklendirme, Tanık Gösterme, Karşılaştırma) Plinius’un dediği gibi, herkes kendisi için bir derstir, elverir ki insan kendini yakından görmesini bilsin. Benim yaptığım, bildiklerimi söylemek değil, kendimi öğrenmektir; başkasına değil kendime ders veriyorum. Ama bunları başkalarına da anlatmakla kötü bir iş yapmıyorum. (............................................................) Kötümserlerin gözlerine boşluklar çarpar. Yürekleri sanki vesvese",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p9|q13",
+   "page": 9,
+   "n": 13,
+   "bbox": [
+    22.5,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    40.1,
+    43.4,
+    54.4
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "13. Otomobiller ilk yıllarında sileceksiz olarak kullanıldı. 1900′lerin başlarında, kar veya yağmur yağdığında, sürücüler sık sık otomobillerini durdurup camları temizlemek zorunda kalıyordu. Mary Anderson bu sorunu çözdü. Otomobillerin bir hayli az olduğu 1903′te, sileceği icat etti ve ardından tüm otomobillerde standart haline gelmesini sağladı. Josephine Cochrane, bulaşık makinesini icat etti. Cochrane’in bulaşık makinesi, musluktan aldığı yüksek basınçlı suyu, içindeki raflara dizilmiş bulaşıkları temizlemek için kullanıyordu; yani günümüz bulaşık makinelerinin çalışma mantığından pek de f",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p10|q14",
+   "page": 10,
+   "n": 14,
+   "bbox": [
+    22.5,
+    33.1,
+    571.5,
+    389.8
+   ],
+   "num": [
+    28.5,
+    40.1,
+    43.0,
+    54.4
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "14. Aşağıdaki tabloda cümleler ve öge dizilişleri verilmiştir. Öge dizilişi doğru olan cümlelerin başına “ D ” öge dizilişi yanlış olan cümlelerin başına “ Y ” yazınız. CÜMLELER ÖGE DİZİLİŞLERİ Hava kararıncaya kadar çocuklar bahçede Zarf Tamlayıcısı - Özne - Yer Tamlayıcısı - Yüklem top oynadı. Denize düşen yılana sarılır. Özne - Yer Tamlayıcısı -Yüklem Çocuklara okuma yazma öğretmek o Özne - Yüklem zamanlar modaydı. Okula başlamama bir yıl kala annem bana Zarf Tamlayıcısı - Özne - Yer Tamlayıcısı okuma yazma öğretmişti. Belirtisiz Nesne - Yüklem Elektromanyetik kuram, ışığın boşluktaki Özne ",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p10|q15",
+   "page": 10,
+   "n": 15,
+   "bbox": [
+    24.6,
+    457.0,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.6,
+    460.0,
+    43.1,
+    474.3
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "15. Aşağıdaki parçaları, verilen atasözleriyle eşleştiriniz. Bazen kendime ne kadar kızsam haksız sayılmam. Yaptığım hataların ve aldığım yanlış kararların farkına ( ) vardığımda iş işten geçmiş oluyor. Beni çok iyi tanıyanların bana gerekli uyarıları yapmalarını istiyorum. Gerekirse kulağımı çeksinler. Çünkü onların fikirlerine gerçekten ihtiyacım var. Ustamın demiri örste döverken gösterdiği titizliğe hayrandım doğrusu. İşini sanki ilk günkü heyecanla ve ( ) özene bezene yapıyordu. Üstelik çok farklı bir kişiliğe sahipti. Kimsenin dedikodusunu etmez, kimseyi kırmaz ve kimsenin işine karışmaz",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p11|q16",
+   "page": 11,
+   "n": 16,
+   "bbox": [
+    22.5,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    40.1,
+    43.0,
+    54.4
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "16. Millî Kültür ve Bilime Adanan Ömür Hayatını bilime ve millî kültüre adayan, 26 yaşında \"Dünyanın en genç profesörü\" unvanını alan ve Türk Einstein olarak anılan Prof. Dr. Oktay Sinanoğlu, ölümünün 5. yılında anılıyor. 1973 1935 Almanya'nın en önemli Babası Nüzhet Haşim ödüllerinden biri olan Sinanoğlu'nun Türkiye \"Aleksander Von Humbolt Başkonsolosluğunda görev Bilim Ödülü\" nü kazanarak yapmakta olduğu İtalya'nın Bari tarihe geçti. kentinde doğdu. 1975 1953 Japonya'nın Uluslararası Seçkin Ankara'da Türkiye Eğitim Bilim Ödülünü kazandı ve aynı Derneği'nin (TED) Yenişehir Oktay yıl özel kanu",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p12|q17",
+   "page": 12,
+   "n": 17,
+   "bbox": [
+    22.2,
+    33.1,
+    552.2,
+    171.1
+   ],
+   "num": [
+    28.5,
+    40.1,
+    43.4,
+    54.4
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "17. “Nereye? ” sorusu hem yer tamlayıcısını hem de zarf tamlayıcısını bulmak için sorulan ortak sorudur. Soruyu yükleme sorup aldığımız cevapta yönelme hâl eki varsa sözcük veya sözcük grubu yer tamlayıcısıdır yoksa zarf tamlayıcısıdır. Buna göre “nereye?” sorusu hangi seçenekte zarf tamlayıcısını bulmak için sorulmuştur? A) Taksiden inen adam lokantaya girdi. B) Kar yağmaya başlayınca içeriye girdim. C) Hafta sonu sınıfça sinemaya gideceğiz. D) Elbiselerini değiştirmek için yukarı çıktı.",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p12|q18",
+   "page": 12,
+   "n": 18,
+   "bbox": [
+    25.2,
+    232.7,
+    575.7,
+    453.0
+   ],
+   "num": [
+    29.2,
+    235.7,
+    44.1,
+    250.0
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "18. (I) Antalya Büyükşehir Belediyesi, Bahar Şenlikleri kapsamında Kumluca’da uçurtma festivali düzenledi. (II) Bahar Şenlikleri kapsamında düzenlenen uçurtma festivalinde renkli görüntüler oluştu. (III) Festivale katılan aileler çocukları ile birlikte uçurtma uçurmanın keyfini yaşadı. (IV) Gökyüzünü renklendiren uçurtmalar havanın da rüzgârlı olması nedeniyle dakikalarca havada kalarak Kumluca semalarını şenlendirdi. Bu metinle ilgili, I. cümlede fiilimsi eki alan sözcük kalıcı isim olmuştur. II. cümlede sıfat-fiil adlaşmış sıfat göreviyle kullanılmıştır. III. cümlede aynı türden fiilimsiler ",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p12|q19",
+   "page": 12,
+   "n": 19,
+   "bbox": [
+    24.2,
+    540.3,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.2,
+    543.6,
+    43.1,
+    557.9
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "19. (I) Kütürdeyen bölgeler oynar eklem yerleridir. (II) Bu eklemler, kıkırdak yüzeyleri ile bağlı iki kemikten oluşur. (III) Kıkırdak yüzeylerinin etrafı eklem kapsülü ile çevrilidir. (IV) Eklem kapsülü, kıkırdağı oluşturan hücreleri besleyen ve sinovyol sıvı adı verilen kaygan bir sıvı içerir. Bu metinle ilgili aşağıdaki bilgilerden hangisine ulaşılamaz? A) I. cümlenin yükleminde niteleme göreviyle kullanılan sıfat fiil vardır. B) II. cümlenin öge sıralanışı, özne-belirtili nesne-yüklem şeklindedir. C) III. cümlenin öznesi isim tamlamasından oluşmaktadır. D) IV. cümlenin öge sıralanışı, özne",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p13|q20",
+   "page": 13,
+   "n": 20,
+   "bbox": [
+    22.2,
+    33.1,
+    560.4,
+    421.9
+   ],
+   "num": [
+    28.2,
+    40.1,
+    43.1,
+    54.4
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "20. Yukarıdaki tabloda numaralarla gösterilmiş yerlere Hüseyin, Mine, Suat, Gülşah, Ahmet ve Hüsna’nın kurduğu cümleler yazılmıştır. Cümlelerin kime ait olduğuyla ilgili aşağıdakiler bilinmektedir. • Gülşah’ın cümlesindeki yazım yanlışı sayıların yazımıyla ilgilidir. • Hüseyin’in ve Hüsna’nın cümlesindeki yazım yanlışlarının sebebi aynıdır. • Ahmet ve Suat’ın yazım yanlışı yaptığı cümleler eklerin yazımı ile ilgilidir. • Mine cümlesinde ayrı yazılması gereken kelimeyi bitişik yazmıştır. Buna göre aşağıdakilerden hangisi kesinlikle yanlıştır? A) 1 numaralı cümle Ahmet’indir. B) 2 numaralı cümle",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p13|q21",
+   "page": 13,
+   "n": 21,
+   "bbox": [
+    24.5,
+    503.5,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    506.5,
+    43.4,
+    520.8
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "21. Aşağıdaki dizelerin hangisinde farklı bir söz sanatı vardır? A) Ah bu türküler, köy türküleri, B) İnsansız olursa sevimsiz resim gibi Karanlık kuyularda açılmış çiçekler gibi, Dal uçlarında göveren bahar, Kiminin reyhasından geçilmez, Tarlada boy veren o altın başak. Kimi zehir kimi zemberek gibi. C) Başım sukutu öğüten; D) Rıhtımda uyuyan gemi Uçsuz, bucaksız değirmen. Hatırladın mı engini? İçim muradıma ermiş; Sert dalgaları, yosunu Abasız, postsuz bir derviş. Suların uğultusunu?",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p14|q22",
+   "page": 14,
+   "n": 22,
+   "bbox": [
+    22.4,
+    33.8,
+    539.3,
+    367.1
+   ],
+   "num": [
+    28.9,
+    40.8,
+    43.8,
+    55.1
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "22. Bu grafikten hareketle aşağıdakilerden hangisi söylenemez? A) 06-10 yaş grubunun bilgisayar kullanım oranı, 11-15 yaş grubundan daha azdır. B) Bilgisayar kullanımı; internet kullanımı ve akıllı telefon kullanımına göre her iki yaş grubunda da fazladır. C) 06-10 yaş grubunda internet kullanımı, 11-15 yaş grubunda akıllı telefon kullanımı oranı birbirine yakındır. D) 11-15 yaş grubu çocuklarda bilgisayar, internet ve akıllı telefon kullanım oranında belirli bir artış gözlenmiştir.",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p14|q23",
+   "page": 14,
+   "n": 23,
+   "bbox": [
+    24.4,
+    404.8,
+    437.4,
+    521.5
+   ],
+   "num": [
+    28.4,
+    407.8,
+    43.3,
+    422.1
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "23. “Kelimeler yan anlamlarıyla birlikte istila ediyor beni. Çünkü çapraşık, kılçıklı bir algım var.” Altı çizili sözcük grubunun cümleye kattığı anlam hangi seçenekte doğru verilmiştir? A) Konunun tek bir yönünü vurgulayan B) Yazarken çalakalem ifadeler kullanan C) Konular üzerinde çok fazla düşünmeyen D) Konuları çok karmaşık, muğlak düşünen",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p14|q24",
+   "page": 14,
+   "n": 24,
+   "bbox": [
+    24.4,
+    559.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.4,
+    562.2,
+    43.3,
+    576.5
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "24. Mucit, bilim insanı, ressam, filozof, mühendis. Kendinden beş yüz yıl sonra bile hala çoğumuzu ---- evrensel bir ruh. On beşinci yüzyıldan on altıncı yüz yıla geçişte gerek sanat gerek bilim alanında kendini hiç durmadan ---- ve çağının ötesinde bir bilimsel yaklaşıma sahip ---- bizim için Rönesans’ı ---- somutlaştıran isim; Leonardo Da Vinci. Yukarıdaki metinde boş bırakılan yerlere hangi seçenekteki kelimelerin getirilmesi uygun olur? A) büyüleyen – geliştirerek – olarak – adeta B) ilham veren – zorlayarak – ederek – adeta C) etkileyen – yıpratarak – çıkarak – kesinlikle D) umutlandıran ",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p15|q25",
+   "page": 15,
+   "n": 25,
+   "bbox": [
+    22.5,
+    33.1,
+    445.7,
+    171.1
+   ],
+   "num": [
+    28.5,
+    40.1,
+    43.4,
+    54.4
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "25. Tezat (karşıtlık) sanatı, birbirine zıt kavram veya durumların bir arada kullanılmasıdır. Bu açıklamaya göre aşağıdaki dizelerin hangisinde tezat sanatı yoktur? A) O zamanları şimdi daha iyi görüyorum B) Yerin seni çektiği kadar ağırsın Bir şiirdi her basamak Kanatların çırpındığı kadar hafif C) Bir kör ki gözleri kapalı görüyor D) Büyük bir zenginliği biz Bir gözleri açığın göremediğini Yoksulluğumuzda yaşadık",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p15|q26",
+   "page": 15,
+   "n": 26,
+   "bbox": [
+    24.5,
+    193.9,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    196.9,
+    43.4,
+    211.3
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "26. Hüseyin Hoca, dersi daha eğlenceli hale getirmek için oyun hazırlamıştır. Tahtaya altı cümle yazıp öğrencilerine bu cümlelerin anlamlarına dair sorular sormuştur. Gelen yanıtları da yanlarına yazıp tahtaya bir şekil çizmiştir. Öğrencilerden arkadaşlarının yaptığı her hata için çizdiği şekildeki kutucuğu boyamalarını istemiştir. Hüseyin Hoca’nın verdiği cümleler ve öğrencilerin verdiği cevaplar parantez içerisinde verilmiştir. a- Sen benim en iyi arkadaşımsın. (Karşılaştırma) b- Sınavdan yüksek puan almak için çalışıyor. (Neden- Sonuç) c- Buralara kadar geldin de bana uğramadın. (Sitem) d- ",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p16|q27",
+   "page": 16,
+   "n": 27,
+   "bbox": [
+    22.5,
+    33.1,
+    575.2,
+    222.1
+   ],
+   "num": [
+    28.5,
+    40.1,
+    43.4,
+    54.4
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "27. “Bir ilkbahar sabahıydı. Güneş, pırıl pırıl altın ışıklarını yeryüzüne yolluyordu. Bu ışınları gören kozalardan o sabah beyaz bir kelebek çıktı. Çok büyük ve tül gibi ince bembeyaz kanatları vardı. Birden kendini bir bahçenin çiçekleri arasında buldu. Önce keşif uçuşuna çıkıp bahçeyi dolaştı. Sonra dinlenmek için kırmızı bir güle kondu. Dinlenirken kanatlarını dikleştirip birleştirmişti. Etrafına baktı. Doyasıya yeşilliğe daldı, saatlerce seyretti. Dinlenmişti. Şimdi dolaşma vaktiydi, yaşamalıydı, önünde uzun zamanı vardı. Ağaçlara uçtu. Çiçeklere kondu. Mutluydu, özgürdü. Herkes ona bakıp",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p16|q28",
+   "page": 16,
+   "n": 28,
+   "bbox": [
+    24.8,
+    287.6,
+    575.2,
+    423.4
+   ],
+   "num": [
+    28.8,
+    290.6,
+    43.7,
+    304.9
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "28. Teknoloji, insanların çevresini kontrol etmek veya değiştirmek için yeni bilgiler edinmesi ve yeni araçlar geliştirmesidir. Yenilenme ve değişim gerektiren bilgiler bütünü de diyebiliriz aslında. Hayat şartlarının, değişimi zorunlu kılmasıyla birlikte teknoloji de hızla gelişmekte ve insanların ihtiyaçlarına cevap vermeye çalışmaktadır. Yapay zekâ da bilginin vücut bulmuş hali olarak karşımıza çıkmaktadır. Özellikle son dönemde robotlar hayatımıza girmekte ve bizi hızla etkisi altına almaktadır. Bu parçada aşağıdaki anlatım biçimlerinden hangisi kullanılmıştır? A) Öyküleme B) Açıklama C) T",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p16|q29",
+   "page": 16,
+   "n": 29,
+   "bbox": [
+    24.8,
+    480.5,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.8,
+    483.5,
+    43.7,
+    497.8
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "29. Tümamiral Dr. Grace Murray Hopper, ‘bilgisayarların annesi’ olarak ün salmış bir dahi. Yazılı dili bilgisayar kodlarına dönüştüren derleyiciyi ve dünyanın ilk kullanıcı dostu kurumsal programlama dili COBOL’u geliştirdi. Yazılım hatalarına verilen ‘bug’ ismi de ilk olarak Dr. Hopper tarafından kullanıldı. Ulusal Teknoloji Madalyası dâhil birçok ödül alan Dr. Hopper, 30 üniversiteden de fahri doktora aldı. Bu parçaya göre Dr. Grace Murray Hopper ile ilgili aşağıdaki bilgilerden hangisi yanlıştır? A) Bilgisayarların annesi olarak ün salmıştır. B) Ulusal Teknoloji Madalyasıyla tümamiral olmuş",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p17|q30",
+   "page": 17,
+   "n": 30,
+   "bbox": [
+    22.5,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    40.1,
+    43.4,
+    54.4
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "30. Yandaki grafikte bir pirinç firmasının 2015 yılında ülkelere ihraç ettiği pirinç tonları verilmiştir. Bu firmanın aynı ülkelere 2019 yılında sattığı pirinçlerin tonları ile ilgili bilinenler ise şunlardır; ⇒ Rusya’ya Danimarka’dan daha fazla pirinç satmıştır. ⇒ İngiltere’ye satılan pirinç tonu, 2015 yılında Fransa’ya satılan pirinç tonunu yakalamıştır. ⇒ Türkiye’ye Fransa’dan fazla, Danimarka’dan az pirinç satmıştır. Buna göre aşağıdakilerden hangisi bu firmanın 2019 yılında sattığı pirinç tonunu gösteren grafik olabilir? A) B) C) D)",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p18|q31",
+   "page": 18,
+   "n": 31,
+   "bbox": [
+    22.4,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.4,
+    40.1,
+    43.3,
+    54.4
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "31. Pansiyonlu okulların öğrenci ve öğretmenlerine verilmeye başlanan eğitimlerle, afetlerin neden olabileceği zararların önlenmesi veya en aza indirilmesi amaçlanıyor. Bu kapsamda ilk yardım, kan bağışı gibi konularda eğitim verilmesi amacıyla bu yıl ocakta MEB ile Türk Kızılay'ı arasında iş birliği protokolü imzalandı. Ardından pilot uygulamaya Ankara'daki pansiyonlu okullarda görev yapan belletmen ve öğrencilerden başlandı. Bu parçayla ilgili, I. Bir haber yazısından alınmıştır. II. Benzetme yapılmıştır. III. Örneklemeye başvurulmuştur. IV. Anlatım birinci kişi ağzından yapılmıştır. yargıla",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p19|q32",
+   "page": 19,
+   "n": 32,
+   "bbox": [
+    22.5,
+    33.1,
+    575.0,
+    437.7
+   ],
+   "num": [
+    28.5,
+    40.1,
+    43.4,
+    54.4
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "32. Dil kültürün taşıyıcısıdır. Geçmişten geleceğe uzanan bir köprü gibidir. Bir milletin varlığının ve kudretinin göstergesidir. Dilimize sahip çıkmak ve onu korumak bizim asil görevlerimizdendir. Her Türk genci diline gereken önemi vermelidir. Özellikle Avrupa dillerinden alınan sözcüklerin sakız gibi gençlerimizin ağzında dolanması gerçekten üzücü bir durumdur. Aşağıdakilerin hangisinde, bu parçada eleştirilen durumu örnekleyen bir sözcük yoktur? A) B) C) D)",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p19|q33",
+   "page": 19,
+   "n": 33,
+   "bbox": [
+    24.5,
+    540.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    543.4,
+    43.4,
+    557.7
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "33. Konuyu detaylı bir şekilde gözden geçirdim ---- yeni bir şeyler daha öğrendiğimi fark ettim. Bu durum beni heyecanlandırdı ---- bunu kimseyle paylaşamadım. Aslında kendimi rahatça ifade etmem gerektiğini iyi biliyordum. Metindeki boşluklara sırasıyla aşağıdakilerden hangisi getirilemez? A) böylece - ama B) ayrıca - yalnız C) ve - ancak D) üstelik - kısaca",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p20|q34",
+   "page": 20,
+   "n": 34,
+   "bbox": [
+    22.7,
+    33.1,
+    541.2,
+    578.4
+   ],
+   "num": [
+    28.8,
+    40.1,
+    43.7,
+    54.4
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "34. Bayburt’ta “21 Şubat Kurtuluş Koşusu” düzenlenmiştir. Koşuya Ali, Bahar, Cemre, Demet, Elif ve Fatih adlı öğrenciler katılmıştır. Koşuya başlama sırasıyla ilgili şunlar bilinmektedir: - Cemre koşuya Elif’ten hemen sonra, Ali’den hemen önce başlamıştır. - Demet ile Cemre’nin arasında 2 kişi vardır. - Fatih koşuya Bahar’dan önce başlamıştır. Demet’in koşuya 5. sırada başladığı biliniyorsa, I. Cemre koşuya 2. sırada başlamıştır. II. Fatih Demet’ten önce başlamıştır. III. Ali Elif’ten önce Bahar’dan sonra başlamıştır. IV. Elif koşuya 3. sırada başlamıştır. bilgilerinden hangileri doğrudur? A) ",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p20|q35",
+   "page": 20,
+   "n": 35,
+   "bbox": [
+    24.7,
+    580.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.7,
+    587.4,
+    43.6,
+    601.7
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "35. Bu afişle ilgili aşağıdakilerden hangisi söylenemez? A) İnsanlara farkındalık kazandırmak amaçlanmıştır. B) Orman yangınları çölleşme oranını etkilememiştir. C) Orman yangınları doğaya büyük zarar vermiştir. D) Dünyada ormanlık alanlar gittikçe azalmıştır.",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p21|q36",
+   "page": 21,
+   "n": 36,
+   "bbox": [
+    22.5,
+    33.1,
+    418.0,
+    171.1
+   ],
+   "num": [
+    29.1,
+    40.1,
+    44.0,
+    54.4
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "36. Aşağıdaki cümlelerin hangisinde deyim, açıklamasıyla birlikte verilmemiştir? A) Onunla tanışmayı çok istiyorum, adeta can atıyorum. B) O kadar korktum ki konuşamadım, nutkum tutuldu. C) Sonunda dileğim gerçekleşti, muradıma erdim. D) Dişini sıkması lazım, eminim rahata erecek.",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p21|q37",
+   "page": 21,
+   "n": 37,
+   "bbox": [
+    25.1,
+    183.4,
+    386.2,
+    345.4
+   ],
+   "num": [
+    29.1,
+    186.4,
+    44.0,
+    200.7
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "37. Yüzde ısrar etme doksan da olur İnsan dediğinde noksan da olur Sakın büyüklenme elde neler var Bir ben varım deme, yoksan da olur. Aşağıdakilerden hangisi Mevlana’nın şiiriyle aynı doğrultuda değildir? A) Bilgiyle kibirlenmek cahilliğin ta kendisidir. B) Bilgisizliğin en büyüğü kendini beğenmektir. C) Gururun en güzelinde bile suç korkusu vardır. D) Bir insan ne kadar çok öğrenirse o kadar mütevazı olur.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p21|q38",
+   "page": 21,
+   "n": 38,
+   "bbox": [
+    24.5,
+    393.7,
+    572.3,
+    504.9
+   ],
+   "num": [
+    28.5,
+    396.7,
+    43.4,
+    411.0
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "38. Aşağıdaki cümlelerin hangisinde “oturmak” sözcüğünün anlamıyla kullanımı birbirine uymamaktadır? A) Yürümekten yorulunca bir kaldırıma oturdu. Bir yerde sürekli olarak kalma, ikamet etme. B) Yıllardır annemle oturuyoruz. Biriyle beraber yaşamak. C) Böyle oturacağınıza çalışsanız olmaz mı? Hiçbir iş yapmadan boş vakit geçirmek, boş durmak. D) Sınıf kuralları gün geçtikçe oturuyor. Benimsemek, yerleşmek, kökleşmek.",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p21|q39",
+   "page": 21,
+   "n": 39,
+   "bbox": [
+    25.1,
+    551.6,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.1,
+    554.6,
+    44.0,
+    568.9
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "39. Aşağıdaki cümlelerin hangisinde “oyun” kelimesi farklı anlamda kullanılmıştır? A) Bu çocuk oyunları çok eğlenceliymiş. B) Okuldan sonra parkta oyun oynayalım. C) Bahçede oyun oynarken ayağını incitti. D) Arkamdan bir oyun çeviriyor gibime geldi.",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p22|q40",
+   "page": 22,
+   "n": 40,
+   "bbox": [
+    22.8,
+    33.1,
+    340.2,
+    301.4
+   ],
+   "num": [
+    28.9,
+    40.1,
+    43.8,
+    54.4
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "40. TÜRK Yurdumuzun dostuna dost, düşmanına düşmanız, Bizi sorun tarihlere, biz nasıl kahramanız? Göz dikilmez bu vatana, yan bakılmaz bayrağa, Kahramanlar nesliyiz biz, Oğuz’un soyundanız. Biz cihana karşı durduk, Ezdik düşmanı yere vurduk. Kim bilir, kaç gazaya şahit oldu bu yerler? Bize, “Yılmaz, korku bilmez, aslan oğlu Türk” derler. Biz cihana karşı durduk, Ezdik düşmanı yere vurduk. Bu şiirden aşağıdakilerden hangisi çıkarılamaz? A) Vatan sevgisinden bahsedilmiştir. B) Gerektiğinde vatan için savaşılması gerektiği vurgulanmıştır. C) Ülkelerin dostlarının değil çıkarlarının olabileceği sö",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p22|q41",
+   "page": 22,
+   "n": 41,
+   "bbox": [
+    24.8,
+    405.3,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.8,
+    408.3,
+    43.7,
+    422.6
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "41. • Konaklamak, konmak • Oturmak, yaşamak • İleriye atılmak, ertelenmek • İşlemez, yürümez duruma gelmek Aşağıdakilerden hangisi “kalmak” sözcüğünün yukarıdaki anlamlarından herhangi birini örneklendiren bir cümle değildir? A) Dedem uzun yıllar annem ve babamla burada kalmış. B) Birkaç dakika daha annesinin yanında kalmak istedi. C) Bu şehre ulaşamadan aracımız yarı yolda kaldı. D) Atalarımız Anadolu’ya göç edip burada kaldılar.",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p23|q42",
+   "page": 23,
+   "n": 42,
+   "bbox": [
+    22.5,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    40.1,
+    43.4,
+    54.4
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "42. Finlandiya eğitim kalitesinin geliştirilmesi amacıyla yürütülen pilot programda dört farklı robot öğretmenlik yapıyor. Bu robotların, öğrencilerin ihtiyaçlarını anlayabilen yazılımları bulunabiliyor. Robotlar öğrencilerin anlamadığı konuları defalarca anlatabiliyor. Ayrıca öğrencilerin seviyelerini belirleyerek sorular sorabiliyorlar. Yukarıdaki paragrafta bulunan bazı sözcüklerin anlamları aşağıda verilmiştir. • (1-6) Bir şeyin iyi ve kötü olma özelliği, nitelik. • (7-11) Belirli bir işi yerine getirmek için çeşitli işler yaptırılabilen otomatik araç. 17 • (12-18) Bir bilgisayarda donanım",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p24|q43",
+   "page": 24,
+   "n": 43,
+   "bbox": [
+    22.5,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    40.1,
+    43.4,
+    54.4
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "43. Desen Şifre:123578 Akıllı telefonlarımızda güvenliği ve gizliliği sağlamak amacıyla ekran desen şifre sıkça kullanılan bir yöntemdir. Tek sorunlu yönü ise desen unutulduğunda ve 2 defa yanlış bir desen çizildiğinde 5 dakika boyunca yeni bir desen çizilememektedir. Yanda desen şifre örneği verilmiştir. Bu bilgilerden hareketle Suat, Hüseyin, Ahmet ve Sezgin’in desen şifreleriyle ilgili bilinenler şunlardır: 1 2 3 SUAT HÜSEYİN AHMET SEZGİN > Art arda rakam > Bir defa art > İki defa art > Şifrenin ilk 4 5 6 gelmemektedir. arda gelen arda gelen iki hanesi art > İlk satırın ilk ve rakamlar raka",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p25|q44",
+   "page": 25,
+   "n": 44,
+   "bbox": [
+    22.9,
+    33.1,
+    531.7,
+    336.9
+   ],
+   "num": [
+    28.9,
+    40.1,
+    43.8,
+    54.4
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "44. Bazı insanların iyi düşünüp Toplumda çok bilgiye sahip Her işte ölçülü çalışmak taşınmadan, gelecekte insanlar olabilir. Bu her şeyi önemlidir. İnsanın gücü olacakları hesaplamadan bildiği anlamına gelmez. bellidir. Kişi gücünün üstünde bazı davranışlarda Onların da eksik olduğu, bir çalışma gösterdiğinde bulunması ve pişman olması ayrıntısını bilmediği birçok ister istemez o iş kişiye üzücü bir durumdur. Daha şey vardır. Bu bilgilerine ağır gelecek ve kişi bitkinlik sonra yaptıkları bu hatadan güvenerek her şeye yaşayacaktır. Bu da vazgeçmek isterler ancak bu karışmamalıdırlar. Yoksa bera",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t3_bayburt|p25|q45",
+   "page": 25,
+   "n": 45,
+   "bbox": [
+    24.9,
+    352.9,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.9,
+    355.9,
+    43.8,
+    370.2
+   ],
+   "topic": "3. Tema: Bilim ve Teknoloji",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "45. Varlıkları belirgin özellikleriyle tanıtıp göz önünde canlandırmaya, duyu organları aracılığıyla varlıkların niteliğini belirtmeye betimleme denir. Kişi betimlemeleri yapılırken kişinin iç dünyasının anlatılıp fiziki görüntüsünün anlatılmadığı “ruhsal betimleme” ve kişinin dış görünüşünün anlatılıp iç dünyasının anlatılmadığı “fiziksel betimleme” ye başvurulur. Bu bilgiden hareketle aşağıdakilerden hangisi “ruhsal betimleme” örneğidir? A) Haydar, uzun boyu ve geniş omzuyla heybetini her gün olduğu gibi yine gösteriyor. Siyah saçları yana taranmış, kırış kırış olan alnı sanki dağınık bir ça",
+   "answer": "C",
+   "solved": false
+  }
+ ],
+ "answers_filled": true
+}

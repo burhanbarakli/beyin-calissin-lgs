@@ -3,7 +3,7 @@
 LGS (8. sınıf) öğrencisinin yapamadığı soruların fotoğraflarına göre, soru bankasından (kerimhoca.com
 çalışma kağıtları, kazanım testleri, konu tarama testleri, 2018-2026 LGS çıkmış soruları, MEB LGS Çalışma Kitabı,
 MEB Tekrar Fasikülleri ve MEBİ LGS denemeleri) benzer ve öğretici
-sorular seçip PDF çalışma kâğıdı üreten yerel web uygulaması. Şu an yalnızca matematik var; fen sonra eklenecek.
+sorular seçip PDF çalışma kâğıdı üreten yerel web uygulaması. Matematik ve Türkçe var (Beyin Türkçe, 2.11.0); fen sonra eklenecek.
 "Beyin" = bu bilgisayardaki Claude Code'un headless (`claude -p`) çalıştırılması.
 
 Kurulu sürüm: `VERSION`. Sürüm notları: `GUNCELLEME.md`. Kullanıcı kılavuzu: `docs/KILAVUZ.md`.
@@ -42,11 +42,12 @@ yükleyip beyin çalıştırdığı için `ogrenci/` ve `data/` **onun güncel v
 4. **Sadece kodu güncelle:**
    - Klasör bir git deposuysa (`.git` var):
      `git fetch origin` ardından
-     `git checkout origin/main -- app brain docs .claude/agents kaynaklar/Fenomen kaynaklar/Ankara README.md CLAUDE.md GUNCELLEME.md VERSION requirements.txt baslat.bat config.example.json`
+     `git checkout origin/main -- app brain docs .claude/agents kaynaklar/Fenomen kaynaklar/Ankara kaynaklar/Turkce_Soru_Kitabim README.md CLAUDE.md GUNCELLEME.md VERSION requirements.txt baslat.bat config.example.json`
      (`git pull` KULLANMA — kullanıcının veri değişiklikleriyle çakışır.)
    - Git deposu değilse (ZIP ile kurulmuş): repoyu geçici bir klasöre indir (`git clone` ya da ZIP) ve yalnızca
      yukarıdaki kod yollarını bu klasörün üzerine kopyala. `ogrenci/`, `data/`, `kaynaklar/`, `config.json`'a dokunma.
      Yeni sürümde `kaynaklar/` altında olmayan yeni bir PDF varsa onu da ekleyebilirsin (mevcutları silme).
+   - `config.json`'daki `sources` listesinde `kaynaklar/Turkce_Soru_Kitabim` yoksa ekle (Beyin Türkçe).
    - Her iki durumda da **yeni kaynaklar** için: `kaynaklar/LGS_Matematik/katalog.json`'u yenisiyle değiştir, yerelde
      olmayan PDF'leri ve `data/index/` altında yerelde olmayan indeks dosyalarını kopyala (var olan indeksleri ezme).
      `data/ratings.json`'a yalnızca yerelde olmayan qid'leri ekle (birleştir, mevcut kayıtları değiştirme).
@@ -66,7 +67,7 @@ yükleyip beyin çalıştırdığı için `ogrenci/` ve `data/` **onun güncel v
 
 ## Beyin olarak çalışıyorsan
 
-Prompt sana hangi talimat dosyasını (`brain/BRAIN.md`) uygulayacağını ve `RUN_DIR`'i söyler. O dosyayı oku ve
+Prompt sana hangi talimat dosyasını (`brain/BRAIN.md` ya da Türkçe için `brain/BRAIN_TURKCE.md`) uygulayacağını ve `RUN_DIR`'i söyler. O dosyayı oku ve
 adımları izle. Soru bankası komutları için: `python -m app.qbank --help`. Kaynak kodu değiştirme; sadece
 `RUN_DIR` içine yaz. Derin analiz modunda `soru-analisti` alt ajanını (`.claude/agents/soru-analisti.md`) kullanırsın.
 **Yukarıdaki "Kullanıcıya yardım eden Claude" bölümü sana uygulanmaz.**
@@ -75,6 +76,10 @@ adımları izle. Soru bankası komutları için: `python -m app.qbank --help`. K
 
 - `app/server.py` — FastAPI sunucusu + `app/static/` tek ekranlık arayüzü (Chrome'dan `http://localhost:8765`):
   fotoğraf yükle (`ogrenci/Sorular/<tarih>/`) → beyin → adayları seç → PDF; altta önceki çalışmalar
+- `kaynaklar/Turkce_Soru_Kitabim/` — **Türkçe Soru Kitabım** (Beyin Türkçe): MEB'in açık kaynak 8. sınıf Türkçe
+  PDF'leri (LGS Çalışma Kitabı Türkçe 2026 tema tema, 2019-2026 LGS Türkçe, 30 çalışma fasikülü); `katalog.json`'da
+  `subject: "tur"`. Ortak metinli sorular ("34 ve 35. soruları…") indekste `pre` ile bağlanır. Beyin talimatı
+  `brain/BRAIN_TURKCE.md`, denetçi `.claude/agents/soru-analisti-turkce.md`; arayüzde Ders seçimi (`ders: "tur"`).
 - `kaynaklar/LGS_Matematik/` — kaynak PDF'ler (ünite klasörleri + `00_LGS_Cikmis_Sorular`, `13_MEBI_Denemeler`,
   `14_MEB_Calisma_Kitabi` — MEB kitabı ünite ünite bölünmüş, s. 7-298; `16_MEB_Tekrar_Fasikulleri` — MEBİ'nin
   LGS tekrar fasikülleri, cevap anahtarı fasikülün karekodundaki MEBİ sayfasından); `katalog.json` her PDF'in türünü, ünitesini

@@ -1,0 +1,1479 @@
+{
+ "book": {
+  "id": "lgs_tur_fasikul_t1_adana",
+  "path": "kaynaklar/Turkce_Soru_Kitabim/03_Calisma_Fasikulleri/8_1_turk_adana.pdf",
+  "exam": "LGS",
+  "subject": "tur",
+  "subject_name": "Türkçe",
+  "kind": "fasikul",
+  "kind_name": "Çalışma Fasikülü",
+  "unit": "1. Tema: Erdemler",
+  "code": "",
+  "title": "1. Tema Çalışma Fasikülü (Adana ÖDM)",
+  "level": "Öğretici",
+  "rank": 1
+ },
+ "pages": 29,
+ "key_pages": [],
+ "questions": [
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p2|q1",
+   "page": 2,
+   "n": 1,
+   "bbox": [
+    35.1,
+    76.8,
+    293.6,
+    298.7
+   ],
+   "num": [
+    41.1,
+    83.8,
+    50.0,
+    98.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "1. Aşağıda verilen deyimleri anlamlarıyla eşleştiriniz. 1 A Kulak kabartmak 2 B Boyunun ölçüsünü almak C Yüzünden kan damlamak 3 Ç Kabına sığmamak 4 D İnce eleyip sık dokumak 5 E Göz atmak 6 F Canı çıkmak 7 G Ağzı süt kokmak 8 H İçini dökmek 9 I 10 İpe un sermek",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p2|q2",
+   "page": 2,
+   "n": 2,
+   "bbox": [
+    58.1,
+    310.3,
+    560.9,
+    499.0
+   ],
+   "num": [
+    41.1,
+    313.2,
+    50.0,
+    327.5
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "Kişisel görüş ve duygu içeren, kişiden kişiye değişen ifadeler “öznel”; kişiden kişiye değişmeyen, kanıtlanabilir ifadeler “nesnel”dir. Aşağıdaki cümleleri verilen bilgiye göre inceleyiniz. Cümlelerin başındaki kutucuğa öznel cümleler için “Ö”, nesnel cümleler için “N” yazınız. Dünya üzerinde, denizin sesiyle ve ormanın yeşiliyle yüreğine huzur dolmayan kimse yoktur. Öğrenciler, adrese dayalı olarak tercih ettikleri liselere, başarı ortalamalarına göre yerleştirileceklerdir. Çürümeye yüz tutmuş tahta bir köprüden geçerken hayatımın en korku dolu anlarını yaşadım. Başkalarını küçük gören insanl",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p2|q3",
+   "page": 2,
+   "n": 3,
+   "bbox": [
+    58.1,
+    519.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    41.1,
+    522.1,
+    50.0,
+    536.4
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "Aşağıdaki cümleleri ifade ettiği duygularla eşleştiriniz. 1. Tam istediğim gibi bir ev! şaşırma 2. İş yerinde beni çok yoruyorlar. küçümseme 3. Söylediklerimi yapsan ne var? sitem 4. Ansızın karşıma çıkmasın mı? beğeni 5. Zamanında yapmadığıma yanarım. azımsama 6. O günleri nasıl arıyorum, bilsen. yakınma 7. İki kelime öğrenen, başımıza uzman kesiliyor. özlem 8. Kazandığım parayla kiramı bile ödeyemem. hayıflanma",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p2|q4",
+   "page": 2,
+   "n": 4,
+   "bbox": [
+    351.3,
+    624.5,
+    462.5,
+    652.4
+   ],
+   "num": [
+    357.3,
+    629.2,
+    371.3,
+    647.3
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "4. beğeni",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p2|q5",
+   "page": 2,
+   "n": 5,
+   "bbox": [
+    351.3,
+    651.3,
+    473.6,
+    679.2
+   ],
+   "num": [
+    357.3,
+    656.2,
+    371.3,
+    674.3
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "5. azımsama",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p2|q6",
+   "page": 2,
+   "n": 6,
+   "bbox": [
+    351.3,
+    678.1,
+    466.9,
+    706.0
+   ],
+   "num": [
+    357.3,
+    683.2,
+    371.3,
+    701.3
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "6. yakınma",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p2|q7",
+   "page": 2,
+   "n": 7,
+   "bbox": [
+    351.3,
+    704.9,
+    505.9,
+    734.2
+   ],
+   "num": [
+    357.3,
+    710.2,
+    371.3,
+    728.3
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "7. özlem",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p2|q8",
+   "page": 2,
+   "n": 8,
+   "bbox": [
+    351.3,
+    731.7,
+    495.4,
+    762.6
+   ],
+   "num": [
+    357.3,
+    737.2,
+    371.3,
+    755.3
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "8. hayıflanma",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p5|q9",
+   "page": 5,
+   "n": 9,
+   "bbox": [
+    37.1,
+    469.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    41.1,
+    472.4,
+    50.0,
+    486.7
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "9. Aşağıdaki cümlelerde noktalama yanlışı varsa “Y”, yoksa “D” yazılı kısmı takip ederek doğru çıkışı bulunuz. Mehmet Akif Ersoy, Millî Şair, bütün eserlerini Safahat kitabında toplamıştır. D Y Türkiye, İngiltere, Kendimi takdim edeyim; Azerbaycan ; Ankara, Londra, Meclis kâtiplerindenim. Bakü örneklerini verdi. D Y D Y Akşam oldu mu 8’inci madde –Bu anahtar köşkü de Değerli Arkadaşım, sürüler döner? oylanıyor. açar dedi. mektubunu aldım D Y D Y D Y D Y 1 2 3 4 5 6 7 8",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p6|q10",
+   "page": 6,
+   "n": 10,
+   "bbox": [
+    35.1,
+    54.9,
+    557.8,
+    396.1
+   ],
+   "num": [
+    41.1,
+    61.9,
+    55.1,
+    76.2
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "10. Aşağıda bazı sözcüklerin kullanıldığı cümleler ve anlamları karışık olarak verilmiştir. Bu sözcükleri cümle içerisinden bularak bulmacayı çözünüz. ANLAMLAR 1. Tarım işçisi, rençber. 2. Güneş ve yağmurun etkisinden korunmak amacıyla başlık, şapka vb.nin önüne yapılan çıkıntı. 4 3. Değeri, üstünlüğü dolayısıyla bir kimseye hürmet etmek. 3 4. Kadar, üstünlük derecesi CÜMLELER 2 • Başındaki kasketi siperinden tutarak alnına indirdi. • Elini önce uzatmayan karşısındakini saymıyor demekmiş. • Bir zamanlar Çukurova’ya pamuk toplamak için birçok ilden ırgat gelirdi. • Çalışmamız o denli keyifliydi",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p6|q11",
+   "page": 6,
+   "n": 11,
+   "bbox": [
+    37.1,
+    424.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    41.1,
+    427.4,
+    54.6,
+    441.8
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "11. Aşağıdaki boşlukları Dolmabahçe Sarayı krokisine uygun olarak doldurunuz. 1. Valide Sultan Camii 2. Saat Kulesi 3. Polis Kontrol Noktası 4. Ana Giriş 5. Bilet Gişesi 6. Selamlık Bahçesi 7. Selamlık 8. Hediyelik Eşya 9. Muayede Salonu 10. Kuşluk Bahçesi 11. Camlı Köşk 12. Saat Müzesi 13. Harem Bahçesi 14. Harem Girişi 15. Harem Dolmabahçe Sarayı Krokisi sol sağ 1. ...................................... ana girişe en yakın bahçedir. 2. Kuşluk Bahçesi ile Dolmabahçe Caddesi arasında ............................... ve ................................... vardır 3. Hediyelik eşya ve muayede salo",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p7|q12",
+   "page": 7,
+   "n": 12,
+   "bbox": [
+    35.1,
+    54.9,
+    553.4,
+    338.6
+   ],
+   "num": [
+    41.1,
+    61.9,
+    55.1,
+    76.2
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "12. Aşağıdaki bulmacayı çözünüz. 2 SÖZ SANATLARI 1 1. “Bir hekim gibi hemşireydi.” cümlesinde kendisine benzetilen varlık 2. Diğer adı “Mübalağa” olan söz sanatı 3. “İntak” denilen söz sanatının diğer adı 3 4. “Kendini çok üzüyordu güzel çiçek” cümle- sinde kişileştirilen varlık 4 5 5. Deniz, benim suyum tükenir artık, dedi. cümlesindeki konuşturulan varlık 6 6. “Karşıtlık” olarak bilinen söz sanatı 7. Diğer adı “benzetme” olan söz sanatı 7",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p7|q13",
+   "page": 7,
+   "n": 13,
+   "bbox": [
+    39.9,
+    394.7,
+    587.3,
+    775.7
+   ],
+   "num": [
+    43.9,
+    397.7,
+    58.1,
+    412.0
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "13. Aşağıda verilen cümlelerin hangi anlamları ifade ettiklerini karşılarına “ ” işaretleyiniz. Amaç Sebep Koşul CÜMLELER Sonuç Sonuç (Şart) 1. Omurgasındaki eğriliği düzeltmek için her gün egzersiz yapıyor. 2. Bu yılki olimpiyatlarda da madalya alırsa kendi alanında yeni bir rekora imza atacak. 3. Daha çok insan tanımak için daha çok kitap okumaya karar verdi. 4. İstanbul’da yoğun kar yağışı dolayısıyla okullar tatil edildi. 5. Yarışmada dereceye girdikleri için ödül aldılar. 6. Bu yıl Kurban Bayramı’nı geçirmeye memlekete gideceğiz. 7. İnsanları kırmamak için herkese nazik davranıyor. 8. Kış",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p8|q14",
+   "page": 8,
+   "n": 14,
+   "bbox": [
+    32.3,
+    78.4,
+    548.0,
+    364.7
+   ],
+   "num": [
+    38.3,
+    85.4,
+    53.2,
+    99.7
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "14. Aşağıda anlamları verilen sözcükleri bularak bulmacada aynı numara ile belirtilmiş kutucuklara yazınız. 5 1. Belirli bir günün, olayın öncesi E 2 6 2. Bir şeyin olabilme durumu 3. Çok üzüntü veren, acı olay 4. Dirlik, gönül rahatlığı 3 H R 4 5. Kâinat 6. Ağırlık bakımından eşit A İ 1",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p8|q15",
+   "page": 8,
+   "n": 15,
+   "bbox": [
+    45.6,
+    478.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    49.6,
+    481.4,
+    64.1,
+    495.8
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "15. Aşağıdaki cümlelerin ifade ettiği anlamları tablodan bularak karşılarına yazınız. Eleştiri İhtimal Varsayım Öneri Sitem Öz eleştiri Pişmanlık Karşılaştırma Üslup Aşamalı Durum Bütün bu söylediklerin doğru diyelim. (...................................) Dili onun kadar sade ve etkili kullanmak oldukça zordur. (...................................) Gizem yaratacağım diye konuyu iyice anlaşılmaz bir hâle getirmiş. (...................................) Hatalarımdan ders çıkarmayı beceremediğimden üzülen yine ben oluyorum. (...................................) Bu hafta da yağmur yağmazsa verim dü",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p14|q16",
+   "page": 14,
+   "n": 16,
+   "bbox": [
+    34.3,
+    618.6,
+    587.3,
+    775.7
+   ],
+   "num": [
+    38.3,
+    621.6,
+    53.2,
+    635.9
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "15 ve 16. soruları tabloya göre cevaplayınız. Aşağıdaki tabloda Türkiye İstatistik Kurumunun Akdeniz Bölgesi’ndeki kütüphanelerle ilgili verileri yer almaktadır. 2018 TR6 Akdeniz 147 2444287 3106422 1468509 ‖ 16. Tablodaki verilere göre aşağıdaki bilgilerden hangisine ulaşılamaz? A) Osmaniye kütüphanelerinden yararlanma sayısıyla bölge genelindeki yararlanma sayısının oranına B) Antalya kütüphanelerinde bulunan kitap sayısıyla bölgedeki kütüphanelerde bulunan kitap sayısının oranına C) Kahramanmaraş kütüphanelerinde ödünç verilen materyal sayısının bölgedeki kitap sayısı oranına D) Adana kütüphanelerinde bulunan kitap sayısıyla ülke genelindeki kitap sayısının oranına",
+   "answer": "",
+   "solved": false,
+   "pre": [
+    {
+     "page": 14,
+     "bbox": [
+      32.3,
+      71.7,
+      558.5,
+      278.0
+     ],
+     "head": [
+      60.5,
+      78.7,
+      268.4,
+      93.0
+     ]
+    }
+   ],
+   "shared": "15-16"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p15|q17",
+   "page": 15,
+   "n": 17,
+   "bbox": [
+    32.2,
+    54.9,
+    503.7,
+    478.4
+   ],
+   "num": [
+    38.2,
+    61.9,
+    52.2,
+    76.2
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "17. Doğal gaz temelli, olası bir sorunla karşılaşıldığında binanın doğal gaz akışını kapatmak için uyulması gerekenler tabloda verilmiştir. Dairenizde doğal gaz (çürük sarımsak) kokusu hissettiğinizde; 1. Kıvılcım çıkarabilecek; elektrikli cihazlar ve cep telefonu kullanmak, elektrik açma/kapama düğ- mesine basmak gibi şeyler yapmayın. 2. Doğal gaz vanasını İŞARET YÖNÜNDE çevirerek kapalı konuma getirin, 3. Koku olan alanı; pencere, kapı, dışarıya açılabilen bölümleri açarak ortamı havalandırın, 4. Koku olmayan bir mahalden DOĞAL GAZ ACİL 187 ’yi arayın. Yukarıda verilen bilgilere göre oturduğ",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p15|q18",
+   "page": 15,
+   "n": 18,
+   "bbox": [
+    34.3,
+    496.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    38.3,
+    499.4,
+    52.3,
+    513.7
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "18. Alper Ayşe Hakan Zeynep + + + Gittiğinden beri gözümün yaşı sel oldu. Aslanım benim! Sen bunun da üstesinden gelebilirsin. + + + + + + Güller yârin kokusunu da kıskanır. + + + “Bu kış nasıl geçer?” diye seslendi çiçek. + + + + Güleriz hep ağlanacak hâlimize. Tabloda verilen cümlelerdeki söz sanatlarını doğru bulan öğrencinin adının yazılı olduğu sütundaki kutucuğa “+” işareti konulmuştur. Boş bırakılan kutucuk, öğrencinin o cümledeki söz sanatını bulamadığı anlamına gelmektedir. Verilen bilgilere göre, öğrencilerin bulamadığı söz sanatları hangi seçenekte doğru olarak verilmiştir? Alper Ay",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p16|q19",
+   "page": 16,
+   "n": 19,
+   "bbox": [
+    32.3,
+    54.9,
+    587.3,
+    775.7
+   ],
+   "num": [
+    38.3,
+    61.9,
+    52.3,
+    76.2
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "19. 22 X X 21 X X X X 20 X X X X X 19 X X X X 18 X X X X X 17 X X X X X X X 16 X X X X X X X X X 15 X X X X X X X X X 14 X X X X X X X 13 X X X X X X X X 12 X X X X 11 X X X X X X X X 10 X X X X X X X X X X X 9 X X X X X X X X X X X 8 X X X X X X X X X X X X X 7 X X X X X X X X X 6 X X X X X X X 5 X X X X 4 X X X 3 X X 2 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 Görsel: Yusufçuk Böceği Kumaş üzerine çarpılarla şekil işleme sanatına “kanaviçe” denir. Kanaviçede çarpıların yeri ve sayısı şeklin oluşması için çok önemlidir. Çarpıların işleneceği kutucuklar; önce yatay, sonra dikey ",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p17|q20",
+   "page": 17,
+   "n": 20,
+   "bbox": [
+    32.3,
+    54.9,
+    587.3,
+    775.7
+   ],
+   "num": [
+    38.3,
+    61.9,
+    53.2,
+    76.2
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "20. Badminton, dünyanın en hızlı Badminton, dünyanın en hızlı raket sporlarının başında gelir. raket sporlarının başında gelir. Bir badminton topunun hızı saatte Bir badminton topunun hızı saatte Plastik 330 kilometreye kadar ulaşabilir. 330 kilometreye kadar ulaşabilir. badminton Tüytop da denen badminton topu Tüytop da denen badminton topu topu yaklaşık bir koni biçimindedir. yaklaşık bir koni biçimindedir. Topun alt kısmında ince deriyle Topun alt kısmında ince deriyle Badminton kaplanmış, yuvarlak bir mantar kaplanmış, yuvarlak bir mantar raketi parçası yer alır. Üst kısmıysa kimi parçası ",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p18|q21",
+   "page": 18,
+   "n": 21,
+   "bbox": [
+    32.3,
+    54.9,
+    291.8,
+    218.6
+   ],
+   "num": [
+    38.4,
+    61.9,
+    52.4,
+    76.2
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "21. Hüseyin beyhude ah etme naçar Bir kapı örterse birini açar Buna dünya derler hepisi geçer Hangi günü gördün akşam olmamış Aşağıdaki atasözlerinden hangisi bu dizelerde vurgulanmak istenen düşünce ile aynı doğrultudadır? A) Araba devrilince yol gösteren çok olur. B) Kara gün, kararıp kalmaz. C) Evimiz bezden, ne umarsın bizden. D) Bir dokun, bin ah işit.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p18|q22",
+   "page": 18,
+   "n": 22,
+   "bbox": [
+    34.3,
+    328.7,
+    291.7,
+    512.4
+   ],
+   "num": [
+    38.3,
+    331.7,
+    52.3,
+    346.0
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "22. Kış, adanın etrafına yerleşebilmek için rüzgârlarını seferber ettiği zaman; öteki yakada yaz pılıyı pırtıyı toplamamış, bir kenara oldukça mahzun bir göçmen gibi oturmuştur. Gitmekle gitmemek arasında sallanır bir halde, elinde pasaport, çıkınında üç beş altın, güleç yüzlü bu göçmeni, burada benden başka seven yoktur. Bu parça ile ilgili aşağıdaki bilgilerden hangisi yanlıştır? A) Konuşturma sanatına başvurulmuştur. B) Zıt anlamlı sözcüklere yer verilmiştir C) Deyim kullanılmıştır. D) Öznel anlatım söz konusudur.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p18|q23",
+   "page": 18,
+   "n": 23,
+   "bbox": [
+    34.3,
+    598.4,
+    291.7,
+    770.2
+   ],
+   "num": [
+    38.3,
+    601.4,
+    52.3,
+    615.8
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "23. Ağla şairim, ağla diyorum. Çünkü diyorum, çünkü sen, Mahalle aralarında top koşturan, Yurdumun kavruk tenli çocuklarındansın. Ve “Öpeyim de geçsin!” diyen Bir anne hasretidir ömrün. Bu dizelerde aşağıdaki söz sanatlarından hangisi vardır? A) Konuşturma B) Kişileştirme C) Benzetme D) Abartma",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p18|q24",
+   "page": 18,
+   "n": 24,
+   "bbox": [
+    303.7,
+    58.9,
+    561.1,
+    242.6
+   ],
+   "num": [
+    307.7,
+    61.9,
+    321.7,
+    76.2
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "24. (I) Öğrenmenin yaşı yoktur, derdi hep. (II) Söz konu- su öğrenmek ve öğretmek ise yorulmak nedir, bil- mezdi. (III) Ders anlatırken onu görseniz karşınızda bilge bir derviş var zannederdiniz. (IV) Bir yanlışımız olduğunda sessiz kalamaz, görmezden gelemezdi ve “Biz, yanlışlarınızı düzeltmek için varız.” derdi, tatlı sert bir gülümseme ile. Bu parçadaki numaralanmış cümlelerle ilgili aşağıdakilerden hangisi söylenemez? A) I. cümlede fiilimsi kullanılmıştır. B) II. cümlede nesnel anlatım yapılmıştır. C) III. cümlede benzetme yapılmıştır. D) IV. cümlede deyim kullanılmıştır.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p18|q25",
+   "page": 18,
+   "n": 25,
+   "bbox": [
+    303.7,
+    352.7,
+    561.1,
+    512.4
+   ],
+   "num": [
+    307.7,
+    355.7,
+    321.7,
+    370.0
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "25. Atasözlerinin bazıları gerçek anlamlarının yanı sıra mecaz anlam da taşır. Örneğin “Şimşek çakmadan gök gürlemez.” atasözü gerçek anlamının yanı sıra “Bazı olayların olacağına dair belirtiler mutlaka vardır.” anlamını da taşır. Aşağıdaki atasözlerinden hangisi bu açıklamaya uygun değildir? A) Paça ıslanmadan balık tutulmaz. B) Hamama giren terler. C) Namazda gözü olmayanın ezanda kulağı olmaz. D) Misafir kısmetiyle gelir.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p18|q26",
+   "page": 18,
+   "n": 26,
+   "bbox": [
+    303.6,
+    622.5,
+    587.3,
+    775.7
+   ],
+   "num": [
+    307.6,
+    625.5,
+    321.6,
+    639.8
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "26. Deyimler duygu ve düşünceleri genellikle mecaz anlama gelecek şekilde ifade eden, kalıplaşmış söz gruplarıdır. Aşağıdaki cümlelerde altı çizilmiş söz gruplarının hangisi deyimdir? A) Sürahideki suyu da koyunca bardağı taşırdın. B) İlkbaharla birlikte kuşlar daldan dala konmaya başladı. C) Bu çok güzel taşlardan kulağa küpe olur. D) Kimseyi dinlemeden burnunun dikine giderdi.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p19|q27",
+   "page": 19,
+   "n": 27,
+   "bbox": [
+    32.3,
+    54.9,
+    291.7,
+    231.3
+   ],
+   "num": [
+    38.3,
+    61.9,
+    53.2,
+    76.2
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "27. (I) Eserlerinde yalın ve akıcı bir üslup kullanan Yaşar Kemal, roman ve öykülerinde Çukurova insanının sorunlarını işlemiştir. (II) “İnce Memed” adlı eserinin de bulunduğu dokuz kitabı beyaz perdeye aktarılmış ve eserlerinin birçoğu da tiyatroya uyarlanmıştır. (III) Kitaplarında Anadolu halk kültüründen yararlanan yazar, 1970 sonrası yazdığı eserlerde ise şehir insanının hayatını da anlatmıştır. (IV) Nobel’e aday gösterilen ilk Türk yazar olmasına rağmen bu ödülü alamadan hayata veda etmiştir. Numaralanmış cümlelerin hangisi kanıtlanabilirlik açısından diğerlerinden farklıdır? A) I B) II C",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p19|q28",
+   "page": 19,
+   "n": 28,
+   "bbox": [
+    34.3,
+    283.9,
+    291.7,
+    515.6
+   ],
+   "num": [
+    38.3,
+    286.9,
+    52.3,
+    301.2
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "28. Sıfat-fiiller, sıfatlar gibi belirttikleri adlar düştüğünde adlaşır. Buna adlaşmış sıfat-fiil denir. Örneğin “Çalışan insan mutlaka bir gün karşılığını alır.” cümlesinde “çalışan” sözcüğü sıfat-fiilken “Çalışanlar mutlaka bir gün karşılığını alır.” cümlesindeki “çalışanlar” sözcüğü adlaşmış sıfat-fiildir. Bu açıklamaya göre aşağıdaki cümlelerin hangi- sinde adlaşmış sıfat-fiil vardır? A) Ağacın köküne yakın bir yere oturarak olacakları gözlemlemeye başladım. B) Koyun öteki ucunda güneşlenen yerli yabancı tüm gezginler, ağacı görmeye geldiler. C) Önce kum üstüne çomakla çizilen kuru ağaç, h",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p19|q29",
+   "page": 19,
+   "n": 29,
+   "bbox": [
+    34.3,
+    571.8,
+    288.9,
+    765.5
+   ],
+   "num": [
+    38.3,
+    574.8,
+    52.3,
+    589.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "29. Cömertlik ve yardım etmede akarsu gibi ol Şefkat ve merhamette güneş gibi ol Başkalarının kusurunu örtmede gece gibi ol Hiddet ve asabiyette ölü gibi ol Tevâzu ve alçakgönüllülükte toprak gibi ol Hoşgörülülükte deniz gibi ol Ya olduğun gibi görün ya göründüğün gibi ol Mevlana’nın Yedi Öğüt’ünde, aşağıdaki erdemler- den hangisine değinilmemiştir? A) Eli açık olmak B) Kol kanat germek C) Özü sözü bir olmak D) Kadir kıymet bilmek",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p19|q30",
+   "page": 19,
+   "n": 30,
+   "bbox": [
+    303.6,
+    58.9,
+    560.9,
+    314.6
+   ],
+   "num": [
+    307.6,
+    61.9,
+    321.6,
+    76.2
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "30. Çocuklarımıza dünya dili (!) öğreteceğiz diye kendi dilini bilmeyen; dilini bilmediği için değerlerinden uzaklaşan bir toplum yaratıyoruz, farkında mısınız? Sokaklarda kendi dilimiz yok, “cafe, showroom, plaza” var artık. Güzelim “evet” ise yerini çoktan “okey”e bıraktı. Daha da kötüsü çocuklarımıza sınavlarda atasözlerini ve deyimleri sorar hâle geldik ve ne acıdır ki çocuklarımızın yüzde doksanı bu sorulara yanlış yanıtlar veriyorlar. Bu da yetmezmiş gibi kendi dilini tam öğrenememiş çocuğa, ilkokul sıralarında yabancı dil eğitimi veriyoruz. Bu parçada aşağıdakilerin hangisine değinilme-",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p19|q31",
+   "page": 19,
+   "n": 31,
+   "bbox": [
+    303.6,
+    416.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    307.6,
+    419.1,
+    322.5,
+    433.4
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "31. Aşağıda bazı söz sanatlarının açıklaması verilmiştir. • Benzetme (Teşbih): Aralarında türlü yönlerden ilgi bulunan iki şeyden zayıf olanı, nitelikçe daha üstün olana (güçlü olana) benzetme sanatıdır. • Kişileştirme (Teşhis): İnsan dışındaki varlıklara ya da kavramlara insan kişiliği kazandırmadır. • Konuşturma (İntak): İnsanın konuşma yetisinin başka varlıklara aktarılması sanatıdır. • Abartma (Mübalağa): Bir varlığı, olayı ya da düşünceyi olduğundan daha küçük ya da daha büyük gösterme sanatıdır. Bu bilgilere göre; I. Bir ah çeksem dağı taşı eritir Gözüm yaşı değirmeni yürütür II. Ah bu t",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p20|q32",
+   "page": 20,
+   "n": 32,
+   "bbox": [
+    32.3,
+    54.9,
+    291.7,
+    403.1
+   ],
+   "num": [
+    38.3,
+    61.9,
+    52.3,
+    76.2
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "32. “Çıkmak” sözcüğünün Türk Dil Kurumunun Güncel Türkçe Sözlük’ünde 56 farklı anlamı vardır ve bunlardan bazıları şunlardır: 1. İçeriden dışarıya varmak, gitmek. 2. Elde edilmek, sağlanmak, istihsal edilmek. 3. Bir meslek veya bilim kurumunda okuyup yetişmek, mezun olmak. 4. Bulunduğu yeri bırakıp başka yere geçmek, ayrılmak, ilgisini kesmek. Çıkmak sözcüğünün kullanıldığı cümleler: a. Tören hazırlığını tamamladıktan sonra okuldan çıktık. b. İş başvurusundan beklediğimiz sonuç çıkmadı. c. Vefalı genç doktor çıkıp birçok hayat kurtardı. d. Yeni ev almamıza rağmen eski evimizden çıkamadık. Buna",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p20|q33",
+   "page": 20,
+   "n": 33,
+   "bbox": [
+    34.3,
+    485.8,
+    291.7,
+    765.5
+   ],
+   "num": [
+    38.3,
+    488.8,
+    52.3,
+    503.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "33. Adana’daki Taş Köprü Seyhan Nehri üzerindedir. Yüzyıllarca Doğu ile Batı arasında önemli bir köprü olmuştur. Harun Reşit (766-809) köprüyü bazı eklerle Adana Kalesi’ne birleştirmiştir. IX. yüzyıl başında Harun Reşit’in oğlu olan 7’nci Abbasi Halifesi Memûn (786-833) tarafından onarımı yaptırılmıştır. III. Ahmet (1713), Kel Hasan Paşa (1847) ve Adana Valisi Ziya Paşa (1789) dönemlerinde de tamirat görmüştür. Bu üç onarımın yazıtları mevcuttur. Son onarım 1949 yılında yapılmıştır. Taş Köprü 319 metre uzunluğunda ve 13 metre yüksekliğindedir. 21 kemerinden 14’ü ayaktadır. Ortadaki büyük kemer",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p20|q34",
+   "page": 20,
+   "n": 34,
+   "bbox": [
+    303.6,
+    58.8,
+    587.3,
+    775.7
+   ],
+   "num": [
+    307.6,
+    61.8,
+    321.6,
+    76.2
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "34. Olay : Çocukların yaşlıları ziyareti Yer : Okul, huzurevi Zaman : Sonbahar Kişiler : Öğrenciler, Kemal Bey Anlatıcı : 1. kişi ağzından anlatım Aşağıdaki metinlerden hangisi verilen hikâye unsurlarına uygun olarak yazılmıştır? A) Sabah okula gelirken huzurevine yapacağımız ziyareti düşünüyor, biraz da tedirgin oluyordum. İlk işim sınıfta arkadaşlarımı bulmak oldu. Derken öğretmenimiz geldi, uymamız gereken kuralları tek tek anlattı. Yolculuk esnasında dışarıyı seyrediyordum, martın henüz başı olmasına rağmen neredeyse tüm doğanın çiçeklenip yeşillenmesini garipsiyordum. Huzurevinden içeri g",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p21|q35",
+   "page": 21,
+   "n": 35,
+   "bbox": [
+    31.4,
+    256.2,
+    288.9,
+    363.5
+   ],
+   "num": [
+    35.4,
+    260.0,
+    49.4,
+    274.4
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "35 ve 36. soruları metne göre cevaplayınız. Misafirlik gündelik hayatımıza renk katar. Akşamüstü evimize yorgun argın dönsek bile çoluk çocuğumuzla hoşbeş ederken kapımızın çalınmasını, tanıdıklarımızdan birinin bizi hatırlayıp ziyaretimize gelmesini istediğimiz anlar olur. Yahut biz, günün birinde sevdiklerimizden birinin kapısını çalarak onu evinde görmek, onunla birkaç saati beraber geçirmek he ‖ 35. Bu parça anlam bütünlüğüne göre aşağıdakiler- den hangisiyle sürdürülemez? A) birbirlerine ağırlık vermezler. B) sohbetlerinden keyif aldırırlar. C) herkese misafir olmazlar. D) birbirlerine karşı samimi olurlar.",
+   "answer": "",
+   "solved": false,
+   "pre": [
+    {
+     "page": 21,
+     "bbox": [
+      49.5,
+      55.2,
+      291.7,
+      257.0
+     ],
+     "head": [
+      55.5,
+      62.2,
+      257.9,
+      76.5
+     ]
+    }
+   ],
+   "shared": "35-36"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p21|q36",
+   "page": 21,
+   "n": 36,
+   "bbox": [
+    31.4,
+    419.4,
+    291.7,
+    524.8
+   ],
+   "num": [
+    35.4,
+    422.4,
+    50.3,
+    436.7
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "35 ve 36. soruları metne göre cevaplayınız. Misafirlik gündelik hayatımıza renk katar. Akşamüstü evimize yorgun argın dönsek bile çoluk çocuğumuzla hoşbeş ederken kapımızın çalınmasını, tanıdıklarımızdan birinin bizi hatırlayıp ziyaretimize gelmesini istediğimiz anlar olur. Yahut biz, günün birinde sevdiklerimizden birinin kapısını çalarak onu evinde görmek, onunla birkaç saati beraber geçirmek he ‖ 36. Aşağıdakilerden hangisi parçadaki altı çizili ifadelerden birini karşılamaz? A) Farklılık yaratmak B) Çok sevinmek C) Sohbet etmek D) Hoşlanmak",
+   "answer": "",
+   "solved": false,
+   "pre": [
+    {
+     "page": 21,
+     "bbox": [
+      49.5,
+      55.2,
+      291.7,
+      257.0
+     ],
+     "head": [
+      55.5,
+      62.2,
+      257.9,
+      76.5
+     ]
+    }
+   ],
+   "shared": "35-36"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p21|q37",
+   "page": 21,
+   "n": 37,
+   "bbox": [
+    34.3,
+    580.7,
+    274.4,
+    765.5
+   ],
+   "num": [
+    38.3,
+    583.7,
+    52.3,
+    598.0
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "37. Dar kapısından başka aydınlık girecek hiçbir yeri I II olmayan dükkânında tek başına, gece gündüz, III kıvılcımlar saçarak çalışan Koca Ali, tıpkı kafese IV V konmuş terbiyeli bir aslanı andırıyordu. VI Altı çizili sözcüklerin hangileri sıfat-fiildir? A) I, II, III ve IV. B) II, III, IV ve V. C) II, III, V ve VI. D) III, IV, V ve VI.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p21|q38",
+   "page": 21,
+   "n": 38,
+   "bbox": [
+    303.6,
+    58.9,
+    561.0,
+    218.6
+   ],
+   "num": [
+    307.6,
+    61.9,
+    322.5,
+    76.2
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "38. Sıfat-fiil eklerinin bazıları kip ekleriyle benzerlik gösterdiğinden çekimli fiillerle sıfat-fiiller karıştırıla- bilir. Ayırt etmek için sözcüğün cümledeki görevine bakılmalıdır. Sıfat-fiiller çoğunlukla bir ismin sıfatı görevinde bulunur. Bu açıklamaya göre aşağıdakilerin hangisinde “-ecek” ekinin eklendiği sözcük sıfat-fiil değildir? A) Başka gezecek yer kalmadı mı bu şehirde? B) Kim okuyacak bu kitapların hepsini? C) Bugün yapılacak toplantıya kimler gidiyor? D) Kırılacak eşyaları ayrı bir yere koyun.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p21|q39",
+   "page": 21,
+   "n": 39,
+   "bbox": [
+    303.6,
+    323.3,
+    560.7,
+    470.0
+   ],
+   "num": [
+    307.6,
+    326.3,
+    321.6,
+    340.6
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "39. Ne sabahı göreyim ne sabah görüneyim; Gündüzler size kalsın, verin karanlıkları! Islak bir yorgan gibi, sımsıkı bürüneyim; Örtün, üstüme örtün, serin karanlıkları. Bu dörtlükteki altı çizili dizelerde hangi söz sanatı kullanılmıştır? A) Kişileştirme B) Tezat C) Konuşturma D) Benzetme",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p21|q40",
+   "page": 21,
+   "n": 40,
+   "bbox": [
+    303.6,
+    552.9,
+    587.3,
+    775.7
+   ],
+   "num": [
+    307.6,
+    555.9,
+    321.6,
+    570.2
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "40. Denizatları, hakkında çok fazla şey bilinmeyen bir canlı türüdür. Yaşam alanları genellikle kara parçalarına yakındır. Denizatları edebiyat, ekonomi ve dekorasyon gibi farklı alanlarda sembolik olarak çokça kullanılır. İklim değişimleriyle dengesi bozulan doğamızda, denizatlarının da yaşam alanları yetersiz kalmaktadır. Bu parçada denizatları ile ilgili olarak aşağıdakilerden hangisine değinilmemiştir? A) Barınma ve beslenme alanlarının azlığına B) Simge olarak hangi alanlarda kullanıldığına C) Sahip olduğu ortalama tür sayısına D) Sıklıkla yaşadığı alanlara",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p22|q41",
+   "page": 22,
+   "n": 41,
+   "bbox": [
+    34.3,
+    546.8,
+    431.8,
+    630.7
+   ],
+   "num": [
+    38.3,
+    549.8,
+    52.3,
+    564.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "41 ve 42. soruları aşağıdaki bilgilere göre cevaplayınız. 1 Numaralı Plastik: Çok yumuşak, şeffaftır ve gıdalarda tek kullanım için güvenli olduğu kabul edilir. Bu plastik en yaygın kullanım oranına sahiptir. Dondurulmamalı, bulaşık makinesinde yıkanmamalıdır. İçinde bulunan gıda maddesine herhangi bir 1 zararlı madde sızdırmaz. Ancak tekrar kullanım için yeterince temizlenemez ve tekrar kullanıld ‖ 41. Metne göre aşağıdakilerden hangisi söylenebilir? A) Evde dondurma yapmak için 1 numara plastikten yapılmış bir kap kullanılabilir. B) 4 numaralı plastikten yapılmış bir sürahinin içinde limonata yapılması sağlıklıdır. C) Bebek biberonları 7 numaralı plastikten yapılırsa sağlığa zarar vermez. D) 5 numaralı plastikten yapılmış bir şişe, şampuan ambalajı olabilir.",
+   "answer": "",
+   "solved": false,
+   "pre": [
+    {
+     "page": 22,
+     "bbox": [
+      32.3,
+      56.3,
+      504.3,
+      526.5
+     ],
+     "head": [
+      63.9,
+      63.3,
+      323.5,
+      77.6
+     ]
+    }
+   ],
+   "shared": "41-42"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p22|q42",
+   "page": 22,
+   "n": 42,
+   "bbox": [
+    34.3,
+    653.8,
+    587.3,
+    775.7
+   ],
+   "num": [
+    38.3,
+    656.8,
+    52.3,
+    671.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "41 ve 42. soruları aşağıdaki bilgilere göre cevaplayınız. 1 Numaralı Plastik: Çok yumuşak, şeffaftır ve gıdalarda tek kullanım için güvenli olduğu kabul edilir. Bu plastik en yaygın kullanım oranına sahiptir. Dondurulmamalı, bulaşık makinesinde yıkanmamalıdır. İçinde bulunan gıda maddesine herhangi bir 1 zararlı madde sızdırmaz. Ancak tekrar kullanım için yeterince temizlenemez ve tekrar kullanıld ‖ 42. Aşağıda verilen özelliklere sahip olduğu belirtilmek için yazılan plastik numaraları hangi seçenekte doğru verilmiştir? En güvenli En çok kullanılan En zararlı A) 5 1 7 B) 2 6 3 C) 5 6 7 D) 2 1 3",
+   "answer": "",
+   "solved": false,
+   "pre": [
+    {
+     "page": 22,
+     "bbox": [
+      32.3,
+      56.3,
+      504.3,
+      526.5
+     ],
+     "head": [
+      63.9,
+      63.3,
+      323.5,
+      77.6
+     ]
+    }
+   ],
+   "shared": "41-42"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p23|q43",
+   "page": 23,
+   "n": 43,
+   "bbox": [
+    32.3,
+    54.9,
+    291.7,
+    533.1
+   ],
+   "num": [
+    38.3,
+    61.9,
+    52.3,
+    76.2
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "43. 1 2 3 4 5 6 7 8 9 10 H 1 2 3 4 5 6 7 8 9 10 G 1 2 3 4 5 6 7 8 9 10 F 1 2 3 4 5 6 7 8 9 10 E 1 2 3 4 5 6 7 8 9 10 D 1 2 3 4 5 6 7 8 9 10 C 1 2 3 4 5 6 7 8 9 10 B 1 2 3 4 5 6 7 8 9 10 A PERDE • Yukarıda oturma planı verilen bir sinema salonunda boş kalan son beş koltuk bilgisi şu şekildedir: C-3, F-9, G-1, D-7, D-8 • Enes, Hüseyin, Saliha, Meral ve Berra, sinemaya birlikte gelmiş ve kalan biletleri almışlardır. • Erkekler yan yana oturmuştur. • Meral ve Berra, Enes’in arkasındaki sıralarda oturmuştur ve Berra’nın bir tarafında koltuk yoktur. Verilen bilgilere göre aşağıdakilerden hangisi kes",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p23|q44",
+   "page": 23,
+   "n": 44,
+   "bbox": [
+    34.3,
+    610.8,
+    293.6,
+    765.5
+   ],
+   "num": [
+    38.3,
+    613.8,
+    52.3,
+    628.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "44. Doğrudan doğruya konuşulan veya yazılan konuyu ilgilendirmeyen dolaylı sözlere arasöz denir. Ara sözler, iki virgül arasında ya da iki kısa çizgi arasında yazılır. Buna göre virgül yerine kısa çizginin kullanıl- masına örnek olabilecek cümle aşağıdakilerin hangisidir? A) Umduk, bekledik, düşündük. B) Doğup büyüdüğüm o yeri, Ankara’yı, çok özledim. C) Kitap, defter, kalem alıp geldim. D) Siyah, uzun, bakımlı bir saça sahipti.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p23|q45",
+   "page": 23,
+   "n": 45,
+   "bbox": [
+    303.6,
+    58.9,
+    561.0,
+    318.0
+   ],
+   "num": [
+    307.6,
+    61.9,
+    321.6,
+    76.2
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "45. Fırıldak, topaç, cicoz, kaytan gibi yüzlerce ismi olan oyuncağımızın tarihi de çok eskidir. MÖ 8. yüzyıldan kalan eserlerde bile görmekteyiz eskimeyen oyuncağımızı. Farklı ülkelerde, farklı yörelerde oynanışı değişim gösterir ancak en yakın arkadaşı olan ip yanından eksik olmaz. Sivri ucundan yuvarlak bölümüne doğru sıkı sıkı sarılan ipin bir ucu da ele bağlanır. Kuvvetle elden atılan oyuncak, ipten aldığı hareket gücüyle yerde hızlı ve güçlü döndüğü için dengede durur. Bu şekilde oyuna katılan oyuncağımız, bazen sesiyle, bazen dönüş süresiyle, bazen de dönerken kat ettiği mesafeyle yarışt",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p23|q46",
+   "page": 23,
+   "n": 46,
+   "bbox": [
+    303.6,
+    457.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    307.6,
+    460.1,
+    321.6,
+    474.4
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "46. “Son 15 yılda milletimize en çok kazandırmak istediğimiz hasret, kaybettiğimiz özgüvenimizdir. Bundan sonraki süreçte daha çok alın teri değil, daha çok akıl teri dökecek süreçleri desteklemeliyiz. Katma değeri yüksek olan alanları stratejik olarak belirlememiz, evlatlarımızı ve gençlerimizi yetiştirerek daha çok akılla üretebilen, fikir üretebilen, fikrini ürüne dönüştürebilen, ürünü dünyaya markalaştırarak sunabilen bir anlayışı milletimize mal edebileceğimiz süreçlere girdik.” Prof. Dr. Aziz Sancar Bu metinden hareketle aşağıdakilerden hangisi Aziz Sancar’ın ülke için bir önerisi olabil",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p24|q47",
+   "page": 24,
+   "n": 47,
+   "bbox": [
+    32.3,
+    54.9,
+    291.7,
+    306.3
+   ],
+   "num": [
+    38.3,
+    61.9,
+    52.3,
+    76.2
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "47. (I) Lezzetiyle uluslararası bir üne sahip olan Adana kebabının hazırlanışı önemli bir sıralama gerektirir. (II) Hayvanın doğru bölgelerinden seçilen et, kebap ustası tarafından zırh adlı eğik satırla kıyma hâline getirilir. (III) Ete gerekli baharat ve isteğe bağlı olarak taze kırmızı biber eklenerek et bir kez daha zırhtan geçirilir. (IV) Kebapçılar genellikle hazır salata kullanmaz ve kebap kömür ocağına atıldığında o pişene kadar hünerli elleriyle salataları hazır ederler. (V) Sonrasında hazırlanan el kıyması, kendine özel şişlere el yordamıyla takılır. Bu metnin anlam bütünlüğünü sağla",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p24|q48",
+   "page": 24,
+   "n": 48,
+   "bbox": [
+    35.4,
+    332.4,
+    291.7,
+    766.3
+   ],
+   "num": [
+    39.4,
+    335.4,
+    53.6,
+    349.8
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "48. Düşük ve orta gelirli ülkelerde su kullanımı grafiğidir. Yüksek gelirli ülkelerde su kullanımı grafiğidir. Bu iki grafik karşılaştırıldığında aşağıdakilerden hangisi kesin olarak söylenebilir? A) Orta gelirli ülkelerde su kullanımı, yüksek gelirli ülkelerden daha fazladır. B) Hem tarım yapıp hem yüksek gelir elde eden ülke yoktur. C) Düşük gelirli ülkelerde ev sayısı daha fazladır. D) Yüksek geliri olan ülkeler, suyun büyük bölü- münü sanayi için kullanmaktadır.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p24|q49",
+   "page": 24,
+   "n": 49,
+   "bbox": [
+    303.6,
+    58.9,
+    561.0,
+    352.8
+   ],
+   "num": [
+    307.6,
+    61.9,
+    321.6,
+    76.2
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "49. ---Tabii bu turistik bir gezi değidir; kimi zaman hiç tanışamayacağımız duygularla, insanlarla karşılaştırır bizi. Bilmediğimiz o insanların ruhuna girer, keşfetmenin hazzını duyarız. Kimi zaman da kendi içimize dönük bir yolculuk vaat eder kitaplar. Dünyanın bir başka noktasında bir başka insanın ruhudur yazılan ama bu ruh bizi bize anlatabilir. Bu parçanın başına düşüncenin akışına göre aşağıdakilerden hangisi getirilebilir? A) Kitapların bize, belki de ömrümüz boyunca gitme olanağı bulamayacağımız öteki diyarlara yolculuk şansı verdiğini düşünürüm hep. B) Ülkemizde gezilip görülecek tar",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p24|q50",
+   "page": 24,
+   "n": 50,
+   "bbox": [
+    303.6,
+    409.0,
+    587.3,
+    775.7
+   ],
+   "num": [
+    307.6,
+    412.0,
+    321.6,
+    426.4
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "50. “Kışın karlı ve buz tutan yollarda denge sağlayarak yürümek hayli zordur. Buzlu zeminde kaymamak için alınacak önlemlerin başında ayakkabı tercihi yer alır. Kalın, dişli ve tırtıklı tabana sahip ayakkabıların buzda kayma ihtimali daha düşüktür. Dişli ve tırtıklı ayakkabı tabanları, zemine aynı şekilde baskı yaparak zemine tutunmayı sağlar, iki zeminin sürtünmesini ve kaymayı engeller. Bu sebeple karlı ve buzlu zeminlerde giyeceğiniz ayakkabının tabanının bu özelliklere sahip olmasına dikkat etmelisiniz.” Şeklinde açıklama yapan bir mağaza görevlisinin karlı bölgede yaşayan ve kış için ayak",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p25|q51",
+   "page": 25,
+   "n": 51,
+   "bbox": [
+    29.4,
+    54.9,
+    291.6,
+    268.8
+   ],
+   "num": [
+    35.4,
+    61.9,
+    49.4,
+    76.2
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "51. Bir dilin sözlüğü hiçbir zaman kapanmaz. Sözcüklerin kapısından içeri kimi sözcükler girer, kimi sözcükler çıkar. Gerçekten de bu böyledir. Elli altmış yıl öncesinin Türkçe sözcüklerine baktığımızda bazı sözcükleri bulamayabiliriz çünkü bunlar sonradan gelişip ortaya çıkmış, sözlükteki yerlerini almıştır. Bu parçadan aşağıdakilerden hangisi çıkarıla- maz? A) Dilimizdeki sözcük sayısındaki değişimin hep devam edeceği B) Dilimize sonradan farklı dillerden sözcük eklendiği C) Dilin sürekli gelişen canlı bir varlık olduğu D) Dildeki bazı sözcüklerin ölebileceği",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p25|q52",
+   "page": 25,
+   "n": 52,
+   "bbox": [
+    31.4,
+    468.9,
+    291.6,
+    762.8
+   ],
+   "num": [
+    35.4,
+    471.9,
+    49.4,
+    486.2
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "52. Hodak, Çorum’da sevilerek oynanan, dikkat ve hız gerektiren bir oyundur. Bu oyun için geniş bir alan, en az 3 oyuncu, her oyuncu için birer değnek ve küçük bir top gereklidir. Bu topa “hodak” denir. Öncelikle yere topun sığacağı kadar küçük bir çukur kazılır. Yaşı en büyük olan oyuncu “seçici” olur. Seçici, oyuncuların değneklerini alıp arkasına atar. Sonra geri geri yürümeye başlar. Önce kimin değneğine değerse o ebe olur. Top çukura yakın bir yere atılır ve oyun başlar. Ebe değneği ile hodağı ittirip çukurun içine atmaya çalışır. Diğer oyuncular değnekleri ile hodağa vurup engel olmaya ç",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p25|q53",
+   "page": 25,
+   "n": 53,
+   "bbox": [
+    300.8,
+    59.0,
+    561.0,
+    261.2
+   ],
+   "num": [
+    304.8,
+    62.0,
+    318.8,
+    76.3
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "53. 1. Öfkeli, sert ve sinirli kimsenin zararı kendinedir. 2. Dürüst, doğru, iyi ve güzel vasıflı insanlar, elverişsiz ortamlarda bile niteliklerini kaybetmezler. 3. Güçlü kişiler uzaktakileri kollayıp kayırdıkları gibi yakınlarına fayda sağlayamazlar. 4. Büyük çıkarlar beklenen durumlar için küçük fedakarlıklar yapılmalıdır. Verilen cümlelerde aşağıdaki atasözlerinden hangisinin açıklaması yoktur? A) Kaz gelecek yerden tavuk esirgenmez. B) Rüzgar eken, fırtına biçer. C) Baca eğri de olsa dumanı doğru çıkar. D) Keskin sirke küpüne zarar.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p25|q54",
+   "page": 25,
+   "n": 54,
+   "bbox": [
+    300.8,
+    328.2,
+    561.0,
+    526.1
+   ],
+   "num": [
+    304.8,
+    331.2,
+    318.8,
+    345.5
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "54. Deyimler, kalıplaşmış söz gruplarıdır. Deyimi oluşturan sözcüklerin yeri değiştirilemez ya da bu sözcüklerin yerine başka sözcükler kullanılamaz. Örneğin “siniri tepesinde olmak” deyimi “siniri burnunda olmak” biçiminde söylenemez. Bu açıklamaya göre aşağıdakilerin hangisinde deyim yanlış kullanılmıştır? A) Sabahtan beri açtım ve karnım zil çalıyordu. B) Sınav günü yaklaşınca etekleri tutuştu. C) Olayı öğrenince beynimden aşağı kaynar sular döküldü. D) Hastalıktan dolayı güçsüzleşmiş elden ayaktan düşmüştü.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p25|q55",
+   "page": 25,
+   "n": 55,
+   "bbox": [
+    303.6,
+    592.8,
+    587.3,
+    775.7
+   ],
+   "num": [
+    307.6,
+    595.8,
+    322.3,
+    610.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "55. Fiil kök veya gövdelerine getirilen isim-fiil ekleriyle yapılmalarına karşın, artık fiilimsi özelliklerini kaybederek kalıplaşan ve bir varlığa isim olan sözcükler vardır. Örneğin “Adam güzel bir çakmak almış.” cümlesinde “çakmak” sözcüğü kalıcı isimdir. Bu açıklamaya göre aşağıdaki cümlelerin hangisinde kalıcı isim vardır? A) Havuzun dolması uzun zaman alıyor. B) Annemin yaptığı yemek çok güzeldi. C) Tohumları çok derine ekmek doğru değildir. D) Tarlayı kazması için ben izin verdim.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p26|q56",
+   "page": 26,
+   "n": 56,
+   "bbox": [
+    32.3,
+    54.9,
+    551.4,
+    356.3
+   ],
+   "num": [
+    38.3,
+    61.9,
+    52.3,
+    76.2
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "56. İsim-fiiller, fiillere getirilen “-ma/-me, -mak/-mek, -ış/-iş/-uş/-üş” ekleriyle yapılır. Bu ekleri alan fiiller, fiil anlamını devam ettirerek cümlede isim görevinde bulunur. Hasan’ın hasta oluşu gözümden Dalar dalmaz Hasan’ın hayali Gene gözlerimi kapayamadım gitmiyordu. gözümün önüne geliyor. sabaha kadar. Kaşağıyı aramak için Dadaruh, ağlayan kardeşimi Babamın dışarıya çıkmasını penceresiz, küçük bir odaya kucağına aldı. bekliyorlardı. girdim. Babam, çeşmeye bakarken Hava henüz ağarırken Pervin’i Gümüş gibi parlayan bu güzel yalağın içinde kırılmış kaşağıyı uyandırdım. kaşağının dişler",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_adana|p26|q57",
+   "page": 26,
+   "n": 57,
+   "bbox": [
+    34.4,
+    413.8,
+    587.3,
+    775.7
+   ],
+   "num": [
+    38.4,
+    416.8,
+    52.4,
+    431.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "57. Aşağıdaki grafik, Dünya nüfusuna ait verileri ve geleceğe yönelik tahminleri göstermektedir. Bu grafiğe göre aşağıdaki yargılardan hangisine ulaşılamaz? A) Dünyadaki toplam insan sayısı 1800’lere kadar 1 milyarın altında olmuştur. B) 1800 ile 2000 yılları arasında dünya nüfusu yaklaşık 5 katı artarak 6 milyar civarına gelmiştir. C) 1950’li yıllarda yaşanan Sanayi Devrimi, dünya nüfusundaki artışı oldukça olumsuz yönde etkilemiştir. D) Yapılan tahminlere göre dünya nüfusu, 2100 yılında 10 milyarı geçecektir.",
+   "answer": "",
+   "solved": false
+  }
+ ],
+ "answers_filled": false
+}

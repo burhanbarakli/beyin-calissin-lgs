@@ -1,0 +1,933 @@
+{
+ "book": {
+  "id": "lgs_tur_fasikul_t7_izmir",
+  "path": "kaynaklar/Turkce_Soru_Kitabim/03_Calisma_Fasikulleri/8_7_turk_izmir.pdf",
+  "exam": "LGS",
+  "subject": "tur",
+  "subject_name": "Türkçe",
+  "kind": "fasikul",
+  "kind_name": "Çalışma Fasikülü",
+  "unit": "7. Tema: Doğa ve Evren",
+  "code": "",
+  "title": "7. Tema Çalışma Fasikülü (Izmir ÖDM)",
+  "level": "Öğretici",
+  "rank": 1
+ },
+ "pages": 26,
+ "key_pages": [],
+ "questions": [
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p2|q2",
+   "page": 2,
+   "n": 2,
+   "bbox": [
+    18.7,
+    334.8,
+    582.2,
+    489.6
+   ],
+   "num": [
+    22.7,
+    337.8,
+    30.6,
+    352.2
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "2. Atasözleri ve deyimler eski zamanlardan günümüze ulaştıkları için kim tarafından söylendiği belli değildir. Yani hem ata sözleri hem de deyimler anonim ürünlerdir. Az sözle çok şey anlatan kalıplaşmış sözlerdir. Bu nedenle atasözlerinde ve deyimlerde kelimelerin yerleri değiştirilemez ve kelimelerin yerine eş anlamlısı kullanılamaz. Atasözlerini ve deyimleri birbirinden ayıran bazı özellikler vardır. Atasözleri cümle şeklindeyken deyimler genellikle söz grubu şeklindedir. Atasözleri tüm zamanlar ve herkes için geçerliyken deyimler anlık durumlar için geçerlidir. Atasözleri topluma öğüt veri",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p2|q3",
+   "page": 2,
+   "n": 3,
+   "bbox": [
+    18.7,
+    575.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    22.7,
+    578.1,
+    30.6,
+    592.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "3. Oğuz Atay “Biz çayın yalnızlığa iyi gelen tarafını da severiz.” derken çayın kalbimizdeki yerini, Nazım Hikmet Ran ise “Ba sit yaşayacaksın basit; çay, simit ve peynirle...” diyerek hayatımızdaki duruşunu tasvir etmiş çayın. Adını bizden almış olan Türk kahvesinden bile değerli çay bizim için. Şekerli, şekersiz, limonlu, kıtlama ama illaki ince belli cam bardakta, sıcağı tam, dudak payı yerinde, taze ve mutlaka iyi demlenmiş... Parçada kullanılan düşünceyi geliştirme yollarını tabloda işaretleyiniz. Sayısal Tanık Tanımlama Örnekleme Karşılaştırma Benzetme Verilerden gösterme Yararlanma",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p3|q5",
+   "page": 3,
+   "n": 5,
+   "bbox": [
+    18.1,
+    399.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    22.1,
+    402.2,
+    29.8,
+    416.5
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "5. “Kalmak” kelimesini anlamlarıyla eşleştirerek tabloyu doldurunuz. 1. Sınavlar haftaya kaldı. 2. Genç kalmak için çok uğraşıyor. 3. Araba yolda kalınca tamirci çağırdılar. 4. On yıl İstanbul’da kaldık. 5. Uzun süre meyve tezgâhının önünde kaldı. a. Herhangi bir durumu sürdürmek b. İşlemez, yürümez duruma gelmek c. Oyalanmak, vakit geçirmek d. İleriye atılmak, ertelenmek e. Oturmak, yaşamak 1 ..... 2 ..... 3 ..... 4 ..... 5 .....",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p4|q6",
+   "page": 4,
+   "n": 6,
+   "bbox": [
+    293.6,
+    342.3,
+    526.5,
+    378.5
+   ],
+   "num": [
+    297.2,
+    349.3,
+    306.3,
+    363.7
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "6) Soru cümlelerine sıkça rastlanır.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p4|q7",
+   "page": 4,
+   "n": 7,
+   "bbox": [
+    16.7,
+    154.3,
+    547.5,
+    268.8
+   ],
+   "num": [
+    22.7,
+    161.3,
+    30.4,
+    175.7
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "7. Aşağıdaki cümlelerde, noktalama işaretleri doğru kullanılmışsa boşluklara (D), yanlış kullanılmışsa (Y) yazınız. 1. ( ) Denizde yakamozlar, gökyüzünde yıldızlar ve bizler... 2. ( ) Ben yorgun yattım mı, kötü kötü rüyalar görürüm nedense. 3. ( ) Memlekete gittiğim zaman: annemi, babamı, kardeşimi göreceğim. 4. ( ) Arabayı, büroyu, bahçeyi Murat; garajı, odayı Zeynep düzenlesin. 5. ( ) Köylü, elindeki ürünleri sayar; -Yulaf, pancar, tütün...",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p4|q8",
+   "page": 4,
+   "n": 8,
+   "bbox": [
+    18.7,
+    310.0,
+    587.3,
+    775.7
+   ],
+   "num": [
+    22.7,
+    313.0,
+    30.4,
+    327.3
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "8. Aşağıdaki özelliklerin numaralarını ait oldukları metin türünün kutusuna yazınız. 1) Olaylar günü gününe, tarih belirtilerek yazılır. 6) Soru cümlelerine sıkça rastlanır. 2) İnceleme ve araştırmaya dayanır. 7) Anlatımda “iç konuşma” yöntemi kullanılır. 3) Bir kişinin yaşadığı veya tanık olduğu olaylar 8) Bir tezi savunmak, desteklemek amacı taşır. anlatılır. 4) Karşılıklı konuşma havası içinde yazılır. 9) Bilimsel verilerden yararlanılır. 5) Tarihî olayların öğrenilmesine katkıda bulunur. 10) Yazarın kişisel düşüncesi ağırlıktadır. ANI SOHBET (..............) (..............) MAKALE GÜNLÜK ",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p4|q9",
+   "page": 4,
+   "n": 9,
+   "bbox": [
+    293.6,
+    484.8,
+    526.5,
+    521.0
+   ],
+   "num": [
+    297.2,
+    491.8,
+    305.7,
+    506.2
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "9) Bilimsel verilerden yararlanılır.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p4|q10",
+   "page": 4,
+   "n": 10,
+   "bbox": [
+    293.6,
+    532.3,
+    587.3,
+    775.7
+   ],
+   "num": [
+    297.2,
+    539.3,
+    311.2,
+    553.7
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "10) Yazarın kişisel düşüncesi ağırlıktadır. SOHBET (..............) GÜNLÜK (..............)",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p6|q12",
+   "page": 6,
+   "n": 12,
+   "bbox": [
+    17.4,
+    324.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    21.4,
+    327.4,
+    34.7,
+    341.7
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "12. Atasözlerindeki hüküm, genel kural niteliğindedir. Amaç da hayat ve doğa olaylarını, tecrübelerden alınan dersleri birtakım gerçekler, hikmetler ve öğütler hâlinde bildirmektir. Deyimlerde amaç, bir kavramı özel şekilde ifade etmek veya etkili bir anlatımla ortaya koymaktır. Deyimler genel kural niteliği taşımaz. Buna göre aşağıdaki deyim ve atasözlerinin numaralarını uygun kutulara yazınız. I. Armut piş, ağzıma düş. II. Tencere yuvarlandı, kapağını buldu. III. Her yiğidin bir yoğurt yiyişi vardır. IV. Ağaç yaprağıyla gürler. V. Korkunun ecele faydası yoktur. VI. Dostlar alışverişte görsün",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p7|q14",
+   "page": 7,
+   "n": 14,
+   "bbox": [
+    17.4,
+    305.1,
+    333.7,
+    410.3
+   ],
+   "num": [
+    21.4,
+    308.1,
+    34.7,
+    322.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "14. Sevdiğim insanlara kızabilirdim, Eğer sevmek bana mahzun durmayı öğretmeseydi. Altı çizili sözcüklerden fiilimsi olmayanları kutucuğa yazınız. ...................................................",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p7|q15",
+   "page": 7,
+   "n": 15,
+   "bbox": [
+    17.4,
+    535.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    21.4,
+    538.1,
+    34.7,
+    552.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "15. Döne döne düşen yaprakların arasında, koşuşan çocuklara bakarak sakince yürümek istiyorum. Cümledeki fiilimsileri belirleyerek türlerini yazınız. ...................................................................... ...................................................................... ......................................................................",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p8|q17",
+   "page": 8,
+   "n": 17,
+   "bbox": [
+    18.7,
+    531.7,
+    587.3,
+    775.7
+   ],
+   "num": [
+    22.7,
+    534.7,
+    36.1,
+    549.0
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "17. Altı çizili sözcükler ile ilgili açıklamalar doğru ise yay ayraç içine D, yanlış ise Y yazınız. 1. ( ) “Şiir okuyuşuna herkes hayran kaldı.” cümlesindeki altı çizili sözcük, zarf-fiil eki alarak cümlede zarf görevinde kullanılmıştır. 2. ( ) “Bahçedeki kazma herhâlde kaybolmuş.” cümlesindeki altı çizili sözcük, isim-fiil eki almış olmasına rağmen zamanla kalıplaşarak bir varlığın veya kavramın adı hâline gelmiş sözcüktür. 3. ( ) “Yakacak sıkıntısını bu yıl da çekeceğiz.” cümlesindeki altı çizili sözcük, sıfat-fiil ekini alarak kalıcı isim olmuş, fiilimsi özelliğini kaybetmiştir. 4. ( ) “Küç",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p9|q19",
+   "page": 9,
+   "n": 19,
+   "bbox": [
+    17.3,
+    301.8,
+    412.0,
+    468.3
+   ],
+   "num": [
+    21.3,
+    304.8,
+    35.9,
+    319.1
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "19. Aşağıdaki olumsuz cümleleri bulup başındaki yay ayraç içine (X) işareti koyunuz. 1. ( ) Çocuk söylediklerinde haklı değildi. 2. ( ) Sokakta çok az insan vardı. 3. ( ) Senin katlandığın zorlukları iyi biliyorum. 4. ( ) Hava soğuk olduğu için çok üşüdüm. 5. ( ) Bu şehirde artık çok mutsuzum. 6. ( ) Küçük çocuğu çok üzdünüz. 7. ( ) Bu söylediklerinin hiçbiri doğru değil. 8. ( ) Buzdolaplarında hiç meyve yoktu. 9. ( ) Çıkan yangında eşyalarını da kaybettiler. 10. ( ) Bugün Tuna’yı hiç görmedim.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p9|q20",
+   "page": 9,
+   "n": 20,
+   "bbox": [
+    17.3,
+    559.8,
+    587.3,
+    775.7
+   ],
+   "num": [
+    21.3,
+    562.8,
+    34.5,
+    577.1
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "20. (I) Pencereme yakın bir dut ağacı vardı. (II) Ay ışığı dut yapraklarından süzülür, odaya pare pare dökülürdü. (III) Yaz kış pencereyi açık bırakırdım. (IV) Hem serin olurdu hem tuhaf rüzgârlar eserdi. (V) Vapurlarda da çalıştığım için rüzgârları kokularından tanırdım. (VI) Battaniyemin üzerinden acayip birer rüya gibi ne rüzgârlar geçti! Parçadaki cümleleri yapısına göre inceleyerek numaralarını tabloya yazınız. Tek yüklemli cümle/ cümleler Fiilimsi bulunan cümle/ cümleler Virgül ya da noktalı virgülle ayrılmış birden çok yüklemli cümle/ cümleler Bağlaçla birbirinden ayrılmış birden çok yü",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p10|q22",
+   "page": 10,
+   "n": 22,
+   "bbox": [
+    18.7,
+    322.5,
+    587.3,
+    775.7
+   ],
+   "num": [
+    22.7,
+    325.5,
+    36.3,
+    339.8
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "22. Aşağıda verilen cümleleri örnekteki gibi uygun yapı özellikleriyle eşleştiriniz. Gezegenimizin atmosferi tıpkı bir sera gibi çalışır. Fiilimsi bulunan cümle Yeryüzüne ulaşan güneş ışınlarının yarıya yakını yeryüzünden yansır. Tek yüklemli cümle İklim değişikliğinin etkisi sıcaklıklardaki artıştan ibaret değildir. Virgül ya da noktalı virgülle ayrılmış birden çok yüklemli cümle Ağaçların halkaları incelendi ve geçmişteki iklim hakkında bilgi edinildi. Bağlaçla birbirinden ayrılmış birden çok Sera gazları kızılötesi ışınları emiyor, bir soba görevi görüyor. yüklemli cümle",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p11|q24",
+   "page": 11,
+   "n": 24,
+   "bbox": [
+    18.7,
+    312.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    22.7,
+    315.2,
+    36.7,
+    329.5
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "24. Aşağıdaki atasözlerini yapıları bakımından inceleyerek numaralarını uygun başlıkların altına yazınız. 1. Akşam bize geldiler ama fazla oturmadılar. 2. Minareyi çalan kılıfını hazırlar. 3. Çömlekçi, suyu saksıdan içer. 4. Güvenme dostuna, saman doldurur postuna. BAĞLAÇLA BİRBİRİNDEN AYRILMIŞ BİRDEN ÇOK TEK YÜKLEMLİ CÜMLE YÜKLEMLİ CÜMLE ........................................................................... ........................................................................... VİRGÜL YA DA NOKTALI VİRGÜLLE AYRILMIŞ BİRDEN İÇİNDE FİİLİMSİ OLAN CÜMLE ÇOK YÜKLEMLİ CÜMLE ...............",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p12|q26",
+   "page": 12,
+   "n": 26,
+   "bbox": [
+    18.7,
+    355.0,
+    587.3,
+    775.7
+   ],
+   "num": [
+    22.7,
+    358.0,
+    35.5,
+    372.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "26. Anlamlarına Göre Cümleler 1. Olumlu Cümle: Herhangi bir fiilin yapıldığını veya yargının gerçekleştiği ni anlatan cümlelere olumlu cümle denir. • Kırtasiyeden kalem aldı . cümlesinde “al-” eyleminin yapıldığı bildirilmiştir. Bu cümlede yargı gerçek leşmiştir. Bu nedenle cümle anlamına göre olumludur. 2. Olumsuz Cümle: Fiilin yapılmadığını, sözü edilen yargının bulunmadığı nı, gerçekleşmediğini anlatan cümlelere olumsuz cümle denir. • Kırtasiyeden kalem almadı . cümlesinde “al-” eyleminin yapılmadığı belirtilmiştir. Bu, olumsuzluk eki “-ma, -me” ile sağlanmıştır. Bu açıklamaya göre aşağıdak",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p14|q29",
+   "page": 14,
+   "n": 29,
+   "bbox": [
+    17.3,
+    431.4,
+    293.6,
+    589.6
+   ],
+   "num": [
+    21.3,
+    434.4,
+    34.5,
+    448.7
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "29. Dörtnala haberci ilkyazdan Aşağıdan inceden beyazdan Dumanı tüten sıcak tohum Dolan kara toprağa dolan Şiirdeki altı çizili sözcüklerle anlatılmak istenenler hangisinde sırasıyla verilmiştir? A) Çabuk – yeni B) Hızlı – taze C) Koşarak – sade D) Hemen – güzel",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p14|q31",
+   "page": 14,
+   "n": 31,
+   "bbox": [
+    302.3,
+    429.0,
+    587.3,
+    775.7
+   ],
+   "num": [
+    306.3,
+    432.0,
+    319.6,
+    446.3
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "31. Onun fotoğraflarını kesin biçimde tanımlayacak bir söz cük bulmak gerekseydi, bu fotoğrafların her şeyden önce hatır gönül tanımayan fotoğraflar olduğunu söylerdim. Altı çizili sözcük grubunun cümleye kattığı anlam aşağıdakilerin hangisinde vardır? A) Olduğu gibi davranmakta zorluk çektiğini söylüyordu bana. B) Tanıdıkları tarafından yeterince kabul görmediğini bi liyordum. C) İnsanların farklı özelliklerinden söz ederken kırıcı oluyordu. D) Okurunu etkilemek için özgün olmaya çalışıyordu genç yazar.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p15|q33",
+   "page": 15,
+   "n": 33,
+   "bbox": [
+    17.8,
+    419.1,
+    293.6,
+    577.2
+   ],
+   "num": [
+    21.8,
+    422.1,
+    35.0,
+    436.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "33. Uzakta, çamların altında, beyaz entarili çocuklar derin liklere doğru gitgide küçülen hâlleriyle uzanmış, güneş leniyorlar. Altı çizili sözcüğün cümleye kattığı anlam aşağıdaki lerin hangisinde yoktur? A) Ne kadar büyük bir badire atlattığımı zaman geçtikçe daha iyi anlıyorum. B) Başarısının giderek arttığını hepimiz görüyorduk. C) Çalışmaktan bıkmıyor, gittikçe hedeflerine yaklaşıyor. D) Bu egzersizi günaşırı yapmanız daha doğru olacaktır.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p15|q35",
+   "page": 15,
+   "n": 35,
+   "bbox": [
+    299.0,
+    419.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    303.0,
+    422.1,
+    316.3,
+    436.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "35. Meraklı ve girişimci kişiliği ile neredeyse tüm dünyayı ge zen, birçok dostluklar kuran, yaptığı bağışlarla binlerce ki şinin dolaylı ya da doğrudan hayatına dokunmuş bir asır lık yürek. İnsan olmak, insanlık adına değer üretmek ve insanlıkla paylaşabilmekle mümkündür. O, hayatı ile bunu gerçekleştirmiş ender kişiliklerden biri, bir değerli insan. Herkesin iyi bildiği bir hayırsever. Aşağıdakilerden hangisi bu metindeki sözcüklerden herhangi birinin anlamı değildir? A) Bir kimsenin veya bir başka canlının karşılaştığı kötü durumdan dolayı duyulan üzüntü B) Çok az, çok seyrek C) Üretim için",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p16|q37",
+   "page": 16,
+   "n": 37,
+   "bbox": [
+    19.7,
+    469.2,
+    331.7,
+    551.7
+   ],
+   "num": [
+    23.7,
+    472.2,
+    38.0,
+    486.5
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "37. “Çıkmak” sözcüğü hangisinde farklı bir anlamda kullanılmıştır? A) Uzun, dik merdivenli yokuşu çıktılar. B) Seyahatimizde yalçın dağlara çıkalım. C) Ortalık ağarırken eski konaktan çıktık. D) Sessizce yukarı bağlara doğru çıktılar.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p16|q38",
+   "page": 16,
+   "n": 38,
+   "bbox": [
+    19.7,
+    643.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    23.7,
+    646.2,
+    36.5,
+    660.5
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "38. “Çarpmak” sözcüğü, aşağıdakilerin hangisinde “Bizim mahallede koşarken birine mi çarptın?” cümlesindeki anlamıyla kullanılmıştır? A) Yorumundan çok türkünün hikâyesi dinleyicileri çarptı. B) Dördüncü sınıfta dört rakamlı iki sayıyı zihninden çarptı. C) Bütün gün, rüzgârın şiddetiyle dallar evin camına çarptı. D) O adamı, çalışma sonrası uyuduğu balkonda güneş çarptı.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p17|q40",
+   "page": 17,
+   "n": 40,
+   "bbox": [
+    17.1,
+    319.1,
+    293.6,
+    450.6
+   ],
+   "num": [
+    21.1,
+    322.1,
+    34.4,
+    336.5
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "40. I. Başarı, cesaretin çocuğudur. II. Aşılmasına imkân olmayan hiçbir duvar yoktur. III. Bilgili olduğumuz oranda özgür oluruz. IV. Hata yapmaktan korkan insan, hiçbir şey yapamaz. Numaralanmış cümlelerden hangileri anlamca birbi rine en yakındır? A) I ve III B) I ve IV C) II ve III D) II ve IV",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p17|q41",
+   "page": 17,
+   "n": 41,
+   "bbox": [
+    17.1,
+    575.8,
+    293.6,
+    728.3
+   ],
+   "num": [
+    21.1,
+    578.8,
+    35.8,
+    593.1
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "41. Aşağıdaki cümlelerin hangisinde deyim, açıklamasıyla birlikte verilmemiştir? A) Başroldeki oyuncu, hayat sen bizi güldürdün de biz sana surat mı astık, diyordu. B) Daha temiz bir gelecek için herkes kollarını sıvadı, bütün güçleriyle çalışmaya hazırlandı. C) Komşusunun sözlerine düşünüp taşınmadan, körü körüne inandığı için arkadaşlarıyla tartıştı. D) O kadar çok dil döktü, inandırmaya çalıştı ama bir tek onu ikna edemedi.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p17|q43",
+   "page": 17,
+   "n": 43,
+   "bbox": [
+    302.3,
+    235.8,
+    581.5,
+    464.0
+   ],
+   "num": [
+    306.3,
+    238.8,
+    319.6,
+    253.2
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "43. İnsan dışındaki varlıklara insana özgü özelliklerin veril mesine kişileştirme denir. Buna göre aşağıdakilerin hangisinde kişileştirmeye başvurulmamıştır? A) Besbelli bir giden var, sen misin yoksa Neden bu limanda gemiler ağlamaklı B) Yine mi ağladın kirpikler nemli Dostum niçin giyinmişsin karalar C) Ağaçlar sonbahara hazırlanıyor Bu şehir o eski İstanbul mudur? D) Eşinden ayrılmış bir geyik meler Dağlar sada verir iniler durur.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p17|q44",
+   "page": 17,
+   "n": 44,
+   "bbox": [
+    302.3,
+    527.5,
+    587.3,
+    775.7
+   ],
+   "num": [
+    306.3,
+    530.5,
+    320.6,
+    544.9
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "44. O çay ağır akar, yorgun mu bilmem? Mehtabı hasta mı, solgun mu bilmem? Sevincinden ağlayan, gülen, haykıran rüzgâr Kalelere sevinç, umut ve inan getiriyor. Bu dizelerin ortak özelliği aşağıdakilerden hangisi dir? A) Kişileştirme yapılması B) Tezat sanatına başvurulması C) Konuşturmadan yararlanılması D) Benzetmeye yer verilmesi",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p18|q46",
+   "page": 18,
+   "n": 46,
+   "bbox": [
+    18.7,
+    263.4,
+    293.6,
+    514.1
+   ],
+   "num": [
+    22.7,
+    266.4,
+    37.0,
+    280.7
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "46. Onda yürüyüşün en yiğitçesi, Onda bükülmezi vardı dizlerin Gezerdi ülkede bir Hızır gibi, Em olup derdine çaresizlerin. Durgun bir denizi andırır dışı, İçi hiç sönmeyen bir yanardağı, Sesinde ıslığı eser kuvvetin, Sözünde şahlanır Hakk’ın bayrağı. Bu dörtlüklerin ortak yönü aşağıdakilerden hangisi dir? A) Konuşturma sanatı kullanılmıştır. B) Benzetmeden yararlanılmıştır. C) Kişileştirmeye başvurulmuştur. D) Abartmadan faydalanılmıştır.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p18|q47",
+   "page": 18,
+   "n": 47,
+   "bbox": [
+    18.7,
+    549.7,
+    293.6,
+    763.8
+   ],
+   "num": [
+    22.7,
+    552.7,
+    35.9,
+    567.0
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "47. Birden çok yüklemli cümlelerde özne, yüklemlerin tümü ne uygun değilse özne eksikliğinden kaynaklanan anla tım bozukluğu meydana gelir. Buna göre aşağıdaki cümlelerin hangisinde özne ek sikliğinden kaynaklanan bir anlatım bozukluğu yok tur? A) Bugün kitapçıktaki yanlışlıklar düzeltilecek ve yeni den basılacak. B) Derya, okulunu bitirmiş ve teyzesiyle çalışmaya baş lamıştı. C) Gittiğimiz sinemada herkes gürültü yapıyor, bir türlü susmuyordu. D) Onun tezi yakında bitecek ve üniversiteden mezun olacak.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p18|q49",
+   "page": 18,
+   "n": 49,
+   "bbox": [
+    302.3,
+    319.4,
+    580.8,
+    463.6
+   ],
+   "num": [
+    306.3,
+    322.4,
+    319.6,
+    336.7
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "49. Sıfat-fiillerle kurulan bazı sıfat tamlamalarında sıfatın ni telediği isim düşer, bu tür sıfat-fiillere adlaşmış sıfat-fiil denir. Aşağıdaki cümlelerin hangisinde, adlaşmış sıfat-fiil kullanılmamıştır? A) Başından geçenleri tüm ayrıntısıyla anlattı. B) Onun izinden gidenleri çok çok iyi tanırım. C) Acıkanları yemeğe hemen çağırmalıyız. D) Soğukları kış aylarında bıraktık artık.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p18|q50",
+   "page": 18,
+   "n": 50,
+   "bbox": [
+    302.3,
+    541.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    306.3,
+    544.1,
+    319.6,
+    558.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "50. Sıfat-fiil ekleri, fiillere gelerek onları sıfata dönüştürür. Sı fat-fiil eki almış bir sözcük, fiil anlamını korur fakat cüm lede sıfat görevinde kullanılabilir. Bu açıklamaya göre aşağıdaki cümlelerin hangisinde altı çizili sözcüğün aldığı ekin işlevi farklıdır? A) Araştırmalara göre Yunus Emre, Orta Anadolu hav zasında doğup yaşamış bir şairdir. B) Kendinden önce yetişmiş şairlerin kullandığı kav ramlara yenilerini ekledi. C) Yunus Emre, bir derviş olarak Anadolu’ya yolculuklar yapmış, Azerbaycan’a da gitmiştir. D) Türkçe şiirin öncüsü olan Yunus Emre, insan sevgi sine dayanmış bir şair",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p19|q52",
+   "page": 19,
+   "n": 52,
+   "bbox": [
+    18.7,
+    282.4,
+    580.8,
+    454.6
+   ],
+   "num": [
+    22.7,
+    285.4,
+    35.9,
+    299.8
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "52. Fiilimsiler; fiil kök veya gövdelerinden türeyen, fiillerin aldıkları çekim eklerini (kip ve kişi) almayan, cümle içinde isim, sıfat ve zarf olarak kullanılan sözcüklerdir. Bu açıklamaya göre aşağıdakilerin hangisinde üç farklı türde fiilimsi kullanılmıştır? A) Dünya kültürlerinde oldukça önemli olan kahve; kokusu, tadı ve farklı aromalarıyla sevenlerinin vazgeçemediği bir lezzettir. B) Yüzlerce farklı ağacı, çeşidi, işlenme şekli ve kavrulma biçimi olan bu lezzet için 1 Ekim, tüm dünyada Kahve Günü olarak kutlanıyor. C) 1543’te Vali Özdemir Paşa’nın İstanbul’a getirdiği kahve, Türkler tar",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p19|q53",
+   "page": 19,
+   "n": 53,
+   "bbox": [
+    18.7,
+    563.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    22.7,
+    566.1,
+    35.9,
+    580.5
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "53. Yazdığı eserlerle Anadolu’nun ve özellikle Çukurova’nın sesi olan Yaşar Kemal, pek çok eser ortaya koydu. Edebî haya tının en önemli eserleri arasında yer alan İnce Memed romanıyla edebiyat dünyasının kapıları ona ardına kadar açıldı. Kitaplarının kırktan fazla dile çevrilmesiyle bir dünya edebiyatçısına dönüştü. Yaşadığı coğrafyaya ve toplumsal değerlere sıkı sıkı tutunan Yaşar Kemal, eserlerinde insanın öz değerlerini gerçeklikle sunmuştur. İnsanı, toplumun var oluş sebebini tüm gerçekliğiyle kaleme almıştır. Bu parçada Yaşar Kemal’le ilgili aşağıdakilerden hangisi söylenemez? A) Evrense",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p20|q55",
+   "page": 20,
+   "n": 55,
+   "bbox": [
+    18.7,
+    319.4,
+    580.8,
+    457.9
+   ],
+   "num": [
+    22.7,
+    322.4,
+    36.4,
+    336.7
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "55. Aşağıdakilerin hangisinde anlatıcı diğerlerinden farklıdır? A) Dar kapısından başka aydınlık girecek hiçbir yeri olmayan dükkânında, tek başına gece gündüz kıvılcımlar saçarak çalışan Koca Ali kafese konmuş terbiyeli bir aslanı andırıyordu. B) Ben Gönen’de doğdum. Yirmi yıldan beri görmediğim bu kasaba, hayalimde artık seraplaştı. Birçok yeri unutulan, eski, uzak bir rüya gibi oldu. C) Hangi sokaklardan, kiminle giderdim? Bilmiyorum... Mektep bir katlı ve duvarları badanasız idi. Kapıdan girilince üstü kapalı bir avlu vardı. Daha ilerisinde küçük ve ağaçsız bir bahçe... D) Aradan ne kadar ",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p20|q56",
+   "page": 20,
+   "n": 56,
+   "bbox": [
+    18.7,
+    549.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    22.7,
+    552.4,
+    35.9,
+    566.8
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "56. Akşam yemeğimizi yer yemez hemen damın üstüne gidiyor, yataklara girip yorganları boğazımıza kadar çekiyorduk. Ge celeri biraz soğuktu ama gökte kocaman, ışıltılı yıldızlar vardı. Ve bizler umutla doluyduk. Sıkıntılardan, acılardan sonra gelecek güzel günlerin olacağına inanıyorduk. Bu umutlar, bu hayaller benimdi. Ben söylerdim, Durmuş Ali dinler ve onay lardı. Bizim umutlarımız, hayallerimiz tam bir ay, kasım başına kadar sürdü. Metnin hikâye unsurları ile ilgili aşağıdakilerden hangisi yanlıştır? A) Yazar yaşadığı olayı anlatmıştır. B) Olayın geçtiği zaman bellidir. C) Üçüncü kişi ağzıy",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p21|q58",
+   "page": 21,
+   "n": 58,
+   "bbox": [
+    20.0,
+    445.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    24.0,
+    448.4,
+    37.7,
+    462.7
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "58. Aşağıdaki metinlerin hangisinde anlatıcı diğerlerinden farklıdır? A) Yırtık pırtık paltolar giymiş iki çocuk kapımı çaldılar: “Eski gazeteniz var mı bayan?” Çok işim vardı. Önce hayır demek istedim ama ayaklarına gözüm ilişince sustum. İkisinin de ayaklarında eski sandaletler vardı ve ayakları su içindeydi. “İçeri girin de size kakao yapayım.” dedim. B) Eczacının dikkatini çekebilmek için büyük bir sabırla bekledi. Eczacı çok yoğundu ve bir adama ilaçlarını nasıl kul lanacağını anlatıyordu. Bu yoğun çalışmanın arasında sekiz yaşındaki bir çocukla ilgilenmeye hiç niyeti yoktu ama Sally’nin ",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p22|q60",
+   "page": 22,
+   "n": 60,
+   "bbox": [
+    18.7,
+    431.4,
+    252.8,
+    513.9
+   ],
+   "num": [
+    22.7,
+    434.4,
+    37.2,
+    448.7
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "60. Aşağıdakilerden hangisi olumlu bir cümledir? A) Seni orada görünce hiç şaşırmadım. B) Bugün yapacağım herhangi bir iş yok. C) Salgın sebebiyle çok insan hastalandı. D) Gönderdiğin sorular çok zor değildi.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_izmir|p22|q62",
+   "page": 22,
+   "n": 62,
+   "bbox": [
+    302.3,
+    431.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    306.3,
+    434.4,
+    319.6,
+    448.7
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "62. (I) Yan yana sıralanan bahçeler dizi aşan bir yeşillikle örtülüydü. (II) Çoluk çocuk çardakların yöresinde dola nıyordu. (III) Bahçelerin doğusundan geçen derenin al tında, İzmir-Seferihisar yoluna kadar uzanan toprakları na baktılar. (IV) Ovanın kuzeyinde birkaç parça bağ ile bağların yakınlarına serpiştirilmiş üç beş badem ve ceviz ağacı vardı yeşil olarak. Bu metindeki numaralanmış cümlelerin hangisi yapı sı bakımından farklıdır? A) I B) II C) III D) IV",
+   "answer": "",
+   "solved": false
+  }
+ ],
+ "answers_filled": false
+}

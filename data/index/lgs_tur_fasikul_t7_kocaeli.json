@@ -1,0 +1,1139 @@
+{
+ "book": {
+  "id": "lgs_tur_fasikul_t7_kocaeli",
+  "path": "kaynaklar/Turkce_Soru_Kitabim/03_Calisma_Fasikulleri/8_7_turk_kocaeli.pdf",
+  "exam": "LGS",
+  "subject": "tur",
+  "subject_name": "Türkçe",
+  "kind": "fasikul",
+  "kind_name": "Çalışma Fasikülü",
+  "unit": "7. Tema: Doğa ve Evren",
+  "code": "",
+  "title": "7. Tema Çalışma Fasikülü (Kocaeli ÖDM)",
+  "level": "Öğretici",
+  "rank": 1
+ },
+ "pages": 56,
+ "key_pages": [
+  55
+ ],
+ "questions": [
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p3|q1",
+   "page": 3,
+   "n": 1,
+   "bbox": [
+    22.3,
+    60.6,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.3,
+    67.6,
+    36.1,
+    81.9
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "1. Aşağıdaki tabloda altı çizili sözcüklerin doğru anlamlarını takip ederek ulaşılabilecek olan kutucuğu yuvarlak içine alınız. Mahalledeki ağabey, bankadaki işinden çıkmış. Kapalı bir yerden, İlgisini keserek içeriden dışarıya ayrılmak. varmak, gitmek. Mavi renkli küçük Önümüzdeki hafta araba, sokağın yapılacak toplantıyı köşesinden sağa sonraki aya bıraktılar. döndü. Kendi ekseni Bir işin yapılmasını, Bir işi bir başka çevresinde ya da Gidiş yönünü sorumluluğunu zamana ertelemek. bir şeyin dolayında değiştirmek, sapmak. başkasına vermek. devinmek.",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p4|q2",
+   "page": 4,
+   "n": 2,
+   "bbox": [
+    22.5,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    40.1,
+    36.6,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "2. Aşağıdaki cümleleri/dizeleri verilen söz sanatları ile eşleştiriniz. a Bütün kusurumu toprak gizliyor Kişileştirme Benzetme Merhem çalıp yaralarım düzlüyor Konuşturma Kolun açmış yollarımı gözlüyor Tezat/Zıtlık Abartma Benim sadık yarim kara topraktır b Armağan ettiğin kutsal mendile Kişileştirme Benzetme Akarken içimi dağlayan çile, Konuşturma Manavgat denilen çağlayan bile, Tezat/Zıtlık Abartma Benim gözyaşımdan durgun sayılır. c Küçük bir çeşmeyim yurdumun Kişileştirme Benzetme Unutulmuş bir dağında Konuşturma Hiç kesilmeyecek suyum Tezat/Zıtlık Abartma Yıldızların aydınlığında. d Güneş ",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p5|q3",
+   "page": 5,
+   "n": 3,
+   "bbox": [
+    22.5,
+    31.0,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    38.0,
+    36.5,
+    52.3
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "3. Aşağıda numaralanmış kutularda hikâye unsurlarıyla ilgili bazı özellikler verilmiştir. 1 2 — İnsan dışı varlıklar olay örgüsünün kahramanlarındandır. — Olay kahramanları konuşturulmuştur. — Olay üçüncü kişinin ağzıyla anlatılmıştır. — Kahramanların tamamı insan dışı varlıklardan seçilmiştir. — Zaman unsuruna yer verilmiştir. — Olay üçüncü kişi ağzıyla aktarılmıştır. 3 4 — Olayın geçtiği yer belirgindir. — Olay kahramanlarının kişilik özellikleri ağır basmaktadır. — Olay üçüncü kişinin ağzından anlatılmıştır. — Olayın geçtiği yer ve zaman belirtilmemiştir. — Olay, kurgusal unsurlar (hayal ür",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p6|q4",
+   "page": 6,
+   "n": 4,
+   "bbox": [
+    22.5,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    40.1,
+    36.6,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "4. Düşünmek, kişinin kendi vizyonuyla görmesi; hayal gücü ise görülen görüntünün büyüklüğü, özgünlüğü ve derinliğidir. Hayal gücü bireyin kendisine özgüdür. İşte bu noktada bizi biz yapan farklılığımızdır, sınırsız hayal gücümüzdür. Bir çeşit yazın türü olan ve sınırsız hayal gücü içeren fantastik edebiyat, gerçeğin daha ötesinde çok farklı bir dünyayı anlatır. Gerçek dünya koşullarından farklı olan fantastik dünyada başkarakter ya durumun gerçek oldu ğunu ve dünyanın bu güçler tarafından ele geçirildiğini ya da her şeyin bir hayal ürünü olduğunu, hayal gücünün kendisine oyunlar oynadığını düş",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p7|q5",
+   "page": 7,
+   "n": 5,
+   "bbox": [
+    22.5,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    40.1,
+    36.5,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "5. Aşağıda bazı görüşlere yer verilmiştir. a. Araştırmalar, yaratıcı dâhilerin çalıştıkları alanda meslektaşlarından nitelik bakımından daha iyi olmadığını ortaya çıkarıyor. Onlar sadece daha çok fikir üretiyor, bu da onlara orijinallik şansı sunuyor. b. Yeni bir fikri ortaya atanların başarılı olup olmayacağını tahmin etmek istiyorsak fikirleriyle ilgili ifade ettikleri hevesin ötesine bakmalı, hareketleriyle ortaya koydukları icraat hevesine odaklanmalıyız. c. Bir yüze, ifadeye, rakama, sese, tada, markaya ne kadar aşinalık kazanırsak onu o kadar severiz. Bu durum farklı kültürler ve türler ",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p8|q6",
+   "page": 8,
+   "n": 6,
+   "bbox": [
+    22.5,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    40.1,
+    36.6,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "6. 1) Roman 2) Makale 3) Fıkra (köşe yazısı 4) Deneme 5) Destan Aşağıdaki parçaların hangi metin türlerine ait olduğunu belirleyip numarasını kutucuğa yazınız. a Barış Manço “İnsanların öğrenmesi gereken ilk dil, tatlı dildir.” diyor. Ben de bu söze bir ekleme yapmak istiyo rum: İnsanların trafikte öğrenmeleri gereken ilk kural, nezaket kuralıdır. Bu kuralların hayatımızın her alanında hüküm sürmesi gerektiğini düşünüyorum elbette ama trafikteki öneminin her geçen gün arttığını daha çok his sediyorum. Geçenlerde aracımla kırmızı ışıkta durmuştum. Işık henüz yeşile dönmüştü ki hızla yanımdan ge",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p9|q7",
+   "page": 9,
+   "n": 7,
+   "bbox": [
+    22.5,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    40.1,
+    35.9,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "7. 1. Metin 2. Metin Bir şehirde insanlar kış günü palto giyer, şapka ta Hava iyice karardığında içeriye birisi girdi. Kaşına, karlar, ayaklarında da kışlık ayakkabılar vardır. Belki kirpiğine kar dolmuştu. Gelen adam sobaya doğ paltolarının renkleri, şapkalarının kurdeleleri ve ala ru yürüdü. Üstünü başını süpürdü. Bir sandalyeye turka şapkalarıyla birbirlerinden ayrılabilirler. Ancak çöktü. Yaşlı denemezdi. Elleri, beli, boynu incecikti. bu adamın ne paltosu ne şapkası ne de ayakkabıla Yüzündeki karlar eriyince beyaz, yuvarlak bir yüz rı vardı. Buna karşılık kocaman, geniş sırtında mor meyda",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p10|q8",
+   "page": 10,
+   "n": 8,
+   "bbox": [
+    22.5,
+    33.7,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    40.7,
+    36.5,
+    55.0
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "8. 1. Metin 2. Metin Her taraf duman içindeydi, heyecan her yere hâkim Birinci Dünya Savaşı’nda subay olarak cepheden olmuştu. Düşmanın topçu ateşi, gülleleri büyük çu cepheye koşan Antepli Şahin Bey, en son Sina Çöl kurlar açıyor; her tarafa şarapnel ve kurşun yağıyor lerinde İngilizlere esir düşmüştü. Başından geçen du. Büyük bir şarapnel parçası tam kalbimin üzerine binbir türlü maceradan sonra memleketine dön çarptı. Sarsıldım, elimi göğsüme götürdüm, kan ak meyi başarmıştı. Ancak memleketini işgal altında mıyordu. Olayı Yarbay Servet Bey’den başka kimse görmek, ona tarifsiz acılar veriyor",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p11|q9",
+   "page": 11,
+   "n": 9,
+   "bbox": [
+    22.5,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    40.1,
+    36.4,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "9. Sevgili Okur, Senin herkese açık bir mektubun alıcısı olabileceğinden kuşku duyuyorum. Çünkü aramızda her zaman çok daha özel bir ilişki oldu. Yakınlığımız basılı kâğıtlardan ibaret değil. Ben gözlerinin gezindiği sayfalarda yaşayan biriyim ve sana sözcükler aracılığıyla sesleniyorum. Bu yüzden sevgine olduğu kadar yargılamana da açığım. Kim olduğunu hem biliyorum hem de bilmiyorum. Hem bilmek hem de bilmemek istiyorum. Sesimin sana nasıl, ne kadar uzanabildiğini elbette merak ediyorum. Çünkü ben seni sarsmak, eğlendirmek, unutmuş olduklarını hatırlatmak ve aşındırdığın soruları yeniden can",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p12|q10",
+   "page": 12,
+   "n": 10,
+   "bbox": [
+    22.5,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    40.1,
+    41.6,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "10. Aşağıda kahve pişirme makinesinde bir kahvenin nasıl hazırlanacağı görsellerle gösterilmiştir. 1 2 3 6 7 4 5 Aşağıda kahve pişirme makinesini çalıştırma aşamaları harflerle karışık olarak verilmiştir. Bu aşamaları uygun resimlerle eşleştiriniz. a. Fişi prize takın. Başlatma butonunun etrafı beyaz yanacaktır. b. Pişirme haznesinin içini suyla çalkayarak temizleyin. c. Pişirme haznesini, yuvasından önce yukarı doğru hafifçe kaldırıp sonra da kendinize çekerek çıkarın. d. Pişirme işlemi bittikten sonra kahvenizi fincana alarak servis edin. e. Dört kişiye kadar istediğiniz miktar kahveyi, şeke",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p13|q11",
+   "page": 13,
+   "n": 11,
+   "bbox": [
+    22.9,
+    34.5,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.9,
+    41.5,
+    41.5,
+    55.8
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "11. Aşağıdaki cümlelerdeki yapıyla ilgili anlatım bozukluklarının nedenini ve cümlenin doğrusunu yazınız. 1) Karadeniz’in yağmuru doğayı diriltir, umut verir. Anlatım bozukluğunun nedeni: Cümlenin doğrusu: 2) Baklava yapmaya özendiği, dikkatle açtığı belliydi. Anlatım bozukluğunun nedeni: Cümlenin doğrusu: 3) Sinemaya az, tiyatroya hiç gidemiyorum. Anlatım bozukluğunun nedeni: Cümlenin doğrusu: 4) Marketten aldığımız limonata soğuk ama güzel değildi. Anlatım bozukluğunun nedeni: Cümlenin doğrusu: 5) Toplantıda herkes konuşuyor, anlatılanları dinlemiyordu. Anlatım bozukluğunun nedeni: Cümlenin ",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p14|q12",
+   "page": 14,
+   "n": 12,
+   "bbox": [
+    22.5,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    40.1,
+    41.7,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "12. Aşağıdaki cümlelerle ilgili yapılan açıklamaları Doğru (D)/ Yanlış (Y) olarak değerlendiriniz. 1) Alışveriş işlerine ben bakıyorum, temizlik işlerine ev arkadaşım bakıyor. Birden fazla yüklemli fiil cümlesidir. Doğru Yanlış 2) Rüyasında gördüğü peri kızının söylediklerini bir türlü unutamıyordu. İçinde fiilimsi olan olumsuz cümledir. Doğru Yanlış 3) Öğretmenimiz “söz sanatları” konusunu tüm ayrıntılarıyla anlattı. İçinde fiilimsi olan isim cümlesidir. Doğru Yanlış 4) Merhamet ve sözüne bağlılık onun en önemli özelliğiydi. Doğru Yanlış Bağlacı olan fiil cümlesidir. 5) Seni inandırabileceğim",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p15|q13",
+   "page": 15,
+   "n": 13,
+   "bbox": [
+    22.9,
+    34.5,
+    571.6,
+    472.9
+   ],
+   "num": [
+    28.9,
+    41.5,
+    42.0,
+    55.8
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "13. Aşağıdaki cümleleri inceleyerek özelliklerini tabloya yazınız. Öge Yüklemin Anlamına Yapısına Dizilişine Türüne Göre Göre Göre Göre 1. Alışveriş işlerine ben bakıyorum, temizlik işlerine ev arkadaşım bakıyor. 2. Rüyasında gördüğü peri kızının söylediklerini bir türlü unutamıyordu. 3. Öğretmenimiz “söz sanatları” konusunu tüm ayrıntılarıyla anlattı. 4. Merhamet ve sözüne bağlılık onun en önemli özelliğiydi. 5. Seni inandırabileceğim bir şey kalmadı. 6. O işi hem çok istediğini söylüyorsun hem de o işe başvurmuyorsun. 7. Başkalarının işleriyle ve sorunlarıyla uğraşmaktan kendine zaman ayıram",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p15|q14",
+   "page": 15,
+   "n": 14,
+   "bbox": [
+    22.9,
+    469.1,
+    571.6,
+    508.8
+   ],
+   "num": [
+    29.7,
+    476.1,
+    43.5,
+    489.8
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "14. Her zaman önemli görevleri üstlenir, aldığı her görevi de mutlaka yerine getirirdi.",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p15|q15",
+   "page": 15,
+   "n": 15,
+   "bbox": [
+    22.9,
+    505.0,
+    571.6,
+    537.2
+   ],
+   "num": [
+    29.7,
+    512.0,
+    45.2,
+    525.6
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "15. Komşumuzun çocuğu bakkaldan ekmek bile alamaz.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p15|q16",
+   "page": 15,
+   "n": 16,
+   "bbox": [
+    22.9,
+    533.3,
+    571.6,
+    565.5
+   ],
+   "num": [
+    29.7,
+    540.3,
+    43.8,
+    554.0
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "16. Peki, ben bu sinema filmini neden ağlayarak izliyorum?",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p15|q17",
+   "page": 15,
+   "n": 17,
+   "bbox": [
+    22.9,
+    561.7,
+    571.6,
+    593.9
+   ],
+   "num": [
+    29.7,
+    568.7,
+    44.4,
+    582.3
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "17. Her gün erken kalkardı ama o gün geç kaldı.",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p15|q18",
+   "page": 15,
+   "n": 18,
+   "bbox": [
+    22.9,
+    590.0,
+    571.6,
+    622.2
+   ],
+   "num": [
+    29.7,
+    597.0,
+    44.0,
+    610.7
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "18. Arkadaşım sınava girecek, biz onu okul kapısının önünde bekleyeceğiz.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p15|q19",
+   "page": 15,
+   "n": 19,
+   "bbox": [
+    22.9,
+    618.4,
+    571.6,
+    650.5
+   ],
+   "num": [
+    29.7,
+    625.4,
+    43.3,
+    639.0
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "19. Bazen şiire dönüşmesi için yarım kalır bir şeyler.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p15|q20",
+   "page": 15,
+   "n": 20,
+   "bbox": [
+    22.9,
+    646.7,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.7,
+    653.7,
+    44.2,
+    667.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "20. Omuzuna hafifçe dokunarak “Nasılsın?” diye sormuş.",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p23|q21",
+   "page": 23,
+   "n": 21,
+   "bbox": [
+    22.5,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    40.1,
+    41.5,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "21. Aşağıdaki balık kılçığında, boş bırakılan yerleri hikâyenin olay örgüsünü tamamlayacak şekilde verilen cüm lelerden seçerek tamamlayınız. 1 3 5 7 Damon saraya geldiğin Damon, elbisesinin Kral, arkadaşını rehin de arkadaşını vurulmak altındaki hançeri almak şartıyla Da üzereyken gördü. Vu saklayarak Siraküza mon’a izin verdi. Da ranları durdurarak sıkı Kralı Diyonis’in yanı mon işini yapıp geri ca arkadaşına sarıldı. na yaklaştı. dönmek için yola çıktı. Tüm yorgunluğuna rağmen şehre zamanında gelen Damon, arkadaşının vurulacağını duydu. 2 4 6 8 CÜMLELER a. Kralın koruyucuları onu yakaladı. ",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p24|q22",
+   "page": 24,
+   "n": 22,
+   "bbox": [
+    22.5,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    40.1,
+    42.0,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "22. Söyleyenin kendi düşüncesini, duygusunu veya beğenisini içeren, kanıtlanamayan cümlelere öznel cümleler denir. Söyleyenin duygu veya düşüncesini içermeyen, doğruluğu ya da yanlışlığı kişiden kişiye göre değişiklik göstermeyen, kanıtlanabilir cümlelere nesnel cümleler denir. Bu açıklamalardan yola çıkarak aşağıdaki cümlelerden öznel olanlara “Ö”, nesnel olanlara “N” yazınız. a. Ormanlar; yerleşim yeri ve dinlenme alanlarının havasını oksijen üretmek, zararlı maddeleri tutmak suretiyle temizler. b. Ormanlar; estetik güzelliği, yürüyüş yolları, piknik alanları ile insanların ruh sağlığı ve di",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p25|q23",
+   "page": 25,
+   "n": 23,
+   "bbox": [
+    22.5,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    40.1,
+    41.9,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "23. Aşağıda bir edebiyat dergisinin “İçindekiler” bölümü verilmiştir. İÇİNDEKİLER: Giriş .......................................................................................................................... 1 Makale: “___” ........................................................................................................... 3 Fıkra (Köşe Yazısı): “___” ..................................................................................... 8 Deneme: “___” ................................................................................................11 Attila İlhan’dan Bir Aşk Şiiri: “A",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p26|q24",
+   "page": 26,
+   "n": 24,
+   "bbox": [
+    22.3,
+    33.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.3,
+    40.4,
+    41.8,
+    54.7
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "24. Biyografik bir eserde genellikle dört bölüm bulunur: • Ünlü yazarların yaşamı hakkında kısaca bilgi verilmesi • Edebî kişiliklerinden bahsedilmesi • Yazdığı başlıca eserlerin belirtilmesi • Yazarların herhangi bir eseri hakkında kısa açıklamalar yapılması Aşağıdaki biyografilerde bazı bölümler eksiktir. Hangi bölümün eksik bırakıldığını belirleyip altlarındaki boş luklara yazınız. Yaşar Kemal, Osmaniye’de 6 Ekim 1923’te dünyaya gelmiştir. Üç buçuk yaşında bir kaza sonucu sağ gözü 1 kör olmuştur. Küçük yaşta yazmaya ilgi duymuştur. “Ağrı Dağı Efsanesi”, “Orta Direk”, “Binboğalar Efsanesi”, ",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p27|q25",
+   "page": 27,
+   "n": 25,
+   "bbox": [
+    23.5,
+    32.8,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.5,
+    39.8,
+    42.8,
+    54.1
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "25. Kısa, nükteli ve güldürücü hikâyelere “fıkra” denir. Bu tür fıkralar daha çok sözlü edebiyat geleneğinin ürünleridir. Ders vermek, bir dünya görüşünü savunmak, herhangi bir düşünceyi örnekle güçlendirmek, kanıt göstermek, sohbetlere ren katmak ya da hoşça vakit geçirmek için söylenir. Sivrihisar Azerilerde ve Nasreddin Hoca Hocanın fıkrala Anadolu Anadolu Selçuklu Nasreddin Hoca, 1208-1284 Eskişehir’in ve Konya İran’da Molla ları Dönemi’nde güç durumlardan fıkralarında rından atasözleri kültürünün en yılları arasında ilçesi yaşayan Nasred kurtulmak için Medreselerinde Nasreddin, kişiler pe",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p41|q26",
+   "page": 41,
+   "n": 26,
+   "bbox": [
+    23.1,
+    36.5,
+    459.4,
+    206.5
+   ],
+   "num": [
+    29.1,
+    43.5,
+    42.5,
+    57.8
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "26. Aşağıda noktalama işaretleri ile ilgili bazı kurallar verilmiştir. • Tarihlerin yazılışında gün, ay ve yılı gösteren sayıları birbirinden ayırmak için nokta konur. • Tırnak içine alınan sözlerden sonra gelen ekleri ayırmak için kesme işareti kullanılmaz. • Cümle içinde sayı adlarının yinelenmesinde araya kısa çizgi konmaz. • Kurum, kuruluş, kurul, birleşim, oturum ve iş yeri adlarına gelen ekler kesmeyle ayrılmaz. Buna göre aşağıdakilerden hangisinde noktalama yanlışı yapılmıştır? A) Beş on güne kalmaz ovanın bütün buğdayları biçilirdi. B) Osman Hamdi’nin çizdiği “Kaplumbağa Terbiyecisi”ni",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p41|q27",
+   "page": 41,
+   "n": 27,
+   "bbox": [
+    25.1,
+    246.8,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.1,
+    249.8,
+    41.7,
+    264.2
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "27. • Abartma; bir olayı, durumu ya da varlığı olduğundan büyük ya da küçük olarak anlatma sanatıdır. • Karşıtlık; birbirine karşıt olan durum, kavram ve fikirlerin bir arada kullanılması sanatıdır. • Benzetme; anlatımı kuvvetlendirmek, sözün etkisini artırmak için aralarında değişik yönlerden ilgi bulunan iki şeyden zayıf olanın kuvvetli olana benzetilmesi sanatıdır. • Kişileştirme; insana ait bir özelliğin insan dışındaki varlıklara verilmesi sanatıdır. Buna göre, Yüce dağlar birbirine göz eder, Rüzgâr ile mektuplaşır, naz eder, dizelerinde açıklamaları verilen söz sanatlarından hangisi vard",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p42|q28",
+   "page": 42,
+   "n": 28,
+   "bbox": [
+    24.2,
+    36.5,
+    587.3,
+    775.7
+   ],
+   "num": [
+    30.2,
+    43.5,
+    43.6,
+    57.8
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "28. Aşağıda büyük harflerin kullanıldığı yerler, sayıların yazımı ile ilgili bazı kurallar ve bu kurallarla ilgili örnek cümleler verilmiştir. I. Büyük harflerin yazımı ile ilgili kurallar • Özel ada dâhil olmayıp tamlama kuran şehir, il, ilçe, bucak, belde, köy vb. sözler küçük harfle başlar. • Yer, millet ve kişi adlarıyla kurulan birleşik sözcüklerde sadece özel adlar büyük harfle başlar. • Ulusal, resmî ve dinî bayramlarla anma ve kutlama günlerinin adları büyük harfle başlar. ÖRNEKLER: 1. Tarihî tren istasyonlarından biri de İzmit İlçesi’ndedir. 2. Kızılçamlar, Akdeniz ormanlarında en çok",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p43|q29",
+   "page": 43,
+   "n": 29,
+   "bbox": [
+    23.1,
+    33.4,
+    542.4,
+    375.7
+   ],
+   "num": [
+    29.1,
+    40.4,
+    42.4,
+    54.7
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "29. Melek Öğretmen, Türkçe dersinde öğrencileriyle bir etkinlik yapacaktır. Etkinlikle ilgili şunlar bilinmektedir: • İlk öğrenci “sınav’’ ile ilgili bir “koşul cümlesi’’ kuracaktır. • İkinci öğrenci “sınav’’ ile ilgili “ön yargı’’ cümlesi kuracaktır. • Üçüncü öğrenci “sınav’’ ile ilgili “nesnel’’ cümle kuracaktır. • Dördüncü öğrenci ise bu üç cümleyi eleştiren bir cümle kuracaktır. Bu bilgilere göre öğrenciler sırasıyla hangi cümleleri kurarsa etkinliği doğru yapmış olur? A) B) 1- Sınavı kazanırsam güzel bir tatil yapa 1- Sınavı kazanmak için çok çalışıyorum. cağım. 2- Sınavı çok rahat kazanı",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p43|q30",
+   "page": 43,
+   "n": 30,
+   "bbox": [
+    25.1,
+    422.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.1,
+    425.1,
+    42.4,
+    439.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "30. Bir yıldız hakkında sadece kütlesine ve büyüklüğüne bakarak çok şey söylemek mümkündür. Güneş’ten sekiz kat daha büyük yıldızlar, sonunda bitecek ve helyum füzyonuna dönüşecek hidrojen füzyonu ile çalışıyor. Bu noktaya ge lindiğinde yıldız şişerek kırmızı bir deve dönüşüyor. Sonra patlayıp beyaz bir cüce hâline geliyor. Yıldızların içi füzyon kabuğu katmanlarıyla oluşan bir soğana benzer, bu onların daha parlak olmasını sağlıyor. Bu yıldızların ömrü sadece birkaç milyon yıl. Daha sonra bir süper nova geçirerek kara deliğe dönüşür. Bunların dışında evrende güneşin 100 katı büyüklüğünde yıld",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p44|q31",
+   "page": 44,
+   "n": 31,
+   "bbox": [
+    24.2,
+    33.4,
+    571.8,
+    171.1
+   ],
+   "num": [
+    30.2,
+    40.4,
+    43.1,
+    54.7
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "31. Yüklemin bildirdiği durumun gerçekleşmediğini, gerçekleşmeyeceğini ya da var olmadığını bildiren cümlelere olumsuz cümle denir. Buna göre aşağıdaki cümlelerden hangisi olumsuz anlama sahiptir? A) Dengesini sağlayamayan küçük çocuk yere düştü. B) Ustanın yaptığı yemek hem tuzlu hem de acıydı. C) Bu akşamki Türk sanat müziği konseri ücretsizmiş. D) Arkadaşımın sözleri beni gerçekten derinden incitti.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p44|q32",
+   "page": 44,
+   "n": 32,
+   "bbox": [
+    26.2,
+    222.7,
+    587.3,
+    775.7
+   ],
+   "num": [
+    30.2,
+    225.7,
+    43.6,
+    240.0
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "32. Büyük veri çağında kullandığımız veya kullanmadığımız birçok cihazın bizimle ilgili bilgiler toplaması insanların farklı davranışlar sergilemesine neden oluyor. Bu cümleyle ilgili, I. Anlamına göre olumsuz bir cümledir. II. Yapısına göre içinde fiilimsi olan cümledir. III. Yüklemin yerine göre kurallı cümledir. IV. Yüklemin türüne göre fiil cümlesidir. yargılarından hangileri doğrudur? A) I ve II B) II ve III C) I, II ve III D) II, III ve IV",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p45|q33",
+   "page": 45,
+   "n": 33,
+   "bbox": [
+    23.1,
+    33.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.1,
+    40.4,
+    41.7,
+    54.7
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "33. İletişim türleri: ► ► Sinerjik İletişim: Başlangıçta önerilenlerden daha iyi çözümler üretilir. Taraflar da bunu bilir. Ayrıca bu yaratıcı sü recin gerçekten keyfini çıkarırlar. Doyurucu bir dil kullanılır. İş birliğinin yüksek olduğu bir iletişim türüdür. ► ► Savunmacı İletişim: Savunmacılık, korumacılık ve işlerin ters gidebilmesi olasılığını göz önünde bulundurarak her şeyi dikkate alan, sınırlayıcı koşulları ve kaçış çekincelerini açıklayan dildir. Güven düşüktür. ► ► Saygılı İletişim: Nazikçe ama duygudaşlık göstermeden konuşurlar. Dürüst, içtenlikli, saygılılardır fakat yeni olası lı",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p46|q34",
+   "page": 46,
+   "n": 34,
+   "bbox": [
+    24.2,
+    33.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    30.2,
+    40.4,
+    43.8,
+    54.7
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "34. Martı Jonathan, kendini diğer arkadaşlarından farklı görür. Arkadaşlarının amacı sadece karınlarını doyurmaktır. Jo nathan için ise önemli olan yemek değil uçmaktır. Uçmaya karşı büyük bir tutku duymaktadır. Ailesi bu duruma tepki vermektedir. Annesi; alçaktan uçmanın albatrosların işi olduğunu ve kendisinin zayıf kaldığını, görevinin kendileri için yemek bulması olduğunu söyler. Jonathan ise onu dinlemez ve alçaktan uçuş denemeleri yapar. Başarısız olur ve sıradan bir martı olma düşüncesindeyken bir gün karanlıkta uçmaya karar verir. Çünkü martıların karanlıkta uçama dıkları bilinmektedir",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p47|q35",
+   "page": 47,
+   "n": 35,
+   "bbox": [
+    23.1,
+    33.4,
+    576.5,
+    349.5
+   ],
+   "num": [
+    29.1,
+    40.4,
+    43.8,
+    54.7
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "35. Aşağıdaki metinlerden hangisinin türü yay ayraç içinde yanlış verilmiştir? A) Güler yüz dükkânlarda satılan en pahalı şey olmaya başladı. Eskiden yani yokluk zamanlarında dedelerimiz, ne nelerimiz bir dükkâna girdikleri zaman bazı ürünleri bulamıyormuş. Ama dükkân sahibinin güzler yüzü, tatlı dili varmış. Şimdi dükkânlarda her şey var ama müşteriye gösterebileceği küçücük bir güler yüz yok. Aslında müşteri, bir dükkân sahibinden elbette malın kalitesini satmasını bekler ama biraz da tebessüm bekler. Geçen gün gittiğim kasapta asık suratla çalışan ve etrafına olumsuz enerji dağıtan dükkân s",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p47|q36",
+   "page": 47,
+   "n": 36,
+   "bbox": [
+    25.1,
+    397.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.1,
+    400.1,
+    42.5,
+    414.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "36. ► ► Bilimsel bir nitelik taşıyan, kanıtlanabilir bilgiler yer alır. ► ► Okuyucu olayın içinde yaşatılmaya çalışılır. Metin türleri ile ilgili verilen bu özellikler ile aşağıdaki paragraflar eşleştirildiğinde hangisi dışta kalır? A) Dünyada plastik üretimi yıllara göre sürekli bir artış gösteriyor. Küresel plastik üretimi 2017 yılında 348 milyon ton civarlarındayken bu sayı 2018 yılında 360 milyon tona yaklaştı. Plastiklerin çağının başladığı 1950’lerden itibaren ortaya çıkan plastik atıkların sadece %21’lik kısmı geri dönüştürüldü veya enerji üretiminde kullanıldı. Geriye kalan plastikler ",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p48|q37",
+   "page": 48,
+   "n": 37,
+   "bbox": [
+    24.2,
+    47.4,
+    571.8,
+    211.0
+   ],
+   "num": [
+    30.2,
+    54.4,
+    42.8,
+    68.7
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "37. I. Bayramlar, bireyleri ve toplulukları yakınlaştırarak bütünleştiren, unutulmaya yüz tutmuş değerleri yeniden gün yüzüne çıkaran ve gelecek kuşaklara aktaran ortak kültür bağlarını oluşturur. II. Anadolu’nun dört köşesinden yükselen türküler, nağmelerin büyülü atmosferinde başka sözlerle farklı ezgilerle ortak karakterimizi yansıtır. III. Minyatür sanatında genel olarak tarihî, edebî ve ilmî konular işlenirken Türkler çoğunlukla tarihi işlemeyi tercih etmişlerdir. IV. Geleneksel Türk el sanatları, Anadolu’nun binlerce yıllık tarihinden gelen çeşitli uygarlıkların kültür mirasıyla kendi öz",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p48|q38",
+   "page": 48,
+   "n": 38,
+   "bbox": [
+    26.2,
+    359.6,
+    587.3,
+    775.7
+   ],
+   "num": [
+    30.2,
+    362.6,
+    43.6,
+    376.9
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "38. I. Balat’ta herhangi bir köşeyi dönün ve şehirdeki en eski kafelerden birini görün, diğer bir köşeyi dönün ve gele neksel yemekler yapan kentin en eski restoranı ile karşılaşın. II. Çiftçi hem yazı hem kışı seviyor olmalı; kar hasadın hazırlayıcısı, yaz ise zaten hasadın kendisidir. III. Yarıyıl tatilinde Orta Anadolu’da seyahate çıkarsak önce Bolu’ya, oradan Kayseri’ye geçelim. IV. Bir hafta önceden günü ve saati herkese duyurulan site yöneticisi seçme toplantısına C Blok yine geç kalacak. Numaralandırılmış cümlelerle ilgili aşağıdakilerden hangisi yanlıştır? A) I. cümlede hem karşılaştır",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p49|q39",
+   "page": 49,
+   "n": 39,
+   "bbox": [
+    25.1,
+    552.0,
+    473.4,
+    590.7
+   ],
+   "num": [
+    29.1,
+    555.0,
+    44.6,
+    569.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "39. Tabloya göre temmuz ayında pazara giden biri aşağıdaki ürünlerden hangisini bulamaz? A) Taze sarımsak B) Enginar C) Kırmızı erik D) Taze ceviz",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p49|q40",
+   "page": 49,
+   "n": 40,
+   "bbox": [
+    25.1,
+    604.5,
+    525.7,
+    658.2
+   ],
+   "num": [
+    29.1,
+    607.5,
+    42.4,
+    621.9
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "40. Aylin, pazardan tam mevsiminde ıspanak almıştır. Mevsimi geçmek üzere olan ürünlerden de incir almıştır. Buna göre Aylin, bu alışveriş sırasında hangi aydadır? A) Ocak B) Şubat C) Ekim D) Kasım",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p49|q41",
+   "page": 49,
+   "n": 41,
+   "bbox": [
+    25.1,
+    670.6,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.1,
+    675.1,
+    41.8,
+    689.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "41. Serhat, mart ayında pazara çıkmıştır ve pazardan iki adet tam mevsimi olan ve bir adet mevsimi geçmekte olan ürün alacaktır. Buna göre Serhat’ın sepetinde aşağıdaki ürünlerden hangileri yer alabilir? A) Brokoli, bakla, pırasa B) Çilek, barbunya, ıspanak C) Turp, havuç, lahana",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p50|q42",
+   "page": 50,
+   "n": 42,
+   "bbox": [
+    24.2,
+    372.0,
+    582.0,
+    634.0
+   ],
+   "num": [
+    30.2,
+    375.0,
+    44.5,
+    389.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "42 ve 43. soruları aşağıdaki bilgilendirici görsele göre cevaplayınız. ‖ QOK&=^şağıdaki=haber=manşetlerinden=hangisi=bu=bilgilendirici=görselde=verilen=istatistiklerle=ilişkilendirilemez\\==^F==_F==gazete=gazete=MPKMUKOMON=mazartes=.=MPKMUKOMON=mazartes=.=plk=a^hİh^...=dİobprk’a^=pbi==jbqblolilgİ’abk==cbi^hbqİ=hlohrq^k=rv^of>==hro^hifh=qbeaİaİ==_ÜvÜvlo>=`F==aF==gazete=gazete=MPKMUKOMON=mazartes=.=MPKMUKOMON=mazartes=.=alĞ^a^=_İvlilgİh==loj^k=v^kdfki^of==ÇbŞİqiİiİh=h^v_f==hÜobpbi=İhiİj==dİabobh=^oqfvlo>=abĞİŞİhiİĞİkb=kbabk==lirvlo>",
+   "answer": "D",
+   "solved": false,
+   "pre": [
+    {
+     "page": 50,
+     "bbox": [
+      24.2,
+      33.4,
+      527.8,
+      368.2
+     ],
+     "head": [
+      148.3,
+      40.4,
+      466.8,
+      54.7
+     ]
+    }
+   ],
+   "shared": "42-43"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p50|q43",
+   "page": 50,
+   "n": 43,
+   "bbox": [
+    26.2,
+    670.6,
+    587.3,
+    775.7
+   ],
+   "num": [
+    30.2,
+    674.2,
+    45.5,
+    688.5
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "42 ve 43. soruları aşağıdaki bilgilendirici görsele göre cevaplayınız. ‖ 43. Bu bilgilendirici görsele göre aşağıdakilerden hangisi meydana gelecek yarım derecelik fazla ısınma duru munda gerçekleşecek durumlardan biridir? A) Değişim dünya genelinde enerji tüketimini arttıracaktır. B) Değişimin en büyük sonucu türlerin etkilenme oranında gözlenecektir. C) Değişim, ülkeleri farklı düzeyde etkileyecektir. D) Değişim fırtına ve kasırga ihtimalini iki kata yakın arttıracaktır.",
+   "answer": "C",
+   "solved": false,
+   "pre": [
+    {
+     "page": 50,
+     "bbox": [
+      24.2,
+      33.4,
+      527.8,
+      368.2
+     ],
+     "head": [
+      148.3,
+      40.4,
+      466.8,
+      54.7
+     ]
+    }
+   ],
+   "shared": "42-43"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p51|q44",
+   "page": 51,
+   "n": 44,
+   "bbox": [
+    23.1,
+    34.6,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.1,
+    41.6,
+    42.7,
+    56.0
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "44. Bu görselden Fatih Sultan Mehmet ile ilgili, I. Bilime önem verdiği II. İmparatorluğun sınırlarını genişlettiği III. Devrinin en büyük âlimlerinden eğitim aldığı yargılarından hangileri çıkarılabilir? A) Yalnız I B) Yalnız II C) I ve II D) II ve III",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t7_kocaeli|p52|q45",
+   "page": 52,
+   "n": 45,
+   "bbox": [
+    24.2,
+    33.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    30.2,
+    40.4,
+    43.7,
+    54.7
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "QRK&==hilimler=^nadolu’da=sözsüz=iletişim=araçlarıdırK=^nadolu=kilimleri=üzerinde=yer=alan=motiflerI=onları=dokuyanların=duy=gularınıI=düşünceleriniI=gözlemlerini=anlatma=aracı=olmuşturK=_u=motiflerden=bazıları=ve=taşıdıkları=anlamlar=şunlardırW=vaşamın=sürekl=+l+ğ+=ve=arınmanın=sembolüdürK=p=puyolu=l=hötülüklerden=korunmayı=+fade=ederK=^krep=hahramanlık=ve=güç=sembolüdürK=hoçboynuzu=^+le=b+rl+ktel+ğ+n+n=devamını=s+mgelerK=_ukağı=ponsuzluğun=sembolüdürK=eayat=^ğacı=_una=göreI=“satanın=derdiyle=coşan=jehmed’imI=euduttan=hududa=koşan=jehmed’imI=bsaret=ağından=boşan=jehmed’imK=volun=sarp=olsa=da=",
+   "answer": "C",
+   "solved": false
+  }
+ ],
+ "answers_filled": true
+}

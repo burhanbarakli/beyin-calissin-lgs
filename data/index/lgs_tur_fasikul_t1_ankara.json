@@ -1,0 +1,479 @@
+{
+ "book": {
+  "id": "lgs_tur_fasikul_t1_ankara",
+  "path": "kaynaklar/Turkce_Soru_Kitabim/03_Calisma_Fasikulleri/8_1_turk_ankara.pdf",
+  "exam": "LGS",
+  "subject": "tur",
+  "subject_name": "Türkçe",
+  "kind": "fasikul",
+  "kind_name": "Çalışma Fasikülü",
+  "unit": "1. Tema: Erdemler",
+  "code": "",
+  "title": "1. Tema Çalışma Fasikülü (Ankara ÖDM)",
+  "level": "Öğretici",
+  "rank": 1
+ },
+ "pages": 62,
+ "key_pages": [
+  55
+ ],
+ "questions": [
+  {
+   "qid": "lgs_tur_fasikul_t1_ankara|p2|q1",
+   "page": 2,
+   "n": 1,
+   "bbox": [
+    36.5,
+    54.0,
+    577.7,
+    343.4
+   ],
+   "num": [
+    42.5,
+    61.0,
+    54.6,
+    78.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "1) Gerçek ( Temel) Anlam Örnek: I. Sobaya attığım odunlar yandı. II. Bu yaz tatil yapamayacağıma yanıyordum. III. Vaktinde değiştirilmeyen kâğıt paralar yandı. IV. Yazı yazmak, hayatımı anlatmak ihtiyacıyla yanıyordum. Yukarıdaki cümlelerin hangisinde “ yanmak ” kelimesi gerçek anlamı ile kul lanılmıştır? A) I B) II C) IIII D) IV Çözüm: “yanmak” kelimesi sözlükte “ateş durumuna geçmek, tutuşmak” şeklinde kullanılmıştır. I numaralı cümlede bu anlamı içerdiği için gerçek anlamlıdır. II, III ve IV numaralı cümlelerde bu anlamdan tamamen uzaklaşarak farklı bir anlam ka zanmıştır.",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_ankara|p2|q2",
+   "page": 2,
+   "n": 2,
+   "bbox": [
+    38.5,
+    354.1,
+    577.7,
+    557.4
+   ],
+   "num": [
+    42.5,
+    357.1,
+    55.2,
+    374.3
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "2) Mecaz Anlam Örnek: Aşağıdakilerin hangisinde “ saymak ” kelimesi mecaz anlamda kullanılmıştır? A) Bu eve dünyanın parasını saydım. B) Mahalledeki Ahmet Dayı’yı herkes sayardı. C) Birinci sınıflar ikişer ikişer sayıyor. D) Öğrencilere kaç kitap aldığımızı sayalım. Çözüm: B seçeneğindeki “saymak” kelimesi gerçek anlamından uzaklaşarak “saygı duymak, değer vermek” anlamı kazandığı için mecazdır. Diğer seçeneklerde ise gerçek anlamıyla kullanılmıştır.",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_ankara|p2|q3",
+   "page": 2,
+   "n": 3,
+   "bbox": [
+    38.5,
+    568.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    42.5,
+    571.1,
+    54.6,
+    588.3
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "3) Terim Anlam Örnek: Aşağıdaki cümlelerin hangisinde terim anlamlı bir kelime vardır? A) Denizlerin dibinde çok fazla yaşama rastlamak mümkündür. B) Kuşların tüyleri uçmalarına yardımcı olur. C) Amcası eksik dişlerinin yerine köprü yaptırmış. D) Öyle güzel bitkiler var ki insan bakmaya doyamıyor. Çözüm: C seçeneğinde “köprü “ kelimesi diş hekimliği ile ilgili bir terimdir. Bu cümlede terim anlamlı kullanılmıştır. ETKİNLİK 1",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_ankara|p3|q4",
+   "page": 3,
+   "n": 4,
+   "bbox": [
+    41.4,
+    156.4,
+    289.9,
+    177.0
+   ],
+   "num": [
+    45.4,
+    159.4,
+    54.4,
+    173.0
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "4) Sekizinci sınıfın ilk konusu fiilimsidir. (.................)",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_ankara|p3|q5",
+   "page": 3,
+   "n": 5,
+   "bbox": [
+    41.4,
+    178.3,
+    361.9,
+    198.9
+   ],
+   "num": [
+    45.4,
+    181.3,
+    54.7,
+    194.9
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "5) O kadar hata yaptı ki evime gelmeye yüzü yok. (.................)",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_ankara|p3|q6",
+   "page": 3,
+   "n": 6,
+   "bbox": [
+    41.4,
+    200.2,
+    361.9,
+    220.9
+   ],
+   "num": [
+    45.4,
+    203.2,
+    54.6,
+    216.9
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "6) Beynini kemiren bu düşüncelerden kurtulamıyordu. (.................)",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_ankara|p3|q7",
+   "page": 3,
+   "n": 7,
+   "bbox": [
+    41.4,
+    222.1,
+    325.9,
+    242.8
+   ],
+   "num": [
+    45.4,
+    225.1,
+    53.8,
+    238.8
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "7) Arılar, çiçeklerin polenlerinden bal yapar. (.................)",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_ankara|p3|q8",
+   "page": 3,
+   "n": 8,
+   "bbox": [
+    41.4,
+    244.1,
+    325.9,
+    264.7
+   ],
+   "num": [
+    45.4,
+    247.1,
+    54.8,
+    260.7
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "8) Olaya bir de benim açımdan bakmalısın. (.................)",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_ankara|p3|q9",
+   "page": 3,
+   "n": 9,
+   "bbox": [
+    41.4,
+    266.0,
+    587.3,
+    775.7
+   ],
+   "num": [
+    45.4,
+    269.0,
+    55.4,
+    282.6
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "9) Tüm öykülerinde küçük insanları konu eder. (.................) ETKİNLİK 2 Aşağıdaki cümlelerde geçen altı çizili kelimelerin anlam özelliklerini(gerçek, mecaz) inceleyerek ger çek anlamda kullanılana mecaz, mecaz anlamda kullanılana gerçek anlam olacak şekilde örnek birer cümle yazınız. 1) Boş laflarla bizi oyalama. ............................................................................................... 2) İzlediği bu görüntüler iyice umudunu kırmıştı. ............................................................................................... 3) Bu sözler bana çok dokundu. ......",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_ankara|p7|q10",
+   "page": 7,
+   "n": 10,
+   "bbox": [
+    28.6,
+    244.4,
+    568.0,
+    327.1
+   ],
+   "num": [
+    32.6,
+    247.4,
+    45.9,
+    261.8
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "10. İnsanların yaptıkları en büyük hatalardan biri düşünmeden konuşmalarıdır. Söz ağızdan çıktıktan sonra geri dönüşü yoktur. İlişkilerimizin daha sağlıklı olması için önce düşünmeli, sonra konuşmalıyız. Yukarıda verilen paragrafta kaç kelime mecaz anlamda kullanılmıştır? A) 1 B) 2 C) 3 D) 4",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_ankara|p7|q11",
+   "page": 7,
+   "n": 11,
+   "bbox": [
+    28.6,
+    348.6,
+    587.3,
+    775.7
+   ],
+   "num": [
+    32.6,
+    351.6,
+    45.5,
+    366.0
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "11. I. Burnuma güzel kokular geliyor. II. Karaköy Burnu’ndan denizi seyrettim. III. Sınavı kazanınca burnu havalandı. IV. Burnundan yanına varılmıyor. Numaralanmış cümlelerde geçen “ burun ” kelimelerinin kullanıldığı anlamlar hangisinde doğru verilmiştir? I II III IV A) Gerçek Terim Mecaz Mecaz B) Gerçek Mecaz Mecaz Gerçek C) Gerçek Terim Gerçek Mecaz D) Mecaz Terim Gerçek Mecaz",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_ankara|p8|q12",
+   "page": 8,
+   "n": 12,
+   "bbox": [
+    25.2,
+    39.3,
+    572.3,
+    440.9
+   ],
+   "num": [
+    31.2,
+    46.3,
+    44.4,
+    60.6
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "12. Her gün denize daldı. Çankırı Bu yazarın anlatımına bayılıyorum. Kör bıçakla sebze doğrayamazsın. Eskişehir Kırıkkale Ankara Konya Boş sözlerle beni oyalama. Ankara’dan yola çıkan otobüs mecaz anlamlı olmayan altı çizili sözcüğün olduğu yönden giderse hangi ile ulaşır? A) Eskişehir B) Kırıkkale C) Konya D) Çankırı",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_ankara|p8|q13",
+   "page": 8,
+   "n": 13,
+   "bbox": [
+    27.2,
+    462.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    31.2,
+    465.4,
+    44.4,
+    479.8
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "13. Balıkesir-Susurluk yolu üzerinde yer alan şirin bir köy Aziziye. Yoldan köye doğru döndüğünüzde içinizi bir huzur kaplı yor. Kuşların ötüşleri eşliğinde ağaçların arasından geçerek köye ulaşıyorsunuz. Zamanında dedemin büyük özveriyle yaptığı kulübenin bahçesindeki çiçekleri görünce biraz daha rahatlıyorsunuz. Bu parçada aşağıdakilerden hangisi yoktur? A) Terim anlamlı kelime B) Mecaz anlamlı kelime C) Gerçek anlamlı kelime D) Soyut anlamlı kelime",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_ankara|p9|q14",
+   "page": 9,
+   "n": 14,
+   "bbox": [
+    26.6,
+    39.3,
+    374.8,
+    241.2
+   ],
+   "num": [
+    32.6,
+    46.3,
+    45.9,
+    60.6
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "14. Yerleştik ana vatanımız Anadolu’ya Kutsadık bu yüce vatanı Ant içtik sonsuza kadar yaşamaya Al bayrağın, nazlı hilalin altında Bu dörtlükteki sözcükler için aşağıdakilerden hangisi söylenemez? A) Gerçek anlamda birden fazla kelime kullanılmıştır. B) Birden fazla eş sesli kelimeye yer verilmiştir. C) Yakın anlamlı kelimelere yer verilmiştir. D) Soyut anlamlı kelimeye yer verilmiştir.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_ankara|p9|q15",
+   "page": 9,
+   "n": 15,
+   "bbox": [
+    28.6,
+    268.4,
+    570.9,
+    381.9
+   ],
+   "num": [
+    32.6,
+    271.4,
+    45.9,
+    285.7
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "15. “ yazmak ” kelimesi aşağıdakilerin hangisinde “ Gazeteler günlerdir Türkiye Millî Futbol Takımı’nın başarılarını yazı yor.” cümlesindeki anlamıyla kullanılmıştır? A) Yıllardır çıkarmayı planladığı kitabını sonunda yazdı. B) Seni Öğretmenler Günü programına yazacağım. C) Görevliler çocuğu evinin yakınındaki okula yazdı. D) El ilanlarında Ankara’daki etkinliğin ayrıntıları yazıyor.",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_ankara|p9|q16",
+   "page": 9,
+   "n": 16,
+   "bbox": [
+    28.6,
+    445.1,
+    573.7,
+    578.2
+   ],
+   "num": [
+    32.6,
+    448.1,
+    45.9,
+    462.4
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "16. Yeni kurulan Türkiye Cumhuriyeti’nde okuma yazmayı kolaylaştırmak, çağdaş eğitim öğretimi sağlamak için yeni bir alfabe arayışı vardı. Yukarıdaki cümlede altı çizili bölümde bulunan anlam ilişkisi hangisidir? A) Neden B) Amaç C) Koşul D) Karşılaştırma",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_ankara|p9|q17",
+   "page": 9,
+   "n": 17,
+   "bbox": [
+    28.6,
+    617.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    32.6,
+    620.4,
+    45.9,
+    634.7
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "17. “ Anadolu kilimleri; sert çizgileri, yumuşak renkleri, hırçın desenleriyle âdeta bir insandı. ” cümlesinde hangi söz sa natı bulunmaktadır? A) Benzetme B) Tezat C) Kişileştirme D) Abartma",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_ankara|p10|q18",
+   "page": 10,
+   "n": 18,
+   "bbox": [
+    25.2,
+    32.2,
+    454.6,
+    312.8
+   ],
+   "num": [
+    31.2,
+    39.2,
+    44.4,
+    53.6
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "18. Her yıl temmuz geldiğinde hatırlatırım o yaz tatilini I Çiçek kokularını ciğerlerimize çekerken kırlarda oynadığımız oyunların neşeli mutluluğunu II Hatırlatır bana çocukluğumun uçarılığını III Bazen de anımsarım şimdiki iç huzursuzluğumu IV Yukarıdaki metinde numaralandırılmış sözcüklerden hangi ikisi yakın anlamlıdır? A) I ve III B) I ve IV C) II ve III D) II ve IV",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_ankara|p10|q19",
+   "page": 10,
+   "n": 19,
+   "bbox": [
+    27.2,
+    361.9,
+    587.3,
+    775.7
+   ],
+   "num": [
+    31.2,
+    364.9,
+    44.4,
+    379.2
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "19. • Arkadaşı ansızın bayılınca ne yapacağını bilemedi. • Baloda giydiği elbiseye tüm sınıf bayıldı. • Saatlerdir yürüyünce susuzluktan bayılmıştım. • İddiayı kaybedince yemek için çok para bayıldı. • Şarkıcının son şarkısına dinleyiciler bayıldı. • Hastalığından dolayı sık sık bayılıyordu. • Öyle güzel yemekler hazırlamıştı ki hepsine bayıldım. Yukarıdaki cümlelerde “ bayılmak ” kelimesi kaç farklı anlamda kullanılmıştır? A) 4 B) 5 C) 6 D) 7",
+   "answer": "A",
+   "solved": false
+  }
+ ],
+ "answers_filled": true
+}

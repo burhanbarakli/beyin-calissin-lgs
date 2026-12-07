@@ -1,0 +1,1415 @@
+{
+ "book": {
+  "id": "lgs_tur_fasikul_t1_trabzon",
+  "path": "kaynaklar/Turkce_Soru_Kitabim/03_Calisma_Fasikulleri/8_1_turk_trabzon.pdf",
+  "exam": "LGS",
+  "subject": "tur",
+  "subject_name": "Türkçe",
+  "kind": "fasikul",
+  "kind_name": "Çalışma Fasikülü",
+  "unit": "1. Tema: Erdemler",
+  "code": "",
+  "title": "1. Tema Çalışma Fasikülü (Trabzon ÖDM)",
+  "level": "Öğretici",
+  "rank": 1
+ },
+ "pages": 26,
+ "key_pages": [
+  25
+ ],
+ "questions": [
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p2|q1",
+   "page": 2,
+   "n": 1,
+   "bbox": [
+    23.8,
+    58.2,
+    566.7,
+    260.0
+   ],
+   "num": [
+    29.8,
+    65.2,
+    39.1,
+    79.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "1.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p2|q2",
+   "page": 2,
+   "n": 2,
+   "bbox": [
+    25.8,
+    270.8,
+    561.0,
+    477.7
+   ],
+   "num": [
+    29.8,
+    277.8,
+    39.1,
+    291.7
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "2. (I) Paleolitik (Yontma Taş) Çağ, insanın diğer canlılardan farklılaştığı dönemi temsil eder. (II) Bu çağda insan, ilk aletleri yapar, ateşi bulur, el becerisini ve soyutlama yetisini geliştirir. (III) Kuşları avlayabilmek için ok uçları, dikiş dikebilmek için kemik iğneler icat eder. (IV) Mağara duvarlarına resimler çizer.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p2|q3",
+   "page": 2,
+   "n": 3,
+   "bbox": [
+    25.8,
+    494.5,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    497.5,
+    39.2,
+    511.4
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "3. Metin türleriyle ilgili aşağıdaki açıklamalarla metin türlerini eşleştiriniz. METİNLE İLGİLİ AÇIKLAMA METİN TÜRLERİ Bir kurbağanın, aslanı zekâsıyla alt ettiği kısa ve öğüt verici bir öykü 1. A Anı anlatılmaktadır. Bir şair, çocukluk ve gençlik döneminde yaşadığı önemli olayları 2. B Hikâye anlatmıştır. Aileleriyle birlikte bir çiftlik evinde yaşayan iki kardeşin yaşadıkları bir 3. C Deneme olay anlatılmaktadır. Zamanı verimli kullanmanın önemi kişisel görüşlere dayalı, sade ve 4. D Masal samimi bir dille anlatılmaktadır. E Fabl 1-........ 2-........ 3-........ 4-........ F Şiir",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p3|q4",
+   "page": 3,
+   "n": 4,
+   "bbox": [
+    23.8,
+    58.2,
+    552.4,
+    353.9
+   ],
+   "num": [
+    29.8,
+    65.2,
+    39.1,
+    79.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "4. “ Tutmak ” sözcüğünün anlamlarıyla örnek cümleleri eşleştiriniz. ANLAMLAR ÖRNEK CÜMLELER 1 Bağlamak Tuttuğumuz balıkları tekrar denize atıyorduk. 2 Biriktirmek Sütler kaymak tutunca kaymağı kaşıkla aldım. 3 Sunmak Oğlum, misafirlere çikolata veya şeker tutar mısın? 4 Başlamak Otobüs beni tuttu, biraz mola verelim. 5 Avlamak Şapkadan tut da ayakkabıya kadar ben alacağım sana. Harçlıklarından artakalan parayı bisiklet almak için 6 Hasta etmek tutuyordu.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p3|q5",
+   "page": 3,
+   "n": 5,
+   "bbox": [
+    25.8,
+    402.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    405.4,
+    39.1,
+    419.2
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "5. “ Çıkmak ” sözcüğünün anlamları ve kullanıldığı cümleler verilmiştir. Bu cümleleri verilen anlamlarla eşleştiriniz. ANLAMLAR ÖRNEK CÜMLELER 1 İçeriden dışarıya varmak, gitmek a. Tedavisi tamamlanınca hastaneden çıkmış. 2 Elde edilmek, sağlanmak b. Yeni evimizden çıkıp eski evimize döndük. Bir meslek veya bilim kurumunda 3 c. Yorgun adımlarla konaktan çıktık. okuyup yetişmek, mezun olmak Bulunduğu yeri bırakıp başka yere 4 ç. Bu görüşmemizden önemli bir sonuç çıkmadı. geçmek, taşınmak 5 Süresi dolduğunda ayrılmak",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p4|q6",
+   "page": 4,
+   "n": 6,
+   "bbox": [
+    23.1,
+    58.2,
+    536.7,
+    306.7
+   ],
+   "num": [
+    29.1,
+    65.2,
+    38.4,
+    79.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "6. “Hayal ürünü” veya “gerçek” ifadelerini boş bırakılan yerlere uygun bir şekilde yazınız. Karganın büyük bir parça peynir bulması ............................................ bir olaydır. Kurnaz tilkinin kargaya güzel sözler söylemesi .............................................. bir olaydır. Karganın şarkı söylemesi ....................................... bir olaydır. Karganın peyniri ağzından düşürmesi .......................................... bir olaydır. Tilkinin peyniri kaçırıp kargaya öğüt vermesi .......................................... bir olaydır.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p4|q7",
+   "page": 4,
+   "n": 7,
+   "bbox": [
+    26.5,
+    357.0,
+    587.3,
+    775.7
+   ],
+   "num": [
+    30.5,
+    360.0,
+    39.8,
+    373.9
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "7. Parçada boş bırakılan yerleri aşağıdaki deyimlerden uygun olanlarla tamamlayınız. burnu Kaf Dağı’nda olmak göbek atmak bir ayağı çukurda olmak çürük tahtaya basmak can yakmak gönlünü almak içi sızlamak İçinde bulunduğumuz durumu en iyi şekilde anlatmak ve anlam akıcılığını sağlamak amacıyla deyimlerden yararlanırız. Örneğin “kibirlenmek, başkalarına üstten bakmak” anlamında ..........................................................deyimi, “çok yaşlanmış, yaşayacak az zamanı kalmış olmak” anlamında ..................................................................deyimi, “bir şey ya da kişi ",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p5|q8",
+   "page": 5,
+   "n": 8,
+   "bbox": [
+    22.3,
+    58.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.3,
+    65.2,
+    37.7,
+    79.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "8. Aşağıdaki paragrafları, bu paragraflarda kullanılan anlatım biçimiyle eşleştiriniz. Yazın hükmü sona erm ඈş; kış, grඈ pelerඈnlඈ elçඈlerඈnඈ çoktan göndermඈştඈ. Evlerඈn bacalarından çıkan dumanlar bulutlara ulaşıp kucaklaşıyor gඈbඈydඈ. Dallara ඈnatla tutunan bඈrkaç sarı yaprak da 1 rüzgârın öfkesඈnden nasඈbඈnඈ almış, havada daඈreler çඈzerek toprağa kavuşuyordu. Sokakların azılı düşmanları kedඈ ve köpekler bඈle ateşkes ඈlan etmඈş, başlarını sokacak sıcak yerler aramaya başlamışlardı. TARTIŞMACI ANLATIM ......... Hayvan türler ඈnඈn çoğu, sürü olarak adlandırılan büyük gruplar hâlඈnde yaşar. Hay",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p6|q9",
+   "page": 6,
+   "n": 9,
+   "bbox": [
+    23.8,
+    58.2,
+    564.9,
+    300.6
+   ],
+   "num": [
+    29.8,
+    65.2,
+    39.1,
+    79.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "9. Benim köyüm çok eski bir yerleşim yeri. İsa’dan önce iki binli yıllara kadar gidiyor. Bu kadar eski bir yerleşim yeri olmasının sebebi coğrafi konumu olmalı. Sözünü ettiğim köy, yaklaşık bin rakımın altındaki derin vadileri ve geçitleriyle Erzurum’u Karadeniz’e bağlayan yolun kavşağında bulunuyor. Erzurum’a yetmiş kilometre uzaklıkta olmasına rağmen kültürel dokusunda, yaşam biçiminde ve dilinde her iki bölgenin etkisi var. Burayı ilginç kılan, Erzurum’un yüksek platolarının aksine burada pek çok çeşit meyve ve sebzenin yetişiyor olması.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p6|q10",
+   "page": 6,
+   "n": 10,
+   "bbox": [
+    25.8,
+    342.8,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    345.8,
+    44.7,
+    359.7
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "10. Aşağıdaki paragraflarda kullanılan anlatım biçimlerini verilen boşluğa yazınız. İnsanlar, doğayı bilinçsizce kullanmanın karşılığını Bitkiler, besinlerini üretmek için güneş ışığına görmeyeceğini sanır. Oysa doğa, intikamını yavaş gereksinim duyar. Güneşten elde edilen enerjinin yavaş alır. Canlı türleri zamanla azalır, toprak kullanıldığı sürece fotosentez denir. Bitkiler de zamanla verimliliğini kaybeder; soluduğumuz kirli etobur canlılara besin olarak bu enerjiyi aktarır. Bu hava, içtiğimiz su zehir olur... Kaybetmeden önce canlılar da diğerlerince yenir ve zincir bu şekilde elimizdekin",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p7|q11",
+   "page": 7,
+   "n": 11,
+   "bbox": [
+    22.3,
+    58.2,
+    575.1,
+    394.1
+   ],
+   "num": [
+    29.8,
+    65.2,
+    44.1,
+    79.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "11. Cümlelerde geçen fiilimsileri bulmacada yer alan ilgili kutucuklara, ilk kutucuktan başlayacak şekilde soldan sağa yazınız ve koyu renkli kutucuklardaki harflerden oluşan anahtar kelimeyi bulunuz. 1 2 Anahtar Sözcük 3 4 5 6 1) Fedakâr, cefakâr annem hiç usanmadan çocukları için çabalıyordu. 2) Sahilde kalan son gemi de kalktı bu limandan. 3) Hocamız bize nasihat etmeye bayılırdı. 4) Ölesiye seviyorum vatanımı. 5) Saati kurmaya geldim, dedi lakin daha beter bozdu. 6) Bilgili vezir, gelenleri bir güzel ağırladı.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p7|q12",
+   "page": 7,
+   "n": 12,
+   "bbox": [
+    24.3,
+    435.0,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.3,
+    438.0,
+    43.2,
+    451.8
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "12. Aşağıdaki kutucuklara, cümlelerde yer alan isim-fiilleri ve sıfat-fiilleri yazınız. ( Bir kutucuğa birden fazla fiilimsi yazılabilir. Cümlelerde birden fazla fiilimsi yer alabilir.) İSİM-FİİLLER SIFAT-FİİLLER Köye yaklaşmanın heyecanıyla, evlerin pencerelerinden süzülen ışıkları gökyüzünden bizim için inen birer yıldıza benzetmiştik. Küçük çocuklar genellikle kendi hayal güçleri çerçevesinde hikâyeler uydurmayı seviyor. Uzmanlar zihin teorisi gelişiminin genellikle üç yaşına kadar hayli ilerlediğini ve çocukların altı aydan itibaren aldatıcı davranışlar sergilediğine dair kanıtlar olduğunu",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p8|q13",
+   "page": 8,
+   "n": 13,
+   "bbox": [
+    22.3,
+    58.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.3,
+    65.2,
+    43.2,
+    79.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "13. Güneş doğarken kuşlar, diğer kuşlara: “Ben de buradayım.” demek için şakır. İstisnasız her gün yineledikleri bu şarkıya “şafak korosu” denir. İnsan bildiği onca kelimeye rağmen bir diğerine “Günaydın!” demekten aciz... Metindeki bazı sözcüklerin anlamları “ , , , ” simgeleriyle verilmiştir. Gücü bir işe yetmez olanın durumu, güçsüzlük Tek veya çok sesli olarak yazılmış bir müzik eserini uygulamak için bir araya gelen topluluk Bir işi bir kez daha yapmak, tekrar etmek Güneş doğmadan az önce beliren aydınlık Bu sözcükleri metinden bularak bulmacaya yerleştiriniz. Numaralanmış kutularda yer a",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p9|q14",
+   "page": 9,
+   "n": 14,
+   "bbox": [
+    22.3,
+    58.2,
+    543.1,
+    480.2
+   ],
+   "num": [
+    29.8,
+    65.2,
+    44.7,
+    79.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "14. Saatler ilerleyince ekipler aramaya son verdiler. Görmez gözleri daha da bozulmuştu. Ürperen ceylanın yanımızdan kaçışını görmeliydiniz. Büyük şairi dinleyen hiç kimse kendini gülümsemekten alıkoyamazdı. Bu işi bitirememek de var. Geçmiş zaman olur ki hayali cihan değer. Sözleşmeleri sonlandırılan çalışanlar yeni iş arayışına girdiler. Sevgi, bir başkasına yoğun duygularla bağlanma demektir. Bu cümlelerdeki altı çizili fiilimsileri türlerine uygun yerlere yazınız. SIFAT-FİİLLER İSİM-FİİLLER",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p9|q15",
+   "page": 9,
+   "n": 15,
+   "bbox": [
+    24.3,
+    519.3,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.3,
+    522.3,
+    43.2,
+    536.2
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "15. Aşağıdaki cümleleri öznel ve nesnel oluşlarına göre inceleyerek uygun kutucukları işaretleyiniz. CÜMLELER ÖZNEL NESNEL Dağ ile deniz arasında kurulmuş kentlerin doğal bir cazibesi vardır. Torosların ormanlık yamaçlarından Akdeniz’in turkuaz sularına bakan Alanya’nın doğal güzellikleri zengin tarihî birikimini tamamlıyor. Antalya’nın 135 km doğusunda yer alan ilçe, Troya Savaşı’ndan sonra Anadolu’ya dağılan kavimlerin yurdu olmuş. Bizans Dönemi’nde “güzel dağ” anlamına gelen “Kolonoros” adıyla anılmış.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p10|q16",
+   "page": 10,
+   "n": 16,
+   "bbox": [
+    22.3,
+    58.2,
+    575.1,
+    180.6
+   ],
+   "num": [
+    29.8,
+    65.2,
+    44.7,
+    79.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "16. Kültür; okumak, anlamak, görebilmek, görebildiğinden anlam çıkartmak, uyanık davranmak, düşünmek, zekâyı eğitmektir. Atatürk’ün bu sözü hangi sorunun cevabıdır? İşaretleyiniz. ( ) Kültürün kapsam alanı nedir? ( ) Kültür nedir? ( ) Kültürlü insanın nitelikleri nelerdir?",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p10|q17",
+   "page": 10,
+   "n": 17,
+   "bbox": [
+    25.8,
+    200.4,
+    573.9,
+    482.8
+   ],
+   "num": [
+    29.8,
+    204.8,
+    44.7,
+    218.7
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "17. Bizim evimiz, mahallede neredeyse bahçesi olan tek evdi. Ve o bahçede, dedemin evin temelini atarken diktiği, annemin hemen hemen her gün suladığı, yazın kavurucu sıcağından kaçıp gölgesinde kardeşim Mehmet ile oyunlar oynadığımız, kalınca dallarına salıncaklar kurduğumuz kocaman bir erik ağacı vardı. Sonra her gün ellerimle beslediğim arkadaşlarım, sırdaşlarım, zaman zaman körpe kanatlarıyla bir anlık da olsa uçabilmenin tadına varmak isteyen civcivler, pamuk kadar narin bedenleriyle tavşanlar... Erik ağacının gölgesinde ellerimi parçalama pahasına yaptığım kümes, hepsi için sıcacık bir y",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p10|q18",
+   "page": 10,
+   "n": 18,
+   "bbox": [
+    24.3,
+    505.8,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.3,
+    508.8,
+    43.2,
+    522.7
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "18. Kitap okumanın bir boş zaman uğraşı olduğu düşüncesi kabul edilemez. Çocukluğumda okuduğum nice Jules Verne (Jül Vern), Kemalettin Tuğcu ya da Gülten Dayıoğlu kitapları bana bambaşka bir âlemin kapılarını açmıştı. O kapıdan içeri girdiğim zaman tanıdığım onlarca yeni arkadaş, onlarca farklı yer, onlarca farklı duygu benim kişiliğimin şekillenmesinde önemli rol oynamıştır. Bu yüzden kitap okuma bir boş zaman uğraşı değil, tam tersine ayrıca zaman ayrılması gereken hayati bir iştir. Aşağıdaki özelliklerden bu metne uygun olanları işaretleyip boş bırakılan yere metnin türünü yazınız. Numarası",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p11|q19",
+   "page": 11,
+   "n": 19,
+   "bbox": [
+    23.8,
+    58.2,
+    573.7,
+    251.1
+   ],
+   "num": [
+    29.8,
+    65.2,
+    44.7,
+    79.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "19. AKREP Hintli bir adam suda bata çıka ilerlemeye çalışan bir akrep görür. Onu kurtarmaya karar verir ve parmağını akrebe uzatır ama akrep onu sokar. Hintli tekrar akrebi sudan kurtarmaya çalışır ama akrep onu tekrar sokar.Yakınlarındaki başka biri ona, sürekli onu sokmaya çalışan akrebi kurtarmaya çalışmaktan vazgeçmesini söyler. Ama Hintli adam şöyle der: “Sokmak akrebin doğasında vardır. Benim doğamda ise sevmek var. Neden sokmak akrebin doğasında var diye kendi doğamda olan sevmekten vazgeçeyim?” Hikâyeye göre Hintli adamın akrebe yardım etmesinin sebebi nedir? ..........................",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p11|q20",
+   "page": 11,
+   "n": 20,
+   "bbox": [
+    25.8,
+    294.7,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    297.7,
+    44.7,
+    311.5
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "20. Komşumun tarlasını yıllardır sürerim. Bu yıl oldukça az ürün aldım. Allah’a şükür ki mısır biraz fazlaydı. Sattım da eve gerekli olan bazı şeyleri alabildim. Amca oğlu beni büyük şehre çağırmıştı da gitmemiştim. Şimdiki aklım olsa bir daha düşünürdüm. Ev ahalisi kalabalık, herkes benden yardım bekliyor. Ben derdimi kime anlatayım? Bugün de aç kalmadık, şükür. Bu bize yeter. Şehre taşındık taşınmasına ama benim dışımda çalışan yok. İş buluruz diye geldiğimiz şehirde 4 çocuk ve eşimle kıt kanaat geçiniyoruz. Köyde olsam asıl işimi yapardım. Yazın buğday, kışın kabak, havuç derken idare ederd",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p12|q21",
+   "page": 12,
+   "n": 21,
+   "bbox": [
+    23.8,
+    58.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    65.2,
+    44.7,
+    79.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "21. Aşağıdaki cümleleri hayal ürünü unsurlar içerecek şekilde tamamlayınız. Yuvasından yemek bulmak için çıkan fare, karşısında kendinden çok daha büyük olan fareyi görür. ........................................................................................................................................................................................ ........................................................................................................................................................................................ ..........................................................",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p13|q22",
+   "page": 13,
+   "n": 22,
+   "bbox": [
+    25.8,
+    556.9,
+    566.1,
+    636.9
+   ],
+   "num": [
+    29.8,
+    560.6,
+    44.7,
+    574.5
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "22 ve 23. soruları metne göre cevaplayınız. Sevg ඈlඈ Annecඈğඈm, İçඈmඈ ısıtan, benඈ mutlu eden mektubunu ustam dün bana bඈr müjdeyle verdඈ. Ben, güzel yüzünün hayalඈyle ඈşඈmඈ yapıyor; desenlerඈ, motඈflerඈ bakır bඈr panoya ඈşlඈyordum. O kadar mutlu oldum kඈ... Annecඈğඈm, vakඈt geçඈrmeden hemen bu mektubu yazıyorum. Köyden ayrılalı altı aydan fazla olmuş. Bu süre ඈçඈnde, belkඈ her ay sඈzlerඈ, köyümüz ‖ Bu mektubu yazan kişinin ruh hâli ile ilgili neler söylenebilir? 22. ...................................................................................................................................................................... ...................................................................................................................................................................... ..............................................................................................",
+   "answer": "",
+   "solved": false,
+   "pre": [
+    {
+     "page": 13,
+     "bbox": [
+      22.3,
+      51.8,
+      506.4,
+      491.6
+     ],
+     "head": [
+      197.9,
+      58.8,
+      400.2,
+      72.7
+     ]
+    }
+   ],
+   "shared": "22-23"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p13|q23",
+   "page": 13,
+   "n": 23,
+   "bbox": [
+    24.3,
+    632.9,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.3,
+    639.9,
+    43.2,
+    653.8
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "22 ve 23. soruları metne göre cevaplayınız. Sevg ඈlඈ Annecඈğඈm, İçඈmඈ ısıtan, benඈ mutlu eden mektubunu ustam dün bana bඈr müjdeyle verdඈ. Ben, güzel yüzünün hayalඈyle ඈşඈmඈ yapıyor; desenlerඈ, motඈflerඈ bakır bඈr panoya ඈşlඈyordum. O kadar mutlu oldum kඈ... Annecඈğඈm, vakඈt geçඈrmeden hemen bu mektubu yazıyorum. Köyden ayrılalı altı aydan fazla olmuş. Bu süre ඈçඈnde, belkඈ her ay sඈzlerඈ, köyümüz ‖ 23.",
+   "answer": "D",
+   "solved": false,
+   "pre": [
+    {
+     "page": 13,
+     "bbox": [
+      22.3,
+      51.8,
+      506.4,
+      491.6
+     ],
+     "head": [
+      197.9,
+      58.8,
+      400.2,
+      72.7
+     ]
+    }
+   ],
+   "shared": "22-23"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p14|q24",
+   "page": 14,
+   "n": 24,
+   "bbox": [
+    23.8,
+    58.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    65.2,
+    44.7,
+    79.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "24. Görselden yararlanarak bir metin oluşturunuz. Metinde kullandığınız anlatım biçimini belirtilen yere yazınız. ......................................................................................................................................................... ......................................................................................................................................................... ......................................................................................................................................................... ........................",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p15|q25",
+   "page": 15,
+   "n": 25,
+   "bbox": [
+    22.3,
+    58.2,
+    293.6,
+    293.3
+   ],
+   "num": [
+    30.5,
+    65.2,
+    45.4,
+    79.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "25. Derviş, servinin altına oturdu, kuşağından neyini çıkardı, üflemeye başladı. Neyin deliklerinden ağaçlar fırladı havaya. Sanki ağaçlar neyin içindeydi de derviş üfledikçe dışarı fırlıyordu. Neyin deliklerinden dağlar, dereler, yollar fırladı havaya. Neyin deliklerinden havaya fırlayan ağaçlar, dağlar, dereler, yollar dünyanın öbür ucunda dağsız, deresiz, yolsuz, ağaçsız bir çöle düştü. Bu metinle ilgili aşağıdakilerden hangisi söylenemez? A) Üçüncü kişi ağzından anlatılmıştır. B) Zaman belli değildir. C) Olağanüstü olaylar vardır. D) Deneme türünde yazılmıştır.",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p15|q26",
+   "page": 15,
+   "n": 26,
+   "bbox": [
+    25.0,
+    337.2,
+    293.6,
+    483.5
+   ],
+   "num": [
+    29.0,
+    340.2,
+    43.9,
+    354.0
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "26. (I) Davullu zurnalı, şaşaalı bir eğlence töreni düzenlendi. (II) Pazarın tam ortasında büyük bir masa kuruldu. (III) Çünkü misafirler devler ülkesinin günlerdir beklenen yöneticileriydi. (IV) Meraklı gözler, tellalın seslenmesiyle misafirlerin geldiği yöne döndü. Bu metinde numaralanmış cümlelerin hangisinde hayal ürünü bir unsur vardır? A) I. B) II. C) III. D) IV.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p15|q27",
+   "page": 15,
+   "n": 27,
+   "bbox": [
+    24.3,
+    556.9,
+    293.5,
+    731.2
+   ],
+   "num": [
+    28.3,
+    559.9,
+    43.2,
+    573.7
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "27. (I) Dur durak bilmeyen arı, gün içerisinde sayısız çiçeğe konuyordu. (II) Onun bu çalışkanlığına hayran olan çiçekler ona ikramda bulunuyordu. (III) Çiçekten çiçeğe uçarken karşısına çıkan bütün hayvanlar, çalışkanlığı karşısında ona hayranlıkla bakıp selam duruyordu. (IV) Çalışkanlığının karşılığını fazlasıyla alan arı, keyfinden şarkı söylemeyi de ihmal etmiyordu. Bu parçada numaralanmış cümlelerden hangisinde hayal ürünü unsurlara yer verilmemiştir? A) I. B) II. C) III. D) IV.",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p15|q28",
+   "page": 15,
+   "n": 28,
+   "bbox": [
+    302.3,
+    62.2,
+    575.1,
+    362.6
+   ],
+   "num": [
+    306.3,
+    65.2,
+    321.2,
+    79.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "28. Ağustos böceği, bütün bir yaz şarkı söyledi avaz avaz, eli böğründe kaldı kış bastırınca. Ortalıkta ne bir sinek ne bir böcek... Komşusuydu karınca, ona gidip “Açım!” dedi; dayanabilmek için gelecek mevsime dek birkaç buğday borç istedi: — İlk harmana kalmaz, öderim; hem de fazlasıyla öderim. Borç vermemek karıncanın âdetiydi. Bu bir kusur, kusursa eğer. Borç isteyene sordu yalnız: — Havalar sıcakken ne iş yaptınız? — Siz belki kızacaksınız bana, gece gündüz şarkı söyledim. — Şarkı mı söylediniz? Oh, ne âlâ; öyleyse oynayın şimdi... Bu metinden aşağıdakilerin hangisine ulaşılamaz? A) Kurgu",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p15|q29",
+   "page": 15,
+   "n": 29,
+   "bbox": [
+    303.6,
+    416.5,
+    587.3,
+    775.7
+   ],
+   "num": [
+    307.6,
+    419.5,
+    322.5,
+    433.4
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "29. Aşağıdaki seçeneklerin hangisinde sıfat-fiil yoktur? A) Korkma, sönmez bu şafaklarda yüzen al sancak; Sönmeden yurdumun üstünde tüten en son ocak. B) Fışkırır ruh-i mücerred gibi yerden na’şım; O zaman yükselerek arşa değer belki başım. C) Bastığın yerleri ‘toprak!’ diyerek geçme, tanı: Düşün altında binlerce kefensiz yatanı. D) Kükremiş sel gibiyim, bendimi çiğner, aşarım. Yırtarım dağları, enginlere sığmam, taşarım.",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p16|q30",
+   "page": 16,
+   "n": 30,
+   "bbox": [
+    22.5,
+    58.2,
+    284.0,
+    460.6
+   ],
+   "num": [
+    28.5,
+    65.2,
+    43.4,
+    79.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "30. Aşağıdakilerden hangisi bir metinde gerçek unsur olarak kullanılabilir? A) B) C) D)",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p16|q31",
+   "page": 16,
+   "n": 31,
+   "bbox": [
+    25.7,
+    495.3,
+    293.6,
+    712.3
+   ],
+   "num": [
+    29.7,
+    498.3,
+    44.6,
+    512.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "31. Günümüz dünyasında bilginin ve teknolojinin gelişme I hızı, dünyanın eskiye göre çok daha hızlı döndüğünü düşündürüyor. Bu gelişme hızına ayak uyduramayanlar II ise üretimde düşük teknoloji kullanan, düşük katma III değerli ürünler üreten ülkeler durumuna düşüyor. IV Bu parçada numaralanmış sözcüklerden hangisi fiilimsi değildir? A) I. B) II. C) III. D) IV.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p16|q32",
+   "page": 16,
+   "n": 32,
+   "bbox": [
+    301.9,
+    62.2,
+    573.7,
+    222.6
+   ],
+   "num": [
+    305.9,
+    65.2,
+    320.8,
+    79.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "32. Aşağıdaki cümlelerin hangisinde hem isim-fiil hem de sıfat-fiil kullanılmıştır? A) Göz görmeyince ne gönül katlanıyor ne de kalp anlamak istiyor. B) Seninle gelecek kişileri bilmek benim için çok önemliydi. C) Ayrılığın hüznünü herkes bilemez, ancak gurbet acısı çekip ailesinden ayrı kalanlar bilir. D) Hakikat, hiçbir zaman şüphe duymayan yürekler ister.",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p16|q33",
+   "page": 16,
+   "n": 33,
+   "bbox": [
+    304.8,
+    277.6,
+    575.1,
+    452.0
+   ],
+   "num": [
+    308.8,
+    280.6,
+    323.7,
+    294.5
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "33. Fiilimsi eki alan bazı sözcükler kalıcı ad olarak kullanıldığı için fiilimsi özelliğini kaybeder. Aşağıdaki cümlelerden hangisinde buna örnek bir kullanım yoktur? A) Yapılan giyecek yardımı sayesinde bu kış soğuk geçmeyecek. B) “Uçurtmayı Uçurmasınlar” adlı kitabı çok beğendim. C) Otoparkta kaybolmuştuk, çıkışı ne kadar arasak da bir türlü bulamadık. D) Bahçeyi çitle sarma işini her nedense bana bıraktı.",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p16|q34",
+   "page": 16,
+   "n": 34,
+   "bbox": [
+    302.8,
+    498.0,
+    587.3,
+    775.7
+   ],
+   "num": [
+    306.8,
+    501.0,
+    321.7,
+    514.9
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "34. Sıfat-fiiller kendilerinden sonra gelen isimleri niteler. Bazı durumlarda ise bu isim düşer ve fiilimsi adlaşır. Buna adlaşmış sıfat-fiil denir. Örnek: Gelen kişiyi hatırladın mı? / sıfat-fiil Geleni hatırladın mı? / adlaşmış sıfat-fiil Aşağıdaki cümlelerin hangisinde adlaşmış sıfat-fiil vardır? A) Mesele uzayınca izin alıp çıkmak zorunda kaldım. B) Geçmiş günleri düşünmektense geleceğe sımsıkı sarılmak gerekir. C) Elindeki içecekleri, eskimiş dolaba bir güzel yerleştirdi. D) Her şeyi kabul ederim lakin bana yapılanları asla.",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p17|q35",
+   "page": 17,
+   "n": 35,
+   "bbox": [
+    22.3,
+    58.2,
+    293.6,
+    279.3
+   ],
+   "num": [
+    28.3,
+    65.2,
+    43.2,
+    79.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "35. Bir insanın okuduğu her şeyi muhafaza etmesini istemek, yediği her şeyi midesinde muhafaza etmesini istemekten farksızdır. Yediği şey onu bedenen, okuduğu şey de zihnen beslemiştir. Nasıl ki beden kendisiyle türdeş olanı hazmederse bir insan da kendisini ilgilendiren, dikkatini çeken şeyi muhafaza edecektir. Bir başka deyişle düşünce sistemiyle örtüşen bilgileri bünyesine alacaktır. Bu metinden aşağıdakilerin hangisi çıkarılabilir? A) Vücudun en temel ihtiyacı beslenmektir. B) Anlaşılır olmayan kitaplardaki bilgiler kalıcı olmaz. C) Sıradan insanların yazıları akılda kalmaz. D) İnsan, ilgi",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p17|q36",
+   "page": 17,
+   "n": 36,
+   "bbox": [
+    24.3,
+    379.7,
+    293.6,
+    638.0
+   ],
+   "num": [
+    28.3,
+    382.7,
+    43.2,
+    396.6
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "36. Kitap bir limandı benim için. Kitaplarda yaşadım. Ve kitaptaki insanları sokaktaki insanlardan daha çok sevdim. Kitap benim has bahçemdi. Hayat yolculuğumun sınır taşı kitaplar. Bir kanat darbesiyle Olemp, bir kanat darbesiyle Himalaya. Ayrı bir dil konuşuyordum çağdaşlarımla. Gurbetteydim. Benim vatanım Don Kişot’un İspanya’sı veya Emma Bovary’nin yaşadığı şehirdi. Sonra Balzac çıktı karşıma. Balzac’ta bütün bir asrı yaşadım. Zaman zaman Vautrin oldum, Rastignac oldum. 4000 kahramanda 4000 kere yaşamak... Metne göre aşağıdakilerden hangisi “ Niçin okumalıyız? ” sorusunun cevabı değildir? ",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p17|q37",
+   "page": 17,
+   "n": 37,
+   "bbox": [
+    305.3,
+    268.1,
+    573.7,
+    372.5
+   ],
+   "num": [
+    309.3,
+    271.4,
+    324.2,
+    285.3
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "37 ve 38. soruları aşağıdaki metne göre cevaplayınız. Telgraflar, çok kısa metinli haberleşme araçlarıdır. Bir haber ya da istek bildirmek, bir kimseyi kutlamak, baş sağlığı dilemek için telgraf çekilebilir. Günümüzde telefon, belgegeçer, çeşitli bilgisayar sistemleri çok yaygınlaştığından telgrafın önemi azalmıştır. Posta idaresi, telgraflardan sözcük sayısına göre ücret alır. Bu nedenle telgrafl ‖ 37. Metinde aşağıdaki sorulardan hangisinin cevabı yoktur? A) Telgraf nedir? B) Telgraf hangi amaçla kullanılır? C) Telgrafı kimler kullanabilir? D) Telgraf kullanırken nelere dikkat edilmelidir?",
+   "answer": "C",
+   "solved": false,
+   "pre": [
+    {
+     "page": 17,
+     "bbox": [
+      325.7,
+      65.0,
+      573.7,
+      260.5
+     ],
+     "head": [
+      331.7,
+      70.2,
+      520.6,
+      84.0
+     ]
+    }
+   ],
+   "shared": "37-38"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p17|q38",
+   "page": 17,
+   "n": 38,
+   "bbox": [
+    303.6,
+    419.5,
+    587.3,
+    775.7
+   ],
+   "num": [
+    307.6,
+    422.5,
+    322.5,
+    436.4
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "37 ve 38. soruları aşağıdaki metne göre cevaplayınız. Telgraflar, çok kısa metinli haberleşme araçlarıdır. Bir haber ya da istek bildirmek, bir kimseyi kutlamak, baş sağlığı dilemek için telgraf çekilebilir. Günümüzde telefon, belgegeçer, çeşitli bilgisayar sistemleri çok yaygınlaştığından telgrafın önemi azalmıştır. Posta idaresi, telgraflardan sözcük sayısına göre ücret alır. Bu nedenle telgrafl ‖ 38. Bu metne göre telgraflarda gereksiz sözcük kullanılmamasının sebebi aşağıdakilerden hangisidir? A) Fiyatının, kullanılan sözcük sayısına göre belirlenmesi B) Kısa metinli haberleşme aracı olması C) Kendine has alfabesi olması D) Kısa istekleri bildirmek için yazılması",
+   "answer": "A",
+   "solved": false,
+   "pre": [
+    {
+     "page": 17,
+     "bbox": [
+      325.7,
+      65.0,
+      573.7,
+      260.5
+     ],
+     "head": [
+      331.7,
+      70.2,
+      520.6,
+      84.0
+     ]
+    }
+   ],
+   "shared": "37-38"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p18|q39",
+   "page": 18,
+   "n": 39,
+   "bbox": [
+    22.3,
+    58.2,
+    293.6,
+    321.4
+   ],
+   "num": [
+    28.3,
+    65.2,
+    43.2,
+    79.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "39. Öğretmen, genç filizlerin dünyasında anne ve babadan sonra gelen en önemli kişidir. Bu kişi bazen anne ve babanın tahtını bile sallayabilir. Öğretmen, kocaman bir bahçenin çiçeklerini itina ile yetiştiren güler yüzlü bahçıvandır. Çiçekleri sevmek, onlara sonsuz ilgiyi ve şefkati sunmak bahçıvanın vazgeçilmezidir. Çiçekler birçok özelliği ile ne kadar da çocuklara benzer. Çocuklar da her şeyden önce çiçekler gibi sevgiye muhtaçtır. Çoğu zaman da ailelerinde göremedikleri bu sevgiyi öğretmenlerinin gözlerinde ararlar. Bu metne getirilebilecek en uygun başlık aşağıdakilerden hangisidir? A) Ba",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p18|q40",
+   "page": 18,
+   "n": 40,
+   "bbox": [
+    24.3,
+    399.6,
+    293.6,
+    685.9
+   ],
+   "num": [
+    28.3,
+    403.2,
+    43.2,
+    417.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "40. (I) Otomobil kullanırken uyuklamak trafik kazalarının önde gelen nedenlerinden biri. (II) Bu sorunu çözmek için otomobil üreticileri çeşitli uyarı mekanizmaları geliştirmeye çalışıyor. (III) Sürücü uyuma belirtisi gösterdiğinde, belirli bir sürenin üzerinde molasız sürüşlerde, arka arkaya şerit ihlali yapılması durumunda otomobilin uyarı vermesi, koltuğun ve direksiyonun titremesi gibi yöntemler bulunsa da bu konuda tam manasıyla başarı elde edilmiş değil. (IV) Sürücüler bu uyarıları dikkate almadığı için kaza riski devam ediyor. Bu metindeki numaralanmış cümlelerle ilgili aşağıdakilerden ",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p18|q41",
+   "page": 18,
+   "n": 41,
+   "bbox": [
+    302.3,
+    63.0,
+    574.0,
+    377.3
+   ],
+   "num": [
+    306.3,
+    67.3,
+    321.2,
+    81.2
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "Eylemin hangi maksada bağlı olarak gerçekleştiğini 41. belirten cümlelere amaç-sonuç cümleleri denir. “Başarılı olmak uğruna her fedakârlığı yapıyor.” cümlesinde “Fedakârlığı yapmanın amacı nedir?” diye sorduğumuzda “başarılı olmak” cevabını alırız. Eylemin yapılış amacını bildirdiği için bu cümle amaç-sonuç cümlesidir. Bu açıklamaya göre; (I) Hızlı hayvanları düşündüğümüzde aklımıza ilk çitalar ya da tazılar gelir. (II) Vücut ölçüleri hızlarına oranlandığındaysa bu rekor Sahra gümüş karıncasına ait. (III) Bu karıncalar sıcaklığın 50 derecenin üstüne çıktığı Sahra Çölü’nde yaşıyor. (IV) Sıcakl",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p18|q42",
+   "page": 18,
+   "n": 42,
+   "bbox": [
+    303.6,
+    432.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    307.6,
+    435.6,
+    322.5,
+    449.4
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "Karşılaştırma cümleleri, en az iki farklı varlığı, olayı, 42. durumu, kavramı birbiriyle örtüşen, birbirine benzeyen ya da karşıt yönleriyle kıyaslayan cümlelerdir. “Bu yıl çok daha planlı ders çalışacağım.” cümlesinde bu yıl ile diğer yıllar planlı çalışma yönünden karşılaştırılmıştır. Bu açıklamaya göre, (I) Carnegie Bilim Enstitüsünden bir grup gök bilimci yaptıkları gözlem sonucunda Satürn’ün 20 yeni uydusunu daha keşfetti. (II) Bu keşfe kadar en fazla uyduya sahip olan gezegen 79 uyduyla Jüpiter’di. (III) Ancak uydu sayısı toplamda 82’ye yükselen Satürn, Jüpiter’i geride bıraktı. (IV) Yen",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p19|q43",
+   "page": 19,
+   "n": 43,
+   "bbox": [
+    22.3,
+    58.2,
+    293.6,
+    222.6
+   ],
+   "num": [
+    28.3,
+    65.2,
+    43.2,
+    79.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "43. Aşağıdaki cümlelerin hangisinde nesnel anlatım yoktur? A) Feride; cana yakın, öz güven sahibi ve samimi bir insandır. B) Romandaki olaylar Anadolu’nun ücra köşelerinde geçmektedir. C) Romanda Kurtuluş Savaşı yılları ile birlikte cumhuriyetin ilk dönemleri de anlatılmaktadır. D) Roman kahramanı, yaşadığı kırgınlıklar nedeniyle İstanbul’u terk etmiştir.",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p19|q44",
+   "page": 19,
+   "n": 44,
+   "bbox": [
+    25.6,
+    280.9,
+    293.6,
+    483.6
+   ],
+   "num": [
+    29.6,
+    284.2,
+    44.5,
+    298.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "44. ( I) Mantar gibi görünen, sarımsı renkte tek hücreli bir canlı keşfedildi. (II) Blob adı verilen bu yeni canlı; ağzı, midesi, gözleri olmamasına rağmen yiyecekleri algılayabiliyor ve yediklerini sindirebiliyor. (III) Bu canlının beyni de yok ama karmaşık bir labirentte ipliksi uzantılarını yayarak yiyeceğini bulabiliyor. (IV) Daha da ilginci iki blob yan yana geldiğinde, edindikleri bilgileri de paylaşarak yiyeceğin olduğu kaynağa doğru yol alabiliyor. Numaralanmış cümlelerden hangisi kanıtlanabilirlik açısından diğerlerinden farklıdır? A) I. B) II. C) III. D) IV.",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p19|q45",
+   "page": 19,
+   "n": 45,
+   "bbox": [
+    24.3,
+    545.3,
+    293.6,
+    677.7
+   ],
+   "num": [
+    28.3,
+    548.3,
+    43.2,
+    562.2
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "45. Kitap okumadan geçirdiğimiz her gün zarardayız - - - - Bu cümlede boş bırakılan yere aşağıdakilerden hangisi getirilirse cümle gerekçe içermez? A) çünkü kitaplar bilgi deposudur. B) bu yüzden kitap okumayı ihmal etmemeliyiz. C) böyle düşünüyorsanız kitap okuyorsunuz demektir. D) onlar bizi tamamlar çünkü.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p19|q46",
+   "page": 19,
+   "n": 46,
+   "bbox": [
+    305.0,
+    62.2,
+    575.1,
+    222.6
+   ],
+   "num": [
+    309.0,
+    65.2,
+    323.9,
+    79.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "46. Yargının gerçekleşmesinin başka bir yargının varlığına bağlandığı cümlelere koşul-sonuç cümleleri denir. Aşağıdakilerden hangisinde koşul-sonuç ilişkisi yoktur? A) Beni dikkatli dinlediğinde her şeyi öğreneceksin. B) Anlamamak için direnirsen sana yardımcı olamam. C) Başarısızlıklarımızı sevmeliyiz çünkü onlardan çok şey öğreniriz. D) İyi bir yazar olmanın ilk şartı çok okumaktır.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p19|q47",
+   "page": 19,
+   "n": 47,
+   "bbox": [
+    303.6,
+    293.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    307.6,
+    296.2,
+    322.5,
+    310.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "47. Spor yapan bireylerin, yapmayanlara oranla çok daha rahat odaklandığı, hafızalarının çok daha gelişmiş olduğu ve algılarının da egzersiz yapmayan kimselere oranla çok daha açık olduğu bilimsel araştırmalar ile kanıtlanmıştır. Düzenli egzersiz sayesinde beynimizdeki dopamin, seratonin, nöradrenalin gibi hormanların salgılanışında artış görülmekte, bu durum beynimizin özellikle hafıza, odaklanma, konsantrasyon gibi işlevlerini daha rahat yerine getirmesine katkı sağlamaktadır. Bu haberde anlatılanlar hangi sorunun cevabı olabilir? A) Spor yaparken nelere dikkat edilmelidir? B) Spor yapmak be",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p20|q48",
+   "page": 20,
+   "n": 48,
+   "bbox": [
+    22.3,
+    58.2,
+    293.1,
+    377.3
+   ],
+   "num": [
+    28.3,
+    65.2,
+    43.2,
+    79.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "48. Yeleli kurtlar, hem bitki hem de hayvan yiyen (hepçil) köpekgil ailesinin Güney Amerika’da yaşayan en büyük türüdür. Meyveler, kemirgenler, tavşanlar, kertenkeleler, kurbağalar, salyangozlar ve kuşlar başlıca besinleridir. 12-15 yıl kadar yaşar. Çayırlar ve çalılıkların bulunduğu ormanlar başlıca yaşam alanlarını oluşturur. Çayırlık yerlerde uzun bacakları sayesinde avlarını yukarıdan görüp hissettirmeden rahatça yakalayabilir. Sürü oluşturmaz, saldırgan değildir. Çiftlik hayvanlarına saldırdıkları düşünüldüğünden insanlar tarafından avlanmaktadır. Ancak at ve koyun gibi hayvanlara saldırı",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p20|q49",
+   "page": 20,
+   "n": 49,
+   "bbox": [
+    24.3,
+    414.4,
+    293.6,
+    756.8
+   ],
+   "num": [
+    28.3,
+    417.4,
+    43.2,
+    431.3
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "49. Peyami Safa, 2 Nisan 1899’da İstanbul’da doğdu. Şair İsmail Safa’nın oğludur. Babası Sivas’ta sürgünde yaşamını yitirdi. Yoksulluk ve 9 yaşında yakalandığı kemik veremi nedeniyle düzenli bir eğitim alamadı. Bir yandan çalışırken bir yandan da kendi kendini yetiştirdi. 13 yaşında hayata atıldı. Posta Telgraf Nezaretinde memur olarak çalıştı. 1914-1918 arasında öğretmenlik yaptı. Babası gibi şair olan amcaları Ahmed Vefa ve Ali Kâmi’nin yönlendirmesiyle edebiyata başladı. Para kaygısıyla yazdığı sıradan yazılarda annesi Server Bedia’nın adından esinlenerek “Server Bedii” takma adını kullandı",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p20|q50",
+   "page": 20,
+   "n": 50,
+   "bbox": [
+    301.4,
+    62.2,
+    574.7,
+    208.6
+   ],
+   "num": [
+    305.4,
+    65.2,
+    320.3,
+    79.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "50. •Elimdeki kitabı bırakıp bulundukları odaya geçtim. •Ne çare ki bizden geçti diye söyleniyor. •Bu konakta geçen güzel anılar artık çok uzaklardaydı. •Eve vardıklarında saat onu geçiyordu. •En güzel yıllarım bu köyde geçmişti. “ Geçmek ” sözcüğü yukarıdaki cümlelerde kaç farklı anlamda kullanılmıştır? A) 2 B) 3 C) 4 D) 5",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p20|q51",
+   "page": 20,
+   "n": 51,
+   "bbox": [
+    303.6,
+    289.7,
+    587.3,
+    775.7
+   ],
+   "num": [
+    307.6,
+    293.1,
+    322.5,
+    306.9
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "51. Kuzey Kıbrıs’ın toplum hayatı, gelenek ve görenekleri doğal güzellikleri gibi çok renklidir. Düğün, sünnet, bayram gibi sosyal törenleri, aile ilişkileri ve ailelerin bir araya gelip çeşitli etkinliklerde bulunması çok önemlidir. Toplumsal dayanışma duygusu çok yüksektir. Kıbrıs Türk toplumunun karakteristik özelliklerinin başında “konuk ağırlama” gelir ki bu, tüm dünyada bilinen geleneksel Türk konukseverliğinin ta kendisidir. Eve gelen misafire önce kahve yapılır. Kahvenin yanında bir bardak da soğuk su vardır. Aradan kısa bir zaman geçince macun ikram edilir. Duruma ve ortama göre ikram",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p21|q52",
+   "page": 21,
+   "n": 52,
+   "bbox": [
+    22.3,
+    58.2,
+    293.6,
+    513.3
+   ],
+   "num": [
+    28.3,
+    65.2,
+    43.2,
+    79.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "52. 1793’te Londra British Museum’a Çin’den gülibrişim ağacı tohumları getiriliyor. Yıllarca sergileniyor; hiçbir kıpırdama, hareket yok... 1940 yılında Londra bombalanıyor ve müzenin botanik bölümüne, tam I da bu tohumların bulunduğu kabine bir parça isabet II ediyor. Kabin paramparça... Haftalar sonra savaş III alanından fidanlar yükseliyor. 150 yıldır uyuyan gülibrişim tohumları yeşermiş... Hayattaysan umut her IV zaman var. Bu parçadaki altı çizili sözcüklerin sözlük anlamları aşağıda karışık olarak verilmiştir. Sözlük Anlamı • Piyango vb. şans oyunlarında kazanma, çıkma, vurma. • Sanat ve",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p21|q53",
+   "page": 21,
+   "n": 53,
+   "bbox": [
+    303.6,
+    62.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    307.6,
+    65.2,
+    322.5,
+    79.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "53. Tartışmacı anlatım, okuyucuyu bir düşünceye inandırmak amacıyla kullanılan anlatım biçimidir. Tartışmacı anlatımda karşıt iki düşünce ele alınabileceği gibi bir düşüncenin iki yönü de ele alınıp işlenebilir. Aşağıdaki metinlerden hangisi tartışmacı anlatıma örnektir? A) Gümüş gibi parlayan bu güzel kaşağının dişlerine baktım. Çok keskin, sivri idi. Biraz köreltmek için duvarın taşlarına sürtmeye başladım. Dişleri bozulunca tekrar denedim. Gene atların hiçbiri durmuyordu. Kızdım. Öfkemi sanki kaşağıdan çıkarmak istedim. B) Tarihçilerin verdiği bilgilere göre, Osmanlı Devleti’ne kahve ilk ol",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p22|q54",
+   "page": 22,
+   "n": 54,
+   "bbox": [
+    23.3,
+    58.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.3,
+    65.2,
+    44.2,
+    79.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "54. Aşağıda bazı toplarla ilgili bilgiler verilmiştir. VOLEYBOL TOPU FUTBOL TOPU İçinde lastik veya benzeri madde vardır. Dış Deriden üretilir. Meşin yuvarlak da denir. Çevresi kısmında ise deri kullanılır. Çevresi 65-67 68-70 cm’dir. Topun içindeki hava basıncı cm’dir. 260-280 gram arası bir ağırlıktadır. santimetrekareye 600-1100 gram arasındadır. HENTBOL TOPU BOVLİNG TOPU Deri veya yapay malzemeden yapılır. Dış Kauçuk, reçine, plastik veya hepsinin kısmı kaygan ve parlak olmamalıdır. Çevresi karışımından yapılır. Üzerinde parmaklar için ve ağırlığı, oynanacağı kategoriye göre değişir. 3 del",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_trabzon|p23|q55",
+   "page": 23,
+   "n": 55,
+   "bbox": [
+    23.1,
+    58.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.1,
+    65.2,
+    44.0,
+    79.1
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "55. Aşağıda bazı kitapların içeriği ile ilgili bilgilere yer verilmiştir. BEYAZ DİŞ SON KUŞLAR Beyaz D ඈş Alaska’nın sert doğa koşullarında “Dünya değ ඈşඈyor dostlarım, günün bඈrඈnde geçen, nefes kesඈcඈ bඈr macerayı anlatıyor. gökyüzünde, güz mevsඈmඈnde artık esmer Köpek ve kurt karışımı bඈr anne ඈle kurt bඈr lekeler göremeyeceksඈnඈz. Günün bඈrඈnde babanın yavrusu olarak dünyaya gelen yol kenarlarında, toprak anamızın koyu yeşඈl Beyaz Dඈş, doğduğu günden ඈtඈbaren saçlarını da göremeyeceksඈnඈz. Bඈzඈm ඈçඈn farklılığının gölgesඈnde bඈr hayat sürmeye değඈl ama çocuklar, sඈzඈn ඈçඈn kötü olacak. baş",
+   "answer": "B",
+   "solved": false
+  }
+ ],
+ "answers_filled": true
+}

@@ -23,6 +23,20 @@ Bu belge, Beyin Çalışsın'ın hangi kaynakları kullandığını, öğrenci v
 - **Etiketler:** Konu, beceri, rol ve 1–5 zorluk etiketleri Claude'un tahminidir. Bir soru birden çok kazanım kullanıyorsa `ek konu` (`topics2`) etiketi de vardır.
 - **Cevaplar:** Cevaplar ya kaynağın cevap anahtarından gelir ya da Claude tarafından çözülür. Claude'un çözdüğü cevaplar ekranda `*` ile işaretlidir; kontrol edin.
 
+## 1b. Türkçe Soru Kitabım (Beyin Türkçe, 2.11.0)
+
+`kaynaklar/Turkce_Soru_Kitabim/` altındaki MEB (ODSGM) açık kaynakları. Sorular bu PDF'lerden kırpılır.
+
+| Tür | Kaynak | Soru | Rol |
+|---|---|---|---|
+| Çalışma fasikülleri (30 kitapçık, 8 tema) | odsgm.meb.gov.tr (il ÖDM'leri) | ~1590 madde | Öğretici; etkinlik ve test, bir kısmı cevaplı |
+| LGS Çalışma Kitabı Türkçe 2026 (8 tema) | odsgm.meb.gov.tr | 495 | Pekiştirme ve zorlayıcı, cevaplı |
+| LGS Türkçe 2019–2026 (aynı kitabın sonu) | odsgm.meb.gov.tr | 160 | Zorlayıcı, cevaplı |
+
+- Kazanım Kavrama Testleri de indirildi; soruları çalışma kitabının tema bölümlerinde aynen bulunduğu için indekse girmez.
+- Ortak metinli sorularda metin, görsele ve PDF'e sorunun üstünde eklenir.
+- Ayrıntı ve indirme adresleri: `kaynaklar/Turkce_Soru_Kitabim/README.md`.
+
 ## 2. Basılı kitap indeksleri: sistemde soru yok, yalnızca adres var
 
 Öğrencinin elinde basılı olarak bulunan soru bankaları sisteme **alınmadı**. Bunlar lisanslı ve şifreli uygulamalarda

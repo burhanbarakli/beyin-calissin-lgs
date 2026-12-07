@@ -1,0 +1,1365 @@
+{
+ "book": {
+  "id": "lgs_tur_meb_kitap_t7",
+  "path": "kaynaklar/Turkce_Soru_Kitabim/01_MEB_LGS_Calisma_Kitabi/7_Tema_Doga_ve_Evren.pdf",
+  "exam": "LGS",
+  "subject": "tur",
+  "subject_name": "Türkçe",
+  "kind": "meb_kitap",
+  "kind_name": "MEB Çalışma Kitabı",
+  "unit": "7. Tema: Doğa ve Evren",
+  "code": "",
+  "title": "MEB LGS Çalışma Kitabı Türkçe 7. Tema (Doğa ve Evren)",
+  "level": "LGS",
+  "rank": 3
+ },
+ "pages": 24,
+ "key_pages": [],
+ "questions": [
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p2|q1",
+   "page": 2,
+   "n": 1,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    158.9
+   ],
+   "num": [
+    27.8,
+    40.6,
+    35.8,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "1. Deyimler sözlerimizin anlaşılmasını kolaylaştıran, anlatımı renklendiren ve dakikalarca konuşarak ifade edemeyeceği- miz fikirleri bir çırpıda dile getiren kalıplardır. Bu kalıplar dilimize yerleşmiştir ve anlamları hemen herkes tarafından bili- nir. Örneğin kötü niyet ve eylemlerin, sahibine zarar verdiği durumlarda - - - -, küçük bir iyilik yapılmak istenirken büyük zararlar verildiğinde - - - -, bir şeyi bildiği hâlde bilmiyormuş gibi görünen kişileri anlatmak için - - - - deyimini kullanırız. Aşağıdakilerden hangisi bu metinde boş bırakılan yerlerden herhangi birine getirilemez? A) çizm",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p2|q2",
+   "page": 2,
+   "n": 2,
+   "bbox": [
+    23.8,
+    208.7,
+    549.9,
+    752.9
+   ],
+   "num": [
+    27.8,
+    211.7,
+    35.8,
+    225.6
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "2. 10 TL’lik banknotta portresi yer alan, matematik konusunda yaptığı çalışmalarla dünyaca ün kazanmış olan Ord. Prof. Dr. Cahit Arf’ı tanıyor muyuz? Beşinci sınıftayken tanıştığı “Arf Değişmezi” ve “Arf Halkaları” genç bir öğretmen sayesinde olarak anılan çalışmaların yanı sıra “Hasse-Arf Teoremi”ni matematikle ilgilenmeye başladı. de matematik bilimine kazandırdı. Lisede, okul arkadaşlarının Geometri problemlerinin çözemediği matematik cetvel ve pergel sorularını çözüyordu. yardımıyla çözülebilirliği konusunda çalışmalar yaptı. Fransa’da Türkiye Bilimsel ve Teknik yükseköğrenimini Araştırma ",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p3|q3",
+   "page": 3,
+   "n": 3,
+   "bbox": [
+    21.8,
+    33.6,
+    489.6,
+    295.7
+   ],
+   "num": [
+    27.8,
+    40.6,
+    35.8,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "3. Aşağıda bazı söz sanatlarının açıklaması verilmiştir: • Teşhis (kişileştirme), insan dışındaki varlıklara insana ait özellikler verme sanatıdır. • Mübalağa (abartma); bir niteliği, olduğundan çok üstün veya aşağı gösterme sanatıdır. • Tezat (karşıtlık), birbirine zıt kavram veya durumların bir arada kullanılmasıyla oluşan sanattır. • İntak (konuşturma), insan dışındaki bir varlığın konuşturulmasıyla oluşan sanattır. Aşağıdakilerin hangisinde, açıklaması verilen sanatlardan herhangi birine yer verilmemiştir? A) Gözümde bir damla su, deniz olup taşıyor Çöllerde kalmış gibi yanıyor, yanıyorum ",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p3|q4",
+   "page": 3,
+   "n": 4,
+   "bbox": [
+    23.8,
+    414.4,
+    542.3,
+    706.6
+   ],
+   "num": [
+    27.8,
+    417.4,
+    35.8,
+    431.3
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "4. Cömertlik ve yardım etmede Akarsu gibi ol Şefkat ve merhamette Güneş gibi ol Başkalarının kusurunu örtmede Gece gibi ol Hiddet ve asabiyette Ölü gibi ol Tevazu ve alçak gönüllülükte Toprak gibi ol Hoşgörülükte Deniz gibi ol Ya olduğun gibi görün Ya göründüğün gibi ol Aşağıdaki atasözlerinden hangisi Mevlâna’nın bu metindeki öğütlerinden herhangi biriyle ilgili değildir? A) Öfkeyle kalkan, zararla oturur. B) Sana taşla vurana sen ekmekle dokun. C) Ağacın meyvesi olunca başını aşağı salar. D) Baca eğri de olsa dumanı doğru çıkar.",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p4|q5",
+   "page": 4,
+   "n": 5,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    447.6
+   ],
+   "num": [
+    27.8,
+    40.6,
+    35.8,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "5. Besinler, mineral içeriğine göre asitli ve alkali olarak sınıflandırılmaktadır. Bir besinin asit ve alkali derecesini belirtmek için pH cetvelindeki 0-14 arası değerler kullanılır. Bu cetvele göre sınıflandırılan besinlerin bazı özellikleri aşağıda ve- rilmiştir. • 4-7 arası pH değerlerine sahip besinler: Asitli olarak adlandırılan bu besinler, fazla tüketildiğinde vücut di- rencini düşürür. Vücut, dengeyi sağlayabilmek için kemik ve kaslardan magnezyum, kalsiyum, çinko gibi alkali mineralleri kullanmaya ve fazla asidi dokularda depolamaya başlar. Bu da eklem ve kas ağrıları, yorgunluk, saç",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p4|q6",
+   "page": 4,
+   "n": 6,
+   "bbox": [
+    23.8,
+    525.6,
+    574.2,
+    733.8
+   ],
+   "num": [
+    27.8,
+    528.6,
+    35.7,
+    542.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "6. Tokyo Üniversitesinde görev yapan Prof. Dr. Hidesaburo Ueno, 1924’te bir köpek yavrusu bulur ve onu sahiplenir. Köpeğe, Japoncada “sekizinci” anlamına gelen “Haçiko” adını koyar. Safkan akita cinsinden olan Haçiko, her sabah üniversiteye gitmek için evden metroya kadar yürüyen sahibine eşlik eder. Metronun dış kapısına kadar getirdiği sa- hibini uğurlayıp eve döner. Belli bir müddet sonra sahibinin eve dönüşünü de metronun önünde beklemeye başlayan Haçiko, bir yıl boyunca saati şaşırmaksızın her sabah, sahibini metroya kadar götürür; her akşam iş çıkışında da met- ronun önünde karşılar. Bir",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p5|q7",
+   "page": 5,
+   "n": 7,
+   "bbox": [
+    21.8,
+    33.6,
+    539.2,
+    535.3
+   ],
+   "num": [
+    27.8,
+    40.6,
+    35.8,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "7. ÇEVRESEL PERFORMANS İNCELEMESİ RAPORU’NA GÖRE TÜRKİYE 2008 yılındaki Çevresel Performans İncelemesi’nden bu yana Türkiye; hava kirliliği, enerji kullanımı ve su tüketiminin azaltılması konularında ilerleme kaydetti. 11 yılda Türkiye’de kaydedilen gelişmeler şunlardır: Güneş, rüzgâr, jeotermal ve hidroelektrik enerjisinde, kurulu kapasite bakımından dünyanın önde gelen ülkelerinden biri oldu. Yirmi beş hidrolik havza Çevre ile ilgili konular, tespit edildi ve yirmi beş okullarda fen ve sosyal nehir havzası için koruma bilimler dersleriyle eylem planı hazırlandı. ilişkilendirildi. Türk firmal",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p5|q8",
+   "page": 5,
+   "n": 8,
+   "bbox": [
+    23.8,
+    609.2,
+    574.2,
+    754.7
+   ],
+   "num": [
+    27.8,
+    612.2,
+    35.8,
+    626.1
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "8. Kerem, Leyla, Merve, Nihat ve Osman adlı kişiler, A ve B filmlerine gitmiştir. Bu kişilerin gittikleri filmlerle ilgili şunlar bilinmektedir: • Her bir kişi sadece bir filme gitmiştir. • Üç kişi A filmine gitmiştir. • Merve ve Nihat aynı filme gitmiştir. • Leyla ve Osman’ın gittiği filmler farklıdır. Buna göre aşağıdakilerden hangisi kesinlikle B filmine gitmiştir? A) Osman B) Merve C) Kerem D) Leyla",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p6|q9",
+   "page": 6,
+   "n": 9,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    512.6
+   ],
+   "num": [
+    27.8,
+    40.6,
+    35.9,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "9. Desibel, ses şiddetini ölçmek için kullanılan bir birimdir. Uzmanlar, 85 desibel üzerindeki bir sesle sürekli karşı karşıya kalanlarda işitme bozukluğunun oluşabileceği konusunda hemfikir. Aşağıdaki grafikte canlı ve cansız bazı varlıkların çıkardığı seslerin desibeli gösterilmiştir. Havai fişek Jet motoru Sessizlik 140 dB 0 dB Nefes 130 dB 10 dB 20 dB Gök gürültüsü Düşen yaprak 120 dB DESİBEL 30 dB Fısıltı (dB) Trombon 110 dB 40 dB Yağmur Helikopter 50 dB 100 dB Buzdolabı 60 dB 90 dB 70 dB Saç kurutma 80 dB makinesi Konuşma Kamyon Otomobil Bu bilgi ve görselden hareketle aşağıdakilerin han",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p6|q10",
+   "page": 6,
+   "n": 10,
+   "bbox": [
+    23.8,
+    590.6,
+    465.5,
+    734.4
+   ],
+   "num": [
+    27.8,
+    593.6,
+    41.1,
+    607.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "10. • Topkapı Sarayı’nda bulunan bakır pişirme kapları oldukça büyüktür. • Şüphe dolu gözlerle “Dostum, ne’n var; her şey yolunda mı?” diye sordu. • III. Selim, İsmail Dede Efendi’nin bestelerini severek dinlemiştir. Bu cümlelerde kesme işaretinin (’) aşağıdaki işlevlerinden hangisinin örneği yoktur? A) Kişi adlarından sonra gelen saygı ve unvan sözlerine getirilen ekleri ayırmak için kullanılır. B) Özel adlara getirilen durum eklerini ayırmak için kullanılır. C) Bir ek veya harften sonra gelen ekleri ayırmak için kullanılır. D) Seslerin söyleyiş gereği düştüğünü göstermek için kullanılır.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p7|q11",
+   "page": 7,
+   "n": 11,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    167.2
+   ],
+   "num": [
+    27.8,
+    40.6,
+    40.7,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "11. Yazar; zamanının çoğunu araştırmalar yaparak, düşünerek, fikir üreterek, bu fikirleri söyleşilerde topluma anlatarak ge- çirmişti. Küreselleşmeden göçe ve teknolojiye pek çok başlık altında, gençleri ve eğitimi genellemelere başvurmaksızın anlayıp anlatmaya çalışırken, değişen toplumsal yaşamın ancak buralara bakılarak kavranabileceğini hatırlatıyordu. Yaşadığı süre içinde el atmadığı mesele kalmamıştı. Nesli hızla tükenen bilgelerden olan ve bilgisini konuştururken çağını yorumlayan yazar, ömrünün son günlerinde bile, bir öğrenciyle arasındaki tek farkın yaşı olduğunu söyleyebili- yordu. ",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p7|q12",
+   "page": 7,
+   "n": 12,
+   "bbox": [
+    23.8,
+    264.9,
+    571.9,
+    543.1
+   ],
+   "num": [
+    27.8,
+    267.9,
+    41.1,
+    281.8
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "12. 1953 yılında İstanbul’da dünyaya gelen Eşref Armağan, görme yetisi olmadığı ve hiçbir sanat eğitimi almadığı hâlde boyut ve perspektifi (eşya ve nesnelerin uzaktan görünüşü) kullanarak resim çizebiliyor. Sanatçı, çocukluğundan beri vazgeçemediği bu sanat dalında kendisini öyle geliştirmiş ki nesneleri âdeta dokunarak görüyor. Bu özelliğinden dolayı beyin yapısı Harvard Üniversitesinde incelenmiştir. Resimleri Amerika, Çin, İtalya gibi birçok ülkede sergile- nen ünlü ressam belgesellere de konu olmuştur. Dünyanın en ünlü bestecisi ve piyanisti olarak kabul edilen Beethoven, Almanya’nın Bonn",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p7|q13",
+   "page": 7,
+   "n": 13,
+   "bbox": [
+    23.8,
+    621.1,
+    574.2,
+    754.7
+   ],
+   "num": [
+    27.8,
+    624.1,
+    41.1,
+    637.9
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "13. Van Kalesi ve çevresi, Çevre ve Şehircilik Bakanlığınca “nitelikli doğal koruma alanı” olarak tescillendi. Van Çevre ve Şehircilik Müdürü, Ocak 2011’den bu yana Bakanlık bünyesinde on dört kişiden oluşan uzman bir ekiple tabiat varlıkla- rının korunmasına yönelik çalışma yürüttüklerini söyledi. Bu parçada büyük harflerin yazımıyla ilgili aşağıdaki kuralların hangisine örnek olabilecek bir kullanım yoktur? A) Kişi adlarından önce ve sonra gelen unvanlar, saygı sözleri, rütbe adları ve lakaplar büyük harfle başlar. B) Cümle içinde özel adın yerine kullanılan makam veya unvan sözleri büyük ha",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p8|q14",
+   "page": 8,
+   "n": 14,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    175.7
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "14. İkiden fazla eş değer öge arasında virgül bulunan cümlelerde özneden sonra noktalı virgül konabilir. Aşağıdakilerin hangisinde noktalı virgül bu işleviyle kullanılmıştır? A) Sonu gelmeyen çevrim içi toplantılarla geçen, kasvetli ve zor bir yılı geride bıraktık; bazıları bu yılı “gelmiş geçmiş en sıkıntılı yıl” olarak adlandırıyor. B) Kişisel hayatı anlatan metinlerde daha çok açıklayıcı, tartışmacı anlatım; sanatsal metinlerde ise öyküleyici, betim- leyici anlatım kullanılmaktadır. C) Günümüz şiirleri; soyut, gerçeküstü, bilinçaltını yansıtmaya dönük yazıldığı için anlaşılması zor olarak n",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p8|q15",
+   "page": 8,
+   "n": 15,
+   "bbox": [
+    23.8,
+    566.9,
+    388.3,
+    657.4
+   ],
+   "num": [
+    27.8,
+    569.9,
+    41.1,
+    583.7
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "15 ve 16. soruları aşağıdaki metne göre cevaplayınız. 2021 YUNUS EMRE VE TÜRKÇE YILI Türk şiirinin kurucularından ve millî birliğin önemli tutkallarından biri olarak gösterilen Yunus Emre, halkı Hakk'a davet eden bir ahlak ve sevgi eğiticisidir. Yunus Emre, Anadolu’nun her karışını gezen ve yolu Hacı Bektaş Veli'nin dergâhına da uğrayan bir Hak erenidir. Onun Anadolu’da bir misyonu (görev) vardır. ‖ 15. Bu parçadan Yunus Emre ile ilgili aşağıdakilerden hangisi çıkarılamaz? A) Ulusal bütünlüğün sağlanmasında birleştirici bir rol üstlenmiştir. B) Allah aşkını ve doğru davranış kurallarını insanlara öğretmiştir. C) Kişiliği ve şiirleri, yaşadığı çağın dışında da ilgi uyandırmıştır. D) Şiirleriyle toplumsal dil bilincinin oluşmasını sağlamıştır.",
+   "answer": "D",
+   "solved": false,
+   "pre": [
+    {
+     "page": 8,
+     "bbox": [
+      44.6,
+      206.0,
+      475.2,
+      544.4
+     ],
+     "head": [
+      53.6,
+      210.7,
+      304.3,
+      224.5
+     ]
+    }
+   ],
+   "shared": "15-16"
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p8|q16",
+   "page": 8,
+   "n": 16,
+   "bbox": [
+    23.8,
+    676.4,
+    564.8,
+    754.7
+   ],
+   "num": [
+    27.8,
+    679.4,
+    41.1,
+    693.2
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "15 ve 16. soruları aşağıdaki metne göre cevaplayınız. 2021 YUNUS EMRE VE TÜRKÇE YILI Türk şiirinin kurucularından ve millî birliğin önemli tutkallarından biri olarak gösterilen Yunus Emre, halkı Hakk'a davet eden bir ahlak ve sevgi eğiticisidir. Yunus Emre, Anadolu’nun her karışını gezen ve yolu Hacı Bektaş Veli'nin dergâhına da uğrayan bir Hak erenidir. Onun Anadolu’da bir misyonu (görev) vardır. ‖ 16. Aşağıdakilerden hangisi bu metinde boş bırakılan yerlerden herhangi birine getirilemez? A) Elif okuduk ötürü B) Adımız miskindir bizim C) Geldi geçti ömrüm benim D) Ben gelmedim dava için Pazar eyledik götürü Düşmanımız kindir bizim Şol yel esip geçmiş gibi Benim işim sevi (aşk) için Yaratılanı hoş gör Biz kimseye kin tutmayız Hele bana şöyle gelir Dostun evi gönüllerdir Yaradan’dan ötürü Kamu âlem birdir bize Şol göz yumup açmış gibi Gönüller yapmaya geldim",
+   "answer": "C",
+   "solved": false,
+   "pre": [
+    {
+     "page": 8,
+     "bbox": [
+      44.6,
+      206.0,
+      475.2,
+      544.4
+     ],
+     "head": [
+      53.6,
+      210.7,
+      304.3,
+      224.5
+     ]
+    }
+   ],
+   "shared": "15-16"
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p9|q17",
+   "page": 9,
+   "n": 17,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    187.1
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "17. Polisiye romanların bir numaralı ismi olan yazar, tüm eserlerinde okurlarını benzer bir sırrın peşinde koşturuyor ve her seferinde yanıltmayı başarıyor. Bu cümlede sözü edilen yazarla ilgili, I. Okurları, her eserinde beklenmedik bir durumla karşılaşır. II. Polisiye roman alanında başarılıdır. III. Yapıtlarının hepsinde bir gizem vardır. yargılarından hangileri çıkarılabilir? A) Yalnız I B) I ve II C) II ve III D) I, II ve III",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p9|q18",
+   "page": 9,
+   "n": 18,
+   "bbox": [
+    23.8,
+    265.1,
+    402.3,
+    431.3
+   ],
+   "num": [
+    27.8,
+    268.1,
+    41.1,
+    281.9
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "18. Yüzde ısrar etme doksan da olur İnsan dediğinde noksan da olur Sakın büyüklenme elde neler var Bir ben varım deme, yoksan da olur Hatasız dost arayan, dosttan da olur Aşağıdaki atasözlerinden hangisi bu dizelerde anlatılanlarla ilgili değildir? A) Bir el bir eli yıkar, iki el bir yüzü yıkar. B) İnsan beşer (insanoğlu), kuldur şaşar. C) Kanaat gibi devlet (mutluluk) olmaz. D) El elden üstündür.",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p9|q19",
+   "page": 9,
+   "n": 19,
+   "bbox": [
+    23.8,
+    528.9,
+    574.2,
+    725.9
+   ],
+   "num": [
+    27.8,
+    531.9,
+    41.1,
+    545.8
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "19. I. Kavurucu sıcaklıktaki çöllerde su içmeden yüzlerce kilometre yol katedebilen develer, hörgüçlerinde su değil yağ depolar. Uzun yolculuklar sırasında bu yağ dokusu kullanıldıkça bir miktar su açığa çıksa da develer susuzlukla mücadelede güçlerini vücutlarının diğer uyum becerilerinden alır. II. Diğer canlılarda yağ, vücudun farklı yerlerine yayılarak depolanırken develerde yağın tek bir bölgede toplanması onların daha az terlemelerini sağlar. Gündüz aldıkları ısının bir kısmını gece serinliğinde kaybetmeleri de su ta- sarrufuna katkıda bulunur. On dakika gibi kısa bir sürede yüz litreden",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p10|q20",
+   "page": 10,
+   "n": 20,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    212.2
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "20. Akıllı telefonlar, her geçen gün gelişerek hayatımızı kolaylaştırsa da bazı sağlık sorunlarını beraberinde getiriyor. Bu sorunların en önemli sebebi ise akıllı telefonların yaydığı radyasyon. Her telefonun yaydığı radyasyon değeri (SAR değeri) birbirinden farklı olmakla birlikte cep telefonu ile geçirilen süre, telefon görüşmelerinde kulaklık kullanılması ve telefonun sinyal gücünün seviyesi gibi değişkenler de radyasyona maruz kalma düzeyini etkiliyor. Bu metne göre, I. SAR değeri düşük telefonlar tercih edilmelidir. II. Telefon kullanılırken boyun ve bel duruşuna dikkat edilmelidir. III.",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p10|q21",
+   "page": 10,
+   "n": 21,
+   "bbox": [
+    23.8,
+    408.3,
+    574.2,
+    675.4
+   ],
+   "num": [
+    27.8,
+    411.3,
+    41.1,
+    425.1
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "21. 1. Kaplumbağa 2. Kaplumbağa 3. Kaplumbağa Yukarıda üç farklı kaplumbağanın üstten görünüşü verilmiştir. Bu kaplumbağaların üzerindeki benek sayısı arttıkça hızları azalmakta, yaşları artmaktadır. Benekler azaldıkça dalış yetenekleri de artmaktadır. Bu kaplumbağalarla ilgili, I. Dalış yeteneği en düşük olan, birinci kaplumbağadır. II. En hızlı hareket edebilen, ikinci kaplumbağadır. III. En yaşlı kaplumbağa, üçüncü kaplumbağadır. IV. Dalış yeteneği en fazla olan, en genç kaplumbağadır. çıkarımlarından hangileri doğrudur? A) I ve III B) I ve IV C) II ve III D) II ve IV",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p11|q22",
+   "page": 11,
+   "n": 22,
+   "bbox": [
+    21.8,
+    33.6,
+    576.5,
+    510.0
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "22. Aşağıda Türk Dil Kurumunun bir ilanı verilmiştir. Ç Q tasarım canlandırma Ş komplike oturum X sözsüz on-line seans enstrümantal karmaşık çevrim içi dizayn animasyon Yabancı dillerden alınmış sözcüklere Türkçe karşılık bulma çalışmalarına geniş katılım sağlamak ve katkısı olabilecek herkesin görüşlerini almak amacıyla önerilerinizi bekliyoruz. Bu hafta sizlerden Türkçe karşılıklarını bulmanızı beklediğimiz sözcükler ve bunların anlamları aşağıda verilmiştir. I. Check-up : Sağlık yönünden yapılan genel yoklama. II. İnovasyon : Değişen koşullara uyabilmek için toplumsal, kültürel ve yönetimse",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p11|q23",
+   "page": 11,
+   "n": 23,
+   "bbox": [
+    23.9,
+    587.2,
+    574.3,
+    753.4
+   ],
+   "num": [
+    27.9,
+    590.2,
+    41.1,
+    604.1
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "23. Zengin kütüphanesi olan evlerde kitap okuyarak kendini geliştiren çocukların okuma, anlama, yorumlama becerilerinin arttığı ve zihinsel gelişimlerinin olumlu yönde ilerlediği biliniyor. Peki, - - - - Yapılan bir araştırmaya göre çok kitap oku- yan kişiler, yaşlılık dönemlerinde daha az bilişsel gerileme gösteriyor. Çocukluktan itibaren kitaplarla haşır neşir olmak, beyinde uzun süreli zihinsel koruyuculuk sağlıyor. Ayrıca küçükken bol bol kitap okumanın, bireyleri spor yapma ve iyi beslenme konusunda bilinçlendirdiği düşünülüyor. Bu parçada boş bırakılan yere aşağıdaki sorulardan hangisi g",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p12|q24",
+   "page": 12,
+   "n": 24,
+   "bbox": [
+    21.8,
+    33.6,
+    584.3,
+    638.8
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "24. Üç salonu bulunan bir spor tesisinin, yaş gruplarına göre aylık kullanım bilgileri aşağıdaki tabloda verilmiştir. Salonlar Çocuk (14-18 yaş arası) Genç (19-23 yaş arası) Yetişkin (24 yaş ve üzeri) Benç pres ⁕ ⁕ Koşu bandı ⁕ Yatay bisiklet ⁕ Koşu bandı ⁕⁕ ⁕ Eliptik bisiklet Kelebek A - Spor Aletleri Salonu ⁕⁕ ⁕⁕ ⁕⁕ Dikey bisiklet Yatay bisiklet Dikey bisiklet ⁕⁕ ⁕⁕ ⁕⁕ Dambıl Kelebek İstasyon B - Havuz ⁕ 14 gün ⁕ 20 gün ⁕ (Üyelerin 1 ay içinde en fazla 7 gün ⁕⁕ yararlanabilecekleri gün sayısı ⁕⁕ ⁕⁕ 5 gün 3 gün 8 gün verilmiştir.) C - Branş Sporları Salonu Jimnastik Masa tenisi Hentbol (Üyele",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p13|q25",
+   "page": 13,
+   "n": 25,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    245.7
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "25. Bitkiler oldum olası dikkatimi çekmiştir. Nerede daha önce görmediğim bir bitkiye rastlasam hemen adını, özelliklerini, türünü araştırma ihtiyacı hissederim. Bu araştırmalarım esnasında öğrendiğim kimi bitki isimleri beni hayli neşelendirir. Hayret, bu bitkiye neden böyle bir ad verilmiş, diye sorarım kendime. Örneğin küçük, mavi bir çiçek “unutmabeni” adıyla anılır. Bu güzelliği görüp de unutmak mümkün mü? Dokunulduğunda yapraklarını kapattığı için olsa gerek bir başka- sının namı “küstüm otu”dur. Peki, Akdeniz’de yetişen ve köklerinden kırmızı boya elde edilen “havacıva”ya ne demeli? Kar",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p13|q26",
+   "page": 13,
+   "n": 26,
+   "bbox": [
+    23.8,
+    294.1,
+    574.2,
+    470.2
+   ],
+   "num": [
+    27.8,
+    297.1,
+    41.1,
+    310.9
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "26. İnsan yıllar içinde mesleğiyle bütünleştiği için kendisini herhangi bir iş yapmıyormuş gibi hissediyor ve farklı uğraşlar bulmak istiyor. Ben de psikolog olmama rağmen kendime uğraş olarak roman yazmayı seçtim. Psikoloji -ben aksini istesem de- romanlarıma kaçınılmaz olarak yansıyor. Olayları tasarlamadan yazdığım için karakterlerin ne yapacak- larını bilmiyorum. Roman başlangıçta ağır ilerliyor, sonra neredeyse onun peşinden koşuyorum. Sabaha karşı uyanıp bilgisayar başına geçtiğim ve birkaç cümle yazdıktan sonra tekrar yatıp uyuduğum bile oluyor. Bildiğim şu ki roman benim için keyifli b",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p13|q27",
+   "page": 13,
+   "n": 27,
+   "bbox": [
+    23.8,
+    529.9,
+    574.2,
+    752.2
+   ],
+   "num": [
+    27.8,
+    532.9,
+    41.1,
+    546.8
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "27. Üzerindeki yazılım aracılığıyla veri işleyebilen ve elektrikli cihazların işlevlerini kontrol edebilen çok küçük devrelere mikroçip denir. Mikroçipler, kumun eritilmesiyle elde edilen silikon levhalar üzerine elektronik devrelerin yerleştirilme- siyle oluşturulur. Günlük hayatta kullandığımız bazı teknolojik ürünlerde bulunan bu mikroçiplerin üretim aşamaları aşağıda karışık olarak verilmiştir. I. Cilalanarak ışığa duyarlı materyallerle kaplanan levhaların üzerine morötesi ışık kullanılarak devre desenleri işlenir. II. Kum, yüksek ısıda eritilip arındırılarak ingot adı verilen silikon külç",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p14|q28",
+   "page": 14,
+   "n": 28,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    245.7
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "28. Kendimi bildim bileli çok film izlerim. Bunca filmden ne kalıyor geriye; hangi kareler, hangi diyaloglar, hangi duygu geçişleri kendine bir yer buluyor içimde? Bunların belki en önemlisi hikâyelerin, karakterlerin, diyalogların bir şekilde besliyor olması beni. Filmlerin iç dünyamda bir şeyleri değiştirdiği, bana yeni bakma/görme imkânları kazandırdığı bir gerçek. Bir buçuk iki saat boyunca kilitlendiğim bir filmi izlerken kendi hayatımı bir anlamda askıya alıyor, yaşadığım sı- kıntılardan o an için sıyrılıyorum. Perdeye aksi düşen kahramanlarla özdeşleşiyor, onların acılarını çekiyor, sev",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p14|q29",
+   "page": 14,
+   "n": 29,
+   "bbox": [
+    23.8,
+    278.4,
+    574.2,
+    754.7
+   ],
+   "num": [
+    27.8,
+    281.4,
+    41.1,
+    295.3
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "29. Uyku, NREM ve REM olmak üzere iki evreden oluşur. Kendi içinde üç aşamadan oluşan NREM’in “uykuya dalma” olarak bilinen ilk aşamasında göz hareketleri yavaşlar, istemsiz kas hareketleri gerçekleşir. İkinci aşamada kaslar rahat- lamaya, kalp atışı yavaşlamaya başlar. Üçüncü aşama derin uyku aşamasıdır, bu aşamada vücut kendini onarır. Derin uykunun ardından ikinci aşama tekrar yaşanır. Bu aşamadan sonra REM evresi başlar. Rüya uykusu olarak adlandırı- lan REM evresinde beyin hücreleri yenilenir, gün içinde öğrenilenler hafızaya kaydedilir. NREM ve REM evrelerinden oluşan bu döngü, 8 saatlik",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p15|q30",
+   "page": 15,
+   "n": 30,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    189.7
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "30. (I) Dağ motifi; destandan türküye, kilimlerden halı desenlerine kadar birçok alanda kullanılır. (II) Türkler, bu motiften zengin çağrışımlar çıkarabilmeyi başarmış bir millettir. (III) Sadece türkülerimizi dinlemek bile bu hakikati gözler önüne sermeye yeter. (IV) İnsani duyguların ortaya konduğu hemen her alanda dağ motifi kullanılır, insan bu motifin ifade ettiği gücü önemser. Bu parçada numaralanmış cümlelerle ilgili aşağıdakilerden hangisi söylenemez? A) I. cümle, yüklemdeki yargı gerçekleştiğinden anlamca olumludur. B) II. cümle, yüklemi sonda olduğundan kurallıdır. C) III. cümle, yük",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p15|q31",
+   "page": 15,
+   "n": 31,
+   "bbox": [
+    23.8,
+    326.7,
+    574.2,
+    630.9
+   ],
+   "num": [
+    27.8,
+    329.7,
+    41.1,
+    343.6
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "31. Türkçede satır sonu hece bölünmesiyle ilgili bazı kurallar şu şekildedir: • Kelime içinde yan yana gelen üç ünsüz harften ilk ikisi kendinden önceki ünlüyle, üçüncüsü kendinden sonraki ünlüyle hece kurar. Satır sonu hece bölünmesi yapılırken bu kurala dikkat edilir. • İlk heceden sonraki heceler ünsüzle başlar, bitişik yazılan kelimelerde de satır sonu hece bölünmesi yapılırken bu kurala uyulur. • Kesme işareti satır sonuna geldiğinde yalnızca kesme işareti kullanılır, ayrıca kısa çizgi kullanılmaz. • Heceleri ayırırken satır sonunda ve başında tek harf bırakılmaz. Buna göre aşağıdakilerin",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p16|q32",
+   "page": 16,
+   "n": 32,
+   "bbox": [
+    21.8,
+    33.6,
+    579.7,
+    474.1
+   ],
+   "num": [
+    27.8,
+    40.6,
+    40.9,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "32. Roman türünün doruğa çıktığı 19. yüzyılda, bazı edebiyat eserleri büyük halk kitleleri tarafından takip edilirdi. Charles Di- ckens’ın fasiküller hâlinde yayımlanan romanları merak ve heyecanla beklenir, çıktığı anda kapışılırdı. Sevilen bir roman kahramanının ölümü hâlinde binlerce kişi, gözyaşlarına boğulurdu. Victor Hugo’nun romanları gazetelerde yayımlanır, Tolstoy her romanıyla Rusya’da fırtınalar koparırdı. Bu metinde geçen bazı sözcüklerin anlamları aşağıda verilmiştir. Anlamı verilen sözcükler metinden bulunarak bir bulmaca tablosuna soldan sağa doğru yerleştirilecektir. Anlamlar: ",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p16|q33",
+   "page": 16,
+   "n": 33,
+   "bbox": [
+    23.8,
+    547.7,
+    574.2,
+    683.1
+   ],
+   "num": [
+    27.8,
+    550.7,
+    41.1,
+    564.6
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "33. 1957’den günümüze iletişim ve uzay keşfi gibi farklı amaçlarla uzaya 10 binin üzerinde uydu fırlatıldı. 3 binin üzerinde uydu hâlâ aktif durumda, diğerleri ise ömürlerini tamamladıkları için işlevsiz bir şekilde Dünya yörüngesinde dolaşmak- ta. Bu şekilde başıboş dolaşan uydular “uzay çöplüğü”nü oluşturuyor. Saniyede 8-10 km hızla hareket eden bu uzay çöpleri, görevlerine devam eden uydular için büyük bir tehdit oluşturuyor. Öyle ki 10 cm büyüklüğündeki bir uzay çöpü- nün, görev hâlindeki bir uyduya çarpması tehlikeli binlerce uzay çöpünün daha ortaya çıkmasına yol açabilir. Bu metinde “uz",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p17|q34",
+   "page": 17,
+   "n": 34,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    268.1
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "34. Aşağıdakilerden hangisi, yay ayraç içinde verilen metin türünün özelliklerini yansıtmaz? A) Ankara’daki evimizde, dört duvarı kütüphane kaplı çalışma odasındaki koltuğunda elindeki kitabın sayfalarını karış- tırıyordu babam. Biraz sonra bilgisayarın başına geçerek bir şeyler yazmaya başladı. O esnada ablam odaya usulca girerek elindeki tükenmez kalemleri masaya bıraktı. (Roman) B) Geleneksel tören ve bayramların birçoğu, zaman içerisinde toplumda yaşanan kültürel değişimlere uyum sağlayıp günümüze ulaşmıştır. Ancak kimi tören ve bayramlar bu değişimlere uyum sağlayamadığı için zamanla unut",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p17|q35",
+   "page": 17,
+   "n": 35,
+   "bbox": [
+    23.8,
+    320.7,
+    574.2,
+    514.9
+   ],
+   "num": [
+    27.8,
+    323.7,
+    40.6,
+    337.6
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "35. Kış mevsiminin kırk gün süren en soğuk günlerine “zemheri” denir. Peki, “zemheri” sözcüğünün kökenini biliyor musunuz? “Zem” Farsçada “kış”, “herir” ise Arapçada “uğuldayan” anlamına gelmektedir. Dondurucu soğukların çatılarda uğuldamasın- dan dolayı kışın en soğuk günlerine bu isim verilmiştir. Günümüzde zemheri yerine daha çok “kara kış” sözü kullanılmaktadır. Zemheri, kalıplaşmış birçok söze de konu olmuştur. Kışın ince giysi ile gezen kimseleri iğnelemek için “zemheri zürefası” sözü kullanılır. Bu sözdeki “zürefa” kelimesinin, uzun boyunlu bir hayvan olan “zürafa” ile herhangi bir anla",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p17|q36",
+   "page": 17,
+   "n": 36,
+   "bbox": [
+    23.8,
+    592.9,
+    574.2,
+    754.7
+   ],
+   "num": [
+    27.8,
+    595.9,
+    40.8,
+    609.8
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "36. Yıllardır devam eden kuş gözlem etkinliği “Büyük Gün” bir ay sonra gerçekleşecek. Bu etkinliğin amacı kuş türlerini ta- nıtmak, kuşların göç yolculuklarına dikkat çekmek ve karşılaştıkları zorluklarla ilgili farkındalık oluşturmaktır. Gönüllülük esasına dayalı bu etkinlikte dünyanın çeşitli ülkelerinden, farklı kuş türlerine ilgi duyan katılımcılar kuşları gözlemleyerek ilginç bir deneyim yaşayacak. Üstelik katılımcıların, kuş gözlemi yapmak için belli bir bölgeye gitmesine gerek yok. Çev- relerinde gördükleri kuşları bildirmeleri yeterli. Siz de bu etkinliğe dâhil olmak isterseniz gördüğü",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p18|q37",
+   "page": 18,
+   "n": 37,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    405.6
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "37. Başarı çemberi, kişinin kendi yaşamını bir bütün olarak tanımlamasını sağlar. Bu çemberde motivasyon, öz güven, olumlu düşünme, verimli çalışma ve duygu kontrolü dilimleri yer alır. Çemberin en iç halkası “1”, en dış halkası “10” kabul edilir. Dilimlerdeki her bir bölüm, etki düzeyine göre “1” ila “10” arasında puanlanır. Bu bölümler, verilen puanlara göre boyanır. Örneğin kişi kendisini tanımlarken bir bölüme “2” puan verdiyse o bölümde “1”den başlayarak dışa doğru iki bölümü boyar. Aşağıda Arda, Burak ve Emre’ye ait başarı çemberleri verilmiştir. Ü Ü Ü O L O L O L M M M R R R T O T O T O",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p18|q38",
+   "page": 18,
+   "n": 38,
+   "bbox": [
+    23.8,
+    522.9,
+    574.2,
+    754.7
+   ],
+   "num": [
+    27.8,
+    525.9,
+    41.1,
+    539.8
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "38. Anlatımın üçüncü kişi ağzından yapıldığı bazı metinlerde anlatıcı, okura kahramanın zihninden geçen düşünceleri aktarır. Aşağıdakilerden hangisi bu özellikleri yansıtan bir metindir? A) Yine bir bahar sabahı güneş, geçmiş zamanlardan kalma çitlembik ağaçlarının üstünden doğarken bahçenin kapı- sından içeri girdim. Birkaç adım yürüdüm. Yerlerde çimenler yeşermiş, sıska erik dalları pembe ve beyaz çiçeklerle örtülmüştü. Etrafıma bakınırken çocukluğumdaki o güzel günleri hatırladım. B) Muhsin Çelebi, geniş kemerli açık kapıdan girdi. Başı her zamanki gibi yukarıdaydı. Omuzları dik bir şekilde",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p19|q39",
+   "page": 19,
+   "n": 39,
+   "bbox": [
+    23.8,
+    226.6,
+    396.8,
+    317.1
+   ],
+   "num": [
+    27.8,
+    229.6,
+    41.1,
+    243.5
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "39 ve 40. soruları aşağıdaki parçaya göre cevaplayınız. Isparta’nın Keçiborlu ilçesine bağlı Kuyucak köyü, kıraç arazileri nedeniyle yıllar önce göç vermeye başlamıştı. Ancak köyün kaderi bir bitkiyle tersine döndü. Kıraç topraklarda yetişebilen lavanta çiçeğini keşfederek arazilerine diken Kuyu- caklılar, bu gün yaklaşık 3 bin dekarlık alanda bu bitkiyi üretiyor. Türkiye’deki lavanta çiçeği üreti ‖ 39. Bu parçadan Kuyucak köyü ile ilgili aşağıdakilerin hangisine ulaşılabilir? A) Toprak yapısından dolayı geçmişte nüfus hareketliliği yaşamıştır. B) Üretilen lavanta çiçeğinin bir kısmı yurt dışına gönderilmektedir. C) Topraklarında lavanta çiçeği dışında bitki yetiştirilmemiştir. D) Türkiye’nin lavanta çiçeği ihtiyacını tek başına karşılamaktadır.",
+   "answer": "A",
+   "solved": false,
+   "pre": [
+    {
+     "page": 19,
+     "bbox": [
+      21.8,
+      41.7,
+      578.3,
+      207.6
+     ],
+     "head": [
+      55.0,
+      48.7,
+      314.0,
+      62.6
+     ]
+    }
+   ],
+   "shared": "39-40"
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p19|q40",
+   "page": 19,
+   "n": 40,
+   "bbox": [
+    23.8,
+    353.0,
+    464.6,
+    393.0
+   ],
+   "num": [
+    27.8,
+    356.0,
+    41.1,
+    369.8
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "39 ve 40. soruları aşağıdaki parçaya göre cevaplayınız. Isparta’nın Keçiborlu ilçesine bağlı Kuyucak köyü, kıraç arazileri nedeniyle yıllar önce göç vermeye başlamıştı. Ancak köyün kaderi bir bitkiyle tersine döndü. Kıraç topraklarda yetişebilen lavanta çiçeğini keşfederek arazilerine diken Kuyu- caklılar, bu gün yaklaşık 3 bin dekarlık alanda bu bitkiyi üretiyor. Türkiye’deki lavanta çiçeği üreti ‖ 40. Bu parçada numaralanmış bölümlerin hangisinde yazım yanlışı yoktur? A) I B) II C) III D) IV",
+   "answer": "B",
+   "solved": false,
+   "pre": [
+    {
+     "page": 19,
+     "bbox": [
+      21.8,
+      41.7,
+      578.3,
+      207.6
+     ],
+     "head": [
+      55.0,
+      48.7,
+      314.0,
+      62.6
+     ]
+    }
+   ],
+   "shared": "39-40"
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p19|q41",
+   "page": 19,
+   "n": 41,
+   "bbox": [
+    23.8,
+    428.8,
+    571.6,
+    580.0
+   ],
+   "num": [
+    27.8,
+    431.8,
+    41.1,
+    445.7
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "41. Bilgi: Öznenin yaptığı işten etkilenen ögeye “nesne” denir. Nesne, “belirtili nesne” ve “belirtisiz nesne” olmak üzere ikiye ayrılır. Belirtili nesne, yükleme “neyi, kimi, nereyi” soruları; belirtisiz nesne ise “ne” sorusu sorularak bulunur. (I) Ege türkülerinin ünlü ismi, bağlama ustası Özay Gönlüm meydan sazı ve curada ustalaşmıştır. (II) Gönlüm, tasa- rımını yaptığı “yâren” adlı üç saplı sazıyla televizyon programlarında geniş kitlelere seslenmiştir. (III) Çalıp söylediği Ege türküleri kadar Denizli ağzıyla yaptığı taklitler de ilgi görmüştür. (IV) Sanatçı, aralarında çok meşhur türküle",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p19|q42",
+   "page": 19,
+   "n": 42,
+   "bbox": [
+    23.8,
+    613.8,
+    574.2,
+    754.7
+   ],
+   "num": [
+    27.8,
+    616.8,
+    41.1,
+    630.7
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "42. Aslı, Buse, Ceyda ve Didem pikniğe giderken yanlarına ikisi kedi, ikisi köpek, ikisi yavru, ikisi yetişkin olan Duman, Fındık, Lodos ve Zeytin adlı evcil hayvanlarını da almışlardır. Bu evcil hayvanlarla ilgili bilinenler şunlardır: • Lodos ve Zeytin yavrudur. • Fındık, köpek; Zeytin ise kedidir. • Ceyda’nın evcil hayvanı köpek, Aslı’nınki ise kedidir. • Aslı ve Didem’in evcil hayvanları yetişkindir. Buna göre Buse’nin evcil hayvanı aşağıdakilerden hangisidir? A) Zeytin B) Duman C) Lodos D) Fındık",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p20|q43",
+   "page": 20,
+   "n": 43,
+   "bbox": [
+    21.8,
+    33.6,
+    317.3,
+    190.5
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "43. Aşağıdaki dizelerin hangisinde fiilimsi kullanılmamıştır? A) Bana çarptıkça anlar Yağmur, yağmur olduğunu B) Umudum ceylandır engin ovada Sağ salim geçecek yol arar durur C) Çamlıbel’den Tokat’a doğru Tozlu yolların aktığı ırmak D) Yaprakla kuşun parıltısından Havuzun suyu erguvana döndü",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p20|q44",
+   "page": 20,
+   "n": 44,
+   "bbox": [
+    23.8,
+    291.0,
+    574.2,
+    439.0
+   ],
+   "num": [
+    27.8,
+    294.0,
+    41.1,
+    307.8
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "44. Doğa, insanda harekete geçmek için farklı duygular uyandıran bir etkinlik alanı olarak düşünülmektedir. Çimenlerle kaplı tepenin ardında ne olduğunu görme merakı, nehri takip edip büklümden sonra nehrin nereye doğru aktığını bilme isteği, bir patikadan tepeye çıkma hevesi doğayla ilişki kurmanın en basit yollarıdır. Doğayla sınırlarınızı test etmek için yürürsünüz, koşarsınız ve tırmanırsınız. Bu parçada virgülün aşağıdaki işlevlerinden hangisi kullanılmamıştır? A) Birbiri ardınca sıralanan eş görevli kelime ve kelime gruplarının arasına konur. B) Sıralı cümleleri birbirinden ayırmak için ",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p20|q45",
+   "page": 20,
+   "n": 45,
+   "bbox": [
+    23.8,
+    539.5,
+    403.4,
+    747.2
+   ],
+   "num": [
+    27.8,
+    542.5,
+    41.1,
+    556.3
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "45. Aşağıdaki dizelerin hangisinde yay ayraç içinde verilen söz sanatı yoktur? A) Yeniden okunan bir kitabın dostluğunu taşır dalgalar Yosunlar tanıdık satırlar olur (Benzetme) B) Yükseğinde büyük namlı karın var Alçağında mor sümbüllü bağın var (Karşıtlık) C) Bu yağmur, bu yağmur bir gün dinince Aynalar yüzümü tanımaz olur (Kişileştirme) D) Kazanmak istersen sen de zaferi Gürleyen sesinle doldur gökleri (Konuşturma)",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p21|q46",
+   "page": 21,
+   "n": 46,
+   "bbox": [
+    21.8,
+    33.6,
+    496.2,
+    704.4
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "46. Aşağıdaki grafikte A ülkesinin 2022 yılındaki narenciye ürünleri ihracat miktarı gösterilmiştir. İhracat Miktarı (Bin ton) 5 4 3 2 1 0 Ürünler Limon Mandalina Portakal Greyfurt Bu ülkenin 2023’teki narenciye ürünleri ihracat miktarıyla ilgili bilgiler ise şu şekildedir: • Greyfurt ihracatında 2022’ye göre azalma gözlenmiştir. • 2022’de en çok ihraç edilen ikinci ürün, 2023’te ilk sıraya yükselmiştir. • 2022’de en az ihraç edilen ürün, 2023’te en çok ihraç edilen üçüncü ürün olmuştur. Buna göre A ülkesinin 2023 ihracatının grafikle gösterimi aşağıdakilerden hangisi olabilir? A) B) İhracat M",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p22|q47",
+   "page": 22,
+   "n": 47,
+   "bbox": [
+    21.8,
+    33.6,
+    368.4,
+    184.8
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "47. Aşağıdaki dizelerin hangisinde “deniz” kavramı kişileştirilmemiştir? A) Utandı deniz, durdu önce, Sonra ağır ağır geriledi B) Deniz engin bir sudur, tuzlu, yeşil, dalgalı, Kenarlarını süsler bazı beyaz bir yalı. C) Av peşinde martılar Onlar denizle oynar, deniz onlarla D) Batır beni ey kederlerimin denizi! Faydasız, denizler bile bugün yorgun.",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p22|q48",
+   "page": 22,
+   "n": 48,
+   "bbox": [
+    23.8,
+    206.6,
+    571.8,
+    674.3
+   ],
+   "num": [
+    27.8,
+    209.6,
+    41.1,
+    223.5
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "48. Ekonomi türleri aşağıdaki görselde verilmiştir: Doğrusal Ekonomi Geri Dönüşüm Ekonomisi Döngüsel Ekonomi Ham maddeyi al Ham maddeyi al Ham maddeyi al Üret Üret Üret Geri dönüştür Geri Dönüştür dönüştür Kullan Kullan Kullan At At Tamir et Yeniden kullan ÇÖP ÇÖP Buna göre, ekonomi türlerindeki “Ham maddeyi al ve üret.” aşamalarının gerçekleştiği varsayıldığında aşağıda- kilerden hangisi geri dönüşüm ekonomisinin örneği olabilir? A) Kağan, sürekli reklamı yapılan bir kazağı satın alır. Kazağı uzun bir süre giydikten sonra kendisine küçük gelmeye başladığını görür. Bu yüzden kazağı kardeşine v",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p23|q49",
+   "page": 23,
+   "n": 49,
+   "bbox": [
+    21.8,
+    33.6,
+    369.1,
+    133.8
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "49. Aşağıdaki cümlelerin hangisinde sıfat-fiil vardır? A) Kar tanelerinin yapısı incelendiğinde farklı geometrik şekiller görülür. B) Rüzgârla taşınan devasa toz kütlesi, Amazon’daki bitkileri büyütüyor. C) Doktor, ayağımın röntgenini çekmek için yarım saat kadar uğraştı. D) Ders notlarını çoğaltarak sınıftaki tüm öğrencilere dağıttı.",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p23|q50",
+   "page": 23,
+   "n": 50,
+   "bbox": [
+    23.8,
+    192.3,
+    560.7,
+    754.7
+   ],
+   "num": [
+    27.8,
+    195.3,
+    41.1,
+    209.2
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "50. 2016 Yılı Deniz Suyu Sıcaklık Ortalamaları (°C) 22,1 18,9 17,2 16,4 Akdeniz Ege Marmara Karadeniz Denizi Denizi 2016-2018 yılları denizlerimizdeki ortalama sıcaklık değerleriyle ilgili bilinenler şunlardır: • Sadece Akdeniz’de deniz suyu sıcaklık ortalaması sürekli artış göstermiştir. • Akdeniz haricindeki diğer denizlerimizde en düşük deniz suyu sıcaklığı ortalaması 2017 yılına aittir. Buna göre, denizlerimizdeki 2017-2018 yıllarına ait deniz suyu sıcaklık (°C) ortalaması grafiği aşağıdakiler- den hangisi olabilir? A) B) 22,3 22,4 22,4 22,3 19,8 18,8 17,4 16,4 16,5 15,6 19,8 18,8 17,4 16,",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p24|q51",
+   "page": 24,
+   "n": 51,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    317.4
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "51. Üzüm yetiştiriciliği yapan Ahmet Bey’in, 2010-2016 yıllarına ait üretim miktarı, üretim maliyeti ve kâr grafikleri aşağıda gösterilmiştir. Grafik 1: Yıllara Göre Grafik 2: Yıllara Göre Grafik 3: Yıllara Göre Kâr Üzüm Üretimi Üretim Maliyeti Ton Bin TL Bin TL 25 40 25 20 30 20 15 20 15 10 10 10 Yıl Yıl Yıl 2010 2011 2012 2013 2014 2015 2016 2010 2011 2012 2013 2014 2015 2016 2010 2011 2012 2013 2014 2015 2016 Bu grafiklere göre aşağıdaki yargılardan hangisi yanlıştır? E) Üretim ve maliyetin sabit kaldığı yıllarda kâr düşmüştür. F) Üretimin azaldığı yıllarda maliyet de azalmıştır. G) Maliyet",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p24|q52",
+   "page": 24,
+   "n": 52,
+   "bbox": [
+    23.8,
+    325.2,
+    574.2,
+    526.6
+   ],
+   "num": [
+    27.8,
+    328.2,
+    41.1,
+    342.1
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "52. Turkuaz suları, beyaz kumsalıyla “Türkiye’nin Maldivleri” olarak anılan Salda Gölü, NASA’nın açıklamasıyla bir anda dünya gündemine oturdu. NASA’daki bilim insanları, planlanan Mars yolculuğu için bölgede saha çalışması bile yaptı. Gölün içindeki kayaçların aynısına kızıl gezegen Mars’ta da rastlanması gölü özel kılıyor. Salda Gölü, Mars’taki Jezero Krateri’ndekine benzer karbonatlar içeren ve benzer çekilme özellikleri taşıyan yeryüzünde bilinen tek göl. Salda Gö- lü’nde son yirmi yıldır 3-4 metreyi bulan bir çekilme söz konusu. Bu metinle ilgili, I. Değişen bir durumdan söz edilmiştir. I",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t7|p24|q53",
+   "page": 24,
+   "n": 53,
+   "bbox": [
+    23.8,
+    538.6,
+    574.1,
+    754.7
+   ],
+   "num": [
+    27.8,
+    541.6,
+    41.1,
+    555.4
+   ],
+   "topic": "7. Tema: Doğa ve Evren",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "53. Aşağıdaki medya metinlerinin hangisinde deniz kabuklarının özellikleri veya kullanım alanıyla ilgili bir karşılaş- tırma yapılmamıştır? A) Deniz kabuğunun %95’ini kalsiyum karbonat kristalleri oluşturuyor. Yani okuldaki kara tahtalara yazı yazmada kul- lanılan tebeşirlerdeki malzemenin aynısı. Ama hepimiz biliriz ki birazcık fazla bastırılınca bu tebeşirler hemencecik kırılıp ufalanır. Hâlbuki deniz kabukları tebeşirlerden neredeyse bin kat daha güçlü. Deniz kabuğunun diğer %5’lik kısmını oluşturan 30 farklı protein, kabuğun bu kadar sert ve sağlam olmasını sağlıyor. B) Tatilde gördüğüm dü",
+   "answer": "C",
+   "solved": false
+  }
+ ],
+ "answers_filled": true
+}

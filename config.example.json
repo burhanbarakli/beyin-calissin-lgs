@@ -1,7 +1,8 @@
 {
   "student_name": "Öğrenci Adı",
   "sources": [
-    "kaynaklar/LGS_Matematik"
+    "kaynaklar/LGS_Matematik",
+    "kaynaklar/Turkce_Soru_Kitabim"
   ],
   "photos_dir": "ogrenci/Sorular",
   "port": 8765,

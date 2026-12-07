@@ -8,6 +8,25 @@ En yeni sürüm en üstte. Kurulu sürüm `VERSION` dosyasında ve arayüzde ba�
 
 ---
 
+## 2.11.0 · 7 Aralık 2026 · Beyin Türkçe
+
+**Yeni**
+- **Beyin Türkçe:** Artık Türkçe sorularında da çalışır. Ekranda **Ders: Matematik / Türkçe** seçimi var. Türkçe
+  seçilince beyin `brain/BRAIN_TURKCE.md` talimatıyla çalışır: soru kökünü (ör. "çıkarılamaz", "boş bırakılan yere"),
+  okuma becerisini ve öğrenciyi yanıltan çeldiriciyi bulur; aynı soru tipinde sorular seçer. Denetimi Türkçe
+  uzmanı (`soru-analisti-turkce`) yapar.
+- **Türkçe Soru Kitabım** (`kaynaklar/Turkce_Soru_Kitabim/`): MEB'in açık kaynak 8. sınıf Türkçe kitapları eklendi.
+  LGS Çalışma Kitabı Türkçe 2026 (8 tema, 495 soru), 2019-2026 LGS Türkçe soruları (160 soru) ve 30 Türkçe çalışma
+  fasikülü (~1590 madde). Toplam 2246 madde, 1255'i cevaplı.
+- Ortak metinli sorular ("34 ve 35. soruları aşağıdaki metne göre…") görselde ve PDF'te metniyle birlikte çıkar.
+- Telefondan: `beyin_uzak.py coz ... --ders turkce`.
+
+**Yapmanız gereken:** Güncellemeden sonra sunucuyu yeniden başlatın. Türkçe sorusu için ekranda **Türkçe**'yi seçin.
+Güncellemeyi Claude yaparsa `kaynaklar/Turkce_Soru_Kitabim/` klasörünü ve `data/index/lgs_tur_*.json` dosyalarını da
+kopyalar; kendi `config.json`'unuzdaki `sources` listesine `"kaynaklar/Turkce_Soru_Kitabim"` eklenmelidir.
+
+---
+
 ## 2.10.3 · 19 Kasım 2026 · MEB Tekrar Fasikülü 1 soru bankasında
 
 **Yeni**

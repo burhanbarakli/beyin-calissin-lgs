@@ -1,0 +1,2711 @@
+{
+ "book": {
+  "id": "lgs_tur_fasikul_t8_bursa",
+  "path": "kaynaklar/Turkce_Soru_Kitabim/03_Calisma_Fasikulleri/8_8_turk_bursa.pdf",
+  "exam": "LGS",
+  "subject": "tur",
+  "subject_name": "Türkçe",
+  "kind": "fasikul",
+  "kind_name": "Çalışma Fasikülü",
+  "unit": "8. Tema: Vatandaşlık",
+  "code": "",
+  "title": "8. Tema Çalışma Fasikülü (Bursa ÖDM)",
+  "level": "Öğretici",
+  "rank": 1
+ },
+ "pages": 52,
+ "key_pages": [
+  50
+ ],
+ "questions": [
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p3|q1",
+   "page": 3,
+   "n": 1,
+   "bbox": [
+    23.8,
+    33.1,
+    575.1,
+    550.7
+   ],
+   "num": [
+    29.8,
+    40.1,
+    39.1,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "1. M 34 E N 29 1 40 S A M 18 5 24 B K 46 T Zamanla aramda mekân, mekânla aramda anlaşılmaz bir mesafe var sanki Hamdi Hoca’m. Oysa bir anın, düzlemde bir nokta bile olmadığının bilincindeydim. Belki de bu yüzden -evet sırf bu yüzden- yıllarca bilincin o kör, kalın perdelerini deşmek için mücadele ettim. Bu yolda birçok rehberim oldu. Tanısaydınız siz de severdiniz Hikmet Benol’u, Selim Işık’ı, Aylak Adam’ı. Gerçi bir dâhinin romanını en iyi başka bir dâhi anlayabilirdi. Sevmezdiniz siz de büyük ihtimal sindirilmiş düşüncelerin hüznünü bilmeyenleri. Zaten biz bir türlü öğrenemedik Hamdi Hoca’m,",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p3|q2",
+   "page": 3,
+   "n": 2,
+   "bbox": [
+    25.8,
+    550.7,
+    218.8,
+    570.4
+   ],
+   "num": [
+    29.8,
+    553.7,
+    39.3,
+    567.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "2. Uğraşmak, savaşmak, çatışmak. (5-17)",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p3|q3",
+   "page": 3,
+   "n": 3,
+   "bbox": [
+    25.8,
+    570.4,
+    115.5,
+    590.1
+   ],
+   "num": [
+    29.8,
+    573.4,
+    38.6,
+    587.0
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "3. Kılavuz. (18-23)",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p3|q4",
+   "page": 3,
+   "n": 4,
+   "bbox": [
+    25.8,
+    590.1,
+    395.6,
+    609.7
+   ],
+   "num": [
+    29.8,
+    593.1,
+    38.6,
+    606.7
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "4. Bir işin, bir oluşun içinde geçtiği, geçeceği veya geçmekte olduğu süre. (24-28)",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p3|q5",
+   "page": 3,
+   "n": 5,
+   "bbox": [
+    25.8,
+    609.7,
+    480.1,
+    629.4
+   ],
+   "num": [
+    29.8,
+    612.7,
+    38.1,
+    626.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "5. Ahlakın övdüğü iyi olma, alçak gönüllülük, yiğitlik, doğruluk vb. niteliklerin genel adı, fazilet. (29-33)",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p3|q6",
+   "page": 3,
+   "n": 6,
+   "bbox": [
+    25.8,
+    629.4,
+    311.1,
+    649.1
+   ],
+   "num": [
+    29.8,
+    632.4,
+    38.5,
+    646.0
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "6. İnsanın kendisini ve çevresini tanıma yeteneği, şuur. (34-39)",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p3|q7",
+   "page": 3,
+   "n": 7,
+   "bbox": [
+    25.8,
+    649.1,
+    360.6,
+    668.7
+   ],
+   "num": [
+    29.8,
+    652.1,
+    38.8,
+    665.7
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "7. Bir sorunun üzerinde yeniden durmak, hatırlatmak, kurcalamak. (40-45)",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p3|q8",
+   "page": 3,
+   "n": 8,
+   "bbox": [
+    25.8,
+    668.7,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    671.7,
+    38.0,
+    685.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "8. Bir şeyin olabilmesi durumu, olabilirlik, olasılık. (46-52)",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p6|q9",
+   "page": 6,
+   "n": 9,
+   "bbox": [
+    25.8,
+    533.7,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    536.7,
+    39.1,
+    551.0
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "9. Gerektiğinde Bir isteği yerine bir konuya yeniden Ölçülü olup getirmemek için dönebilme imkânı aşırılığa kaçmamak. çeşitli bahaneler ileri bırakmak, ileriyi sürüp nazlanmak. düşünerek ılımlı davranmak. Aşağıdaki cümlelerin hangisinde anlamı verilen deyimlerden herhangi biri kullanılmamıştır? A) Bazen bir şeyleri tadında bırakmayı bilmek lazım. B) Sen benimle geliyorsun da umarım pişmiş aşa su katmazsın. C) Senin bu huyunu seviyorum, hep bir açık kapı bırakırsın. D) Hayatında bir kere de mırın kırın etmeden işlerini hallet.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p7|q10",
+   "page": 7,
+   "n": 10,
+   "bbox": [
+    23.6,
+    33.1,
+    556.8,
+    212.7
+   ],
+   "num": [
+    29.6,
+    40.1,
+    44.5,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "10. Son romanı bir hayli ses getirdi. Konu bildik ama alışılagelmedik bir açıdan işlenmiş. Romanda iyi bir işçilik göze çarpıyor. Okurken çok hoşunuza giden bir konuşmayı dinliyor gibi oluyorsunuz. Yüreği okşayan sözcükler kulakta bir şiir tınısı bırakıyor. Aşağıdaki cümlelerin hangisinde metinde yer alan altı çizili deyimlerden herhangi birinin açıklaması yoktur? A) Şenliklerde özenle hazırlanmış yöresel yemekler tüm dikkatleri üzerine çekiyordu. B) Yazarın uzun bir aranın ardından çıkardığı kitap, okuyucu kitlesini harekete geçirdi. C) Yarışma için yazdığım şiirin, jüri üyeleri tarafından be",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p7|q11",
+   "page": 7,
+   "n": 11,
+   "bbox": [
+    25.8,
+    240.2,
+    432.6,
+    362.5
+   ],
+   "num": [
+    29.8,
+    243.2,
+    44.1,
+    257.5
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "11. Dün akşam çıktığımız geziyi tadında bırakarak eve döndük. Altı çizili ifadenin cümleye kattığı anlam aşağıdaki cümlelerin hangisinde vardır? A) Buradaki işlerini bitirip bir an önce özlediği memleketine gitmek istiyordu. B) Malzemeleri gerektiği ölçüde kullandığından börek çok lezzetli olmuştu. C) Geçen gün telefon gelince yediği yemeği yarıda bırakıp evine gitti. D) Yaz tatilini sakin bir sahil kasabasında geçirmeyi hayal ediyordu.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p7|q12",
+   "page": 7,
+   "n": 12,
+   "bbox": [
+    25.8,
+    400.4,
+    575.1,
+    567.3
+   ],
+   "num": [
+    29.8,
+    403.4,
+    44.7,
+    417.7
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "12. Sözünü sakınarak, tartarak kullanmak güzel söz söyleme ustalığından daha değerli bir şeydir. Karşımızdaki kişiyi dü şünerek konuşmak ise yerli yerinde söylenmiş derli toplu sözlerden yeğdir. Konuya girmeden önce sözü uzun uzun gevelemek can sıkar, bir şeyi damdan düşer gibi söylemek de etkiyi azaltır. Bu metinde, I. Huzur bozmak II. Uygun, yakışır bir biçimde, gerektiği gibi III. Birdenbire ve yersiz olarak IV. Çok az veya zorla konuşmak anlamlarından hangilerini karşılayan deyimlere yer verilmiştir? A) I ve II B) II ve III C) III ve IV D) I, II ve III",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p7|q13",
+   "page": 7,
+   "n": 13,
+   "bbox": [
+    25.8,
+    603.0,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    606.0,
+    44.7,
+    620.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "13. Deyimler, çeşitli duygu ve düşünceleri somutlaştırarak onların daha iyi anlaşılmasını sağlayan, hayatımızın her ala nında sık sık başvurduğumuz kalıplaşmış ifadelerdir. Dilimizde ”göz” sözcüğünün kullanıldığı pek çok deyim vardır: Bir işi yapabilme konusunda kendisine ve başkalarına güvenmek için gözü kesmek; gözünü ayırmadan bir yere bakmak I için göz dikmek; görüşünü değiştiren bir bilgi vermek ve uyarmak için gözünü açmak; birdenbire veya istemeden görmek II III anlamında gözü ilişmek deyimi kullanılır. IV Bu parçada numaralanmış deyimlerden hangisinin açıklaması yanlış verilmiştir? A) ",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p8|q14",
+   "page": 8,
+   "n": 14,
+   "bbox": [
+    23.8,
+    33.1,
+    569.3,
+    286.3
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "14. Aşağıda “varmak” sözcüğünün cümlede kullanımları ve anlamları verilmiştir. Cümleler Anlamları Sadece bir çantayla özgürlüğün tadına varmak iste ➡ I. Acımadan, çekinmeden yapmak. yenlerdendi. Gözümüz, kırkına vardıktan sonra değil farkına vardık ➡ II. Belli bir duruma veya düzeye gelmek. tan sonra açılır. Dilin vardı mı yapılanlar karşısında tüm bunları söyle ➡ III. Bir şeyi iyice anlamak veya duymak. meye? ➡ Fırtınada hangi limana varacağını bilmelidir gemici. IV. Erişilmek istenen yere ayak basmak, ulaşmak. Numaralanmış anlamlardan hangilerinin yerleri değiştirilirse tablo doğru olur? A) ",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p8|q15",
+   "page": 8,
+   "n": 15,
+   "bbox": [
+    25.8,
+    370.2,
+    505.4,
+    524.3
+   ],
+   "num": [
+    29.8,
+    373.2,
+    44.7,
+    387.5
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "15. • Gelebilecek her türlü zararı ve tehlikeyi önceden kabul etmek • İçinden çıkılması güç bir durumda olmak • Gereken önemi vermemek Aşağıdakilerin hangisinde bu açıklamalardan herhangi birini karşılayan deyim kullanılmamıştır? A) Aynı gün bir batağa saplanmak üzereyken duygularının yeniden doğuşuna şahit olur. B) Sanatçının ana amacı bize bir şeyler söylemek değil, bir şeyler telkin etmektir. C) Meşgul insanlar ufak tefek problemleri sık sık göz ardı etmek zorunda kalır. D) Toptan düş kırıklığına uğramaktansa ufak bir üzüntüyü göze almak yeğdir.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p8|q16",
+   "page": 8,
+   "n": 16,
+   "bbox": [
+    25.8,
+    614.7,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    617.7,
+    44.7,
+    632.1
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "16. Deyimler, bir olayı ya da durumu etkileyici bir şekilde anlatmak için kullanılan söz gruplarıdır. Örneğin “itimat telkin et mek” anlamında ----, “görmemiş gibi yapmak, farkında değilmişçesine davranmak” anlamında ----, “bir şeyin değerini veya ününü azaltacak işler yapmak” anlamında ---- deyimi kullanılır. Aşağıdaki deyimlerden hangisi bu metinde boş bırakılan yerlerden herhangi birine getirilemez? A) gölge düşürmek B) gözden çıkarmak C) güven vermek D) görmezden gelmek",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p9|q17",
+   "page": 9,
+   "n": 17,
+   "bbox": [
+    23.8,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "17. Aşağıdaki cümleler ve bilgiler doğru ise \"D\" , yanlış ise \"Y\" oku yönünde ilerleyiniz. Hangi çıkışa ulaştığınızı işaretleyiniz. 1. ÇIKIŞ “Havalar çok ısındığı için D Bursalılar Uludağ’a serin lemeye çıkıyor.” cümlesi neden sonuç cümlesidir. Y “Pürüzsüz dili, kitabın bir 2. ÇIKIŞ D solukta okunmasını sağ lıyordu.” cümlesi öznel bir Y 3. ÇIKIŞ cümledir. “Ailesiyle görüşmek üzere D hafta sonu Aydın’a gitti.” D cümlesi amaç sonuç cüm- Y lesidir. “İskender Pala, son za 4. ÇIKIŞ manların en çok okunan ve sevilen yazarlarından biridir.” cümlesi karşılaş 5. ÇIKIŞ “İl merkezindeki bu büyük tırma cü",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p10|q18",
+   "page": 10,
+   "n": 18,
+   "bbox": [
+    23.8,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "18. Bir eylemin hangi gerekçeyle veya hangi sebeple yapıldığını bildiren cümlelere neden-sonuç (sebep-sonuç) cümleleri , eylemin hangi amaca bağlı olarak gerçekleştiğinin belirtildiği cüm lelere amaç-sonuç cümleleri , bir yargının gerçekleşmesinin başka bir yargıya bağlı olduğunu belirten cümlelere de koşul (şart) cümleleri denir. Aşağıdaki yapbozlar karışık olarak verilmiştir. Yapbozları anlamlarına göre birleştirerek altlarındaki boşluğa anlam ilişkisini (neden-sonuç, amaç-sonuç, koşul) yazınız. I. Yaz geldi diye ---- a) köy yolları kapanmaya başladı. (....................................) I",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p11|q19",
+   "page": 11,
+   "n": 19,
+   "bbox": [
+    23.8,
+    33.1,
+    572.3,
+    485.5
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "19. Aşağıdaki tabloda yer alan cümlelerin ifade ettikleri duyguyu örnekteki gibi karşısına yazınız. [Yakınma (Şikâyet), Hayıflanma, Küçümseme, Pişmanlık, Sitem, Endişe (Kaygı), Sevinç, Şaşırma, Üzüntü, Özlem (Hasret)] I. Çocukken bu tepelerde ne güzel kayardık. Özlem (Hasret) II. Bunca yıldır bir kerecik olsun erken gelemedi. -------------------------- III. O kadar çalıştım, ya süre yetmezse ne yaparım! -------------------------- IV. Kitap okumaya lisede değil ilkokulda başlamalıydım. -------------------------- V. Olur şey değil, bu mevsimde kar yağıyor. -------------------------- VI. Bu çalış",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p11|q20",
+   "page": 11,
+   "n": 20,
+   "bbox": [
+    25.8,
+    511.6,
+    575.1,
+    638.3
+   ],
+   "num": [
+    29.8,
+    514.6,
+    44.7,
+    528.9
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "20. (I) Vaktiyle binlerce yılanın yaşadığı bir mağaraya yanlışlıkla giren bir adam, yılanlar tarafından yakalanıp padişahları Şahmeran’a götürülür. (II) Adam Şahmeran’a kendisini öldürmemesi için yalvarır. (III) Şahmeran adama canını bağışla yacağını ancak kendisini buradan çıkaramayacağını söyler. (IV) Orada kaldığı günler boyunca adama çok iyi davranılır, adamın tüm ihtiyaçları karşılanır ve bir dediği iki edilmez. (V) Ne kadar rahat da olsa gerçek dünyadan uzak bir mağa rada süren bu hayattan sıkılan adam bir gün yeryüzüne dönmek için Şahmeran’dan izin ister. Numaralanmış cümlelerden hangil",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p11|q21",
+   "page": 11,
+   "n": 21,
+   "bbox": [
+    25.8,
+    670.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    673.2,
+    44.7,
+    687.5
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "21. • Çok yavaş hareket etmeseydin uçağa yetişebilirdik. • Öğretmenin anlattıklarını keşke defterime yazsaydım. • Bu da yemek mi, ben daha iyisini yaparım. Bu cümlelerde aşağıdaki duygulardan hangisi yoktur? A) Pişmanlık B) Küçümseme C) Yakınma D) Sitem",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p12|q22",
+   "page": 12,
+   "n": 22,
+   "bbox": [
+    23.8,
+    33.1,
+    561.2,
+    172.6
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "22. Bir kimse veya bir şeyle ilgili olarak belirli şart, olay ve görüntülere dayanılarak önceden edinilmiş olumlu veya olum suz yargılara ön yargı denir. Aşağıdaki cümlelerden hangisi “ön yargı” bildirir? A) Korkularıyla başa çıkmayı öğrendiği için eskisinden daha cesur adımlar atmalı. B) Ablası çok başarılı bir öğrenci olduğu için o da okulda iyi bir derece yapacak. C) Tüm sınıfın oyunu aldığı için bu seçimin sonunda kesinlikle başkan olacak. D) İstanbul-Kars arası 1436 km olduğu için dönüşte hava yolunu tercih edebilir.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p12|q23",
+   "page": 12,
+   "n": 23,
+   "bbox": [
+    25.8,
+    226.2,
+    575.1,
+    422.5
+   ],
+   "num": [
+    29.8,
+    229.2,
+    44.7,
+    243.5
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "23. Eylemin hangi amaçla yapıldığını bildiren cümlelere amaç sonuç cümlesi, eylemin yapılış sebebini bildiren cümlelere neden sonuç cümlesi, eylemin gerçekleşmesini bir şarta bağlayan cümlelere de koşul cümlesi denir. Aşağıdakilerden hangisi açıklaması verilen cümle türlerinden birine örnek olamaz? A) Önümüzdeki beş gün içerisinde yapılması planlanan turnuvalar sağanak yağmur ve fırtına yüzünden önce ertelendi, daha sonra iptal edildi. B) Gizem ve arkadaşları bazı misafirleriyle birlikte 2020 yılının Haziran ayında Antalya’da açık havada düzenlenecek buluşmaya katılmak üzere bir araya gelecekl",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p12|q24",
+   "page": 12,
+   "n": 24,
+   "bbox": [
+    25.8,
+    477.0,
+    375.3,
+    579.3
+   ],
+   "num": [
+    29.8,
+    480.0,
+    44.7,
+    494.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "24. Aşağıdaki cümlelerin hangisinde aşamalı bir durum söz konusudur? A) Bu çiçekler günaşırı sulanırsa istenilen boya ulaşır. B) Birdenbire karşımda onu görünce şaşırdım. C) Rüzgâr, bu gece şiddetini gitgide artıracak. D) Bu sene buğday hasadı havalardan dolayı iyice gecikti.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p12|q25",
+   "page": 12,
+   "n": 25,
+   "bbox": [
+    25.8,
+    632.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    635.1,
+    44.7,
+    649.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "25. I. onların hayal gücünü geliştirdiğine dair II. bu amaca hizmet eden masal atölyelerinin de III. ebeveynlerin çocuklarına okudukları masalların IV. birçok araştırmanın yanı sıra V. son zamanlarda arttığını söyleyebiliriz Yukarıdaki sözler anlamlı ve kurallı bir cümle oluşturacak biçimde sıralandığında, hangisi baştan dördüncü olur? A) I B) II C) III D) IV",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p13|q26",
+   "page": 13,
+   "n": 26,
+   "bbox": [
+    23.8,
+    33.1,
+    554.8,
+    171.1
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "26. Çocuklara babalarının yeteneklerine göre değil kendi yeteneklerine göre meslek bulmak gerekir. Aşağıdaki yargılardan hangisi verilen cümleyle çelişir? A) Çocuklar doğru meslek seçebilmeleri için kendi ilgi alanlarına ve yeteneklerine göre yönlendirilmelidir. B) Kültürümüzde nesiller boyu süregelen zanaatkârların işleri onların öz çocukları tarafından devam ettirilmelidir. C) Kişi ancak sevdiği ve kabiliyetli olduğu mesleği seçerse hem kendine hem de topluma faydalı bir birey olabilir. D) Meslek, insanın tüm yaşamını şekillendiren bir olgudur bu yüzden herkes karakterine uygun meslek seçmel",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p13|q27",
+   "page": 13,
+   "n": 27,
+   "bbox": [
+    25.8,
+    220.6,
+    572.8,
+    369.2
+   ],
+   "num": [
+    29.8,
+    223.6,
+    44.7,
+    237.9
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "27. I. İyi bir okur olmanın yolu, her şeyi okumaktan değil seçkin eserleri okumaktan geçer. II. Çok okuyan insan bir süre sonra okuduklarını nitelik olarak ayırt etmeye başlar. III. Okuduklarından dersler çıkaran insan, iyi bir okur olma yolunda adım adım ilerler. IV. Okuduğu eserlerin kalitesini algılayabilmek, çok okuyan kişilerin özelliğidir. Numaralanmış cümlelerden hangileri anlamca birbirine en yakındır? A) I ve III B) I ve IV C) II ve III D) II ve IV",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p13|q28",
+   "page": 13,
+   "n": 28,
+   "bbox": [
+    25.8,
+    425.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    428.2,
+    44.7,
+    442.5
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "28. Aşağıda yer alan tablodaki her satıra ve her sütuna “amaç – neden – koşul sonuç” örnek cümleleri yazılacaktır. Her sütun ve satırda farklı anlam ilgisi taşıyan örnekler yer alacaktır. 1 2 3 Soğukta üşümeyeyim diye Yaratılanı hoş gördük, Temiz bir çevre istiyorsan yerlere A yün kazak aldım. Yaradan'dan ötürü. çöp atmamalısın. Yemeğini bitirdiysen İş dolayısıyla Bursa’dan B ? sofradan kalkabilirsin. Aydın’a taşınmışlar. Parka gidebilirsin ancak Seni görmek için buralara C ? vaktinde dönmelisin. kadar geldim. Tabloda boş bırakılan B2 ile C1 boşluklarına hangi örnek cümleler gelmelidir? C1 B2 ",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p14|q29",
+   "page": 14,
+   "n": 29,
+   "bbox": [
+    23.8,
+    33.1,
+    429.2,
+    171.1
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "29. Aşağıdakilerden hangisi kanıtlanabilirlik açısından diğerlerinden farklıdır? A) Çam ağaçlarının iç ferahlatan kokusunu içine çekerek yürümeye devam etmişti. B) Yolculuk önce seni sözsüz bırakır, sonra da iyi bir hikâye anlatıcısına dönüştürür. C) Kadın; çocuğu gördüğünde ne yapacağını şaşırmış, dizleri titremeye başlamıştı. D) İnsanoğlunun hikâyeye ilgi duyması ve onu sevmesinin en önemli sebebi meraktır.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p14|q30",
+   "page": 14,
+   "n": 30,
+   "bbox": [
+    25.8,
+    226.9,
+    575.1,
+    371.1
+   ],
+   "num": [
+    29.8,
+    229.9,
+    44.7,
+    244.2
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "30. Aşağıdaki cümlelerden hangisi yay ayraç içerisindeki anlam özelliği ile ilişkilendirilemez? A) Adını şair ve oyun yazarı olarak duyurmuş bir sanatçının, ellisine merdiven dayadığında roman yazmasının onda bir heyecan yaratmayacağını tahmin ediyorum. (varsayım) B) O yıl çıkmış olan telif romanları farklı kaynaklardan taradığımda gördüm ki “Aşıklar Yolunun Yolcuları” birçoğundan daha iyi bir roman. (karşılaştırma) C) Halis bir edebiyatçının elinden yeni çıkmış olan bu roman, en kötü ihtimalle ortalamayı tutturmuştur. (ön yargı) D) Halit Fahri Ozansoy’un, kalabalık bir şahıs kadrosuna sahip r",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p14|q31",
+   "page": 14,
+   "n": 31,
+   "bbox": [
+    25.8,
+    485.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    488.4,
+    44.7,
+    502.7
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "31. Canan Dağdeviren 1985 yılında doğmuş, insanın iç organlarının hareketlerini elektrik enerjisine dönüştürerek şarj olabilen aygıtlar üzerinde çalışmış Türk fizik mühendisidir. Dağdeviren, Harvard Üniversitesinin Genç Akademi üyeliğine seçilen ilk Türk bilim insanıdır. Bu cümlelerin anlamca en doğru bir biçimde birleştirilmiş hâli aşağıdakilerden hangisidir? A) Türk fizik mühendisi olan Canan Dağdeviren, insanın iç organlarının hareketlerini elektrik enerjisine dönüştürerek şarj olabilen aygıtlar üzerinde çalışarak Harvard Üniversitesinin Genç Akademi üyeliğine seçilmiştir. B) İnsanın iç org",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p15|q32",
+   "page": 15,
+   "n": 32,
+   "bbox": [
+    23.8,
+    33.1,
+    575.1,
+    197.5
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "32. Aşağıda Neşet Ertaş ile ilgili bilgilerden hangisi yay ayraç içinde verilen özellikle ilgili değildir? A) Abdallık kültürünün en önemli temsilcilerinden Neşet Ertaş, yaşamı boyunca yaklaşık 400 plak ve birçok kasete imzasını atmıştır. (üretkenlik) B) Kendisine teklif edilen “Devlet Sanatçısı” unvanını, “Hepimiz bu devletin sanatçıyız.” diyerek kabul etmemiştir. (alçak gönüllülük) C) Gelenekten gelen türküleri kendine has üslubuyla icra eden Neşet Ertaş “Bozkırın Tezenesi, Türkülerin Babası” lakaplarıyla da biliniyor. (özgünlük) D) Neşet Ertaş, UNESCO tarafından “Yaşayan İnsan Hazineleri Tü",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p15|q33",
+   "page": 15,
+   "n": 33,
+   "bbox": [
+    25.8,
+    232.7,
+    575.1,
+    413.2
+   ],
+   "num": [
+    29.8,
+    235.7,
+    44.7,
+    250.0
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "33. Öznel anlatım, kişisel görüşler içerir. Nesnel anlatım ise kişisel görüşlerden uzak, kanıtlanabilir yargılarla oluşturulur. Bu açıklamaya göre aşağıdakilerin hangisinde öznel anlatıma başvurulmuştur? A) Türkiye'nin en özel turizm merkezlerinden olan Kültepe Kaniş-Karum Ören Yeri’nde kazı ve restorasyon çalışmaları, 1948 yılından beri titizlikle yürütülüyor. B) Hititlerin Anadolu'da kurduğu ilk kentin kalıntısı olan höyük ve onu saran Karum'dan oluşan Kültepe Ören Yeri’nde yönetim binaları, dinî yapılar, ev ve dükkânlar ile atölye kalıntıları yer almaktadır. C) Kültepe'de bulunan sarayın sa",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p15|q34",
+   "page": 15,
+   "n": 34,
+   "bbox": [
+    25.8,
+    453.8,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    456.8,
+    44.7,
+    471.1
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "34. Bir edebiyat ya da sanat eserini her yönüyle değerlendirmek için yazılan yazı türüne eleştiri denir. Buna göre aşağıdakilerden hangisi bir eleştiri örneğidir? A) Toplum olarak bir değişim içerisindeyiz. Elbette, her değişim olumlu olmuyor. Geçmişten gelen hoşgörü toplumu niteliğimizi yitiriyoruz. İnsanlarda çabuk öfkelenme, tahammülsüzlük gibi kısa zamanda bile olumsuz etkilerini gö rebildiğimiz özellikler baş gösteriyor. İşin daha da üzücü yanı, farklı yaş gruplarında da benzer davranışlar sıkça gözlemlenebiliyor. B) Türkiye’de 2019 yılında Kültür ve Turizm Bakanlığına bağlı müze ve ören ",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p16|q35",
+   "page": 16,
+   "n": 35,
+   "bbox": [
+    23.8,
+    33.1,
+    575.1,
+    366.6
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "35. Felsefe eğitiminin temel amaçlarından biri, problemleri fark edebilen bilinçli bireyler yetiştirmektir. Bunun yanı sıra olan bitene ön yargısız bakma, bağımsız düşünme ve doğru değerlendirmeye zemin hazırlamaktır. Çağımızda öğrenen tarafından alınıp kabul edilen bilgi değil, öğrenenin bilgiden nasıl bir anlam çıkardığı önem taşır. Çocuk filozoflar değil düşünen çocuklar yetiştirebilmek, çocuklarda merak duygusunu yaşatabilmek, felsefe tarihi yerine felsefeyi somut deneyimlere dayandırmak ve gelişim psikolojisi verilerini göz ardı etmemek çocuklarla felsefenin önemli noktalarını oluşturmakt",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p16|q36",
+   "page": 16,
+   "n": 36,
+   "bbox": [
+    25.8,
+    496.3,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    499.3,
+    44.7,
+    513.6
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "36. Köroğlu hikâyelerinin hâlâ anlatıldığı Bolu'da, Köroğlu Dağı'na bakan Karadoğan Yaylası'na zorlu bir yolculuktan sonra tırmandığımızda herkesin yayladan çekilmiş olduğunu gördük. İsviçre'yi fotoğraflamış biri olarak iki coğrafya arasındaki benzerlik yine de şaşırttı beni. Sedef gibi tüyleriyle yayla evleri arasında salınan Ankara keçilerini görünce bulundukları kayalıklara doğru yürüdük. Ardından karşıdan elinde değneğiyle bize doğru gelen yaşlı çobanı gördük. Tek başına, keçi sürüsüyle birlikte bu vahşi doğada yaşıyordu. Geceleri köpeğinin onu koruduğunu, oğlakları oğlunun sattığını, yaln",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p17|q37",
+   "page": 17,
+   "n": 37,
+   "bbox": [
+    23.3,
+    33.1,
+    500.4,
+    279.0
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.3,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "37. Aşağıdaki dizelerde geçen söz sanatlarını belirleyerek dizelerin karşısındaki boşluklara yazınız. Hem yazarım hem çizerim Dünya ucumda bilirim I. ..................................................... Dost ellerde çok güzelim Sevgiyle hep yazarım... Ağaç, çok sevdi çocuğu... II. ..................................................... Öperdi altın saçlarından Dudakları olaydı! Bir ah çeksem dağı taşı eritir Gözüm yaşı değirmeni yürütür III. .................................................... Bu hasretlik beni dahi çürütür Bana sıla da bir gurbet il de bir",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p17|q38",
+   "page": 17,
+   "n": 38,
+   "bbox": [
+    23.3,
+    308.9,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.3,
+    311.9,
+    44.2,
+    326.3
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "38. Abartma: Bir şeyin özelliklerini, bir olayı veya bir durumu olduğundan daha büyük veya daha küçük gös termektir. Tezat: Birbirine karşıt olan durum, Kişileştirme: İnsan dışındaki kavram ve fikirlerin bir arada kul varlıklara insana özgü özelliklerin lanılmasıdır. verilmesidir. Benzetme: Anlatımı kuvvetlendir mek için aralarında değişik yönler den ilgi bulunan iki şeyden zayıf ola nın kuvvetli olana benzetilmesidir. A B Açılır başka hayatlara Sana dar gelmeyecek makberi kimler kazsın? ⬅ 1 Evlerin gözleri pencereler. Gömelim gel seni tarihe desem sığmazsın Nice güller açtı bu bahçede Yükseği",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p18|q39",
+   "page": 18,
+   "n": 39,
+   "bbox": [
+    23.8,
+    33.5,
+    565.2,
+    282.8
+   ],
+   "num": [
+    29.8,
+    40.5,
+    44.7,
+    54.8
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "39. Tezat (karşıtlık): Bir cümle ya da mısrada karşıtlık ifade eden durumların kullanılmasıdır. Benzetme (teşbih): Aralarında ortak özellik bulunan iki varlık ya da kavramdan güçlü olanın zayıf olana benzetilmesi ile ortaya çıkan sanattır. Buna göre aşağıdaki dizelerin hangisinde açıklaması yapılan sanatlardan herhangi birine yer verilmemiştir? A) Beni hor görme kardeşim, Sen altınsın ben tunç muyum? B) İçimde kar donar, buzlar tutuşur, Yağan ateş midir, kar mıdır bilmem. C) Ben de gördüm güneşin doğarken battığını, Esrarlı bir bakışın gönlü kapattığını. D) Ay suda bestelerken en güzel şarkısı",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p18|q40",
+   "page": 18,
+   "n": 40,
+   "bbox": [
+    25.8,
+    525.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    528.2,
+    44.7,
+    542.5
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "40. Köylüler elinde balta yine yollarda Sen Türkiye gibi aydınlık ve güzelsin! Yine kırpacaklar yemyeşil etekleri Benim doğduğum köyler de güzeldi, Ve dağlar birden: Sen de anlat doğduğun yerleri, -Eteğimdeki ağaçlara dokunmayın, der. Anlat biraz! Köylüler utanır, büzülür... Ne gelirse onlardan gelir bana Çalışma gücü yaşama direnci Mutluluk gibi kazanılması zor Mutluluk gibi yitirilmesi kolay Bu şiirlerde aşağıdaki söz sanatlarından hangisinin örneği yoktur? A) Benzetme B) Karşıtlık C) Abartma D) Konuşturma",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p19|q41",
+   "page": 19,
+   "n": 41,
+   "bbox": [
+    23.8,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "41. I II Açıklayıcı Anlatım Tartışmacı Anlatım ANLATIM BİÇİMLERİ Betimleyici Anlatım Öyküleyici Anlatım . III IV Aşağıdaki metinlerde kullanılan anlatım biçimlerini yanındaki boşluğa numarasını yazarak belirtiniz. a) Üstüme ceketimi giydim ve muhtarı karşılamaya çıktım. Arabaya yeni takılmış iki iyi kara atı, iyi giyinen arabacıyı, arabada yatarak gelen, tamamen Avrupalı gibi giyinen altın gözlüklü adamı görüp önce çok endişelendim ama bir anda işin rengi değişti. Gördüğüme inanamadım, güleyim mi ağlayayım mı bilemedim. (- - - -) b) Kimi şair ve yazarlar, yazdıklarını anlayabilmek için okurlar",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p20|q42",
+   "page": 20,
+   "n": 42,
+   "bbox": [
+    23.8,
+    33.1,
+    572.3,
+    273.4
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "42. Aşağıdaki şiirin temasını ve ana duygusunu yanda verilen kutucukların içine yazınız. Vatanını, milletini seversen ŞİİRİN Beyanı doğru ver, öde vergini TEMASI ANA DUYGUSU Helal kazanıp da yemek istersen Beyanı doğru ver, öde vergini. Okullar yapılıp ilim okunsun Âlimler yetişip ülkem kalkınsın Dilersen benim de faydam dokunsun Beyanı doğru ver, öde vergini. Sen de koy kalenin burcuna bir taş Teknik alanlarda oluyor savaş Olmak istiyorsan örnek vatandaş; Beyanı doğru ver, öde vergini.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p20|q43",
+   "page": 20,
+   "n": 43,
+   "bbox": [
+    25.8,
+    324.7,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    327.7,
+    44.7,
+    342.0
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "43. Aşağıdaki metinde kullanılan düşünceyi geliştirme yollarını tespit ederek boş bırakılan yerlere yazınız. Söz, fikirlere ve hislere vücut bulma imkânı veren bir vasıtadır. Sürüncemede kalmaz. Bir ateşi söndüren su I. olmanın yanında, ateşten gömlekleri giymeye de sebebiyet verebilir. (....................................) Susmak, kalbin sözüne fırsat tanımak; sevmek, ruhun yorgunluğunu azaltmak demektir. Bu durumda “Sev de neyi seversen sev.” ifadesi ne kadar çirkinse, “Her daim susmak lazımdır.” ifadesi de o denli çirkin geliyor bana. II. Elbette cümleler, ruh hâlimizi tepetaklak edecek ta",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p21|q44",
+   "page": 21,
+   "n": 44,
+   "bbox": [
+    23.8,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "44. Aşağıdaki dizelerin ana duygusunu belirleyerek karşısındaki boşluklara yazınız. Yaşamak güzel şey doğrusu Üstelik hava da güzelse Hele gücün kuvvetin yerindeyse I. ..................................................... Elin ekmek tutmuşsa bir de Hele tertemiz ise gönlün Hele kar gibiyse alnın. Gözümde tüter damların, Sakız dolu çamların, II. .................................................... Türkü söyler akşamların, Bana kendi sesim gelir. Elbet bir gün, bütün çiçekler beyaz açar Hür ve mesut bir şarkı hâlinde III. ................................................... Penceremizden uzanır n",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p22|q45",
+   "page": 22,
+   "n": 45,
+   "bbox": [
+    23.8,
+    33.1,
+    555.3,
+    455.4
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "45. Aşağıdaki metinlerde anlatımın kaçıncı kişi ağzından yapıldığını boş bırakılan yerlere yazınız. Bugüne kadar kendisini yakından tanıma fırsatı bulamamıştım. Bizim tarlanın alt yanında, Havuzyeri denilen a). göçükler arasında hayvan güderken karşılaştım onunla. Önünde yirmi kadar inek, dana cinsi sığır sürüsü vardı. Yanında da birkaç tane yedi sekiz yaşlarında çocuk... Zaman zaman çocuklara talimat veriyordu. ............................................................................................................................................................................... Gök çama",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p22|q46",
+   "page": 22,
+   "n": 46,
+   "bbox": [
+    25.8,
+    494.6,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    497.6,
+    44.7,
+    512.0
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "46. Aşağıdaki metinlerde anlatıcıyı belirleyerek nasıl belirlediğinizi açıklayınız. A B Dalgalar çılgınlığı arttırmak için başka Evin ırmağa bakan yüzüne bir pencere bir şey yapmadılar. Sular suları, saatler açılmıştı. Karanfilleri onun önüne ko saatleri kovalıyordu. Meroz daha fazla yardık. Sabah uyandığımda, pencereden düşünemedi... Coşkun suların ortasına sızan güneş gözlerimi kamaştırır; ortalığı atıldı. Çetin bir uğraşmadan sonra suları nefis bir karanfil kokusu kaplardı. yendi. Karşı kıyıya geçince yürüyüşünü hızlandırmaya başladı. Anlatıcı Anlatıcı",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p23|q47",
+   "page": 23,
+   "n": 47,
+   "bbox": [
+    23.8,
+    33.1,
+    575.1,
+    193.7
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "47. Ben gerçek şiire ulaşmanın yöntemlerinin belli olduğuna inananlardanım. Bunlardan ilki yetenek, ikincisi çok çalışma, üçüncüsü de usta şairleri çok iyi anlamaktır. Bu sıralama takip edildiğinde güzel şiir, o aydınlık yüzünü size gösterecek tir. Bu metinden aşağıdakilerin hangisine ulaşılamaz? A) Şairlik, birçok niteliğin yanı sıra kabiliyet de gerektiren bir meslektir. B) Başarılı bir şiirin ölçütü hiçbir şiire benzememesi yani özgünlüğüdür. C) Güzel şiir yazmayı isteyenler, bunun için oldukça fazla gayret göstermelidir. D) Şiir yazmaya gönül vermiş kişiler bu alanda kendisinden önceki şai",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p23|q48",
+   "page": 23,
+   "n": 48,
+   "bbox": [
+    25.8,
+    411.3,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    414.3,
+    44.7,
+    428.6
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "48. İnsanoğlu yarın düşüncesiyle yaşayan varlıktır. Hiçbir zaman şimdiyi yaşayamaz. Söz gelimi tüm yolculuklarında kafası hep gideceği yerdedir; böylece yolculukta geçen zaman güme gider, yaşanmaz. Oysaki hayatı elden kaçırmamak için, ne olacağı belli olmayan gelecekte yaşamak yerine anın tadını çıkarmak gerekir. Bu metnin ana fikriyle özdeş olan dizeler aşağıdakilerden hangisidir? A) Dört bir yana dağılmış anıları toplarken Geçiverdi yaşanmaya amade bir hayat Sükût dizginledi göğe eren figanımızı Bağı çözüldü dizlerimizin, geçti hayat! B) Ömür dediğin üç gündür Dün geldi geçti, yarın meçhuldü",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p24|q49",
+   "page": 24,
+   "n": 49,
+   "bbox": [
+    23.8,
+    33.1,
+    575.1,
+    215.2
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "49. Eski dünya kültürlerinde birbirinden değişik sayma sistemleri kullanılmıştır. Ne var ki hiçbirinde sıfır rakamı yoktur. Sıfır gerçekte çok önemlidir ve onun keşfiyle birlikte matematik çok kolaylaşmıştır. Hindistan’da MS 7. yüzyılda keşfedilen sıfır, önceleri noktayla gösterilmiştir. Zamanla noktanın yerini çember almıştır. Arap matematikçiler de bu sistemi benim semiş ve matematiğe büyük katkılarda bulunmuşlardır. 1200 yılı dolaylarında ünlü İtalyan matematikçi Fibonacci, sıfırı Avrupa’ya tanıtmıştır. Sıfırlı onluk sayma sistemi yüzlerce yıl içinde bütün dünyaya yayılmıştır. Bu parçada sı",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p24|q50",
+   "page": 24,
+   "n": 50,
+   "bbox": [
+    25.8,
+    323.9,
+    575.1,
+    428.3
+   ],
+   "num": [
+    29.8,
+    326.9,
+    44.7,
+    341.2
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "50. (I) Sıkıldığı zamanlarda çıkıp incir ağaçlarının arasında dolaşmayı çok sever. (II) Dalları göğe doğru uzanan elleri anımsatan incir ağaçlarına içi huzur dolu bakarak gülümser. (III) Ağaçlarla birlikte o da ellerini göğe uzatır, yüreğini daraltan her ne varsa dışarı atmak için dua eder. (IV) İncir ağaçlarında ferahlığı bulur, eve âdeta yenilenmiş döner. Bu parçada numaralanmış cümlelerden hangisinde yargı gerekçesiyle verilmiştir? A) I B) II C) III D) IV",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p24|q51",
+   "page": 24,
+   "n": 51,
+   "bbox": [
+    25.8,
+    541.0,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    544.0,
+    44.7,
+    558.3
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "51. Plaka; ülkemizde ve dünyada otomobil, otobüs, kamyonet, kamyon, taksi ve motosiklet gibi taşıtlara verilen numara ve harflerdir. İlk olarak 1893 yılında Fransa’da kullanılmaya başlanmıştır. O dönemde, 30 km’den fazla hız yapan tüm motorlu araçlara üzerinde araç sahibinin adı, adresi ve ruhsat numarası yazılı plaka şartı konulmuştur. Ulaşım ağlarının genişleyip motorlu taşıt sayısının artması ve çeşitlenmesiyle tüm dünyada kullanımı yaygınlaşmış ve belirli kurallarla resmiyet kazanmıştır. Her ülkenin kendine ait bir plaka sistemi vardır ve bu sistemlerde eskisi kadar detaylı bilgi bulun mam",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p25|q52",
+   "page": 25,
+   "n": 52,
+   "bbox": [
+    23.8,
+    33.1,
+    575.1,
+    231.2
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "52. Arjantin’de çocuk kitapları yayımlayan bir yayınevi, toprağa gömüldüğünde tekrar ağaç olan “ekilebilir” bir kitap üretti. “Babam Ormandaydı” adlı bu özel kitapta bir babanın ekvatoral yağmur ormanındaki maceraları oğlunun ağzından anlatılıyor. Sayfaları elde dikilerek birleştirilen kitap, asit kullanılmadan üretilen geri dönüştürülmüş kâğıttan yapılmıştır. Kitap, toprağa gömülüp bir süre sulanınca sayfalarına yerleştirilmiş jakaranda ağacı tohumları filizlenmeye başlıyor. Bu kitap, kitapların yapıldığı malzemeyi çocuklara hatırlatmak ve çocukların çevreye duyarlılıklarını artırmak için üre",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p25|q53",
+   "page": 25,
+   "n": 53,
+   "bbox": [
+    26.0,
+    543.6,
+    587.3,
+    775.7
+   ],
+   "num": [
+    30.0,
+    546.6,
+    44.9,
+    561.0
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "53. Büyük bir Japon bilgesi; deniz kenarında kumlar üzerinde oturmuş, düşünmektedir. Delikanlının biri ona yaklaşır ve der ki: “Lütfen beni öğrenciniz olarak kabul edin.” Bilge, parmağıyla kumların üzerine düz bir çizgi çeker ve gençten çizgiyi kısaltmasını ister. Genç, avuçlarıyla çizginin yarısını siler. Bilge der ki: “Git, öğren ve gel.” Aradan bir ay geçtikten sonra delikanlı tekrar gelir. Bilge yine bir çizgi çizer ve ondan çizgiyi kısaltmasını ister. Delikanlı bu kez çizginin yarısını avucu ve dirseğiyle kapatır. Bilge onu da kabul etmez. “Git, öğren ve gel.” der. İki ay sonra delikanlın",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p26|q54",
+   "page": 26,
+   "n": 54,
+   "bbox": [
+    23.5,
+    33.1,
+    575.1,
+    374.1
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "54. Bir tarafı mavi atlas gibi hafif dalgalanan deniz, diğer tarafı yeşil bir muska gibi yukarıdan aşağıya doğru sarkarak canlı renklerini her mevsimde muhafaza eden çam ağaçlarıyla çevrili yolu takip ediyordu. Derin düşünceler içinde kaybolmuş bir hâl ile deniz kenarına doğru yönelip, önünde balık avlamak için bir kedinin sindiğini görünce hemen yolunu değişti rerek yokuş çıkmaya başladı. Bu metnin anlatıcısıyla özdeş anlatıcıya sahip seçenek aşağıdakilerden hangisidir? A) Küçük istasyon binasının arkasında, battal bir hatta çekilmiş, eski bir vagonda kalıyorduk. Vagondan ev. Babam erkenden i",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p26|q55",
+   "page": 26,
+   "n": 55,
+   "bbox": [
+    25.5,
+    495.5,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.5,
+    498.5,
+    44.4,
+    512.8
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "55. Aşağıdaki metinlerden hangisinin anlatıcısı diğerlerinden farklıdır? A) Yağan yağmurun şiddeti tahta panjurlara vuran damlaların sesinden anlaşılıyordu. Damlalar hiddetlenince takır dıyor, sonra sakinleşip seslerini tıp tıpa dönüştürüyordu. Tulumbayı gören penceredeki panjurun tek kapağı hariç diğer kapaklarının kancaları duvardaki halkalara takılıydı. Özgür panjur, rüzgârın yönüne göre kâh kapanıyor kâh açılıyordu. B) Yorgunluktan, hâlsizlikten tek kelime edecek hâlim yoktu. Uzun uzun çaldığım zilden sonra kapıyı açan anneme selam verir vermez odama girdim. Bitkindim... Üzerimi değiştirdi",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p27|q56",
+   "page": 27,
+   "n": 56,
+   "bbox": [
+    23.8,
+    33.1,
+    486.2,
+    243.1
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "56. • Mübalağa (abartma), bir niteliği olduğundan çok üstün veya aşağı gösterme sanatıdır. • Tezat (karşıtlık), birbirine zıt kavram veya durumların bir arada kullanılmasıyla oluşan sanattır. • Teşhis (kişileştirme), insan dışı varlıklara insana ait özelliklerin yüklenmesi ile oluşan sanattır. Aşağıdakilerin hangisinde açıklaması verilen sanatlardan herhangi birine yer verilmemiştir? A) Yazın savrulmak harmanda B) Bir garip rüya rengiyle Kışın şahlanmak ummanda Uyumuş gibi her şekil, Fecre karşı bir ormanda Rüzgârda uçan tüy bile Bir kuşun ötüşü olmak Benim kadar hafif değil. C) Her gecenin ka",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p27|q57",
+   "page": 27,
+   "n": 57,
+   "bbox": [
+    25.8,
+    306.2,
+    499.0,
+    439.6
+   ],
+   "num": [
+    29.8,
+    309.2,
+    44.7,
+    323.6
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "57. Ellerim takılırken rüzgârların saçına Asıldı arabamız bir dağın yamacına Bu dizelerde bulunan söz sanatının özdeşi hangisinde vardır? A) Her tarafta yükseklik, her tarafta ıssızlık B) Serpilmeye başladı bir yağmur ince ince Yalnız arabacının dudağında bir ıslık Son yokuş noktasından düzlüğe çevrilince C) Nihayetsiz bir ova ağarttı benzimizi D) Önde uzun bir kışın soldurduğu etekler Yollar bir şerit gibi ufka bağladı bizi Sonra dönen, dönerken inleyen tekerlekler",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p27|q58",
+   "page": 27,
+   "n": 58,
+   "bbox": [
+    25.8,
+    502.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    505.4,
+    44.7,
+    519.7
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "58. Zaman hızla geçiyor, önüne ne gelirse sürükleyen coşkun bir nehir gibi akıp gidiyor. Gençlik çağımı en iyi ve doğru bi çimde değerlendirme telaşı yaşıyorum. Okumak, daha çok okumak hevesindeyim. Bir hedef belirledim, - - - - günde en az yüz sayfa okuyacaktım. Uygulayabildim mi diye sakın sormayın. Hayır demek - - - - Gündelik telaşlar içinde kalınca aldığım kararlar da - - - - Metinde boş bırakılan yerlere aşağıdakilerin hangisinde verilenler sırasıyla getirilmelidir? A) kesinlikle-gururumu okşuyor-havanda su dövüyor B) sözüm ona-gururuma dokunuyor-havada kalıyor C) güya-gururuma ağır geli",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p28|q59",
+   "page": 28,
+   "n": 59,
+   "bbox": [
+    23.8,
+    33.1,
+    575.1,
+    216.8
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "59. Ali nihayet iş bulmuştu. Bir haftadır fabrikaya gidiyordu. Anası memnundu. Namazını kılmış, duasını yapmıştı. Oğlunun odasına girdi; uzun boyu, geniş vücudu ve çok genç çehresi ile rüyasında makineler, elektrik pilleri, ampuller gören ve bir dizel motorunun sesini işiten oğlunu evvela uyandırmaya kıyamadı. Ali işten çıkmış gibi terli idi. Ali nihayet uyandı. Anasını kucakladı. Her sabah yaptığı gibi yorganı kafasına büsbütün çekti. Anası yorgandan dışarıda kalan ayaklarını gıdıkladı. Odanın içini kızarmış bir ekmek kokusu doldurmuştu. Bu parçayla ilgili aşağıdakilerden hangisi söylenemez? ",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p28|q60",
+   "page": 28,
+   "n": 60,
+   "bbox": [
+    25.8,
+    294.2,
+    575.1,
+    518.7
+   ],
+   "num": [
+    29.8,
+    297.2,
+    44.7,
+    311.5
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "60. Koşuşturma içinde geçen zaman, düşen hayat kalitesi, karmaşa... Tüm bu sorunlar yeni bir kavramı doğurmuştur: yavaş şehir. Sosyal bir hareket olarak önce İtalya’da başlayan bu oluşum; zamanla dünya geneline yayılan, başvuran şehirlere 72 kriter sunan bir kuruluş hâline gelmiştir. 30 ülkede 264 kentin üyesi olduğu yavaş şehir felsefesinde tüketim odaklı bir yaşamın huzur ve mutluluk getirmediği gerçeğinden hareketle günlük yaşamın hızının düşürülmesi, yaşamak tan zevk alınacak bir hızda hayatın akışının sağlanması, yerel özelliklerin yitirilmemesi, doğayla barışık sürdürülebilir bir yaşamın",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p28|q61",
+   "page": 28,
+   "n": 61,
+   "bbox": [
+    25.8,
+    592.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    595.1,
+    44.7,
+    609.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "61. Akşamın hafif rüzgârı, zaman zaman inleyen davul seslerini derin bir uğultu hâlinde her tarafa yayıyordu. Kederli bağrışmalarıyla karga sürüleri, bulutlu havanın donuk hüznünü daha çok artırıyordu. Mor dağlar gittikçe koyulaşıyor, kararıyordu. Yamaçlardaki dağınık gölgeler, kuşsuz ormanlar, hıçkıran dereler, uzaklara giden yollar, ıssız korular sanki korkunç bir fırtınanın gürlemesini bekliyordu. Bu metnin dil ve anlatımıyla ilgili hangisi söylenemez? A) Deyimlere yer verilmiştir. B) Betimlemeden yararlanılmıştır. C) Anlatım lll. kişi ağzından yapılmıştır. D) Kişileştirmeye başvurulmuştur.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p29|q62",
+   "page": 29,
+   "n": 62,
+   "bbox": [
+    23.8,
+    33.1,
+    575.1,
+    256.4
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "62. Göç eden yaban kazlarının havada süzülürken “V” şeklinde uçtuklarını görmüşsünüzdür. \"V\" şeklinde uçan bir grupta bulunan her kuş, kanat çırptığında arkasındaki kuş için onu kaldıran bir hava akımı oluşturuyor. Böylece birbirlerinin kanat çırpışları sonucu ortaya çıkan hava akımını kullanarak uçuş menzillerini %70 oranında uzatıyorlar. Yani tek ba şına gidebilecekleri maksimum yolu grup hâlinde neredeyse ikiye katlıyorlar. Grubun başında giden kaz hiçbir hava akımından yararlanamıyor. Bu yüzden diğerlerine oranla daha çabuk yoruluyor. Bu durumda en arkaya geçiyor ve bu defa hemen arkasında",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p29|q63",
+   "page": 29,
+   "n": 63,
+   "bbox": [
+    25.8,
+    306.2,
+    575.1,
+    473.5
+   ],
+   "num": [
+    29.8,
+    309.2,
+    44.7,
+    323.6
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "63. Zamanın birinde padişah, vezire sormuş: “Eğitim mi önemli, huy mu?” Vezir düşünmeden “Huy, padişahım.” cevabını vermiş. Her şeyin eğitimle mümkün olduğuna inanan padişah, en iyi hayvan terbiyecisine, bir kediye tepsiyle servis yapmayı altı ayda öğrettirmiş. Bu eğitimin sonunda, sarayın bahçesinde kediye tepsi taşıttırmışlar. Test esnasında vezir, cebinde tuttuğu fareyi yere bırakmış. Kedi, tepsiyi attığı gibi farenin peşinde koşmaya başlamış. Aşağıdaki yargılardan hangisi bu masaldaki vezirin düşüncesini destekler niteliktedir? A) Eğitim sayesinde, alışkanlıklardan kurtulmak mümkündür. B) ",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p29|q64",
+   "page": 29,
+   "n": 64,
+   "bbox": [
+    25.8,
+    524.9,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    527.9,
+    44.7,
+    542.2
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "64. Sonbahar gelince yapraklar sarardı diye Büyükler hüzünlenir, üzünç çöker yüreklerine. Sarı yaprak da güzeldir en az yeşili kadar Altından bir yağmurdur çocukların gözünde Bir su birikintisinden görseniz annem nasıl korkar! Kirlenecekmiş üstüm başım diye sıkıca elimi tutar. Halbuki zıplamak ne eğlenceli o minicik suyun üstünde Çocuk olan anlar bunu, mutluluk var küçük şeylerde. Şiirden aşağıdaki yargılardan hangisi çıkarılamaz? A) Çocukların yaşama bakışı ile büyüklerinki birbirinden oldukça farklıdır. B) Çocuklar olumsuz görülebilecek durumlardan bile güzel sonuçlar çıkarabilir. C) Çocukla",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p30|q65",
+   "page": 30,
+   "n": 65,
+   "bbox": [
+    23.8,
+    33.1,
+    575.1,
+    219.2
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "65. Hayatının farklı dönemlerinde insanın yaşama bakış açısı değişir. Her şeyin üstesinden gelinebileceğine inanılan son suz coşkuyla dolu bir dönem de vardır, sakinliğin limanına sığınıldığı bir dönem de. Bir dönem de vardır ki insan düpe düz yalnızlaşır. İnsanın, kendisini kimsesiz hissettiği bir dönemdir bu. Sık sık “Kimse beni anlamıyor.” ya da “Ne desem kabahatli ben oluyorum.” umutsuzluğuna düşülür. Bu durumun öz eleştirinin en az yapıldığı döneme denk gelmesi elbette tesadüf değildir. Akıldaki sorular hep dış odaklı olunca sorun da dışarıda aranmaya devam edilir. - - - - Bu metnin sonun",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p30|q66",
+   "page": 30,
+   "n": 66,
+   "bbox": [
+    25.8,
+    258.3,
+    575.1,
+    464.5
+   ],
+   "num": [
+    29.8,
+    261.3,
+    44.7,
+    275.7
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "66. Termal görüntüleme, sağlık sektöründe sıkça kullanılmaktadır. Vücut sıcaklığı ölçümü, derideki sıcaklık dağılımının gözlenmesi gibi uygulamalar ile çeşitli sağlık sorunlarının teşhisi için kullanılır. Sağlık sektörü haricinde, meteoroloji uy dularının çektiği termal görüntüler ile hava tahminleri, astronomik gözlemler, yapılarda ısı kayıplarının tespiti, elektronik ve mekanik sistemlerin kontrolü ve yangının merkezini belirleyerek söndürme çalışmalarının performansını artırmak için de termal görüntüleme sistemleri kullanılır. Bir başka kullanım alanı ise enerji santrallerinden doğaya salın",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p30|q67",
+   "page": 30,
+   "n": 67,
+   "bbox": [
+    25.8,
+    496.0,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    499.0,
+    44.7,
+    513.3
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "67. 1813 yılında, henüz dört yaşındayken babasının ayakkabı atölyesinde meydana gelen kaza sonucu sol gözünü kay beden Braille, oluşan iltihap nedeniyle kısa sürede diğer gözünü de kaybetti. Braille, yedi yaşındayken Jacques Palluy adında bir eğitimciden ders alarak işitsel birtakım bilgiler öğrendi. Daha sonra Palluy, bir öğretmen arkadaşından Brail le’i okuluna kaydetmesini ve gören öğrencilerle birlikte onun da eğitim almasını rica etti. Böylece okula başlayan Braille, burada çeşitli bilgiler edinmesinin yanı sıra zorluklarla nasıl mücadele etmesi gerektiğini de öğrendi. Bir kâğıt üzerine i",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p31|q68",
+   "page": 31,
+   "n": 68,
+   "bbox": [
+    21.8,
+    33.1,
+    575.1,
+    171.1
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "68. Ben bazı eserleri bir paket pirince benzetirim. Şahane bir yemekle sofran şenlenecektir. Paketi açarsın ve içindekileri bir kaba boşaltırsın. Pirince karışmış taşlar ayıklandıkça geriye pek bir şey kalmaz. Şahane sofra hayalinden çokça taş, az miktarda pirinçle sıyrılırsın. İşte bahsettiğim eserler de böyledir. Dolu dolu görünür, göz yanıltır. Okudukça ayıklanmış pirinçler gibi anlamlar azalır. Elinde bir avuç taşla kalakalırsın. Metinde anlatımın niteliklerinden hangisinin önemi vurgulanmıştır? A) Açıklık B) Duruluk C) Doğallık D) Tutarlılık",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p31|q69",
+   "page": 31,
+   "n": 69,
+   "bbox": [
+    22.8,
+    193.6,
+    563.3,
+    417.3
+   ],
+   "num": [
+    27.8,
+    196.6,
+    42.7,
+    210.9
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "69. Hiciv; bir kişiyi, bir toplumu, bir âdeti, görülen kusur ve eksiklikleri, gülünç hâlleri, açık veya kapalı olarak yeren söz ve yazılardır. Bu tanıma göre aşağıdaki dizelerin hangisinde hiciv örneği vardır? A) Adalet kalmadı, hep zulüm doldu, B) Bir yağmur mevsiminde yitirdim yüzümü Geçti şu baharın gülleri soldu, Dilimi bir sözün eşiğinde. Dünyanın gidişi acayip oldu, Yollar yapılar çarşılar boyu, Koyun belli değil, kurt belli değil. Yükselen yalnızlığı bile geçerek geldim. C) Nice sultanları tahttan indirdi, D) Umduğun inceliğe inmiyorsa söz, Nicesinin gül benzini soldurdu, Çekil suskunlu",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p31|q70",
+   "page": 31,
+   "n": 70,
+   "bbox": [
+    25.8,
+    474.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    477.1,
+    44.7,
+    491.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "70. “Türk insanının yazılamayan romanı türkülerde saklıdır.” der Ahmet Hamdi Tanpınar. Dinlediğiniz zaman neredeyse sınırsız bir tarihî derinliğe kapı açar türküler. Hiç görmediğiniz geçmişe, bir türkünün kanatlarına binip uçuverirsiniz. Aşkları, hüzünleri, neşeleri alır getirir; önünüze koyar. Çoğu zaman tarih kitaplarında bulamadığınız ayrıntıları pekâlâ türkülerde bulabilirsiniz. Türkülerde insan vardır. Dışarıdan baktığımızda göremediğimiz, insanın içine attığı duyguları vardır. Bu yüzden türküler sadedir, içtendir, halka hitap eder. Onu yakan ozanın sadeliğini, içtenliğini, dostluğunu, ca",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p32|q71",
+   "page": 32,
+   "n": 71,
+   "bbox": [
+    23.8,
+    33.1,
+    575.1,
+    215.9
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "71. Uygarlığın en eski dönemlerinden beri varlığını sürdüren ve ana maddesi kil olan seramik; genel anlamıyla pişmiş top rak olarak tanımlanır. İnsanların tarih boyunca yaşadığı hemen her yerde seramik ürünlerin izlerine rastlanır. Seramik ürünler farklı biçimlerde ve farklı kullanım amaçlarıyla karşımıza çıkar. İnsanlar, ilk başlarda günlük yaşamda kullan dıkları araç ve gereçleri seramikten yaparlar. Daha sonraları seramik farklı birçok alanda kullanılır, zamanla bir sanat hâline gelir. Yukarıdaki paragraftan hareketle seramikle ilgili hangisine ulaşılamaz? A) İhtiyaçtan doğup zamanla farklı",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p32|q72",
+   "page": 32,
+   "n": 72,
+   "bbox": [
+    25.8,
+    306.9,
+    575.1,
+    485.0
+   ],
+   "num": [
+    29.8,
+    309.9,
+    44.7,
+    324.3
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "72. Okuduklarım desem yalan söylemiş olmam. Öğrencilik dönemim boyunca daha çok psikoloji ve felsefeye yakınlık duy muş olsam da memur olmamla birlikte daha çok roman okumaya başladım. Nedense roman okurluğum zamanla poli siye okurluğuna evrildi. Bir dönem polisiye haricinde bir şey okumadığımdan olacak, yazmaya başladığım dönemde de yazdıklarım polisiye türünde eserler oldu. Özellikle polisiye okuru olmadığım gibi özellikle polisiye yazarı da olmadım. Bu tamamen süreçle alakalı sanırım. Yukarıdaki metin hangi soruya cevap olarak söylenmiş olabilir? A) Memur olmanız daha çok hangi tür kitaplar",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p32|q73",
+   "page": 32,
+   "n": 73,
+   "bbox": [
+    25.8,
+    580.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    583.1,
+    44.7,
+    597.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "73. Ağustos ayıydı. Her yer sıcaktan âdeta yanıyordu. Bağlarda bizim gibi öğle sıcağına direnen birkaç kişi kalmıştı. Fatma, yorgun ve bitkin sesiyle “Biraz otursak mı bey?” dedi. Cevap vermedim. Üzümler bir an önce toplanmalı ve bağdan kalk malıydı. Dedemizden gördüğümüz gibi. Belki yarın yağmur yağacak, toplanan üzümler ıslanacak, küflenmeden onları bir de kurutma işi çıkacak, diye geçirdim içimden. Sonra Fatma’ya baktım gözümün ucuyla. Zavallı, ter içinde kalmış; beyaz teni güneşin sıcağından ciğer gibi kızarmıştı. “Haydi, biraz çınarın dibinde oturalım.” dedim. Bu metinle ilgili aşağıdakil",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p33|q74",
+   "page": 33,
+   "n": 74,
+   "bbox": [
+    23.8,
+    33.1,
+    575.1,
+    147.8
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "74. Hikâye yazmak öyle kolay bir iş değildir. Bir kere kelimeleri cömertçe kullanmayacaksınız. Bire beş veren ürünler gibi olmalı hikâyeniz. Kelime sayısı az ama anlatılanlar çok olmalı. Bu metinde aşağıdakilerin hangisine vurgu yapılmıştır? A) Duruluk B) Özlülük C) Etkileyicilik D) Açıklık",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p33|q75",
+   "page": 33,
+   "n": 75,
+   "bbox": [
+    23.8,
+    143.8,
+    575.1,
+    442.7
+   ],
+   "num": [
+    29.8,
+    150.8,
+    44.7,
+    165.1
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "75. Bir röportajdan alınan aşağıdaki konuşmaların hangisinde cevap, soru ile ilişkili değildir? A) Bir metnin müziği olması gerektiği duygusu, size başka yazarlardan geçmiş olabilir mi? Öyledir, hiç kuşkusuz. Metnin müziği olması gerektiğini de bu müziği ruhumun derinliklerinde aramam gerektiğini de başka yazarlar öğretmiştir bana. Yazdıkları metinlerle öğretmişlerdir. Ama öğrenilen şeye ancak kendimizi eklediği mizde o şey bir işe yarıyor. B) Roman kahramanlarının kendi kaderlerini tayin hakkı var mıdır? Zaten bir metni yazarken, kahramanlar şöyle dursun, metnin bile kendini biçimlendirme dur",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p33|q76",
+   "page": 33,
+   "n": 76,
+   "bbox": [
+    25.8,
+    510.7,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    513.7,
+    44.7,
+    528.0
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "76. Yıldırım Bayezid'in isteğiyle, Niğbolu Zaferi sonrasında 1396 yılında yapımına başlanan ve 1399 yılında tamamlanan Ulu Cami, günümüzde Bursa'nın mer kezi durumundaki Atatürk Caddesi üzerinde bulunmaktadır. Cami zaman içeri sinde istila, deprem, yangın gibi felaketlerden oldukça zarar görmüş ve çeşitli tadilatlar geçirmiştir. Dikdörtgen bir plana sahip olan Ulu Camii aynı zamanda Erken Dönem Osmanlı Mimarisi, çok kubbeli camileri arasında en büyük ve en anıtsalı olma özelliğine de sahiptir. Yirmi kubbe ile örtülü olan caminin orta kısmındaki kubbesinin üstü camlı olup altında on altı köşeli",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p34|q77",
+   "page": 34,
+   "n": 77,
+   "bbox": [
+    23.8,
+    33.1,
+    575.1,
+    215.6
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "77. I. Elma ağacı, çiçeklerinin meyveye dönüşmesi için arılara gereksinim duyar. Arılar hoş kokulu bu çiçeklere konar ve polenlerini ağaçtan ağaca, çiçekten çiçeğe taşır. II. Soğuk aylarda elma ağacı yapraklarını döker. Bahar geldiğinde ağacın dallarında tomurcuklar ortaya çıkar. Hava ısındıkça bu tomurcuklar açar. Bazı tomurcuklar yaprağa, bazıları da çiçeğe dönüşür. III. Tohum büyüdükçe önce filize, sonra da ağaca dönüşür. Elma ağacının meyve vermeden önce birkaç yıl büyümesi gerekir. Bu dönem, ağacın yetiştiği yere ve elmanın türüne göre değişir. IV. Elmanın yaşam döngüsü çekirdekle başlar.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p34|q78",
+   "page": 34,
+   "n": 78,
+   "bbox": [
+    27.9,
+    546.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    31.9,
+    549.1,
+    46.8,
+    563.5
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "78. Bisiklet, sadece bir ulaşım aracı değil; aynı zamanda spor, eğlence ve kültür aktivitelerine yönelik kullanılan bir araç olarak dünya tarihinin son yüzyılına damga vurmuştur. Dünya genelinde turizm sektöründeki gelişmeler incelendiğinde turizm ile bisiklet arasındaki ilişkinin gittikçe arttığı ve teşvik edildiği görülmektedir. Bisiklet turizmi, çevre duyarlılığına ve kültürel mirasın yeniden canlanmasına katkı sunar. Bu yüzden günümüzde şehirlerde ve özellikle kırsal bölgelerde sürdürülebilir turizmin gelişmesi için önemli bir fırsat olarak görülmektedir. Hızla büyüyen bir turizm pazarı ol",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p35|q79",
+   "page": 35,
+   "n": 79,
+   "bbox": [
+    23.8,
+    33.1,
+    575.1,
+    252.7
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "79. Ali Kuşçu, 15. yüzyılda yaşamış önemli bir astronomi ve matematik bilginidir. Semerkant Rasathanesinin müdürü olan Kadızade-i Rumi’nin ölümü üzerine rasathanenin başına geçti ve Uluğ Bey’in, astroloji konularını kapsayan çalışma sını tamamlamasına yardımcı oldu. Fatih Sultan Mehmet tarafından çalışmaları takdir edildi ve İstanbul’a Ayasofya müderrisi olarak davet edildi. Burada Fatih Külliyesi’nin programlarını hazırladı, astronomi ve matematik dersleri verdi. Ayrıca İstanbul’un enlem ve boylamını ölçtü ve çeşitli güneş saatleri de yaptı. Büyük bir bilim adamı olup pek çok bilgin yetiştirm",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p35|q80",
+   "page": 35,
+   "n": 80,
+   "bbox": [
+    25.8,
+    347.2,
+    575.1,
+    514.1
+   ],
+   "num": [
+    29.8,
+    350.2,
+    44.7,
+    364.5
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "80. Türk insanı kendi sesi olmuş, sorunlarını dillendirerek bir bakıma kendisiyle dert ortağı olmuş şairlerini hep sevdi; onlara sahip çıktı ve onların şiirlerini bir töre gibi kuşaktan kuşağa aktardı. Böyle olmasaydı Yunus hâlâ ilahilerini söyler miy di? Karacaoğlan sazıyla köy köy dolaşmaya devam eder miydi? Köroğlu isyan türkülerini göğsünü gere gere dillendirir miydi? Bu parçanın anlatımında düşünceyi geliştirme yollarından hangilerine başvurulmuştur? A) Tanık gösterme- benzetme B) Tanımlama-karşılaştırma C) Karşılaştırma-örneklendirme D) Örneklendirme-benzetme",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p35|q81",
+   "page": 35,
+   "n": 81,
+   "bbox": [
+    25.8,
+    613.0,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    616.0,
+    44.7,
+    630.3
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "81. Şiirlerini yazarken anlaşılma kaygısı olup olmadığı sorulan şair, şu cevabı verir: “Bizler sözcüklerimizi okuyucumuza emanet ederiz. Hakkı verilen, gözü gibi bakılan emanetler olduğu gibi; yüzüne bakılmamış, hor kullanılmış olanlar da vardır. Bunları bilip yazmaya devam etmek, şairliğin adabındandır.” Metinde sözü edilen şairle ilgili aşağıdakilerden hangisi söylenebilir? A) Kendisini anlamayan okuyucular yazma hevesini kırmaktadır. B) Hak ettiği değeri görmediğini düşündüğü şiirleri vardır. C) Şiir yazarken onu destekleyen şey, takdir görmektir. D) Şiirlerini yalnızca kendini anlayabilece",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p36|q82",
+   "page": 36,
+   "n": 82,
+   "bbox": [
+    23.8,
+    45.6,
+    575.8,
+    425.6
+   ],
+   "num": [
+    29.8,
+    52.6,
+    44.7,
+    66.9
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "I. Metin 82. Yüksek hızlı trenler, ilk tasarlandıkları zamanlarda tünellerden çıkarken hava basıncında meydana gelen ani değişiklik nedeniyle çok yüksek ses çıkarıyordu. Öyle ki bu ses kilometrelerce uzaktan bile rahatlıkla duyulabi liyordu. İşte tam da bu sorunu çözmek için yalıçapkınlarının gaga biçimi örnek alındı. Yalıçapkınları avlanmak için suya dalış yaparken gagaları sayesinde suyu yarar. Bilim insanları da yüksek hızlı trenin ön kısmını, havayı yarmasını sağlayacak biçimde yeniden tasarladılar. Tıpkı yalıçapkınlarının gagasının suyu yardığı gibi... Böylece trenler tünelden çıkarken or",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p36|q83",
+   "page": 36,
+   "n": 83,
+   "bbox": [
+    25.8,
+    584.0,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    587.0,
+    44.7,
+    601.3
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "83. Kuksa, Finlandiya’nın kuzeyinde üretilen ve binlerce yıllık bir geleneği olan el yapımı ahşap bardaktır. Isıya dayanıklı olan ve tek parçadan oyulan kuksalar; geçmişte çalışma ortamı doğa olan kişilerin gereksinimleri için yapılıp kullanılsa da günümüzde daha yaygın kullanım alanına sahiptir. Sürdürülebilir kaynaklardan üretilmesi, uzun ömürlü olması, kolay temizlenebilmesi ve kişiye özel yapılabilmesi sebebiyle oldukça ilgi görmektedir. Geleneksel metotlar kullanılarak huş ağacından yapılan bu bardaklar, günümüzde farklı dayanıklı ağaç türleri kullanılarak da elde edilmektedir. Metinden h",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p37|q84",
+   "page": 37,
+   "n": 84,
+   "bbox": [
+    23.8,
+    33.1,
+    507.6,
+    171.1
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "84. I. Topuğun yerle temasından sonra ayak tabanımız, ardından da ayak parmaklarımız yere değer. II. Parmaklarımızla ve bacak kaslarımızla vücudumuzu öne doğru iterek adımımızı tamamlarız. III. Yürürken öncelikle bir bacağımızı kaldırarak ayağımızı öne doğru atarız. IV. Sağlıklı bir yürüyüş sırasında en başta ayağımızın topuk kısmı yere değer. V. Sonra sırasıyla topuğumuzu, tabanımızı ve parmaklarımızı yerden kaldırırız. Numaralanmış cümlelerle anlamlı bir paragraf oluşturmak için doğru sıralama hangisi olmalıdır? A) III-IV-I-V-II B) III-V-II-I-IV C) IV-III-I-II-V D) IV-V-I-III-II",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p37|q85",
+   "page": 37,
+   "n": 85,
+   "bbox": [
+    30.6,
+    518.9,
+    587.3,
+    775.7
+   ],
+   "num": [
+    34.6,
+    521.9,
+    49.5,
+    536.2
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "85. Aşağıda bir çiftçinin yetiştirdiği ürünlerin son üç yıldaki verimini gösteren grafik yer almaktadır. I. 2019'da domates üretimi salatalık üretiminden fazla olmuştur. II. Verilen bütün yıllarda salatalık üretimi biber üretiminden fazla olmuştur. III. 2020'de patlıcan üretimi, biberden çok olmuştur. Bu grafikle ilgili yapılan yukarıdaki çıkarımlardan hangileri doğrudur? A) Yalnız I B) I ve II C) I ve III D) I, II ve III",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p38|q86",
+   "page": 38,
+   "n": 86,
+   "bbox": [
+    23.8,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "86. Aşağıdaki grafikte bir ülkenin 2017 - 2018 yılındaki opera / bale, orkestra, koro ve topluluklardaki seyirci sayıları gös terilmiştir. Bu ülkenin 2018 - 2019 seyirci sayıları ile ilgili şu sonuçlara ulaşılmıştır: • Koro seyirci sayıları bir önceki yılla aynı kalmıştır. • Orkestra seyirci sayısı azalmıştır. • En çok izleyici sıralamasında topluluk seyirci sayısı üçüncü sırada yer almıştır. • Seyirci sayısı sadece opera / bale izleyicilerinde artış göstermiştir. Buna göre sözü edilen ülkenin 2018 - 2019 yılı seyirci sayılarını gösteren grafik aşağıdakilerden hangisi ola bilir? A) B) C) D)",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p39|q87",
+   "page": 39,
+   "n": 87,
+   "bbox": [
+    23.8,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "87. Aşağıdaki tabloda Bursa ilçelerinin 2019 yılı nüfusu yaklaşık olarak gösterilmiştir. İlçe İlçe Nüfusu (bin ) İlçe İlçe Nüfusu ( bin ) Osmangazi 876 Orhangazi 79 Yıldırım 658 Kestel 68 Nilüfer 466 Yenişehir 54 İnegöl 274 İznik 44 Gemlik 113 Orhaneli 19 Mustafakemalpaşa 101 Keles 12 Mudanya 98 Büyükorhan 10 Gürsu 94 Harmancık 6 Karacabey 84 Bu ilçelerden bazılarının nüfus sayılarını gösteren aşağıdaki grafiklerden hangisi yanlıştır? A) B) C) D)",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p40|q88",
+   "page": 40,
+   "n": 88,
+   "bbox": [
+    23.8,
+    33.1,
+    567.8,
+    243.2
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "88. İnternet bankacılığı kullanan Behiye Hanım’ın yeni şifre belirlemesi gerekmektedir. Şifreyi belirlerken uyulması gere ken kurallar şunlardır: • Yeni şifre 8 haneden az olmamalıdır. • Yeni şifrede hem harf hem rakam bulunmalıdır. • Rakam veya harfler ardışık olmamalıdır. • Hem büyük hem de küçük harf kullanılmalıdır. • En az bir tane özel karakter ( # + * ? , - / @ ... ) kullanılmalıdır. Buna göre aşağıdakilerden hangisi kurallara uygun bir şifredir? A) 74Ah?1Z+ B) Tb3#!89K C) ?2jv7@c9 D) M58*Sy1",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p40|q89",
+   "page": 40,
+   "n": 89,
+   "bbox": [
+    25.8,
+    413.3,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    416.3,
+    44.7,
+    430.6
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "89. Menü-1 Menü-2 Menü-3 Menü-4 * Tereyağlı menemen * Çavdarlı ekmek * 1 bardak süt * 1 elma * 1 bardak ayran * Çorba * 1 avuç çiğ badem * 1 bardak üzüm suyu * 1 dilim kepekli ekmek * Mevsim salata * 4 adet bisküvi * 1 avuç fındık * 1 dilim havuçlu kek Bir lokantada bulunan Aylin, Burhan, Bekir, Cemre ve Çiğdem adlı kişilerin menü seçimiyle ilgili bilinenler şunlardır: • Bir menüyü kimse seçmemiştir, başka bir menüyü de sadece bir kişi seçmiştir. • Menü 1’i Aylin ile birlikte biri daha seçmiştir. • Burhan ve Bekir en çok çeşidin olduğu menüyü seçmiştir. • Çiğdem çorba bulunan menüyü seçmiştir.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p41|q90",
+   "page": 41,
+   "n": 90,
+   "bbox": [
+    23.8,
+    33.1,
+    575.1,
+    175.3
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "90. Yemek kaşığı, tatlı kaşığı, çay kaşığı, meyve bıçağı, doğrama bıçağı ve çatal yan yana sıralanmış altı bölmeden oluşan bir kaşıklığa yerleştirilmiştir. Yerleştirilen malzemelerin sırasıyla ilgili olarak şunlar bilinmektedir: • Bir kaşık türünden sonra başka bir kaşık türü veya bir bıçak türünden sonra diğer bıçak türü gelmemeli ve araların da bir bölme olmalıdır. • Üçüncü bölmede meyve bıçağı vardır. • Çatal beşinci bölmede değildir. Verilen bilgilerden hareketle birinci bölmede aşağıdakilerden hangisi yer alır? A) Yemek kaşığı B) Doğrama bıcağı C) Çay kaşığı D) Çatal",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p41|q91",
+   "page": 41,
+   "n": 91,
+   "bbox": [
+    25.8,
+    219.8,
+    572.3,
+    429.2
+   ],
+   "num": [
+    29.8,
+    222.8,
+    44.7,
+    237.1
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "91. Ayhan, Beril, Can, Deniz, Hülya, Mert ve Zeynep adlı arkadaşların her biri, bir üniversitenin Fen-Edebiyat, Eğitim, Mü hendislik Fakültelerinden birinde okumaktadır. Öğrencilerin okudukları fakültelerle ilgili şunlar bilinmektedir: • Mühendislik Fakültesinde üç kişi, diğer fakültelerde ikişer kişi okumaktadır. • Ayhan ve Deniz Mühendislik Fakültesinde okumaktadır. • Beril ve Mert farklı fakültelerde okumaktadır. • Zeynep Fen-Edebiyat Fakültesinde okumaktadır. • Hülya ve Can aynı fakültede okumaktadır. Verilen bilgilere göre aşağıdaki yargılardan hangisi kesinlikle doğrudur? A) Hülya, Mühen",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p41|q92",
+   "page": 41,
+   "n": 92,
+   "bbox": [
+    25.8,
+    468.0,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    471.0,
+    44.7,
+    485.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "92. 3. KAT 3. KAT 2. KAT 2. KAT 1. KAT 1. KAT A BLOK B BLOK Alper, Begüm, Cem, Hülya, Mert ve Selin’den her biri; Yıldız Apartman’ın A ve B Bloklarındaki dairelerden herhangi birinde oturmaktadır. Bu kişilerin oturdukları dairelerle ilgili şunlar bilinmektedir: • A ve B bloklarındaki her katta bir daire vardır. • Alper A blokta, 2. katta oturmaktadır ve Selin ile aynı bloktadır. • Hülya ile Mert aynı blokta oturmaktadır. • Cem ile Selin aynı katta oturmaktadır. • Begüm 1. katta oturmaktadır. Bu bilgilere gore aşağıdakilerden hangisine kesin olarak ulaşılır? A) Begüm B blokta oturmaktadır. B) H",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p42|q93",
+   "page": 42,
+   "n": 93,
+   "bbox": [
+    23.8,
+    33.1,
+    570.0,
+    171.1
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "93. Palindrom, tersten okunuşu da aynı olan cümle, sözcük ve sayılara denmektedir. “7895987” sayısı ve “yapay” kelimesi palindrom örneğidir. Buna göre aşağıdakilerden hangisi cümle şeklinde palindrom örneği değildir? A) Zaman yorar akıl kahreder haklı karar oynamaz. B) Rulo yap sakla enine al tak pay olur. C) Aman yok o çelik ile çok oynama. D) Teli ellerime demir elle ilet.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p42|q94",
+   "page": 42,
+   "n": 94,
+   "bbox": [
+    25.8,
+    263.7,
+    567.4,
+    470.7
+   ],
+   "num": [
+    29.8,
+    266.7,
+    44.7,
+    281.0
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "94. Aşağıdaki cümlelerde yer alan yabancı kelimelerin Türkçe karşılıklarını bulup yanlarındaki boşluklara yazınız. ön tasarım uydurma özgün hayal kurgu eğilim bağlantı ince ayrım gösterim a) Evren içinizde var olan tüm isteklere cevap vermek için dizayn - - - - edildi. İş, artık bu geceki galada - - - - doğru anı seçmeye kalmıştı. b) c) Gölge içinde bir ışık huzmesi, acı ile ümitsizlik arasındaki teselliyi mümkün gösteren bir nüans- - - - ç) Gerçek millî şiirin orijinal - - - - kıvılcımını halk türkülerinde aramaya çalışmamız lazım. Uykusu kaçanlar için buraya bir link - - - - bırakıyorum. Siz",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p42|q95",
+   "page": 42,
+   "n": 95,
+   "bbox": [
+    24.7,
+    572.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    575.1,
+    44.7,
+    589.5
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "95. Birleşik fiiller bir ses düşmesi veya türemesi olduğunda bitişik yazılır. Buna göre aşağıdakilerin hangisinde birleşik fiillerin yazımı ile ilgili bir yanlışlık yapılmıştır? A) Yaşamını boş bir tuvale yeni baştan resmetmek için bir şans daha verilmiş olması ne kadar heyecan verici. B) Sadık bir dostu reddetmek, bence kendi kendimizi hayatın en aziz bildiğimiz bir parçasından yoksun bırakmaktır. C) Bazı boş, anlamsız saatler hemencecik kaybolmak üzere karanlık, kayıtsız bulutlar gibi yükselir ama gitmez. D) Gazetedeki bir paragrafı okumak; insanın hayatını tamamen değiştirmesini, eski bağla",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p43|q96",
+   "page": 43,
+   "n": 96,
+   "bbox": [
+    23.8,
+    33.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    40.1,
+    44.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "96. BAŞLANGIÇ orijinal eğilim dizayn özgün versiyon nesil konsept tasarım objektif sürüm trend dayatmak jenerasyon nesnel empoze etmek tarz BİTİŞ Yukarıda bir tarafında Türkçe karşılıklarının bir tarafında yabancı sözcüklerin yazılı olduğu domino taşları karışık ola rak yer almaktadır. • Her bir kartta iki kelime bulunmaktadır. • İlk olarak başlangıç noktasında verilen yabancı kelimenin Türkçe karşılığının bulunduğu kart yerleştirilir ve bu kart taki yabancı kelimenin de Türkçe karşılığı bulunarak kartlar bu düzende oyun bitimine kadar yerleştirilir. Buna göre aşağıda şablonu verilen kartlara ",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p44|q97",
+   "page": 44,
+   "n": 97,
+   "bbox": [
+    21.8,
+    33.1,
+    447.4,
+    171.1
+   ],
+   "num": [
+    27.8,
+    40.1,
+    42.7,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "97. Aşağıdaki seçeneklerin hangisinde yazım yanlışı vardır? A) Orada eskiden sanki müzik aletleri satılıyormuşcasına bir izlenim veriyor. B) Defalarca geçtiğim o sokaklarda hangi sokak hangisine yol verir, bilemedim. C) Avuçlarını gözlerinin iki yanına at gözlüğü siperi hâline getirerek uzaklara bakıyor. D) Ellerindeki meşaleler karanlık dehlizleri aydınlatıp onlara gidecekleri yolu gösteriyordu.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p44|q98",
+   "page": 44,
+   "n": 98,
+   "bbox": [
+    25.0,
+    185.5,
+    572.1,
+    555.6
+   ],
+   "num": [
+    29.0,
+    188.5,
+    43.9,
+    202.8
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "98. birdenbire sağol art arda hoşçakal fark etti gitgide akşamüzeri huzurevi hiç biri Bu tabloda yazım yanlışı olan sözcüklerin bulunduğu kutucukların renklendirildiği görsel aşağıdakilerden hangisidir? A) B) C) D)",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p44|q99",
+   "page": 44,
+   "n": 99,
+   "bbox": [
+    25.0,
+    603.0,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.0,
+    606.0,
+    43.9,
+    620.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "99. Belirli bir tarih belirtmeyen ay ve gün adları küçük harfle başlar. Kitap, dergi, gazete ve sanat eserlerinin (tablo, heykel, beste vb.) her kelimesi büyük harfle başlar. Özel ada dâhil olmayan gazete, dergi, tablo vb. sözler büyük harfle başlamaz. Bu kurallara göre aşağıdaki cümlelerin hangisinde yazım yanlışı yapılmamıştır? A) Türk Dili Dergisinin mayıs ayı sayısı yayımlandı. B) Türk dili dergisinin Mayıs ayı sayısı yayımlandı. C) Türk Dili dergisinin mayıs ayı sayısı yayımlandı. D) Türk Dili Dergisinin Mayıs ayı sayısı yayımlandı.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p45|q100",
+   "page": 45,
+   "n": 100,
+   "bbox": [
+    23.8,
+    33.1,
+    575.1,
+    184.3
+   ],
+   "num": [
+    29.8,
+    40.1,
+    50.2,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "100. Ergene Nehri üzerine II. Murat’ın mimar Muslihittin’e yaptırdığı Uzunköprü, 1392 m uzunluğu ve 174 kemeriyle dünya nın en uzun taş köprülerindendir. Osmanlı ordusunun Avrupa’ya geçişi için yapılan köprü, günümüzde beton malzeme kullanılarak yenilenmiş ve genişletilmiştir. Bu metindeki yazım yanlışını düzeltmek için aşağıdakilerden hangisi yapılmalıdır? A) “Nehri” sözcüğü “nehri” şeklinde yazılmalıdır. B) “mimar” sözcüğü “Mimar” şeklinde yazılmalıdır. C) “Avrupa’ya” sözcüğü “Avrupaya” şeklinde yazılmalıdır. D) “taş köprülerindendir” sözcüğü “taşköprülerindendir” şeklinde yazılmalıdır.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p45|q101",
+   "page": 45,
+   "n": 101,
+   "bbox": [
+    25.8,
+    309.1,
+    572.3,
+    461.3
+   ],
+   "num": [
+    29.8,
+    312.1,
+    50.2,
+    326.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "101. Tarihimizde yurt kurtaran savaş olarak bilinen Başkomutanlık Meydan Muharebesi, 26 Ağustos 1922’de bugünkü I II Ege bölgesi civarında Gazi Mustafa Kemal komutasındaki Türk birliklerinin ilerleyişi ile başladı. Savaş sonrası III Anadolu’nun ebediyete kadar ana yurt olduğu tüm dünyaya ilan edildi. Bu sebeple bir cümle vardır ki yıllardan beri IV tarihî bir cümledir: “Ağustos ayı zafer ayıdır.” Bu parçada numaralanmış sözlerin hangisinde bir yazım yanlışı vardır? A) I B) II C) III D) IV",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p45|q102",
+   "page": 45,
+   "n": 102,
+   "bbox": [
+    25.8,
+    585.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    588.4,
+    50.2,
+    602.8
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "102. Göbeklitepe, Şanlıurfa’nın yirmi kilometre kuzeydoğusundaki Örencik köyü yakınlarında, geniş görüş alanına hâkim I II bir konumda yer almaktadır. Arkeoloji tarihinin en önemli keşiflerinden olan Göbeklitepe’yi önemli kılan etkenlerden biri günümüzden oniki bin yıl önce henüz yerleşik hayata geçmemiş avcı, toplayıcı yaşam süren insanların, hiçbir III alet ve makine kullanmadan, çakmak taşlarıyla sadece insan gücüne dayalı olarak Göbeklitepe’yi inşa etmesidir. Göbeklitepe ayrıca Neolitik Çağ insanının sembolik dünyasını yansıtması, insanın yaratıcı dehasının üst IV düzeyde temsilcisi olması",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p46|q103",
+   "page": 46,
+   "n": 103,
+   "bbox": [
+    23.5,
+    33.1,
+    576.8,
+    219.1
+   ],
+   "num": [
+    29.8,
+    40.1,
+    50.2,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "103. 1968 Nisan ayı, Niğde’nin Bor ilçesi... Güzel bir ilkyaz sabahı. İki yıllık askerlik görevim artık sona erdi. Umutlu ve öz gür bir başlangıç! Beni uğurlamayada üç dost gelmiş otobüs durağına: Teğmen arkadaşım Ercan, Bankacı Fikret Bey ve de Onbaşı Ali Şahin. İşte, bineceğim Ankara otobüsü! Hareket etmek üzere, artık son yolcular biniyor. Geride kalan üç kişi, üç gölge hâlinde, her an biraz daha uzaklaşıyor benden. Ve aynı zamanda arkada bıraktığım “Er Kitaplığı” da! Bu parçada aşağıdaki yazım kurallarından hangisine uyulmamasından kaynaklı bir yazım yanlışı vardır? A) Bağlaç olan da / de ",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p46|q104",
+   "page": 46,
+   "n": 104,
+   "bbox": [
+    25.5,
+    361.5,
+    574.8,
+    455.0
+   ],
+   "num": [
+    29.5,
+    364.5,
+    49.9,
+    378.8
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "104. Mona Lisa ( ) 1452 ( ) 1516 yılları arasında İtalya’da yaşamış büyük ressam Leonardo da Vinci’nin en ünlü eseri ( ) Ressamlığının yanı sıra heykeltıraş ( ) mimar ( ) müzisyen ve bilim insanı olarak da çalışmalar yapan Leonardo da Vinci’nin yağlı boya kullanarak yaptığı bu eser, Fransa’daki Louvre Müzesinde sergileniyor. Bu parçada yay ayraçla belirtilen yerlere sırasıyla hangi noktalama işaretleri getirilmelidir? A) (,) (-) (.) (,) (,) B) (;) (-) (...) (;) (,) C) (,) (,) (.) (;) (,) D) (;) (,) (...) (,) (,)",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p46|q105",
+   "page": 46,
+   "n": 105,
+   "bbox": [
+    25.8,
+    592.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    595.4,
+    50.2,
+    609.7
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "105. Kimi sanatçılar yeryüzünün belli yerlerini, bazı hayvanları ve bitkileri bölüşmüştür. Dahası onları parsellemiş, sahiplen miş ve üzerlerine yazdırmışlardır. Yeryüzündeki bazı renkler ve tonlar, bazı çizgiler sadece onlarındır. Öyle peyzajlar vardır ki onlara usta ressamların parsellediği alanlar olarak bakarız. Bu metinde virgül, I. Birbiri ardınca sıralanan eş görevli kelime ve kelime gruplarının arasına konur. II. Sıralı cümleleri birbirinden ayırmak için konur. III. Uzun cümlelerde yüklemden uzak düşmüş olan özneyi belirtmek için konur. görevlerinden hangileriyle kullanılmıştır? A) Yal",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p47|q106",
+   "page": 47,
+   "n": 106,
+   "bbox": [
+    23.5,
+    33.1,
+    575.1,
+    234.5
+   ],
+   "num": [
+    29.8,
+    40.1,
+    50.2,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "106. Önlerine altın tepsiler, gümüş siniler içinde yağlar, ballar, kaymaklar; kavurmalar, kebaplar, pilavlar; ayranlar, şerbetler getirmişler. Bu cümlede, I. Tamamlanmış cümlelerin sonuna nokta konur. II. Sıralı cümleleri birbirinden ayırmak için virgül konur. III. Birbiri ardınca sıralanan eş görevli kelime ve kelime gruplarının arasına virgül konur. IV. Ögeleri arasında virgül bulunan sıralı cümleleri birbirinden ayırmak için noktalı virgül konur. V. Cümle içinde virgüllerle ayrılmış tür veya takımları birbirinden ayırmak için noktalı virgül konur. kurallarından hangilerinin örneği yoktur? A",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p47|q107",
+   "page": 47,
+   "n": 107,
+   "bbox": [
+    25.5,
+    332.5,
+    549.6,
+    497.3
+   ],
+   "num": [
+    29.5,
+    335.5,
+    49.9,
+    349.8
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "107. I. Biz yolcular -birdenbire çöken sessizliğin içinde- olduğumuz yerde kımıldamadan duruyorduk. II. Türkçede “otur-“ eylemi kullanım sıklığı ve anlam zenginliği bakımından önemli bir yere sahiptir. III. Türkçe, Ural-Altay dil ailesi içerisinde Moğolca ile birlikte Altay kolunda yer almaktadır. Numaralanmış cümlelerde kısa çizginin (-) aşağıdaki işlevlerinden hangisinin örneği yoktur? A) Fiil kök ve gövdelerini göstermek için kullanılır. B) İsim yapma eklerinin başına, fiil yapma eklerinin başına ve sonuna konur. C) “Arasında, ve, ile, ila, ...-den ...-e” anlamlarını vermek için kelimeler v",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p47|q108",
+   "page": 47,
+   "n": 108,
+   "bbox": [
+    25.5,
+    599.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.5,
+    602.4,
+    49.9,
+    616.7
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "108. • Özel adlara getirilen iyelik, durum ve bildirme ekleri kesme işaretiyle ayrılır. • Kişi adlarından sonra gelen saygı ve unvan sözlerine getirilen ekler kesme işaretiyle ayrılır. • Belirli bir tarih bildiren ay ve gün adlarına gelen ekleri ayırmak için kesme işareti kullanılır. Aşağıdakilerden hangisinde bu açıklamaları örneklendiren bir kullanım yoktur? A) Türkiye Cumhuriyeti’nin her ferdi kopmaz köklerle birbirine bağlıdır. B) 17 Ağustos'ta yaşanan deprem toplumda derin izler bırakmıştır. C) Atom Enerjisi Kurumu Başkanı Aziz Bey’e sunulan projeler ilgi çekti. D) 2006’da doğanlar bu yıl",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p48|q109",
+   "page": 48,
+   "n": 109,
+   "bbox": [
+    23.5,
+    33.1,
+    575.1,
+    202.5
+   ],
+   "num": [
+    29.8,
+    40.1,
+    50.2,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "109. Ahmet amca, insanlar arasında hoş sohbeti ve nüktedanlığıyla nam salmış, yetenekli bir insandı. Engin bir hayat tecrü besine sahip, görmüş geçirmiş biri olduğu için hemen her konuyla ya da olayla ilgili ilginç bir hikâye bilirdi. Hikâyelerini esprili ve sıcak bir dille anlatırdı. Onu dinlemeye doyamaz, saatlerce etrafını kuşatırdık. Hikâyelerini anlatırken bir tiyatrocuyu aratmayacak kadar başarılı bir şekilde taklitler de yapardı. Bu metinde virgül aşağıdaki işlevlerinden hangisiyle kullanılmamıştır? A) Birbiri ardınca sıralanan eş görevli kelime ve kelime gruplarının arasına konur. B) S",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p48|q110",
+   "page": 48,
+   "n": 110,
+   "bbox": [
+    25.5,
+    587.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.5,
+    590.2,
+    49.4,
+    604.5
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "110. • Küçük harflerle yapılan kısaltmalara getirilen eklerde kelimenin okunuşu esas alınır. Büyük harflerle yapılan kısalt malara getirilen eklerde ise kısaltmanın son harfinin okunuşu esas alınır • Numara sözünün kısaltması da kelime gibi okunduğundan getirilecek olan ek okunuşa göre getirilecektir. • Sonunda nokta bulunan kısaltmalarla üs işaretli kısaltmalara gelen ekler kesmeyle ayrılmaz. Bu açıklamalara göre aşağıdakilerin hangisinde bir yazım yanlışı yapılmamıştır? A) İstanbul’da km2’ye düşen kişi sayısına göre en yoğun ilçeler Güngören, Bahçelievler oldu. B) Lise ve üniversite hayatım ",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p49|q111",
+   "page": 49,
+   "n": 111,
+   "bbox": [
+    23.5,
+    33.1,
+    575.4,
+    360.1
+   ],
+   "num": [
+    29.8,
+    40.1,
+    49.1,
+    54.4
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "111. Abidin Dino, gurbete gideli tam on sekiz yıl oldu. Onun bileğinde bileziklerin hasından birkaç tane vardı. Vardı ama gene de gurbet çekilmezdi. Abidin Dino’nun Paris macerası, çok ilginç ve dolu dolu geçti. Paris'e bir büyük kişilik olarak gitti. Paris'ten öğrendiği çok şey var, bu bir gerçek. Onlara, Batı dünyasına, vereceği çok şeyi de vardı dağarcığında. Az zamanda çok sevilen biri oldu. Türkiye'den vıcır vıcır, çiçeği burnunda bir İstanbul götürdü. Aşağıdaki seçeneklerin hangisinde virgül bu metindeki tüm görevleriyle kullanılmıştır? A) Değeri yeni anlaşılmış olan bu ressam, Paris’te ",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t8_bursa|p49|q112",
+   "page": 49,
+   "n": 112,
+   "bbox": [
+    25.5,
+    628.3,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.5,
+    631.3,
+    49.4,
+    645.6
+   ],
+   "topic": "8. Tema: Vatandaşlık",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "112. Bahar gelir de kutlanmaz mı ( ) Hintliler bu soruya ( )Tabii ki kutlanır( )( ) cevabını vermiş olacaklar ki baharın gelişini Holi Festivali( )yle kutluyorlar( ) Yay ayraçla gösterilen yerlere sırasıyla gelmesi gereken noktalama işaretleri aşağıdakilerden hangisidir? A) ( ! ) ( \" ) ( . ) ( \" ) ( ' ) ( . ) B) ( ? ) ( \" ) ( . ) ( \" ) ( ' ) ( . ) C) ( ! ) ( , ) ( ! ) ( , ) ( ' ) ( . ) D) ( ? ) ( : ) ( ! ) ( , ) ( - ) ( . )",
+   "answer": "",
+   "solved": false
+  }
+ ],
+ "answers_filled": true
+}

@@ -1,0 +1,2393 @@
+{
+ "book": {
+  "id": "lgs_tur_fasikul_t5_nigde",
+  "path": "kaynaklar/Turkce_Soru_Kitabim/03_Calisma_Fasikulleri/8_5_turk_nigde.pdf",
+  "exam": "LGS",
+  "subject": "tur",
+  "subject_name": "Türkçe",
+  "kind": "fasikul",
+  "kind_name": "Çalışma Fasikülü",
+  "unit": "5. Tema: Zaman ve Mekân",
+  "code": "",
+  "title": "5. Tema Çalışma Fasikülü (Nigde ÖDM)",
+  "level": "Öğretici",
+  "rank": 1
+ },
+ "pages": 38,
+ "key_pages": [
+  37
+ ],
+ "questions": [
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p2|q1",
+   "page": 2,
+   "n": 1,
+   "bbox": [
+    49.9,
+    417.6,
+    555.7,
+    571.4
+   ],
+   "num": [
+    53.9,
+    420.6,
+    63.2,
+    435.0
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "1-5. soruları aşağıdaki metne göre cevaplayınız. ZAMANIN İZLERİ Zaman; içindeyken hiç geçmeyen, dönüp baktığımızda ne kadar hızlı geçtiğine hayıflandığımız bir kavramdır. Sevdiklerimizle bir gün bir dakika gibi geçerken istemediğimiz bir yerde ya da ortamda bir dakika bir asır gibi gelir. Boş bir odada vakit geçirirken hissettiğimiz can sıkıntısı, dakikaları saatler olarak yorumlamamıza bile neden ‖ 1. Metinde geçen deyimlerin anlamları aşağıda verilmiştir. Anlamı verilen deyimleri metinden bulunuz. a) Çok süratli koşmak gitmek: b) Bir şeye veya kimseye sevgi ve özen götermek: c) Yaşı ilerlemiş, olgunlaşmış olmak: ç) Boş şeylerle vakit geçirmek:",
+   "answer": "",
+   "solved": false,
+   "pre": [
+    {
+     "page": 2,
+     "bbox": [
+      46.0,
+      33.8,
+      555.8,
+      404.3
+     ],
+     "head": [
+      74.1,
+      40.8,
+      290.9,
+      55.1
+     ]
+    }
+   ],
+   "shared": "1-5"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p2|q2",
+   "page": 2,
+   "n": 2,
+   "bbox": [
+    48.0,
+    607.6,
+    587.3,
+    775.7
+   ],
+   "num": [
+    52.0,
+    610.6,
+    61.4,
+    624.9
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "1-5. soruları aşağıdaki metne göre cevaplayınız. ZAMANIN İZLERİ Zaman; içindeyken hiç geçmeyen, dönüp baktığımızda ne kadar hızlı geçtiğine hayıflandığımız bir kavramdır. Sevdiklerimizle bir gün bir dakika gibi geçerken istemediğimiz bir yerde ya da ortamda bir dakika bir asır gibi gelir. Boş bir odada vakit geçirirken hissettiğimiz can sıkıntısı, dakikaları saatler olarak yorumlamamıza bile neden ‖ 2. Okuduğunuz metnin konusunu ve ana fikrini yazınız. KONU ANA FİKİR a) b)",
+   "answer": "",
+   "solved": false,
+   "pre": [
+    {
+     "page": 2,
+     "bbox": [
+      46.0,
+      33.8,
+      555.8,
+      404.3
+     ],
+     "head": [
+      74.1,
+      40.8,
+      290.9,
+      55.1
+     ]
+    }
+   ],
+   "shared": "1-5"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p3|q3",
+   "page": 3,
+   "n": 3,
+   "bbox": [
+    37.5,
+    38.8,
+    551.9,
+    292.5
+   ],
+   "num": [
+    43.5,
+    45.8,
+    52.9,
+    60.1
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "1-5. soruları aşağıdaki metne göre cevaplayınız. ZAMANIN İZLERİ Zaman; içindeyken hiç geçmeyen, dönüp baktığımızda ne kadar hızlı geçtiğine hayıflandığımız bir kavramdır. Sevdiklerimizle bir gün bir dakika gibi geçerken istemediğimiz bir yerde ya da ortamda bir dakika bir asır gibi gelir. Boş bir odada vakit geçirirken hissettiğimiz can sıkıntısı, dakikaları saatler olarak yorumlamamıza bile neden ‖ 3. Aşağıdaki tabloda yer alan soruları cevaplayınız. EVET HAYIR a) Yazarın üslubu samimi mi? b) Dil açık ve anlaşılır mı? c) Öznel yargılar ağır basıyor mu? ç) Yazar anlattıklarını kanıtlamış mı? d) Yukarıdaki tablodaki sorulara verdiğiniz yanıtlardan yola çıkarak metnin türünü belirleyiniz. Metin Türü:",
+   "answer": "",
+   "solved": false,
+   "pre": [
+    {
+     "page": 2,
+     "bbox": [
+      46.0,
+      33.8,
+      555.8,
+      404.3
+     ],
+     "head": [
+      74.1,
+      40.8,
+      290.9,
+      55.1
+     ]
+    }
+   ],
+   "shared": "1-5"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p3|q4",
+   "page": 3,
+   "n": 4,
+   "bbox": [
+    39.5,
+    355.1,
+    545.9,
+    422.9
+   ],
+   "num": [
+    43.5,
+    358.1,
+    52.9,
+    372.5
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "1-5. soruları aşağıdaki metne göre cevaplayınız. ZAMANIN İZLERİ Zaman; içindeyken hiç geçmeyen, dönüp baktığımızda ne kadar hızlı geçtiğine hayıflandığımız bir kavramdır. Sevdiklerimizle bir gün bir dakika gibi geçerken istemediğimiz bir yerde ya da ortamda bir dakika bir asır gibi gelir. Boş bir odada vakit geçirirken hissettiğimiz can sıkıntısı, dakikaları saatler olarak yorumlamamıza bile neden ‖ 4. “ Zaman öldürmek en pahalı harcamadır. ” sözü sizin ne için ne ifade ediyor? ....................................................................................................................................................................................... ..................................................................................................................................................................................... ...................................................",
+   "answer": "",
+   "solved": false,
+   "pre": [
+    {
+     "page": 2,
+     "bbox": [
+      46.0,
+      33.8,
+      555.8,
+      404.3
+     ],
+     "head": [
+      74.1,
+      40.8,
+      290.9,
+      55.1
+     ]
+    }
+   ],
+   "shared": "1-5"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p3|q5",
+   "page": 3,
+   "n": 5,
+   "bbox": [
+    39.5,
+    477.0,
+    587.3,
+    775.7
+   ],
+   "num": [
+    43.5,
+    480.0,
+    52.9,
+    494.3
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "1-5. soruları aşağıdaki metne göre cevaplayınız. ZAMANIN İZLERİ Zaman; içindeyken hiç geçmeyen, dönüp baktığımızda ne kadar hızlı geçtiğine hayıflandığımız bir kavramdır. Sevdiklerimizle bir gün bir dakika gibi geçerken istemediğimiz bir yerde ya da ortamda bir dakika bir asır gibi gelir. Boş bir odada vakit geçirirken hissettiğimiz can sıkıntısı, dakikaları saatler olarak yorumlamamıza bile neden ‖ 5. \" Zamanın İzleri \" adlı yukarıdaki metinde aşağıdaki düşünceyi geliştirme yollarından hangileri kullanılmıştır? Kullanılan bölüme “ ” işareti koyunuz. Düşünceyi geliştirme yolunun kullanıldığı cümleleri tabloda uygun yerlere yazınız. Düşünceyi Geliştirme Yolları Var Metinde Kullanıldığı Cümle a) Karşılaştırma b) Tanık Gösterme c) Tanımlama ç) Örneklendirme d) Sayısal Verilerden Yararlanma e) Benzetme",
+   "answer": "",
+   "solved": false,
+   "pre": [
+    {
+     "page": 2,
+     "bbox": [
+      46.0,
+      33.8,
+      555.8,
+      404.3
+     ],
+     "head": [
+      74.1,
+      40.8,
+      290.9,
+      55.1
+     ]
+    }
+   ],
+   "shared": "1-5"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p4|q6",
+   "page": 4,
+   "n": 6,
+   "bbox": [
+    36.5,
+    50.0,
+    549.2,
+    341.6
+   ],
+   "num": [
+    43.2,
+    57.0,
+    52.6,
+    71.3
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "6. \" Bitmek \" sözcüğünün TDK sözlükteki anlamları aşağıdaki tabloda verilmiştir. Sözcükleri cümlede kullanıldığı anlamlarla eşleştiriniz. ANLAMLAR CÜMLELER a) Tükenmek 1) Dünya kadar bulaşıktan sonra bittim resmen. b) Sona ermek 2) Ameliyattan sonra iğne ipliğe dönmüş, adeta bitmişti. c) Çok yorulmak 3) Bu topraklara atılan her tohum biter mi dersin? ç) Güçsüz kalmak, çok zayıflamak 4) Ansızın yanımızda bitmesine çok şaşırdık. d) Çok sevmek, bayılmak, beğenmek 5) Evin taksitlerinden dolayı cebindeki para bitmişti. e) Bitki, tüy, saç vb. şeyler çıkıp yetişmek 6) Bu adamın yazdığı kitaplara biti",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p4|q7",
+   "page": 4,
+   "n": 7,
+   "bbox": [
+    38.5,
+    390.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    42.5,
+    393.2,
+    51.9,
+    407.6
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "7. Aşağıdaki cümlelerin çatılarını öznesine ve nesnesine göre inceleyip tabloya işaretleyiniz. Öznesine Göre Nesnesine Göre CÜMLELER Etken Edilgen Geçişli Geçişsiz a) Yarışma için çok güzel resimler yapmış. b) Geçen haftaki sınav sonuçları henüz açıklanmadı. c) Hazırlanan yeni taslak program, kurula sunuldu. ç) Doğum günü pastasını bu sabah getirmişler. Konser alanında beş yaşlarında, kumral bir erkek d) çocuk bulunmuştur. e) İşçiler bahçedeki meyveleri hafta sonu toplamış. f) Yolculuk için valizler hazırlandı. g) Sokaktaki çöpler mahalleli tarafından temizlendi. ğ) Şiir, her mekânda zevkle ok",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p5|q8",
+   "page": 5,
+   "n": 8,
+   "bbox": [
+    37.2,
+    63.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    43.2,
+    70.4,
+    52.6,
+    84.7
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "8. Elindeki topu yere fırlattı. Arkadaşının Okuduğu kitabı esprisine epey kütüphaneye güldü. teslim etti. Nesne alabilen fiillere geçişli fiil, nesne alamayan fiillere geçişsiz fiil denir. Bahçedeki Verilen ödevi çiçekleri suladı. özenle yapmış. Sinemadan çıkınca seni göremedim. Yukarıdaki yıldızdan geçişsiz cümlenin yer aldığı bölümü çıkardığımızda, yıldızın yeni görüntüsü nasıl olur?",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p6|q9",
+   "page": 6,
+   "n": 9,
+   "bbox": [
+    36.5,
+    38.2,
+    557.0,
+    470.8
+   ],
+   "num": [
+    42.5,
+    45.2,
+    51.9,
+    59.5
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "9. Aşağıda verilen kelime gruplarını uygun eklerle tamamlayıp cümlelerde boş bırakılan yerlere yazınız. haşır neşir olmak gün yüzü görmek aklı başına gelmek gafil avlanmak dilinde tüy bitmek saçını süpürge etmek acısını çıkarmak hafife almak gözünde büyütmek a) Uzun yıllar sıkıntı çeken kadın, oğlu doktor olduktan sonra ......................................................... b) Şehirden köye taşınınca hayat tarzı değişti. Hayvanlarla daha çok ......................................................... c) Yaptıkları başına onca iş açtığı halde hala ..............................................",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p6|q10",
+   "page": 6,
+   "n": 10,
+   "bbox": [
+    38.3,
+    488.6,
+    587.3,
+    775.7
+   ],
+   "num": [
+    42.5,
+    491.6,
+    57.4,
+    506.0
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "10. Aşağıdaki atasözlerinde boş bırakılan yerleri yandaki tabloda verilen kelimelerle tamamlayınız. a) Acele giden - - - - gider. meydan yel b) Aç aman bilmez, çocuk - - - - bilmez. c) Abanın - - - - yağmurda bilinir. kara ç) Davulun sesi uzaktan - - - - gelir. hoş d) - - - - sonundan, martın onundan kork. şubatın e) El el ile, değirmen - - - - ile. zaman kadri f) Ak akçe - - - - gün içindir. g) At ölür, - - - - kalır; - - - - ölür, şan kalır. ecele ğ) Dağ dağa - - - - , insan insana kavuşur. kavuşmaz",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p7|q11",
+   "page": 7,
+   "n": 11,
+   "bbox": [
+    37.2,
+    63.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    43.2,
+    70.4,
+    57.6,
+    84.7
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "11. Aşağıdaki dizelerdeki söz sanatlarını bularak tabloyla eşleştiriniz. a) İncecikten bir kar yağar, Tozar Elif Elif diye. Deli gönül abdal olmuş Gezer Elif Elif diye. Karacaoğlan Benzetme b) Bütün kusurlarım toprak gizliyor, Merhem çalıp yaralarım düzlüyor. Kolun açmış yollarımı gözlüyor, Benim sadık yârim kara topraktır. Kişileştirme Aşık Veysel c) Taştın yine deli gönül, Sular gibi çağlar mısın? Aktın yine kanlı yaşım, Yollarımı bağlar mısın? Konuşturma Yunus Emre ç) Bir ah çeksem, dağı taşı eritir, Gözüm yaşı değirmeni yürütür. Bu hasretlik beni dahi çürütür, Bana sıla da bir, gurbet il d",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p8|q12",
+   "page": 8,
+   "n": 12,
+   "bbox": [
+    37.2,
+    63.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    43.2,
+    70.4,
+    58.1,
+    84.7
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "12. Söyleyenin kendi düşüncesini, duygusunu, beğenisini içeren cümlelere öznel cümle denir. Kişiden kişiye değişmeyen, herkesçe kabul edilen kesin yargılar içeren cümlelere ise nesnel cümle denir. Yukarıda verilen bilgilere dayanarak siz de aşağıdaki görsel ile ilgili öznel ve nesnel cümleler yazınız. Öznel Cümleler Nesnel Cümleler",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p9|q13",
+   "page": 9,
+   "n": 13,
+   "bbox": [
+    37.2,
+    39.3,
+    558.5,
+    230.8
+   ],
+   "num": [
+    43.2,
+    46.3,
+    58.1,
+    60.6
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "Aşağıda verilen sözcüklerin yazımını yazım kılavuzundan kontrol ederek doğru ise \" \", yanlış ise \" X \" 13. şeklinde işaretleyiniz. sürpriz hâlbuki dinazor X Traş yayın evi birşey hiç bir ünvan program espri şöför egsoz sarmısak yalnız doküman yada biraz git gide",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p9|q14",
+   "page": 9,
+   "n": 14,
+   "bbox": [
+    39.0,
+    238.0,
+    587.3,
+    775.7
+   ],
+   "num": [
+    43.2,
+    241.0,
+    58.1,
+    255.3
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "14. Aşağıdaki cümlelerdeki yazım yanlışlarını düzelterek cümleleri yeniden yazınız. a) Yazar bu romanındada halkın sıkıntılarını dile getirmiş. .................................................................................................................................................................................................. b) Bu otelin pilanını çizen mimar işinin ehliymiş. .................................................................................................................................................................................................. c) Tören 11.45’",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p10|q15",
+   "page": 10,
+   "n": 15,
+   "bbox": [
+    40.1,
+    63.4,
+    556.6,
+    437.2
+   ],
+   "num": [
+    46.1,
+    70.4,
+    61.0,
+    84.7
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "15. Yukarıda belirtilen ülkelerde günlük kitap okuma süreleri verilmiştir. Bu grafikten çıkarılabilecek yorumlara ( ), çıkarılamayacak yorumlara ( X ) koyunuz. X a) Kitap okumayı en çok seven nüfusa sahip ülke Estonya’dır. b) İngiltere ve İtalya’da kitap okumaya eşit süre ayrılmaktadır. Kitap okuma süresinin düşmesine basılı yayınları tercih etmenin azalışı etki c) etmiştir. ç) Kitap okumaktan en az hoşlananların yaşadığı ülke Fransa’dır. d) Türkiye’deki okuma süresi İngiltere, İtalya ve Fransa’dan fazladır. e) Yunanistan’da kitap okuyan kişi sayısı İtalya’dan daha fazladır.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p10|q16",
+   "page": 10,
+   "n": 16,
+   "bbox": [
+    42.1,
+    512.9,
+    587.3,
+    775.7
+   ],
+   "num": [
+    46.1,
+    517.6,
+    61.0,
+    531.9
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "16. Aşağıdaki grafikte 2019 yılında bir okul kütüphanesinden alınıp okunan kitapların yüzdeleri verilmiştir. Grafiğe göre boşlukları doldurunuz. a) En fazla okunan tür ....................................... b) En az okunan tür ....................................... c) Şiir kitapları polisiyeden tercih edilmiştir. ....................................... ç) Hikâye türü denemeden tercih edilmiştir. ....................................... d) En çok tercih edilen ikinci tür kitaplarıdır. ....................................... e) Bilim kurgu türü en çok tercih edilen türdür. .....................",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p12|q17",
+   "page": 12,
+   "n": 17,
+   "bbox": [
+    37.2,
+    36.9,
+    557.7,
+    181.5
+   ],
+   "num": [
+    43.2,
+    43.9,
+    55.8,
+    58.3
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "17-19. soruları aşağıdaki metne göre cevaplayınız. ÖĞRENCİ GÖRÜŞLERİ Evimizde annemin bir kütüphanesi var, çocuk kitaplarından oluşan rafı gösterip bana: “Bunlar senin kitapların. Bunların hepsini okuyacaksın.” dedi. Ben de annemin çocukluğunda okuduğu kitaplardan başlayarak hepsini sırasıyla okumaya başladım. Eğer annem bu kadar kitapları seven biri olmasaydı ben de olamayabilirdim. Arkadaşlarımı ‖ 17. Yukarıdaki öğrenciler aşağıdaki hangi soruya cevap vermiş olabilir? A) Evinizde bir kütüphaneniz var mı? B) Kitap okumaya nasıl başladınız? C) Size kitap okumayı sevdiren ne oldu? D) Kitap okumak eğlenceli bir etkinlik mi?",
+   "answer": "",
+   "solved": false,
+   "pre": [
+    {
+     "page": 11,
+     "bbox": [
+      43.9,
+      33.1,
+      587.3,
+      775.7
+     ],
+     "head": [
+      49.9,
+      40.1,
+      277.4,
+      54.4
+     ]
+    }
+   ],
+   "shared": "17-19"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p12|q18",
+   "page": 12,
+   "n": 18,
+   "bbox": [
+    39.0,
+    177.6,
+    557.7,
+    238.2
+   ],
+   "num": [
+    47.5,
+    184.6,
+    62.0,
+    198.9
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "17-19. soruları aşağıdaki metne göre cevaplayınız. ÖĞRENCİ GÖRÜŞLERİ Evimizde annemin bir kütüphanesi var, çocuk kitaplarından oluşan rafı gösterip bana: “Bunlar senin kitapların. Bunların hepsini okuyacaksın.” dedi. Ben de annemin çocukluğunda okuduğu kitaplardan başlayarak hepsini sırasıyla okumaya başladım. Eğer annem bu kadar kitapları seven biri olmasaydı ben de olamayabilirdim. Arkadaşlarımı ‖ 18. Öğrencilerden hangisi kitaplara farklı biri sayesinde yönelmiştir? ..................................................................................................................................................................................................",
+   "answer": "",
+   "solved": false,
+   "pre": [
+    {
+     "page": 11,
+     "bbox": [
+      43.9,
+      33.1,
+      587.3,
+      775.7
+     ],
+     "head": [
+      49.9,
+      40.1,
+      277.4,
+      54.4
+     ]
+    }
+   ],
+   "shared": "17-19"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p12|q19",
+   "page": 12,
+   "n": 19,
+   "bbox": [
+    38.3,
+    242.9,
+    557.0,
+    309.7
+   ],
+   "num": [
+    46.8,
+    248.7,
+    61.8,
+    263.0
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "17-19. soruları aşağıdaki metne göre cevaplayınız. ÖĞRENCİ GÖRÜŞLERİ Evimizde annemin bir kütüphanesi var, çocuk kitaplarından oluşan rafı gösterip bana: “Bunlar senin kitapların. Bunların hepsini okuyacaksın.” dedi. Ben de annemin çocukluğunda okuduğu kitaplardan başlayarak hepsini sırasıyla okumaya başladım. Eğer annem bu kadar kitapları seven biri olmasaydı ben de olamayabilirdim. Arkadaşlarımı ‖ 19. Yukarıdaki öğrencilerin kitap yönelimleri düşünüldüğünde, sizin kitap serüveniniz en çok hangisine benziyor? Seçim nedeninizi yukarıdaki öğrenci görüşlerine dayandırarak kendi ifadelerinizle belirtiniz. .................................................................................................................................................................................................. ...............................................................................................",
+   "answer": "",
+   "solved": false,
+   "pre": [
+    {
+     "page": 11,
+     "bbox": [
+      43.9,
+      33.1,
+      587.3,
+      775.7
+     ],
+     "head": [
+      49.9,
+      40.1,
+      277.4,
+      54.4
+     ]
+    }
+   ],
+   "shared": "17-19"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p12|q20",
+   "page": 12,
+   "n": 20,
+   "bbox": [
+    329.6,
+    421.4,
+    557.0,
+    579.9
+   ],
+   "num": [
+    335.6,
+    428.4,
+    350.2,
+    442.8
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "20-22. soruları aşağıdaki şiire göre cevaplayınız. Türkiye’m, Anayurdum, Sebebim, Çarem Ben, kağnılarla yaylılarla büyüdüm geldim. Çocuk yüreğimi yakan türküler dinleye dinleye. Mahzun kağnılarla, nazlı yaylılarınla, Ve tozlu yollarınla sevdim seni Türkiye! O tezek topladığım kırlar, yaylalar... Başına oturduğum, yemek yediğim atandır. Türkiye'm, anayurdum, sebebim, çarem... Taşına toprağına vurgu ‖ 20. Şiirin teması nedir? .................................................................................. .................................................................................. .................................................................................. .................................................................................. ..................................................................................",
+   "answer": "",
+   "solved": false,
+   "pre": [
+    {
+     "page": 12,
+     "bbox": [
+      38.7,
+      316.6,
+      293.6,
+      775.7
+     ],
+     "head": [
+      44.7,
+      319.6,
+      263.4,
+      333.9
+     ]
+    }
+   ],
+   "shared": "20-22"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p12|q21",
+   "page": 12,
+   "n": 21,
+   "bbox": [
+    329.6,
+    575.9,
+    587.3,
+    775.7
+   ],
+   "num": [
+    335.6,
+    582.9,
+    350.4,
+    597.3
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "20-22. soruları aşağıdaki şiire göre cevaplayınız. Türkiye’m, Anayurdum, Sebebim, Çarem Ben, kağnılarla yaylılarla büyüdüm geldim. Çocuk yüreğimi yakan türküler dinleye dinleye. Mahzun kağnılarla, nazlı yaylılarınla, Ve tozlu yollarınla sevdim seni Türkiye! O tezek topladığım kırlar, yaylalar... Başına oturduğum, yemek yediğim atandır. Türkiye'm, anayurdum, sebebim, çarem... Taşına toprağına vurgu ‖ 21. Şiirde hangi söz sanatları bulunmaktadır? .................................................................................. .................................................................................. .................................................................................. .................................................................................. ..................................................................................",
+   "answer": "",
+   "solved": false,
+   "pre": [
+    {
+     "page": 12,
+     "bbox": [
+      38.7,
+      316.6,
+      293.6,
+      775.7
+     ],
+     "head": [
+      44.7,
+      319.6,
+      263.4,
+      333.9
+     ]
+    }
+   ],
+   "shared": "20-22"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p13|q22",
+   "page": 13,
+   "n": 22,
+   "bbox": [
+    38.6,
+    60.8,
+    565.1,
+    229.4
+   ],
+   "num": [
+    45.3,
+    67.8,
+    60.2,
+    82.1
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "20-22. soruları aşağıdaki şiire göre cevaplayınız. Türkiye’m, Anayurdum, Sebebim, Çarem Ben, kağnılarla yaylılarla büyüdüm geldim. Çocuk yüreğimi yakan türküler dinleye dinleye. Mahzun kağnılarla, nazlı yaylılarınla, Ve tozlu yollarınla sevdim seni Türkiye! O tezek topladığım kırlar, yaylalar... Başına oturduğum, yemek yediğim atandır. Türkiye'm, anayurdum, sebebim, çarem... Taşına toprağına vurgu ‖ 22. Aşağıdaki dörtlüklerden, teması yukarıdaki şiirle aynı olmayanı işaretleyiniz. Başka sanat bilmeyiz karşımızda dururken Sen bizim dağları bilmezsin gülüm, Yazılmamış bir destan gibi Anadolu’muz Hele boz dumanlar çekilsin de gör. A B Arkadaş, biz bu yolda türküler tuttururken, Her haftası bayram, her günü düğün, Sana uğurlar olsun... Ayrılıyor yolumuz. Hele yaylalara çıkılsın da gör. Yurdum gibi yaralıyım Toroslar' da sıra sıra, dağları, C Ne eksik, ne fazla Pekmezi bol, üzüm verir, bağlar",
+   "answer": "",
+   "solved": false,
+   "pre": [
+    {
+     "page": 12,
+     "bbox": [
+      38.7,
+      316.6,
+      293.6,
+      775.7
+     ],
+     "head": [
+      44.7,
+      319.6,
+      263.4,
+      333.9
+     ]
+    }
+   ],
+   "shared": "20-22"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p13|q23",
+   "page": 13,
+   "n": 23,
+   "bbox": [
+    40.6,
+    330.6,
+    587.3,
+    775.7
+   ],
+   "num": [
+    44.6,
+    335.3,
+    59.5,
+    349.6
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "23. Aşağıdaki cümlelerde altı çizili kelimelerin gerçek, mecaz, terim anlamlarından hangisiyle kullanıldığını yanlarına yazınız. a) Boş vaatlerle bizi oyalayıp durma. ......................................................... b) Çocuğun sesi hastalıktan pek değişmiş. ......................................................... c) Oyunun ilk perdesi daha güzeldi. ......................................................... ç) Annem eteklerini kendi diker. ......................................................... d) Bu konuda seninle bu aynı fikri paylaşmıyorum. ........................................",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p14|q24",
+   "page": 14,
+   "n": 24,
+   "bbox": [
+    38.6,
+    505.3,
+    587.3,
+    775.7
+   ],
+   "num": [
+    44.6,
+    508.3,
+    59.5,
+    522.7
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "24. Yukarıdaki şiire bakarak var olan söz sanatlarının hangi dizede olduğunu tabloda uygun yere işaretleyiniz. DİZELER SÖZ 1. DİZE 2. DİZE 3. DİZE 4. DİZE 5. DİZE 6. DİZE 7. DİZE SANATLARI a) Benzetme b) Kişileştirme c) Abartma ç) Karşıtlık",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p15|q25",
+   "page": 15,
+   "n": 25,
+   "bbox": [
+    41.3,
+    294.4,
+    554.3,
+    467.3
+   ],
+   "num": [
+    45.3,
+    301.4,
+    60.2,
+    315.8
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "25-28. soruları aşağıdaki metine göre cevaplayınız. ............................................. .................................. Bir uçtan bir uca baştanbaşa bir Anadolu. Güneşi dağlarının ardından doğar, nice yollar kat edip denizinin ufkundan batar. Doğuşuyla mest olmak isteyeni Nemrut’a, batışında kaybolmaya gönlü olanı en batıya bekler bizim Anadolu. Kara denizi var, Ak denizi var; sağında ‖ 25. Metnin yardımcı fikirlerini aşağıdaki tabloda işaretleyiniz. Boş bırakılan yere de metnin ana fikrini yazınız. X Konu a) Ülkemizin görülmeye değer yerleri vardır. b) Anadolu insanı olmak için Anadolu’da doğmak yeterlidir. c) Anadolu’nun tarihi ve kültürel mirası zengindir. ç) Kişi yaşadığı coğrafyadan bağımsızdır. d) Ana fikir:",
+   "answer": "",
+   "solved": false,
+   "pre": [
+    {
+     "page": 15,
+     "bbox": [
+      35.3,
+      33.1,
+      504.0,
+      298.4
+     ],
+     "head": [
+      41.3,
+      40.1,
+      271.4,
+      54.4
+     ]
+    }
+   ],
+   "shared": "25-28"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p15|q26",
+   "page": 15,
+   "n": 26,
+   "bbox": [
+    41.3,
+    510.1,
+    561.2,
+    568.6
+   ],
+   "num": [
+    45.3,
+    513.1,
+    60.2,
+    527.4
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "25-28. soruları aşağıdaki metine göre cevaplayınız. ............................................. .................................. Bir uçtan bir uca baştanbaşa bir Anadolu. Güneşi dağlarının ardından doğar, nice yollar kat edip denizinin ufkundan batar. Doğuşuyla mest olmak isteyeni Nemrut’a, batışında kaybolmaya gönlü olanı en batıya bekler bizim Anadolu. Kara denizi var, Ak denizi var; sağında ‖ 26. İçeriğine uygun olacak şekilde 3 başlık yazınız. .......................................... .......................................... ..........................................",
+   "answer": "",
+   "solved": false,
+   "pre": [
+    {
+     "page": 15,
+     "bbox": [
+      35.3,
+      33.1,
+      504.0,
+      298.4
+     ],
+     "head": [
+      41.3,
+      40.1,
+      271.4,
+      54.4
+     ]
+    }
+   ],
+   "shared": "25-28"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p15|q27",
+   "page": 15,
+   "n": 27,
+   "bbox": [
+    41.3,
+    587.8,
+    555.9,
+    670.4
+   ],
+   "num": [
+    45.3,
+    590.8,
+    60.2,
+    605.1
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "25-28. soruları aşağıdaki metine göre cevaplayınız. ............................................. .................................. Bir uçtan bir uca baştanbaşa bir Anadolu. Güneşi dağlarının ardından doğar, nice yollar kat edip denizinin ufkundan batar. Doğuşuyla mest olmak isteyeni Nemrut’a, batışında kaybolmaya gönlü olanı en batıya bekler bizim Anadolu. Kara denizi var, Ak denizi var; sağında ‖ 27. Yukarıdaki metinde altı çizili cümlelerdeki yazım ve noktalama yanlışlarını düzeltip cümleleri yeniden yazınız. a) b)",
+   "answer": "",
+   "solved": false,
+   "pre": [
+    {
+     "page": 15,
+     "bbox": [
+      35.3,
+      33.1,
+      504.0,
+      298.4
+     ],
+     "head": [
+      41.3,
+      40.1,
+      271.4,
+      54.4
+     ]
+    }
+   ],
+   "shared": "25-28"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p15|q28",
+   "page": 15,
+   "n": 28,
+   "bbox": [
+    41.3,
+    694.1,
+    555.9,
+    756.8
+   ],
+   "num": [
+    45.3,
+    697.1,
+    60.2,
+    711.4
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "25-28. soruları aşağıdaki metine göre cevaplayınız. ............................................. .................................. Bir uçtan bir uca baştanbaşa bir Anadolu. Güneşi dağlarının ardından doğar, nice yollar kat edip denizinin ufkundan batar. Doğuşuyla mest olmak isteyeni Nemrut’a, batışında kaybolmaya gönlü olanı en batıya bekler bizim Anadolu. Kara denizi var, Ak denizi var; sağında ‖ 28. Yazar “ Yerin altı cevher, üstü nefer doludur .” sözü ile ne anlatmak istemiştir? Açıklayınız. .......................................................................................................................................................................................... ..........................................................................................................................................................................................",
+   "answer": "",
+   "solved": false,
+   "pre": [
+    {
+     "page": 15,
+     "bbox": [
+      35.3,
+      33.1,
+      504.0,
+      298.4
+     ],
+     "head": [
+      41.3,
+      40.1,
+      271.4,
+      54.4
+     ]
+    }
+   ],
+   "shared": "25-28"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p16|q29",
+   "page": 16,
+   "n": 29,
+   "bbox": [
+    39.3,
+    63.6,
+    554.3,
+    436.3
+   ],
+   "num": [
+    45.3,
+    70.6,
+    60.2,
+    84.9
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "29. Aşağıdaki cümlelerde altı çizili ögeyi bulmaya yönelik sorular sorunuz. Altı çizili sözcüklerin cümledeki görevlerini belirtiniz. Sorular Cümleler Görevleri a) Dün gece babaannesinin evinde kaldı. Nerede? Yer tamlayıcısı b) Doğum gününde giymek için pembe elbise aldı. c) Birbirleriyle bakışarak gülüştüler. ç) Doktorla konuştuktan sonra hastaneden ayrıldı. d) Bugün bahçede çok oyun oynadık. e) Aziz Sancar, 2015 yılında Nobel ödülü aldı. f) Babam kanepede gazetesini okumakla meşgul. ben An nem bayram temizliği ayağını gökyüzünün maviliğine vardı Bahçede Adam gülerek seni Sınavdan kaç alacağı",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p16|q30",
+   "page": 16,
+   "n": 30,
+   "bbox": [
+    41.3,
+    444.0,
+    587.3,
+    775.7
+   ],
+   "num": [
+    45.3,
+    447.0,
+    60.2,
+    461.3
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "30. Aşağıdaki cümlelerde boş bırakılan yerlere getirilmesi gereken ögeler parantez içerisinde verilmiştir. Yukarıdaki ifadelerden uygun olanı yerleştirip cümleyi tamamlayınız. a) Yolda giderken kaldırımdaki ufak bir taşa çarptı. (belirtili nesne) ....................................... b) akşam yemeğine en sevdiğim çorbayı yapmış. (özne) ....................................... c) Anlattığım fıkrayı herkes dinledi. (zarf tamlayıcısı) ....................................... ç) Saatlerce düşündüm. (belirtili nesne) ....................................... d) sürekli işini düşünüyordu. (özne) .....",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p17|q31",
+   "page": 17,
+   "n": 31,
+   "bbox": [
+    39.3,
+    62.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    45.3,
+    69.1,
+    60.2,
+    83.5
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "31. Aşağıdaki metnin giriş bölümü verilmiştir. Verilen bu bölümden hareketle ve anahtar kelimeleri kullanarak anlamlı bir metin oluşturunuz. Anahtar Kelimeler: Zaman, pişmanlık, öz eleştiri, geç kalmak, kıymet .............................. Zaman içindeyken hiç geçmeyen, dönüp baktığımızda ne kadar hızlı geçtiğine hayıflandığımız bir kavramdır.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p18|q32",
+   "page": 18,
+   "n": 32,
+   "bbox": [
+    39.3,
+    63.6,
+    587.3,
+    775.7
+   ],
+   "num": [
+    45.3,
+    70.6,
+    60.2,
+    84.9
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "32. Aşağıdaki soru sözcükleri hangi ögeyi buldurmaya yöneliktir? Yanımıza ne zaman geleceksin? .................................. a .................................. Akşamki davete neyle gelmeyi düşünüyorsun? b Dün seninle gelen kimdi? .................................. c Sen brokoliyi niçin sevmiyorsun? .................................. ç Bütün bu işleri kiminle yapacaksın? .................................. d Akşam sinemaya gitmek için babamı ikna edebilir miyiz? .................................. e .................................. Sen daha çok kimi seviyorsun? f Elinde ne var? g .......",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p19|q33",
+   "page": 19,
+   "n": 33,
+   "bbox": [
+    29.4,
+    61.8,
+    287.4,
+    276.5
+   ],
+   "num": [
+    35.4,
+    68.8,
+    49.5,
+    83.1
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "33. I. Hastanın yanına kimseyi koymuyorlar. II. Burada kuralları biz koyarız. III. Dert üstüne dert koydu yaşananlar. IV. Bu yaşta böyle olmak koyuyor adama. Aşağıdakilerden hangisi \"koymak \" sözcüğünün numaralanmış cümlelerde kazandığı anlamlardan biri değildir? A) Etkilemek, dokunmak B) Katmak, eklemek C) Belirlemek D) Bırakmak",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p19|q34",
+   "page": 19,
+   "n": 34,
+   "bbox": [
+    31.4,
+    324.3,
+    287.4,
+    509.7
+   ],
+   "num": [
+    35.4,
+    328.6,
+    49.7,
+    342.9
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "34. • Annesi kızınca bütün suçu bana yıktı. • İşten kovulması onu fazlasıyla yıktı. • Yangın evin içinde ne varsa yaktı, yıktı. Aşağıdakilerden hangisi bu cümlelerde kullanılan \"yıkmak\" sözcüğünün kazandığı anlamlardan biri değildir? A) Yük indirmek B) Birine yüklemek C) Bozmak, tahrip etmek D) Mahvolmasına sebep olmak",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p19|q35",
+   "page": 19,
+   "n": 35,
+   "bbox": [
+    31.4,
+    582.6,
+    287.4,
+    761.9
+   ],
+   "num": [
+    35.4,
+    585.6,
+    49.5,
+    600.0
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "35. Aşağıdakilerin hangisinde altı çizili sözcük ile yay ayraç içinde verilen anlam birbirine uymamaktadır? A) Öğretmenin verdiği ödevi üstünkörü yapmış, bir de övülmeyi bekliyor.(Detaylı, ayrıntılara girerek) B) Doktor olmak istiyorsan çok çaba göstermelisin. (Bir işi başarmak için uğraşmak) C) Konuya yoğunlaşmak için neler yapmalıyız? (Dikkatini bir konu üzerinde toplamak) D) O uzun boyuyla herkesin gözüne çarpıyordu. (Dikkati üzerine çekmek)",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p19|q36",
+   "page": 19,
+   "n": 36,
+   "bbox": [
+    309.4,
+    67.4,
+    565.4,
+    329.5
+   ],
+   "num": [
+    313.4,
+    70.4,
+    327.5,
+    84.7
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "36. Ustasının yanına verildiğinde henüz yedi yaşındaydı Kenan. Seni eğitir, sana iş belletir, gözüne de girersen yanında temelli aş sahibi eder demişti babası. Bunlardan en çok hangisine kanmıştı bilinmez ama ustasının yanında yoğurulmaya hazır bir hamur olduğu gözlerinden okunurdu. Peygamberlik mesleğidir, derdi ustası demircilik için. Kutsaldı her vuruş darbesi. Kenan’ın da aynı duyguları hissetmesi, kendini mesleğine adaması için elinden geleni yapmaya hazırdı Âdem Usta. Yukarıdaki altı çizili söz grubu ile anlatılmak istenen aşağıdakilerden hangisidir? A) Demircilikte tecrübeli olduğu B) U",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p19|q37",
+   "page": 19,
+   "n": 37,
+   "bbox": [
+    309.2,
+    424.7,
+    587.3,
+    775.7
+   ],
+   "num": [
+    313.2,
+    427.7,
+    326.2,
+    442.0
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "37. I. Küçük, tahta taburesinde uzun süre esnafların telaşla dükkânlarını açmasını izliyor, tanıdık olanlara günaydın dercesine başıyla selam veriyordu. II. Bu hareketlilik ve kısa selamlaşmaların onu mutlu etmediğini, kendi yaşında bir arkadaşa ihtiyaç duyduğunu tahmin ettiğimden cesaretimi topladım. III. Pencerenin perdesini araladığımda onu yine her sabahki gibi babasının berber dükkanının önünde oturur vaziyette gördüm. IV. En sevdiğim oyunuma ortak olmak ister misin, diye sorduğumda gözlerindeki ışıltı bana yeterli cevabı vermişti. V. Dolabımı açıp en sevdiğim oyunu, hedef beşi, yanıma al",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p20|q38",
+   "page": 20,
+   "n": 38,
+   "bbox": [
+    29.4,
+    63.4,
+    287.4,
+    269.5
+   ],
+   "num": [
+    35.4,
+    70.4,
+    49.5,
+    84.7
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "38. Aşağıdaki cümlelerin hangisinde \"çekmek\" sözcüğü yay ayraç içinde verilen anlama uygun kullanılmamıştır? A) Sandalyesini çeken aile üyeleri yemek masasının etrafında toplanmışlardı. (Bir şeyi tutup kendine veya başka bir yere yürütmek.) B) Ev taşınırken buzdolabına halatı bağlayıp nasıl sağa çekeceğini düşünüyordu. (Çizgi durumunda uzatmak) C) Bu kantar bu yükü çekmez. (Taşıma gücü olmak) D) Ayrılık hasreti çekmek kadar ne zor gelir insana? (Bir duyguyu içinde yaşatmak)",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p20|q39",
+   "page": 20,
+   "n": 39,
+   "bbox": [
+    31.4,
+    350.9,
+    287.4,
+    483.1
+   ],
+   "num": [
+    35.4,
+    353.9,
+    49.4,
+    368.2
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "39. Aşağıdaki cümlelerin hangisinde \"duymak\" sözcüğü mecaz anlamda kullanılmıştır? A) O sesi duyabilmeniz için biraz daha yakına gitmeniz lazım. B) Sırtında annesinin elinin gezindiğini duydu. C) Babamdan dün buraya geldiğinizi duydum. D) Ona duyduklarımı anlasın istiyorum artık!",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p20|q40",
+   "page": 20,
+   "n": 40,
+   "bbox": [
+    32.0,
+    556.5,
+    288.0,
+    737.2
+   ],
+   "num": [
+    36.0,
+    559.5,
+    48.3,
+    573.8
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "40. “Ağız” kelimesi Türkçede güzel, herkes tarafından zevkle dinlenebilir şekilde konuşmak anlamını veren deyimlerde ana kelime olarak kullanılır. Aşağıdaki deyimlerden hangisi bu açıklamayı örneklemez? A) Ağzı açık dinlemek B) Ağzından bal damlamak C) Ağzının içine bakmak D) Ağzından kapmak",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p20|q41",
+   "page": 20,
+   "n": 41,
+   "bbox": [
+    304.4,
+    67.4,
+    560.4,
+    345.0
+   ],
+   "num": [
+    308.4,
+    70.4,
+    321.6,
+    84.7
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "41. Söylediğimiz şeylerin karşımızdakinin gücüne gideceğini düşünmeden konuşuruz bazen. Bir çırpıda söyleyiveririz aklımızdan geçenleri. Tartmayız, beyin süzgecinden geçirmeyiz. En çok da öfkeli anlarımızda yaparız bunu. Bu gibi durumlar için dilimizde - - - deyimi kullanılır. Sonrasında pişman olsak da iş işten geçmiştir artık. Karşımızdakinin kalbi kırılmıştır bir kere. Sözcüklerin yarattığı tahribatı onarmak da kolay kolay mümkün olmaz. Hem ne demiştir atalarımız: - - - Yukardaki parçada boş bırakılan yere aşağıdaki deyim ve atasözlerinden hangisi getirilmelidir? A) Dil uzatmak - Öfkeyle ka",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p20|q42",
+   "page": 20,
+   "n": 42,
+   "bbox": [
+    304.4,
+    488.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    308.4,
+    491.1,
+    322.6,
+    505.4
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "42. Türkçede “kalp” kelimesiyle oluşturulmuş birçok deyim bulunmaktadır. Örneğin; \"acı veya üzüntü vermek\" anlamında kalbe dokunmak, “birinin duygu I ve düşüncelerini, niyetini anlamak” anlamında kalbini okumak, \"derin üzüntü uyandırmak\" anlamında II kalbe işlemek, \"gönül kırmak\" anlamında III kalbine girmek deyimlerini kullanırız. IV Bu parçada numaralanmış deyimlerden hangisinin açıklaması yanlış verilmiştir? A) I B) II C) III D) IV",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p21|q43",
+   "page": 21,
+   "n": 43,
+   "bbox": [
+    26.0,
+    61.8,
+    284.0,
+    504.3
+   ],
+   "num": [
+    32.0,
+    68.8,
+    46.3,
+    83.1
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "43. • Naim Süleymanoğlu 23 Ocak 1967’de doğdu. • Bulgaristan’da dünyaya gelen Naim Süleymanoğlu, haltere 1977 yılında başladı. • 15 yaşında iken Brezilya’da düzenlenen Dünya Gençler Halter Şampiyonası’nda 52 kg’da iki altın madalya alarak şampiyon oldu. Bu üç cümlenin anlamca doğru bir biçimde birleşirilmiş hâli aşağıdakilerden hangisidir? A) 23 Ocak 1967’de Bulgaristan’da dünyaya gelen Naim Süleymanoğlu haltere 1977 yılında başlamış olup 15 yaşında iken Gençler Halter Şampiyonası'nda 52 kg’da altın madalya kazandı. B) 23 Ocak 1967‘de Bulgaristan’da dünyaya gelen Naim Süleymanoğlu haltere 1977",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p21|q44",
+   "page": 21,
+   "n": 44,
+   "bbox": [
+    28.0,
+    576.7,
+    284.0,
+    741.4
+   ],
+   "num": [
+    32.0,
+    579.7,
+    46.4,
+    594.0
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "44. I. altına koyması gerekmektedir II. korumak için toplumun her III. olması ve gerekirse elini taşın IV. dilimizi yabancı dillerin istilasından V. ferdinin bu konuda duyarlı Numaralanmış sözler anlamlı ve kurallı bir cümle oluşturacak şekilde sıralandığında hangisi baştan dördüncü olur? A) I B) II C) III D) IV",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p21|q45",
+   "page": 21,
+   "n": 45,
+   "bbox": [
+    302.3,
+    67.4,
+    558.3,
+    180.4
+   ],
+   "num": [
+    306.3,
+    70.4,
+    320.6,
+    84.7
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "45. Merve, aşağıdaki cümlelerden hangisini kurarsa karşısındaki kişiye “sitem \" etmiş olur? A) Düğününe katılamadığım için üzgünüm. B) Düğününe herkesi çağırmış. C) Sanki sen çağırdın da ben gelmedim. D) Hata etmişim düğünüme çağırsam olurmuş.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p21|q46",
+   "page": 21,
+   "n": 46,
+   "bbox": [
+    302.3,
+    268.7,
+    587.3,
+    775.7
+   ],
+   "num": [
+    306.3,
+    271.7,
+    320.5,
+    286.0
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "46. ALİ: Düşünüyorum, o halde varım, diyen Sokrates bunca düşüncesizi görmediği için çok şanslı. Bence bu yüzyılda yaşasa düşünüp var olamayan çoğunluğu görmezdi ya da görmezden gelirdi. Var olmak için düşünmek gerekli iken insan olmak ince düşünmek gereklidir. (Tanık Gösterme) EMİR: Son seçimlerde %2 oy alan siyasi parti lideri yaptığı basın açıklaması ile istifa ettiğini açıkladı. Aldıkları 100 bin oyu veren yurttaşlara teşekkür etti. Bu kararı almasında kendilerine oy vermeyen 3 milyon seçmenin etkili olduğuna değinerek seçmenin tercihlerine saygılı olduğunu belirtti. (Sayısal Verilerden Ya",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p22|q47",
+   "page": 22,
+   "n": 47,
+   "bbox": [
+    35.2,
+    101.7,
+    558.5,
+    396.1
+   ],
+   "num": [
+    43.6,
+    108.7,
+    56.4,
+    123.0
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "47 - 49. soruları aşağıdaki metne göre cevaplayınız. ‖ 47. Küçüklüğünüz geniş sokakları olan bir mahallede geçtiyse belki bu oyunu siz de bilirsiniz. \"Yedi kule\". Oyunun oynanması için arkadaşlar toplandıktan sonra eşit iki gruba ayrılır. Kule yapmak için kiremit, taş veya mermer parçaları bulunur. Tabii ki, bir de topa ihtiyacınız olacak. Yedi kuleleri (kiremitleri) üst üste dizdikten sonra uygun bir mesafeye kulelere topla atış yapılacak atış çizgisi belirlenir. Gruplardan hangisinin önce başlayacağı sayışma ile belirlenir. Yedi kuleye topu ilk atacak grup atış çizgisinde bekler. Diğer grup ise kulenin başındadır. İlk grubun oyuncuları sıra ile ",
+   "answer": "C",
+   "solved": false,
+   "pre": [
+    {
+     "page": 22,
+     "bbox": [
+      59.4,
+      67.4,
+      310.3,
+      88.7
+     ],
+     "head": [
+      63.4,
+      70.4,
+      306.3,
+      84.7
+     ]
+    }
+   ],
+   "shared": "47-49"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p22|q48",
+   "page": 22,
+   "n": 48,
+   "bbox": [
+    37.2,
+    492.6,
+    494.6,
+    534.7
+   ],
+   "num": [
+    41.2,
+    495.6,
+    55.4,
+    509.9
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "47 - 49. soruları aşağıdaki metne göre cevaplayınız. ‖ 48. Bu parçanın anlatımında aşağıdaki anlatım biçimlerinden hangisi daha ağır basmaktadır? A) Açıklama B) Tartışma C) Öyküleme D) Betimleme",
+   "answer": "A",
+   "solved": false,
+   "pre": [
+    {
+     "page": 22,
+     "bbox": [
+      59.4,
+      67.4,
+      310.3,
+      88.7
+     ],
+     "head": [
+      63.4,
+      70.4,
+      306.3,
+      84.7
+     ]
+    }
+   ],
+   "shared": "47-49"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p22|q49",
+   "page": 22,
+   "n": 49,
+   "bbox": [
+    39.6,
+    620.5,
+    587.3,
+    775.7
+   ],
+   "num": [
+    43.6,
+    623.5,
+    58.1,
+    637.8
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "47 - 49. soruları aşağıdaki metne göre cevaplayınız. ‖ 49. Parçada altı çizili olarak verilen cümle ile ilgili aşağıdakilerden hangisi söylenebilir? A) Cümlede nesne kullanılmıştır. B) Öznesine göre etken çatılı bir cümledir. C) Cümlede zarf tamlayıcısı kullanılmıştır. D) Cümlenin yüklemi sözcük grubundan oluşmuştur.",
+   "answer": "B",
+   "solved": false,
+   "pre": [
+    {
+     "page": 22,
+     "bbox": [
+      59.4,
+      67.4,
+      310.3,
+      88.7
+     ],
+     "head": [
+      63.4,
+      70.4,
+      306.3,
+      84.7
+     ]
+    }
+   ],
+   "shared": "47-49"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p23|q50",
+   "page": 23,
+   "n": 50,
+   "bbox": [
+    36.5,
+    63.4,
+    558.6,
+    276.7
+   ],
+   "num": [
+    42.5,
+    70.4,
+    56.7,
+    84.7
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "50. Deniz canlılarının yaşamları ilgi alanıma hep girmiştir. Tabii ki, bu canlılar içinde beni bazı özellikleriyle daha çok etkileyenler var. Ahtapotlar mesela. Omurgasız hayvanlardan olan ahtapotlar su altı dünyasının dikkat çekici hayvanlarından biridir. Sekiz kollu olmalarının yanı sıra üç de kalbe sahiptir. Ahtapotun üç kalbinin olduğunu duyunca çok şaşırmıştım. Kalplerden biri, vücuda kan pompalarken diğer ikisi solungaçların kan dolaşımını sağlıyormuş. İnsan dış dünyaya dikkatlice bakarsa bu ilginç manzaranın daha nicelerine de şahit olabilir. Bu paragraf aşağıdaki soruların hangisine ya",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p23|q51",
+   "page": 23,
+   "n": 51,
+   "bbox": [
+    38.5,
+    396.8,
+    587.3,
+    775.7
+   ],
+   "num": [
+    42.5,
+    399.8,
+    56.0,
+    414.1
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "51. \"Düşünüyorum da, zamanınızı yanıtı olmayan bilmeceler sorarak harcayacağınıza daha iyi amaçlar adına kullanabilirsiniz.\" dedi Alice. \"Eğer ki zamanı benim kadar iyi tanımış olsaydınız.\" diye yanıtladı şapkacı, \"Ondan harcanabilen bir nesne olarak değil, bir kişi gibi bahsederdiniz.\" \"Ne dediğinizi anlamıyorum.\" diye söylendi Alice. \"Elbette ki anlamıyorsunuz!\" diye baş salladı şapkacı kibirli bir tavırla. \"Öyle tahmin ederim ki, zamanla bir kez olsun konuşmamışsınızdır bile.\" \"Zannedersem hayır.\" diye yanıtladı Alice tedbirle. \"Ancak müzik dinlerken ne kadar zaman aralıklarıyla tempo tutul",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p24|q52",
+   "page": 24,
+   "n": 52,
+   "bbox": [
+    36.5,
+    63.4,
+    558.6,
+    253.8
+   ],
+   "num": [
+    42.5,
+    70.4,
+    56.8,
+    84.7
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "52. Türk edebiyatı zengin boyutları ile çalışmanın damarımızdaki kan gibi olmasının gerektiği bir bilim dalıdır. Bu kültüre sahip olmak ömürlere bakar. Emeği geçen herkes bu duvara koyabildiği taşlar ve tuğlalar ölçüsünde değer ifade eder. Edebiyatçımızın da bu işte emeği pek çok ve mühimdir çünkü o en dayanıklı taşları koyarak bu duvarı sağlamlaştırmıştır. Bu parçada edebiyatçının hangi özelliğinden bahsedilmiştir? A) Türk edebiyatının zenginliğinin farkında olması B) Türk edebiyatına önemli katkılarda bulunması C) Türk edebiyatı için değerli bir isim olması D) Yaptığı tüm işlere çok fazla em",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p24|q53",
+   "page": 24,
+   "n": 53,
+   "bbox": [
+    38.5,
+    425.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    42.5,
+    428.1,
+    56.8,
+    442.4
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "53. Yalnızlığın insanın kapalı ya da kibirli olmasıyla yakından ilgili olduğunu düşünüyorum. Kapalılık ve kibirlilik aynı anda var olabilir tabii. Cemil Meriç’in \"yeterince sevilmediği\" duygusunu egosunun yüksekliğine, kendini fazla sevmesine bağladığı ve \"Sen kendini seviyorsun, başkası neden sevsin?\" dediği söylenir. Kibirli olmak için pek bir sebep göremiyorum, neticede kuru ekmek yiyen bir kadının oğluyum; ne maddi ne beşeri bir sermayem var. Beni kapalılık kelimesinin daha iyi açıkladığını düşünüyorum. İçimde yaşayıp nereye gidersem gideyim oraya dönmem beni kapalı kılıyor. Parçaya göre y",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p25|q54",
+   "page": 25,
+   "n": 54,
+   "bbox": [
+    29.0,
+    63.4,
+    551.0,
+    231.8
+   ],
+   "num": [
+    35.0,
+    70.4,
+    49.5,
+    84.7
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "54. Kendi çağımızın sorumluluğunu taşıyıp bugün \"güzel yarınlar\" için uğraş verdiğimiz sürece, herkes mutlu bir dünyada yaşayacak; gelecek kuşaklar da hem kendi çağına hem de yarınlara yönelik, atalarından kalan mirası bir bayrak yarışçısı sorumluluğuyla kendilerinden sonraki nesillere vermenin huzuru içinde olacaklardır. Çünkü - - - Yukarıda boş bırakılan yere aşağıdaki cümlelerden hangisi getirilemez? A) Bugün, dünün öğrencisidir. B) Geleceği satın alabilecek tek şey bugündür. C) Gelecek penceresindeki perde hep kapalıdır. D) Gelecek şimdiyle aynı malzemeden yapılmıştır.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p25|q55",
+   "page": 25,
+   "n": 55,
+   "bbox": [
+    38.5,
+    355.8,
+    587.3,
+    775.7
+   ],
+   "num": [
+    42.5,
+    358.8,
+    56.8,
+    373.1
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "55. Teması sevgi olan bir şiir dinletisi düzenlenmek istenmektedir. Bu dinletide aile sevgisi, vatan sevgisi, Allah sevgisi gibi sevginin farklı boyutları işlenecektir. Aşağıdakilerden hangisi bu şiir dinletisinde yer alacak şiirlerden biri olamaz? A) Aşkın aldı benden beni, bana seni gerek seni. Ben yanarım dün ü günü, bana seni gerek seni. Ne varlığa sevinirim ne yokluğa yerinirim, Aşkın ile avunurum, bana seni gerek seni. B) En son teftişine çıkana değin Koştururken ardından o uçmaktaki devin, Daha başka tür aşklar, geniş sevdalar için Açıldı nefesim, fikrim, canevim Hayatta ben en çok baba",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p26|q56",
+   "page": 26,
+   "n": 56,
+   "bbox": [
+    36.5,
+    61.8,
+    559.6,
+    537.0
+   ],
+   "num": [
+    42.5,
+    68.8,
+    56.7,
+    83.1
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "56. Muhabir: --- Fotoğrafçı: Bir Rus fotoğrafçı arkadaşımın davetiyle Grönland’da katıldığım fotoğraf gezisi. Bölge sakinlerinin yaşantılarına tanık olmak, buz dağlarıyla kaplı sularda yelkenliyle seyahat etmek fantastik bir deneyimdi. Muhabir: --- Fotoğrafçı: Aynasız makineyle bence. Hem hafif hem de aynalı sisteme göre daha üstün teknolojiye sahip olduğu için. Muhabir: --- Fotoğrafçı: Hazır olanları kullanmıyorum çünkü fotoğrafın renk yapısını bozuyor. Bunun yerine fotoğraflarımı profesyonel bilgisayar programlarında renklendiriyorum. Muhabir: --- Fotoğrafçı: Fotoğrafına göre değişiyor. Bazı",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p26|q57",
+   "page": 26,
+   "n": 57,
+   "bbox": [
+    38.5,
+    566.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    42.5,
+    569.1,
+    55.9,
+    583.4
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "57. Yaşam olduğu bilinen tek gezegen Dünya, hem kendi etrafında hem de Güneş’in etrafında döner. Kendi etrafındaki dönüşünü tamamladığında 24 saatlik bir süre geçirir. Güneş’in etrafında dönüşü tamamlandığında ülkemizde dört mevsim yaşanmış olur. Bu metnin dil ve anlatımı ile ilgili aşağıdakilerden hangisi söylenemez? A) Bilgi vermek amacıyla yazılmıştır. B) Öznel ifadelere yer verilmiştir. C) Terim anlamlı sözcükler kullanılmıştır. D) Nesnel ifadelere yer verilmiştir.",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p27|q58",
+   "page": 27,
+   "n": 58,
+   "bbox": [
+    35.5,
+    243.6,
+    335.4,
+    380.4
+   ],
+   "num": [
+    39.5,
+    246.6,
+    53.7,
+    261.0
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "58 - 60. soruları aşağıdaki metne göre cevaplayınız. Çocukluk mu güzeldi, çocukken mi güzeldik? Oysa çocukluk bedenimizi ve zihnimizi yıllar geçtikçe ağır ağır terk eder. En son yaşadığı yer gözlerimizdir. En korktuğum kişiler, gözlerinde bile bir damla çocukluk olmayanlardır. Çocukluklarını kaybeden, içindeki çocuğu da büyüten bu insanlar bir daha çiçek açmak gücü kalmamış kurumuş ağaç gibidirler ‖ 58. Metinle ilgili olarak, I. Birden fazla ikilemeye yer verilmiştir. II. Soru eki kullanılmıştır. III. Bağlaç olan de birden fazla kullanılmıştır. IV. Bağlaç olan ki kullanılmıştır. numaralanmış yargılardan hangilerine ulaşılabilir? A) I ve III B) I ve IV C) II ve III D) III ve IV",
+   "answer": "C",
+   "solved": false,
+   "pre": [
+    {
+     "page": 27,
+     "bbox": [
+      33.5,
+      63.4,
+      543.7,
+      195.1
+     ],
+     "head": [
+      40.1,
+      70.4,
+      275.4,
+      84.7
+     ]
+    }
+   ],
+   "shared": "58-60"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p27|q59",
+   "page": 27,
+   "n": 59,
+   "bbox": [
+    35.5,
+    432.2,
+    413.3,
+    558.0
+   ],
+   "num": [
+    39.5,
+    435.2,
+    53.5,
+    449.6
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "58 - 60. soruları aşağıdaki metne göre cevaplayınız. Çocukluk mu güzeldi, çocukken mi güzeldik? Oysa çocukluk bedenimizi ve zihnimizi yıllar geçtikçe ağır ağır terk eder. En son yaşadığı yer gözlerimizdir. En korktuğum kişiler, gözlerinde bile bir damla çocukluk olmayanlardır. Çocukluklarını kaybeden, içindeki çocuğu da büyüten bu insanlar bir daha çiçek açmak gücü kalmamış kurumuş ağaç gibidirler ‖ 59. Metinden aşağıdakilerden hangisi çıkarılamaz? A) İçimizdeki çocuk her zaman bize enerji ve cesaret verir. B) Çocukluk çocukken güzeldir, büyümek çocukluğa son vermektir. C) Ruhunda çocukluk olmayan bir insanı gözlerinden anlamak mümkündür. D) Çocukluk bedenimizi terk etse de yaşadığımız sürece bizimle var olmalıdır.",
+   "answer": "B",
+   "solved": false,
+   "pre": [
+    {
+     "page": 27,
+     "bbox": [
+      33.5,
+      63.4,
+      543.7,
+      195.1
+     ],
+     "head": [
+      40.1,
+      70.4,
+      275.4,
+      84.7
+     ]
+    }
+   ],
+   "shared": "58-60"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p27|q60",
+   "page": 27,
+   "n": 60,
+   "bbox": [
+    35.5,
+    614.5,
+    587.3,
+    775.7
+   ],
+   "num": [
+    39.5,
+    617.5,
+    54.0,
+    631.8
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "58 - 60. soruları aşağıdaki metne göre cevaplayınız. Çocukluk mu güzeldi, çocukken mi güzeldik? Oysa çocukluk bedenimizi ve zihnimizi yıllar geçtikçe ağır ağır terk eder. En son yaşadığı yer gözlerimizdir. En korktuğum kişiler, gözlerinde bile bir damla çocukluk olmayanlardır. Çocukluklarını kaybeden, içindeki çocuğu da büyüten bu insanlar bir daha çiçek açmak gücü kalmamış kurumuş ağaç gibidirler ‖ 60. Aşağıdaki dörtlüklerden hangisi yukarıdaki metnin yazarı gibi düşünen bir şaire ait olamaz? A) Gökler mavi, hayaller pembe B) Ellerini ver bana Söyle çocukluğum nerede? Kol kola girelim Aç bak içini sende, Belki büyüdük ama Çocukluk hep yüreğinde. Çocuktur hâlâ içimiz C) Çocukken mutluyduk D) Çocuk olmak özgürce Büyüdük de yok olduk Bulutlarla kol kola Gelmez artık o yıllar Çocuk olmak hâlâ Geçmişte kaldı çocukluk Yıldızlarla baş başa",
+   "answer": "C",
+   "solved": false,
+   "pre": [
+    {
+     "page": 27,
+     "bbox": [
+      33.5,
+      63.4,
+      543.7,
+      195.1
+     ],
+     "head": [
+      40.1,
+      70.4,
+      275.4,
+      84.7
+     ]
+    }
+   ],
+   "shared": "58-60"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p28|q61",
+   "page": 28,
+   "n": 61,
+   "bbox": [
+    33.5,
+    69.1,
+    562.6,
+    267.4
+   ],
+   "num": [
+    39.5,
+    76.1,
+    53.2,
+    90.4
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "61. I. Akrabalık bildiren kelimeler küçük harfle başlar. II. Özel adlardan türetilen bütün kelimeler büyük harfle başlar. III. Kişi adlarında önce ve sonra gelen unvanlar, saygı sözleri, rütbe adları ve lakaplar büyük harfle başlar. IV. Özel adlara getirilen iyelik, durum ve bildirme ekleri kesme işaretiyle ayrılır. Aşağıdaki cümlelerin hangisinde bu kurallardan birine uyulmamasından kaynaklanan bir yazım yanlışı yapılmıştır? A) Köklü bir geçmişe sahip olan güzel Türkiye'mizin kalkınması için elimizden gelen gayreti göstermeliyiz. B) Sabah sabah, seninle okula geleceğim diye tutturdu Nalan tey",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p28|q62",
+   "page": 28,
+   "n": 62,
+   "bbox": [
+    35.5,
+    370.6,
+    587.3,
+    775.7
+   ],
+   "num": [
+    39.5,
+    376.0,
+    53.8,
+    390.3
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "62. PISA ile ilgili verilenlerden hareketle aşağıdakilerden hangisine ulaşılamaz? A) PISA araştırmaları matematik, fen, okuma becerileri okuryazarlığını ölçmek için yapılır. B) Uluslararası olarak uygulanan PISA, 15 yaş grubundaki öğrencileri belirli alanlarda ölçerek rapor hazırlar. C) PISA araştırması okuma becerileri, fen okuryazarlığı ve matematik okuryazarlığı dışında da başka birçok alanda hizmet vermektedir. D) PISA’ya 2003 yılından bu yana katılım gerçekleştiren ülkemiz yetmişten fazla olan bu ülkeler arasında yer almaktadır.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p29|q63",
+   "page": 29,
+   "n": 63,
+   "bbox": [
+    33.5,
+    61.8,
+    587.3,
+    775.7
+   ],
+   "num": [
+    39.5,
+    68.8,
+    53.7,
+    83.1
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "63. Kırmızı kare içindeki Arı Maya çiçeklerden topladığı polenleri kovanına götürmek istemektedir. Ancak Arı Maya'nın kovana giderken eşek arılarının bulunduğu karelerin önünden geçmemesi gerekmektedir. Kovanın üzerindeki gözcü arı Maya’ya izlemesi gereken yönü tarif etmiştir. Buna göre Arı Maya’nın kovana ulaşabilmek için izlemesi gereken yön aşağıdakilerin hangisinde doğru olarak verilmiştir? A) İki kare ileri uçtuktan sonra bir kare yukarı uçmalısın. Daha sonra dört kare ileri uçup bir kare yukarı uçmalısın. Üç kare daha ileri uçarsan kovana ulaşmış olursun. B) Bir kare ileri uçtuktan sonra",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p30|q64",
+   "page": 30,
+   "n": 64,
+   "bbox": [
+    33.5,
+    61.8,
+    587.3,
+    775.7
+   ],
+   "num": [
+    39.5,
+    68.8,
+    53.9,
+    83.1
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "64. A4 B4 A3 B3 B2 A2 B1 A1 Şirin, Hülya, Beyza, Nuran, Şeyma, Sevim, Özlem ve Gizem isimli kız öğrenciler ile Celal, Kemal, Erdem, Emir, Buğra, Tarık, Faruk ve Kenan isimli erkek öğrencilerin bulunduğu bir sınıfta ikişer kişilik oluşturulan sıra düzeni Celal-Kemal, Şirin-Erdem, Emir-Hülya, Buğra-Tarık, Beyza-Nuran, Şeyma-Sevim, Faruk-Özlem ve Kenan-Gizem şeklindedir. Oturma planı ile ilgili bilinenler şunlardır: • Kapıya en yakın yere Buğra ve Tarık oturmaktadır. • Beyza-Nuran pencere tarafında, Şeyma-Sevim kapı tarafında ve onlara göre önde oturmaktadır. • İki erkek öğrenci Faruk ve Özlem’in",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p31|q65",
+   "page": 31,
+   "n": 65,
+   "bbox": [
+    29.4,
+    63.4,
+    287.4,
+    308.2
+   ],
+   "num": [
+    35.4,
+    70.4,
+    49.7,
+    84.7
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "65. Yüklem cümlede yargıyı üzerinde taşıyan ögedir. Kılış, oluş, durum yüklem tarafından karşılanır. \"Çocuklar masasının başına geçti.\" cümlesinde \"geçti\" sözcüğü cümlede yapılan işi bildirmektedir ve cümlenin yüklemidir. Bu açıklamaya göre aşağıdakilerin hangisinde cümlenin yüklemi doğru gösterilmiştir? A) Bir daha sıcak yaz günlerinde salonda uyumamaya karar verdim. B) İstanbul’dan Niğde’ye taşındığımızda daha küçücük bir çocuktum. C) Yazmaya başlayacağım için kendime temiz, düzenli bir masa hazırladım. D) Ders esnasında sürekli aralarında konuşmaları sinirlerimi alt üst etti.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p31|q66",
+   "page": 31,
+   "n": 66,
+   "bbox": [
+    31.4,
+    339.5,
+    287.4,
+    570.2
+   ],
+   "num": [
+    35.4,
+    342.5,
+    49.6,
+    356.9
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "66. Cümlede yönelme, bulunma ve uzaklaşma bildirerek yüklemi tamamlayan öge, yer tamlayıcısıdır. “Sağ taraftan hızlı bir araba geliyordu.” cümlesinde “sağ taraftan” söz grubu yer bildirmektedir ve cümlenin yer tamlayıcısıdır. Buna göre, (I) Kara vagonlar göğün gümüşü altında bir an için durakladılar. (II) Birkaç yolcuyu dışarı bırakarak birkaç başka yolcuyu yuttular. (III) Orada burada telaşlı konuşmalar duyuldu. (IV) Lokomotif tekrar düdüğünü öttürüp peşinde tangırdayan dizi dizi vagonlarıyla tünele girdi. numaralanmış cümlelerin hangisinde yer tamlayıcısı yoktur? A) I B) II C) III D) IV",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p31|q67",
+   "page": 31,
+   "n": 67,
+   "bbox": [
+    31.4,
+    619.6,
+    287.4,
+    731.7
+   ],
+   "num": [
+    35.4,
+    622.6,
+    48.5,
+    636.9
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "67. Aşağıdakilerden hangisinde zarf tamlayıcısı cümleye durum anlamı katmıştır? A) Senden haber alınca yola çıktık. B) Uçaktan iner inmez anneni ara. C) Doktor koşarak ameliyathaneye gitti. D) Yağmur bastırınca bir markete sığındık.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p31|q68",
+   "page": 31,
+   "n": 68,
+   "bbox": [
+    307.0,
+    67.4,
+    558.3,
+    240.1
+   ],
+   "num": [
+    311.0,
+    70.4,
+    325.5,
+    84.8
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "68. (I) Okumak günümüzde dijital bir nitelik kazandı. (II) Sayfaları çevirme hazzından vazgeçemeyen okur kitap ve dergi okuma alışkanlıklarını bir yaşam tercihine dönüştürdü. (III) Sosyal medyanın yaşamımızın her anında var olmadığı dönemlerde kitap okumanın üzerimizdeki etkisi bugüne göre daha büyüktü. (IV) Geleneksel okuma kültürü değişirken kampanyalar ve indirimlerin de etkisiyle okuma oranları yükseldi. Numaralanmış cümlelerin hangisinde öznenin altı yanlış çizilmiştir? A) I B) II C) III D) IV",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p31|q69",
+   "page": 31,
+   "n": 69,
+   "bbox": [
+    312.1,
+    366.5,
+    568.0,
+    481.4
+   ],
+   "num": [
+    316.1,
+    369.5,
+    330.1,
+    383.8
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "69. Aşağıdaki soru cümlelerinden hangisi özneyi buldurmaya yöneliktir? A) Bu haberi nasıl öğrendin? B) Beni buraya kadar kim taşıdı? C) Akşam saatlerinde nereye gittin sen? D) Senin gözünde benim değerim var mı?",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p31|q70",
+   "page": 31,
+   "n": 70,
+   "bbox": [
+    312.1,
+    603.5,
+    587.3,
+    775.7
+   ],
+   "num": [
+    316.1,
+    606.5,
+    329.8,
+    620.8
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "70. Duvar dibinde oturan kolu sarılı çocuk gülerek babasını bekliyordu. Bu cümlede hangi öge yoktur? A) Özne B) Nesne C) Yer Tamlayıcısı D) Zarf Tamlayıcısı",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p32|q71",
+   "page": 32,
+   "n": 71,
+   "bbox": [
+    29.4,
+    61.8,
+    287.4,
+    236.9
+   ],
+   "num": [
+    35.4,
+    68.8,
+    48.7,
+    83.1
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "71. Aşağıdakilerden hangisinde özne açıklayıcısı ile birlikte verilmiştir? A) Ankara’ ya, çocukluğunun ve gençliğinin şehrine, tekrar gidiyordu. B) Annesini, hayatına ışık tutan kadını, hiç olmadığı kadar özlemişti. C) Akşama doğru, en sevdiği vakit, babasından almıştı bu müjdeli haberi. D) Ahmet, sınıfın en başarılı öğrencisi, bu yıl fen lisesine yerleşmişti.",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p32|q72",
+   "page": 32,
+   "n": 72,
+   "bbox": [
+    31.4,
+    294.4,
+    276.4,
+    459.7
+   ],
+   "num": [
+    35.4,
+    297.4,
+    49.5,
+    311.7
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "72. Aşağıdaki cümlelerin hangisi sadece temel ögelerden oluşmuştur? A) Ayşe, yendiği bu hastalığa tekrar yakalanmak istemiyordu. B) Hayatımın kahramanı biricik babam burnumda tütüyordu. C) Bursa’ yı ve içindeki güzel insanları çok özlemiştim. D) Okulu bitirince mesleğe atılmak için her yolu deniyordu.",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p32|q73",
+   "page": 32,
+   "n": 73,
+   "bbox": [
+    36.1,
+    539.1,
+    287.4,
+    775.7
+   ],
+   "num": [
+    40.1,
+    542.1,
+    53.0,
+    556.4
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "73. Ada Öğretmen öğrencilerine “Köşedeki borunun üzerindeki boyanın hafifçe sıyrıldığını gören adam sevindi.” cümlesinin çatı özellikleri ile ilgili ne söyleyebileceklerini sordu: Ayçıl: Bu cümlenin öznesi işi yapan kişi olduğu için çatısı etkendir. Efe: Cümlenin yüklemi nesne alabileceği için geçişli fiildir. Eylül: Cümlenin yüklemi isim olduğu için çatı özelliği aranmaz. Can: Cümlede işi yapan kişi belli olmadığı için çatı edilgendir. Öğrencilerden hangisinin verdiği yanıt doğrudur?",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p32|q74",
+   "page": 32,
+   "n": 74,
+   "bbox": [
+    312.1,
+    67.4,
+    568.0,
+    283.0
+   ],
+   "num": [
+    316.1,
+    70.4,
+    329.5,
+    84.7
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "74. Cümlede yüklemin bildirdiği, öznenin yaptığı işten etkilenen öge nesnedir. Nesne, sadece yüklemi geçişli fiil olan cümlelerde bulunur. Buna göre aşağıdaki cümlelerden hangisinin yüklemi geçişli bir fiildir? A) Ahmet çayını her zaman ağzında soğuttuktan sonra içerdi. B) Üzgün kalabalık gidecekleri yöne göre birbirinden ayrılmıştı. C) Masanın üstündeki deftere saatlerce boş gözlerle baktım. D) Doğduğum şehrin sokaklarında yalnız başıma yürüdüm.",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p32|q75",
+   "page": 32,
+   "n": 75,
+   "bbox": [
+    312.1,
+    328.3,
+    568.1,
+    557.9
+   ],
+   "num": [
+    316.1,
+    331.3,
+    329.8,
+    345.6
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "75. İsim cümlelerinde çatı özelliği aranmaz. “Durmuş saat gibiydi durup geçmeyen zaman.” cümlesinin yüklemi “gibiydi” sözcüğü isim soylu bir sözcük olduğundan bu cümlede çatı özelliği aranmaz. Buna göre aşağıdaki cümlelerin hangisinde çatı özelliği aranmaz? A) Sokağın tam ortasında duran köpeğin yanı başında bekliyor küçük kız. B) Patlak farlarım bir yanıp bir sönerken köyümüze doğru yol alıyorum. C) Bu tarifsiz güzelliğin orta yerinde huzurla doldurmak istiyorum içimi. D) Anadolu insanında hiçbir yerde bulamayacağınız bir misafirperverlik var.",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p32|q76",
+   "page": 32,
+   "n": 76,
+   "bbox": [
+    312.1,
+    603.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    316.1,
+    606.2,
+    329.9,
+    620.5
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "76. Toplantıda ülkenin geleceğini belirleyecek ve yatırımlara yön verecek çok önemli kararlar alınmıştır. Aşağıdakilerden hangisi özne-yüklem ilişkisi bakımından bu cümle ile özdeştir? A) Senin için bunun önemi olmamalı. B) Ali üniversiteyi kazanınca çok sevindi. C) Buradan ayrılanlar burayı çok arıyorlardı. D) İlk iftarda ramazan topu gürültüyle patlatıldı.",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p33|q77",
+   "page": 33,
+   "n": 77,
+   "bbox": [
+    29.4,
+    63.4,
+    293.6,
+    392.4
+   ],
+   "num": [
+    35.4,
+    70.4,
+    48.3,
+    84.7
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "77. Yüklemin bildirdiği işi yapan gerçek bir öznesi olan fillere “etken fiil” denir. Örneğin “Yan koltukta oturan yaşlı adam uyumuştu.” cümlesinin yüklemi “uyumuştu” sözcüğüdür. Uyuma işini yapan “yaşlı adam” gerçek bir varlık olduğu için yüklem etken çatılı bir fiildir. Buna göre, (I) Nano malzemeler artık araştırmacılar tarafından daha fazla tercih ediliyor. (II) Grafen, elektiriği kolayca iletebilmesinin yanında mekanik gücü ve esnekliğiyle de devrim niteliğinde bir nano malzeme olarak biliniyor. (III) Bununla birlikte büyük ölçüde grafen üretimi engelinin aşılması gerekiyor. (IV) Bu engeli",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p33|q78",
+   "page": 33,
+   "n": 78,
+   "bbox": [
+    31.4,
+    388.4,
+    293.6,
+    548.1
+   ],
+   "num": [
+    35.4,
+    395.4,
+    49.4,
+    409.7
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "78. \"de ve ki\" ek olarak kullanıldığında bitişik, bağlaç olarak kullanıldığında ise ayrı yazılır. Buna göre aşağıdaki cümlelerin hangisinde yazım yanlışı yoktur? A) Güneş doğsada günümü aydınlatan sensin. B) Ay ki karanlık geceleri ışıtır parlaklığıyla. C) Yüzün de açar en güzel çiçekler. D) Sizin ki nasıl bir anlayışsızlık böyle?",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p33|q79",
+   "page": 33,
+   "n": 79,
+   "bbox": [
+    31.4,
+    598.0,
+    290.7,
+    767.7
+   ],
+   "num": [
+    35.4,
+    601.0,
+    49.3,
+    615.3
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "79. “Yükleme sorulan “neyi ve kimi” sorularına cevap verebilen fiiller geçişli fiiller, cevap veremeyen fiiller ise geçişsiz fiiller olarak adlandırılır. Buna göre aşağıdaki cümlelerin hangisinin yüklemi geçişsiz fiil değildir? A) Senin için bunun önemi olmamalı. B) Ali üniversiteyi kazanınca çok mutlu oldu. C) Buradan ayrılanlar burayı çok arıyorlardı. D) İlk iftarda ramazan topu gürültüyle patlatıldı.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p33|q80",
+   "page": 33,
+   "n": 80,
+   "bbox": [
+    302.5,
+    407.4,
+    587.3,
+    564.8
+   ],
+   "num": [
+    314.1,
+    414.4,
+    328.1,
+    428.7
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "80. • Burak ve Ada enerji bölümüne iki yıldız vermiştir. • Can ve Erdem hacim bölümüne tek yıldız vermiştir. • Tasarım bölümüne en düşük puanı veren Faruk ve Burak, en yüksek puanı veren Deniz ve Ada’dır. Bu bilgilere göre N kullanıcısı aşağıdakilerden hangisidir? A) Can B) Erdem C) Faruk D) Burak",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p33|q81",
+   "page": 33,
+   "n": 81,
+   "bbox": [
+    304.5,
+    615.9,
+    587.3,
+    775.7
+   ],
+   "num": [
+    308.5,
+    618.9,
+    321.8,
+    633.2
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "81. “mi” soru eki soru anlamının yanında zaman ve pekiştirme anlamı da verir. Aşağıdaki seçeneklerin hangisinde \"mi\" soru eki pekiştirme anlamı vermiştir? A) Yağmur yağdı mı mis gibi toprak kokar burası. B) Çok güvenilir, ağzı sıkı mı sıkı bir insandır C) Her koşulda verdiği sözü tutar mı? D) Sen geldin mi çıkarız bahçeden artık.",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p34|q82",
+   "page": 34,
+   "n": 82,
+   "bbox": [
+    26.1,
+    63.4,
+    546.5,
+    282.5
+   ],
+   "num": [
+    32.1,
+    70.4,
+    46.4,
+    84.7
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "82. A, B, C,D, E, F, G yazarları yurt içi kitap fuarı günlerine katılacaktır. Gittikleri şehirler Denizli, Edirne ve Ankara'dır. Bu kişilerin yurt içi kitap fuarı ile ilgili bilinenler şunlardır: • Edirne'ye üç yazar gitmiştir. • Denizli'ye giden iki yazradan biri E'dir. • B ve C adlı yazarlar aynı şehre gitmiştir. • D, E ve F adlı yazarların her biri farklı bir şehre gitmiştir. Buna göre hangi iki yazar kesinlikle aynı şehre gitmiş olamaz? A) A ve F B) A ve G C) B ve D D) C ve F",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_nigde|p34|q83",
+   "page": 34,
+   "n": 83,
+   "bbox": [
+    26.1,
+    377.3,
+    587.3,
+    775.7
+   ],
+   "num": [
+    32.1,
+    384.3,
+    46.2,
+    398.7
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "83. . Sayılardan sonra sıra bildirmek için konur. ; Cümle içinde virgüllerle ayrılmış tür ve takımları birbirinden ayırmak için konur. - Cümle içinde ara sözleri ayırmak için konur. ... ... Tamamlanmamış cümlelerin sonuna konur. Aşağıdakilerden hangisi bu açıklamalardan birini örneklemez? A) Annemi – canımdan çok sevdiğimi – görmeyi o kadar çok isterim ki. B) Kızlardan Duru, Elif; erkeklerden Alp, Eray, Barış en sevdiğim arkadaşlarımdır. C) Arabacı B . . . 'a yaklaştığını söylüyor. D) Sınavda 1. olan kız yanıma geldi.",
+   "answer": "C",
+   "solved": false
+  }
+ ],
+ "answers_filled": true
+}

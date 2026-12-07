@@ -1,0 +1,1629 @@
+{
+ "book": {
+  "id": "lgs_tur_meb_kitap_t2",
+  "path": "kaynaklar/Turkce_Soru_Kitabim/01_MEB_LGS_Calisma_Kitabi/2_Tema_Milli_Mucadele_ve_Ataturk.pdf",
+  "exam": "LGS",
+  "subject": "tur",
+  "subject_name": "Türkçe",
+  "kind": "meb_kitap",
+  "kind_name": "MEB Çalışma Kitabı",
+  "unit": "2. Tema: Millî Mücadele ve Atatürk",
+  "code": "",
+  "title": "MEB LGS Çalışma Kitabı Türkçe 2. Tema (Millî Mücadele ve Atatürk)",
+  "level": "LGS",
+  "rank": 3
+ },
+ "pages": 28,
+ "key_pages": [],
+ "questions": [
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p2|q1",
+   "page": 2,
+   "n": 1,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    203.7
+   ],
+   "num": [
+    27.8,
+    40.6,
+    35.8,
+    54.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "1. Sanatçı, “Bugün hikâye, hayatımızın neresinde duruyor?” sorusu üzerinde düşünen, konuşan, tartışan bir eser ortaya koymuştur. Eserin metinlerine atılan başlıklar, az söz ile çok şey ifade etme özelliği gösteriyor. Başlıkları bu şekilde değerlendirmemin sebebi, onların metnin içeriğini dört başı mamur bir şekilde kuşatmasıdır. Kelime tekrarlarına kolay kolay düşmemesi, incelemelerini çalakalem değil, söylediklerinin önünü ve arkasını doldurarak yapması gibi birçok neden, sanatçının güçlü bir kalemi olduğunu açık bir biçimde ortaya koyuyor. Bu metinde aşağıdakilerden hangisinin anlamını karşı",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p2|q2",
+   "page": 2,
+   "n": 2,
+   "bbox": [
+    23.8,
+    273.2,
+    574.2,
+    467.4
+   ],
+   "num": [
+    27.8,
+    276.2,
+    35.8,
+    290.1
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "2. Öznel anlatım, kişisel görüşler içerir. Nesnel anlatım ise kişisel görüşlerden uzak, kanıtlanabilir yargılarla oluşturulur. Bu açıklamaya göre aşağıdaki medya metinlerinin hangisinde öznel bir anlatıma başvurulmuştur? A) Kafkas Üniversitesinde yapılan bir araştırmaya göre Türkiye’de 193 çeşit peynir üretiliyor. Üretilen toplam peynir miktarının yaklaşık %96’sı inek sütünden elde ediliyor. Türkiye’de en çok tüketilen peynir çeşidi ise beyaz peynir. B) RoboGait, yürüme yeteneğinin tekrar kazanılması ve geliştirilmesi için kullanılan robot destekli bir yürüyüş rehabili- tasyon sistemidir. Bu s",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p2|q3",
+   "page": 2,
+   "n": 3,
+   "bbox": [
+    23.8,
+    534.1,
+    574.2,
+    750.6
+   ],
+   "num": [
+    27.8,
+    537.1,
+    35.8,
+    550.9
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "3. Aşağıdakilerin hangisi “Hangi konuda yazarsam yazayım, gördüklerimi kendi ruh süzgecimden geçirmeden okuyucu- ya sunmam.” diyen bir sanatçıya ait olabilir? A) Berber bir süre baktı kapıdan çıkan adama, sonra tezgâha doğru yürüdü. Elinde tespih olan müşteri, sırası geldiği için koltuğa oturdu. Havlusu, çırağın elinde hazırdı. Berber, bir yandan tezgâhın üzerinde duran usturalardan birini seçmeye çalışıyor, bir yandan da koltukta oturan adama bakıyordu. B) Arabamı evin önüne park ederken duydum miyavlama seslerini. Başımı camdan uzatınca Tekir’in mahalleye dışa- rıdan gelen iki kediyi kovalad",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p3|q4",
+   "page": 3,
+   "n": 4,
+   "bbox": [
+    21.8,
+    33.9,
+    534.6,
+    708.2
+   ],
+   "num": [
+    27.8,
+    40.9,
+    35.8,
+    54.8
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "4. EĞİTİMDE YENİ DÖNEM BAŞLIYOR Millî Eğitim Bakanlığı 2023 Eğitim Vizyonu’na göre, - - - - Her okula tasarım ve beceri atölyeleri kurulacak. Teknoparklara bilişim, savunma teknolojileri, uzay teknolojileri ve değirmencilik liseleri kurulacak. Daha az ders saatinin olduğu bir müfredat hazırlanacak. - - - - ✕ Ders sayıları azaltılacak. Yabancı dil eğitimi yeniden yapılandırılacak. - - - - I. Özel yetenekli öğrencilere yönelik seçmeli dersler getirilecek. II. Teneffüs süreleri uzatılacak. III. Okul ve mahalle spor kulüpleri kurulacak. Yukarıdaki bilgilendirme grafiğinde bazı simgelerin karşısınd",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p4|q5",
+   "page": 4,
+   "n": 5,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    545.4
+   ],
+   "num": [
+    27.8,
+    40.6,
+    35.8,
+    54.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "5. Malazgirt Parkı’ndaki bir bankta oturan Eray’a, bir kişi Şükûfe Nihal Ortaokuluna yürüyerek nasıl gidebileceğini sormuş- tur. Malazgirt Parkı 1071. Sokak Selim Caddesi 1072. Sokak Selim Caddesi Kermes Sokak 1103. Sokak Bilâli Habeşi Cami 1104. Sokak 1072. Sokak Selim Caddesi Çiğdemtepe Mesleki ve Teknik Anadolu Lisesi Şükûfe Nihal Akşemsettin Ortaokulu Parkı Bu haritaya göre Eray aşağıdakilerden hangisini söylerse yolu doğru tarif etmiş olur? A) 1071. Sokak’tan Selim Caddesi’ne kadar yürüyün ve sağa dönün. Caddeden ilk sola döndüğünüzde 1072. Sokak’a ulaşacaksınız. Bu sokaktan üçüncü sola g",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p4|q6",
+   "page": 4,
+   "n": 6,
+   "bbox": [
+    23.8,
+    578.1,
+    574.2,
+    754.7
+   ],
+   "num": [
+    27.8,
+    581.1,
+    35.8,
+    594.9
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "6. Spor müsabakaları için 8/A ve 8/B sınıflarından Sude, Cüneyt, Elif, Defne, Erkan seçilmiştir. Bu kişilerin her biri; futbol, voleybol, basketbol, masa tenisi ve badminton müsabakaları için İzmir, Afyon, Çanakkale, Erzurum ve Rize şehirlerin- den birine gitmiştir. Bu kişilerin sınıfları, gittikleri şehirler ve katıldıkları müsabakalarla ilgili şunlar bilinmektedir: • Elif, Erzurum’a gitmiştir. • Defne, masa tenisi müsabakasına katılmıştır. • Futbol, basketbol ve badminton müsabakalarına katılanlar 8/A sınıfındandır. • 8/B sınıfından Sude, İzmir’e gitmiştir. • Afyon’a giden Erkan, basketbol m",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p5|q7",
+   "page": 5,
+   "n": 7,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    384.8
+   ],
+   "num": [
+    27.8,
+    40.6,
+    35.8,
+    54.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "7. Hani kimi zaman bir şeyler hissederiz, bir esinti yoklar içimizi. Bu hisleri ifade etmek isteriz ama uygun sözcükleri bir türlü bulamayız. Dilimizin ucuna bir şeyler gelir gibi olur ancak söze dönüşmez. Bu durumu Orhan Veli ne güzel dile getirmiştir: “- - - -” Bu metinde boş bırakılan yere anlam akışına göre aşağıdakilerden hangisi getirilmelidir? A) Eve ekmekle tuz götürmeyi Böyle havalarda unuttum Şiir yazma hastalığım Hep böyle havalarda nüksetti Beni bu güzel havalar mahvetti B) Garibim Ne bir güzel var Avutacak gönlümü Bu şehirde Ne de tanıdık bir çehre Bir tren sesi Duymaya göreyim İk",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p5|q8",
+   "page": 5,
+   "n": 8,
+   "bbox": [
+    23.8,
+    464.3,
+    574.2,
+    725.8
+   ],
+   "num": [
+    27.8,
+    467.3,
+    35.8,
+    481.1
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "8. Bir sanat alanında başarılı olmuş insanlar, bu alanda adını duyurmak isteyen kişilere bazen doğrudan destek verir, bazen de ilham kaynağı olur. Bu cümlede anlatılan durumu, I. Paulo Coelho’nun anne ve babası, onun umut vadeden bir mesleğe yönelmesini istiyordu. Ancak o, yazar ol- mayı düşlüyordu ve ailesinin karşı çıkmasına rağmen yazmaya devam etti. Coelho’nun “Simyacı” isimli romanı dünya genelinde kırk milyondan fazla satıldı. Kitapları altmıştan fazla dile çevrildi. Mükemmel bir avukat da olabilirdi ancak o, dünyaca ünlü bir yazar oldu. II. Minnesota’da doğan Bob Dylan, müzisyenlikle il",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p6|q9",
+   "page": 6,
+   "n": 9,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    217.7
+   ],
+   "num": [
+    27.8,
+    40.6,
+    35.8,
+    54.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "9. Alışverişlerde vaktimizin çoğu, gıda reyonlarında hangi ürünün daha sağlıklı olduğuna karar vermekle geçiyor. Kimi zaman doğru kararlar veriyor, kimi zaman da “Acaba gerçekten ne yiyoruz?” sorusuyla eve dönüyoruz. Özellikle yaz ay- larında gıdaların paketlenmesine ve saklama koşullarına daha fazla dikkat etmek gerekiyor. Bunlara dikkat edilmezse gıdalarda, hastalıklara neden olan bakteriler oluşabiliyor. Bir grup araştırmacı, bu sorunun çözümüne katkı sağlayabil- mek için bir algılayıcı (sensör) geliştirdi. Gıdalara yaklaştırılan bu algılayıcı, insanlarda hastalıkların oluşmasına neden olan",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p6|q10",
+   "page": 6,
+   "n": 10,
+   "bbox": [
+    23.8,
+    250.7,
+    574.2,
+    400.2
+   ],
+   "num": [
+    27.8,
+    253.7,
+    41.1,
+    267.6
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "10. Kısaltmalarla ilgili bir çalışmada, kısaltmaların farklı yöntemlerle oluşturulduğu ifade edilmektedir. Bu yöntemlerden bazıları şunlardır: • Kelimenin ilk hecesi kullanılarak yapılır. • Kelimenin bazı ünlü ve ünsüz harfleri birlikte kullanılarak yapılır. • Birleşik kelimelerde her kelimenin ilk harfi kullanılarak yapılır. Aşağıdakilerden hangisi bu metinde sözü edilen kısaltma türlerinden herhangi birine örnek olabilir? A) AA (Anadolu Ajansı) B) m (Metre) C) Apt. (Apartman, Apartmanı) D) TR (Türkiye)",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p6|q11",
+   "page": 6,
+   "n": 11,
+   "bbox": [
+    23.8,
+    425.9,
+    570.6,
+    754.7
+   ],
+   "num": [
+    27.8,
+    432.9,
+    40.7,
+    446.8
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "11. I II Ara sözleri veya Sıralı cümleleri ara cümleleri ayırmak için birbirinden ayırmak için kullanılırım. kullanılırım. III IV Anlam karışıklığını Eş görevli sözcük ve sözcük önlemek için gruplarını ayırmak için kullanılırım. kullanılırım. Rus mühendisler 1971 yılında Türkmenistan’da, ki o zamanlar Sovyetler Birliği’ne bağlıydı, petrol arıyorlardı. Bu çalışmalar sırasında büyük bir doğal gaz rezervi bulundu. Doğal gazı çıkarmak ve işlemek için sondaj kuleleri, depo- lama alanları kuruldu. Ancak zemin, üzerindeki yükü taşıyamadı ve çöktü. Büyük bir krater oluştu ve çevreyi tehdit eder boyutt",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p7|q12",
+   "page": 7,
+   "n": 12,
+   "bbox": [
+    21.8,
+    33.6,
+    577.5,
+    462.3
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "12. Algoritma, sorun çözmek ya da amaca ulaşmak için nasıl bir yol izlenmesi gerektiğinin adım adım tasarlanmasıdır. Algoritmada çözüme ulaşmak için tüm olasılıklar değerlendirilir, doğru ve etkin bir çözüm için komutlarla adımlar tanım- lanır. Bu sürecin bir başlangıcı ve bitişi bulunmalıdır. Bilişim Teknolojileri Öğretmeni Emin Bey, “Destekleme ve Yetiştirme Kursları”na başvuru yapmak isteyen 7. sınıf öğren- cileri için bir algoritma hazırlamıştır. Kurslarla ilgili bilinenler şunlardır: • Öğrencinin e-okul sistemine kayıtlı olması gerekmektedir. • Sisteme e-kurs modülü üzerinden “Öğrenci Gir",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p7|q13",
+   "page": 7,
+   "n": 13,
+   "bbox": [
+    23.8,
+    553.6,
+    574.2,
+    754.7
+   ],
+   "num": [
+    27.8,
+    556.6,
+    40.9,
+    570.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "13. Kişinin bazı olay ve durumlar karşısında kararsızlık yaşaması çatışmaya neden olur. Bu durum üç şekilde ortaya çıkabilir: Yaklaşma-Yaklaşma Çatışması: Birey, yapmak istediği iki şey arasında kararsızlık yaşar. Futbol oynamayı ve konsere gitmeyi seven birinin aynı saatte gerçekleşen bu iki etkinlik arasında kararsızlık yaşaması, bu çatışma türüne örnektir. Yaklaşma-Kaçınma Çatışması: Birey, bir şeye karşı istek duyar ancak bu istek, bireyin hoşuna gitmeyen bir durumu ortaya çıkarır. Dondurma yemek isteyen birinin, boğazı ağrıdığı için yemekten çekinmesi bu çatışma türüne örnektir. Kaçınma-K",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p8|q14",
+   "page": 8,
+   "n": 14,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    175.7
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "14. 2013 yılının Şubat ayında kütlesinin yaklaşık 12 bin ton olduğu düşünülen büyükçe bir meteor, atmosfere girdi ve orada parçalandı. Meteorun parçaları Rusya’nın Çelyabinsk kenti yakınlarına düştü. Çok sayıda bina zarar gördü ve yarala- nanlar oldu. Uzmanlar bu büyüklükteki bir meteorun en son 1908 yılında yeryüzüne düştüğünü belirtiyor. Bu parçada aşağıdaki yazım kurallarından hangisine örnek olabilecek bir kullanım yoktur? A) Ses düşmesine uğrayan birleşik kelimeler bitişik yazılır. B) Özel adlara getirilen çekim ekleri kesme işaretiyle ayrılır. C) Belirli bir tarih bildiren ay ve gün adla",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p8|q15",
+   "page": 8,
+   "n": 15,
+   "bbox": [
+    23.8,
+    281.7,
+    574.2,
+    717.1
+   ],
+   "num": [
+    27.8,
+    284.7,
+    41.1,
+    298.6
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "15. Işık, gölge ve hacim duygusunun yansıtılmadığı küçük, renkli çizimlerin yapıldığı bu resim sanatında perspektif (bir nesnenin büyüklüğünün, görüldüğü gibi çizilmesi) uygulanmaz. Aşağıdakilerden hangisi bu metinde sözü edilen resim sanatının örneğidir? A) B) C) D)",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p9|q16",
+   "page": 9,
+   "n": 16,
+   "bbox": [
+    21.8,
+    33.6,
+    485.2,
+    423.0
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "16. Bir balıkçının tezgâhında yer alan balık türleri ile ilgili bilgiler aşağıdaki tabloda verilmiştir. Önerilen Pişirme Şekli Balık Balık Türü Boyu Tava Izgara Barbun Küçük Önerilmez Önerilir Hamsi Küçük Önerilir Önerilmez Kılıç Büyük Önerilir Önerilmez Tekir Küçük Önerilir Önerilir Lüfer Büyük Önerilmez Önerilir Bu balıkçıdan alışveriş yapan Mine, Nermin, Okan, Ömer ve Pelin ile ilgili şunlar bilinmektedir: • Her bir kişi, diğerlerinden farklı bir balık türü satın almıştır. • Ömer, hem tavası hem ızgarası önerilen bir balık almıştır. • Mine ve Pelin’in aldığı balıkların boy özelliği farklı, ",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p9|q17",
+   "page": 9,
+   "n": 17,
+   "bbox": [
+    23.8,
+    501.1,
+    556.6,
+    611.2
+   ],
+   "num": [
+    27.8,
+    504.1,
+    41.1,
+    517.9
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "17. Bir ressamın her tür resmi ortaya çıkarabilmesi söz konusu değildir. - - - - Bu cümlenin sonuna anlam akışına göre aşağıdakilerden hangisi getirilemez? A) Çünkü resim sanatının her bir dalını tam anlamıyla öğrenebilmek ve uygulayabilmek oldukça zaman alır. B) Resim sanatının birtakım alt dalları vardır ve bir ressam en fazla dört veya beş dalda kendini yetiştirebilir. C) Ama çevremizde veya sanat dünyasında “Elbette ben hepsini yapabilirim.” diyen sanatkârlar da yok değil. D) Dolayısıyla bir ressam yeteri kadar çalışırsa hem portrede hem soyut resimde hem de natürmortta ustalaşabilir.",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p9|q18",
+   "page": 9,
+   "n": 18,
+   "bbox": [
+    23.8,
+    676.6,
+    571.5,
+    754.7
+   ],
+   "num": [
+    27.8,
+    679.6,
+    40.9,
+    693.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "18. “Kitap nasıl okunmalı?” sorusunu kendime göre cevaplasam bile söylediklerim, yalnızca benim için geçerli olacaktır. Her- kes kendi kararını kendi vermeli. Birilerinin; neyi, nasıl okuyacağımızı; okuduklarımızı nasıl değerlendireceğimizi söyle- mesine izin vermek çıkış kapılarımıza kilit vurmaktır. Bu parçadaki altı çizili ifadenin yerine aşağıdakilerden hangisi getirilebilir? A) özgürlüklerimize B) yeteneklerimize C) birikimlerimize D) gayretlerimize",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p10|q19",
+   "page": 10,
+   "n": 19,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    189.7
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "19. Hepimiz hayatımız boyunca iki veya daha fazla seçenek arasından birini yeğleriz. Hatta bazen sunulanların hiçbirin- den hoşlanmasak da sırf içimizdeki dayanılmaz çelişkiden sıyrılmak için alternatiflerden birini seçeriz. Seçmediğimiz “diğeri”ni, ne olacağını hiç bilemeyeceğimiz bir konuma getiririz. Başka bir deyişle bizim için güzel veya kötü olacak o olasılığı yitiririz. Bu parçada anlatılanları en iyi ifade eden söz aşağıdakilerden hangisidir? A) Deneyim en acımasız öğretmendir. B) Unutmayın ki bir seçim yaparken seçmemek de seçilebilir. C) Deneyen kaybedebilir ama denemeyen zaten kaybe",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p10|q20",
+   "page": 10,
+   "n": 20,
+   "bbox": [
+    23.8,
+    222.4,
+    574.2,
+    578.7
+   ],
+   "num": [
+    27.8,
+    225.4,
+    41.1,
+    239.3
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "20. Türkiye Büyük Millet Meclisi Müzesine giden bir öğrencinin, ziyaret ettiği bazı bölümlerle ilgili izlenimleri şunlardır: Bu odadaki sıralarda milletvekillerinin oturduğunu hayal edip yeni kurulan ülkenin o günkü atmosferinde nelerin görü- şüldüğünü düşünmek oldukça heyecan vericiydi. Gezdiğim başka bir bölümde yerli ve yabancı basın-yayın organlarının farklı olaylarla ilgili manşetlerini okuyarak o dönemin izlerini sürdüm âdeta. Mustafa Kemal Atatürk’ün dürbünü, gömleği ve kravatının sergilendiği oda ise beni oldukça duygulandırdı. Bu izlenimlerden hareketle söz konusu öğrencinin, müzenin ",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p10|q21",
+   "page": 10,
+   "n": 21,
+   "bbox": [
+    23.8,
+    618.8,
+    574.2,
+    754.7
+   ],
+   "num": [
+    27.8,
+    621.8,
+    41.1,
+    635.6
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "21. Birileri bana “Dünyanın en ilginç canlısını görmek ister misin?” diye sorsa cevabım kuşkusuz “Evet!” olurdu ve içim içime sığmazdı. Bu sorunun küçük bir çocuğa yöneltildiğini düşünelim bir de. Hiç şüphesiz yüreğinde davullar I gümbürder, bu canlının nasıl bir şey olduğunu görebilmek için yerinde duramazdı. Sevinçten âdeta deliye dönerdi. II III Numaralanmış sözlerden hangileri bu metinde geçen “yüreğinde davullar gümbürder” sözüyle anlatılmak isteneni karşılar? A) Yalnız I B) I ve II C) II ve III D) I, II ve III",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p11|q22",
+   "page": 11,
+   "n": 22,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    251.6
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "22. Ayşe, Burhan, Cenk, Deniz, Ebru ve Ferhat’tan oluşan yeşil, mavi ve beyaz takım “pas atma” oyunu oynayacaktır. Oyun ile ilgili şunlar bilinmektedir: • Her takımda ikişer oyuncu vardır. • Beyaz takım, mavilere; maviler, yeşillere ve yeşiller de beyazlara pas atacaktır. • Cenk, Ebru’ya; Deniz, Ayşe’ye; Burhan ise Ferhat’a pas atacaktır. • Ayşe yeşil takımdadır. • Deniz ve Ferhat aynı takımdadır. Bu bilgilerden hareketle aşağıdakilerden hangisi söylenebilir? A) Ayşe ile Cenk aynı takımdadır. B) Burhan ile Ebru farklı takımdadır. C) Deniz, yeşil takımdadır. D) Ferhat beyaz takımdadır.",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p11|q23",
+   "page": 11,
+   "n": 23,
+   "bbox": [
+    23.8,
+    280.2,
+    574.2,
+    474.4
+   ],
+   "num": [
+    27.8,
+    283.2,
+    41.1,
+    297.1
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "23. Günümüzde kitaplar, bir tüketim nesnesi olarak sunuluyor ve okur tarafından da öyle algılanıyor. Kitabın, yaşamını ko- laylaştırmasını ya da ihtiyacını hemen karşılamasını bekliyor okur. Kitap tanıtım yazıları da bu gereksinimi karşılamak üzere hazırlanıp âdeta bir satış tekniği olarak kullanılıyor. Aşağıdakilerden hangisi bu metinde eleştirilen türde bir kitap tanıtım yazısı değildir? A) Bu roman, “İncecik bir kitaba, tarihin en büyük acılarını sığdırmak mümkün müdür?” sorusunun cevabı niteliğini taşıyor. Sembolik ve ders verici anlatımıyla savaşın tüm yıkıcılığını ortaya koyuyor. B) Bu k",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p11|q24",
+   "page": 11,
+   "n": 24,
+   "bbox": [
+    23.8,
+    503.1,
+    571.4,
+    607.6
+   ],
+   "num": [
+    27.8,
+    506.1,
+    41.1,
+    519.9
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "24. “Tiyatro ve sinema ip üstünde yürümeye benzer fakat sinemada ip yerdedir.” sözüyle aşağıdakilerden hangisi vur- gulanmıştır? A) Sinemanın tiyatroya göre izleyicide daha çok heyecan uyandırdığı B) Tiyatro ve sinemanın, kendi içinde birtakım problemler barındırdığı C) Tiyatronun, oyuncular açısından sinemaya göre daha riskli olduğu D) Sinema ve tiyatronun birçok ortak yönünün bulunduğu",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p11|q25",
+   "page": 11,
+   "n": 25,
+   "bbox": [
+    23.8,
+    626.6,
+    574.2,
+    754.7
+   ],
+   "num": [
+    27.8,
+    629.6,
+    41.1,
+    643.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "25. - - - -. Örneğin kek pişirmeyi ele alalım. Ürünün tadı; farklı sürelerde yüksek sıcaklıklara maruz bırakılan tereyağı, şeker ve un gibi bileşenlerin etkileşimiyle ortaya çıkar. Kekin tadı; yüzde şu kadar un, yüzde bu kadar tereyağı gibi parçalara ayrılamaz. Her bileşen, ürüne katkı sağlamıştır. Şiir için de aynı durum geçerlidir. Bu parçanın başına anlam akışına göre aşağıdaki cümlelerden hangisi getirilmelidir? A) Şiir, anlaşılmak için değil hissedilmek içindir B) Şiir, düzyazıya çevrilemeyen dildir C) Şiir, sözcüklerle güzel olana ulaşma sanatıdır D) Şiir, ses ile anlam ortaklığından olu",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p12|q26",
+   "page": 12,
+   "n": 26,
+   "bbox": [
+    21.8,
+    33.6,
+    485.2,
+    308.4
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "26. I. Garbın âfâkını sarmışsa çelik zırhlı duvar, Benim iman dolu göğsüm gibi serhaddim var. Ulusun, korkma! Nasıl böyle bir imanı boğar, Medeniyyet dediğin tek dişi kalmış canavar? II. Arkadaş, yurduma alçakları uğratma sakın; Siper et gövdeni, dursun bu hayâsızca akın. Doğacaktır sana va’dettiği günler Hakk’ın; Kim bilir, belki yarın, belki yarından da yakın. III. Ruhumun senden İlâhî, şudur ancak emeli: Değmesin mabedimin göğsüne nâmahrem eli. Bu ezanlar -ki şehâdetleri dinin temeli- Ebedî yurdumun üstünde benim inlemeli. Numaralanmış dizelerin hangilerinde ihtimal anlamı vardır? A) Yalnız",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p12|q27",
+   "page": 12,
+   "n": 27,
+   "bbox": [
+    23.8,
+    358.2,
+    574.2,
+    598.7
+   ],
+   "num": [
+    27.8,
+    361.2,
+    41.1,
+    375.1
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "27. I. Aydınlanma Dönemi’nde Avrupa’da “İnsan, düşünen bir varlık olarak şartlarını ve çağını ileriye taşımak zorun- dadır.” fikri hâkimdir. Bu nedenle insanoğlu, evrenin sırlarını çözmeye çalışarak ve çağın en büyük korkusu olan başarısızlığın üstüne giderek yeni rotalar çizmek mecburiyetindedir. Çağın bir parçası olmak isteyen bilim insanları tarihten ders almak zorundadır. II. Türkiye’nin kaderini belirleyen, ülkemizi işgal kuvvetlerinin elinden kurtararak bağımsız bir devlet kurmamızı sağlayan Kurtuluş Savaşı, Mustafa Kemal Atatürk’ün önderliğinde, birçok kahramanın fedakârlığı sayesinde k",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p12|q28",
+   "page": 12,
+   "n": 28,
+   "bbox": [
+    23.8,
+    657.0,
+    574.2,
+    754.7
+   ],
+   "num": [
+    27.8,
+    660.0,
+    41.1,
+    673.8
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "28. Türk şiirinin evvelden beri anlamla başı derttedir. “Şiirin konusu ne?”, “Ne anladın bu şiirden?” derler. Bütün bunlar çağ- daş şiiri bilmeyenlerin sorularıdır. Bana “Bu şiirde ne demek istediniz?” diye sorulduğunda tekrar okurum o şiiri ve “İşte, bunu demek istedim.” derim. Çağdaş şiirde her şeyden önemli olan duyumdur. Şiiri duymak, duyurmak, hissettirmek... Ben ilk okuduğumda anladığım şiire kolay kolay şiir diyemem. Bu parçanın anlatımında aşağıdakilerden hangisine başvurulmamıştır? A) Eleştiriye B) Tespite C) Tanımlamaya D) Karşılaştırmaya",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p13|q29",
+   "page": 13,
+   "n": 29,
+   "bbox": [
+    23.8,
+    199.0,
+    485.2,
+    312.1
+   ],
+   "num": [
+    27.8,
+    202.0,
+    41.1,
+    215.9
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "29 ve 30. soruları aşağıdaki metne göre cevaplayınız. Caddede ne kadar da çok fotoğrafhane var. Şimdiye kadar kaç tanesinin önünde fotoğraflardaki mesut insanları seyre daldım. Bu insanlar, buralara saadetlerini tespit ettirmek için koşuşmuş olmalılar. Onların tebessümleri, yaşamlarından daha uzun süre devam edecek. Ben de pekâlâ bu fotoğrafhanelerden birine girebilir, “Ben de mesudum, benim de re ‖ 29. Bu sözleri söyleyen kişi ile ilgili, I. Kendisini yalnız hissetmektedir. II. Fotoğraflardaki insanların mutluluğuna imrenmektedir. III. Geçmişine özlem duymaktadır. yargılarından hangileri çıkarılabilir? A) Yalnız I B) Yalnız II C) I ve II D) II ve III",
+   "answer": "C",
+   "solved": false,
+   "pre": [
+    {
+     "page": 13,
+     "bbox": [
+      21.8,
+      42.0,
+      574.2,
+      180.1
+     ],
+     "head": [
+      52.2,
+      49.0,
+      302.8,
+      62.8
+     ]
+    }
+   ],
+   "shared": "29-30"
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p13|q30",
+   "page": 13,
+   "n": 30,
+   "bbox": [
+    23.8,
+    341.1,
+    490.2,
+    431.6
+   ],
+   "num": [
+    27.8,
+    344.1,
+    41.1,
+    357.9
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "29 ve 30. soruları aşağıdaki metne göre cevaplayınız. Caddede ne kadar da çok fotoğrafhane var. Şimdiye kadar kaç tanesinin önünde fotoğraflardaki mesut insanları seyre daldım. Bu insanlar, buralara saadetlerini tespit ettirmek için koşuşmuş olmalılar. Onların tebessümleri, yaşamlarından daha uzun süre devam edecek. Ben de pekâlâ bu fotoğrafhanelerden birine girebilir, “Ben de mesudum, benim de re ‖ 30. Aşağıdaki yargılardan hangisi bu metindeki altı çizili cümle ile anlatılmak isteneni destekler? A) Günlük hayatın her anının fotoğraflanması gereksizdir. B) Mutlu anların fotoğrafları, uzun ömürlü belgelerdir. C) Güzel anların fotoğrafını çekmek mutluluk göstergesidir. D) Bazı fotoğraflar insanın gerçek duygularını yansıtmaz.",
+   "answer": "B",
+   "solved": false,
+   "pre": [
+    {
+     "page": 13,
+     "bbox": [
+      21.8,
+      42.0,
+      574.2,
+      180.1
+     ],
+     "head": [
+      52.2,
+      49.0,
+      302.8,
+      62.8
+     ]
+    }
+   ],
+   "shared": "29-30"
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p13|q31",
+   "page": 13,
+   "n": 31,
+   "bbox": [
+    23.8,
+    460.6,
+    574.2,
+    754.7
+   ],
+   "num": [
+    27.8,
+    463.6,
+    41.1,
+    477.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "31. Gazeteci: (I) - - - - Yazar: Ben İstanbul’un mütevazı bir mahallesinde doğdum. Hayalleri, özlemleri ve umutlarıyla yaşama bağlı insanların bulunduğu bir mahalle... Buradaki insanlar acılarını,sevinçlerini, hayallerini duyurmak istiyorlardı. İşte ben, öykülerimle onların sesi olmak istedim. Gazeteci: (II) - - - - Yazar: O kadar çok ki hangisini söylesem bilemiyorum. Ancak gençliğimizde hem beni hem kuşağımızı etkilemiş bir yazar olan Rilke’nin “Malte Laurids Brigge’nin Notları” adlı eseri; yaşamı, doğayı, insan ilişkilerini oya gibi işleyen anla- tımıyla bende ayrı bir yere sahiptir. Bu kon",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p14|q32",
+   "page": 14,
+   "n": 32,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    315.7
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "32. Bir sorunu eleştiren yazılar görüyorum. Bu tür yazıları okuduğumda baktığım ilk şey, yazarın çözüme yönelik önerisi oluyor. Eğer yazarın önerisi yoksa o yazı benim için yok hükmündedir. Çünkü sorunu herkes görebilir ama çözümü herkes üretemez, marifet çözümdedir. Bu sözleri söyleyen birinin aşağıdaki metinlerden hangisini beğenmesi beklenir? A) Bozkırı boydan boya geçen yolculuklar yaparken içim yanar hep. Yolculuğa çıkmadan önce bir umutla manzaranın değişeceğini düşünsem de zamanla gerçeği kabullenirim. O dağların, tepelerin ağaçlarla dolu olmasını beklerim ama beni çorak topraklar ve te",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p14|q33",
+   "page": 14,
+   "n": 33,
+   "bbox": [
+    23.8,
+    385.2,
+    569.3,
+    733.4
+   ],
+   "num": [
+    27.8,
+    388.2,
+    41.1,
+    402.1
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "33. Alışverişe çıkmadan önce liste hazırlarım. Tüketeceğim miktarda yemek pişirmeye dikkat ederim. Fazla gıdaları dondurucuya kaldırırım. Gıdaların kalan bölümünü yemek yapımında değerlendiririm. Alışveriş yaparken uygun fiyatlı yerleri tercih ederim. Tüketeceğim miktarda gıda satın alırım. Son kullanma tarihi yaklaşan ürünleri satın almam. Hiçbir zaman Bazen Her zaman Sık sık Bu görsele getirilebilecek en uygun başlık aşağıdakilerden hangisidir? A) İnsanların Gıda Saklama Koşullarına İlişkin Görüşleri B) Müşterilerin Alışveriş Tercihlerini Belirleyen Faktörlerin Sıklığı C) Tüketicilerin Gıda ",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p15|q34",
+   "page": 15,
+   "n": 34,
+   "bbox": [
+    21.8,
+    33.6,
+    510.8,
+    301.7
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "34. Mecaz anlam; bir kelimenin gerçek anlamının dışında, başka anlamlara gelecek biçimde kullanılmasıdır. Bu tanıma göre aşağıdaki dizelerin hangisinde mecaz anlam örneği yoktur? A) Şurda yeşil gözlü bir çocuk Naylon geçirmiş şapkasına Ferit’e benzettim azıcık Kim bilir belki de başkasına B) Ufacık yüzünü gördüm kahvenin camında Önümden el ele vermiş çocuklar geçiyorlardı Bir kırlangıç havayı yarıp geçti Gökyüzü neredeyse düşecekti C) İstanbul’da serin mevsim sonbahar Hazin bir musiki tadıyla başlar Ağır adımlarla dolaşır semt semt D) Seni bekliyordum yağmur, küçük yağmur Ekinlerim için değil ",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p15|q35",
+   "page": 15,
+   "n": 35,
+   "bbox": [
+    23.8,
+    382.4,
+    564.3,
+    733.6
+   ],
+   "num": [
+    27.8,
+    385.4,
+    41.0,
+    399.3
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "35. Aşağıda eski kitap ciltlerinde bulunan bazı bölümler tanımlanmıştır. Mıklep: Kitabın okunmakta olan yerini belli eden, ucu üçgenimsi, katlanabilir parça. Şemse: Kitabın ön ve arka kapağında bulunan dairevi süs. Salbek: Şemsenin iki ucundaki uzantı süs. Sırt: Formaların (Tek kâğıt tabaka üzerine basılan on altı sayfalık kitap parçası) bağlandığı bölümü örten kısım. Sertap: Mıklebi kitaba bağlayan ve kitabın ön kısmını muhafaza eden, mıklebe hareket kabiliyeti sağlayan bölüm. Bu açıklamalara göre, “ ” - - - - “ ” - - - - “ ” - - - - görselinde okla gösterilen alanlara aşağıdakilerden hangisi",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p16|q36",
+   "page": 16,
+   "n": 36,
+   "bbox": [
+    21.8,
+    34.8,
+    547.1,
+    555.0
+   ],
+   "num": [
+    27.8,
+    41.8,
+    41.1,
+    55.6
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "36. 1912 20 Ocak’ta Tırnova’da dünyaya geldi. 1932 Sahneye ilk kez “Hisse-i Şayia” adlı oyunla çıktı. 1942-1988 Emekliliğinin ardından kendisini tiyatro ve sinemaya adadı. 1942’de kamera karşısına geçti. 1971 yapımı “Senede Bir Gün” filmiyle adını duyurdu. “Hulûsi Kentmen Tiyatro Topluluğu” ile turnelere çıkıp birçok yerde oyun sahneledi. 500’e yakın filmde rol aldı. Komiser, esnaf, hâkim ve fabrikatör rollerinin aranan yüzü oldu. Kariyeri boyunca birçok filmde Adile Naşit, Münir Özkul, Kemal Sunal ve Tarık Akan gibi isimlerle çalıştı. Aynı zamanda keman ve fotoğrafçılık sanatlarıyla ilgilendi",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p16|q37",
+   "page": 16,
+   "n": 37,
+   "bbox": [
+    23.8,
+    563.9,
+    574.2,
+    750.2
+   ],
+   "num": [
+    27.8,
+    566.9,
+    41.1,
+    580.8
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "37. Emre ile Kerem “kelime bulma oyunu” oynamaktadır. Emre aklından, beş farklı harften oluşan bir kelime tutar, Kerem de bu kelimeyi bulmaya çalışır. Kerem, tahminlerini söylemiş ama doğru kelimeyi bulamamıştır. Kerem’in tahminlerine Emre’nin verdiği cevaplar şu şekildedir: Kerem'in Tahminleri Emre'nin Verdiği Cevaplar Ş E H İ R Tuttuğum kelimenin iki harfi bu kelimede de var ama biri doğru, diğeri yanlış yerde. 1 B E K Ç İ 2 Tuttuğum kelimenin iki harfi bu kelimede de var ve ikisi de doğru yerde. D A V U L Tuttuğum kelimenin bir harfi bu kelimede de var ve doğru yerde. 3 4 M E V Z U Tuttuğum",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p17|q38",
+   "page": 17,
+   "n": 38,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    231.7
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "38. - - - - Chicago Üniversitesinden Prof. Dr. Benjamin Bloom ve ekibi de 1985 yılında yaptıkları çalışmada bir konuda çok başarılı olan kişilerin bu seviyeye nasıl geldiklerini belirlemeye çalıştı. Araştırmada; aralarında piyanistlerin, olimpik yüzücülerin ve matematikçilerin olduğu, dünya çapında başarı kazanmış yüzlerce kişi ile görüşmeler yapıldı. Araştırma- nın başında bu kişilerin, sözü edilen alanlarda doğuştan yetenekli olduğu varsayılmıştı. Ancak araştırma sonuçları; bu kişilerin, çevreleri (anne, baba, öğretmen...) tarafından teşvik edildikleri ve onlardan destek gördükleri için, ilg",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p17|q39",
+   "page": 17,
+   "n": 39,
+   "bbox": [
+    23.8,
+    280.1,
+    574.2,
+    496.7
+   ],
+   "num": [
+    27.8,
+    283.1,
+    41.1,
+    296.9
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "39. Bilinçaltının bazı özellikleri şunlardır: • Olumsuzluk kavramını anlayamaz. • Ciddiye alınmaması gereken bilgileri ciddiye alır. • Zaman kavramı yoktur; dün, bugün, yarın arasındaki farkı bilmez. Aşağıdaki metinlerden hangisi bilinçaltının bu özelliklerinden herhangi biriyle ilişkilendirilemez? A) Bilinçaltı, dışarıdan gelen tüm tehditlere yanıt vererek sistemi canlı tutmaya çalışır. Ancak bu canlı tutma işlevini buluttan nem kapacak şekilde yerine getirerek tehlikeleri gereğinden fazla abartır. B) Bilinçaltı, geçmişte yaşadığımız bir olayın çoktan bittiğinin farkına varmaz. Çünkü insanın ",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p17|q40",
+   "page": 17,
+   "n": 40,
+   "bbox": [
+    23.8,
+    545.1,
+    574.2,
+    747.7
+   ],
+   "num": [
+    27.8,
+    548.1,
+    41.1,
+    561.9
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "40. • Kitap, dergi, gazete ve sanat eserlerinin her kelimesi büyük harfle başlar ancak özel ada dâhil olmayan gazete, dergi, heykel vb. sözler büyük harfle başlamaz. • Yer bildiren özel isimlerde kısaltmalı söyleyiş söz konusu olduğunda yer adının ilk harfi büyük yazılır. • Kitap, makale, tiyatro eseri, kurum adı vb. özel adlarda yer alan kelimelerin ilk harfleri büyük yazıldığında “ve, ile, ya, veya, yahut, ki, da, de” sözleriyle “mı, mi, mu, mü” soru eki küçük harfle yazılır. • Cümle içinde özel adın yerine kullanılan makam veya unvan sözleri büyük harfle başlar. Bu kurallara göre aşağıdaki ",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p18|q41",
+   "page": 18,
+   "n": 41,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    179.4
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "41. Küçük Prens, bana aniden, — Çalıları koyunların yediği doğru mu, diye sordu. — Evet, bu doğru, dedim. Bu metinde virgülün aşağıdaki işlevlerinden hangisinin örneği yoktur? A) Birbiri ardınca sıralanmış eş görevli sözcük ve sözcük gruplarının arasına konur. B) Konuşma çizgisinden sonraki alıntı cümlenin bitimine konur. C) Edebî eserlerde konuşma bölümünden önceki ifadenin sonuna konur. D) Kendisinden sonraki cümleye bağlı olarak ret, kabul ve teşvik bildiren “peki, yok, elbette” gibi kelimelerden sonra konur.",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p18|q42",
+   "page": 18,
+   "n": 42,
+   "bbox": [
+    23.8,
+    443.9,
+    528.5,
+    671.3
+   ],
+   "num": [
+    27.8,
+    446.9,
+    41.1,
+    460.7
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "42 ve 43. soruları aşağıdaki metne göre cevaplayınız. Bir spor salonuna giden kişilerin yapmaları gereken egzersizler vücut tiplerine göre şu şekilde belirlenmiştir: • A vücut tipine sahip olanlar; günlük kırkar dakika olmak üzere pazartesi ve perşembe günleri yoğun, salı ve cuma günleri tempolu, çarşamba günü ise yavaş kardiyo (kalp ve damar egzersizi) çalışmaları yapmalıdır. • B vücut tipine sah ‖ 42. Bu bilgilere göre aşağıdakilerden hangisi sözü edilen vücut tiplerinin beş günlük egzersiz grafiğidir? A) B) Süre Süre Yavaş Yavaş (dk) (dk) Tempolu Tempolu Yoğun Yoğun 50 50 40 40 30 30 20 20 10 10 Günler Günler A B C A B C A B C A B C A B C A B C A B C A B C A B C A B C Pazartesi Salı Çarşamba Perşembe Cuma Pazartesi Salı Çarşamba Perşembe Cuma C) D) Süre Süre Yavaş Yavaş (dk) (dk) Tempolu Tempolu Yoğun Yoğun 50 50 40 40 30 30 20 20 10 10 Günler Günler A B C A B C A B C A B C A B C A B ",
+   "answer": "C",
+   "solved": false,
+   "pre": [
+    {
+     "page": 18,
+     "bbox": [
+      44.6,
+      184.8,
+      574.2,
+      417.3
+     ],
+     "head": [
+      53.6,
+      189.5,
+      304.3,
+      203.4
+     ]
+    }
+   ],
+   "shared": "42-43"
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p18|q43",
+   "page": 18,
+   "n": 43,
+   "bbox": [
+    23.8,
+    683.2,
+    499.4,
+    754.7
+   ],
+   "num": [
+    27.8,
+    686.2,
+    41.1,
+    700.1
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "42 ve 43. soruları aşağıdaki metne göre cevaplayınız. Bir spor salonuna giden kişilerin yapmaları gereken egzersizler vücut tiplerine göre şu şekilde belirlenmiştir: • A vücut tipine sahip olanlar; günlük kırkar dakika olmak üzere pazartesi ve perşembe günleri yoğun, salı ve cuma günleri tempolu, çarşamba günü ise yavaş kardiyo (kalp ve damar egzersizi) çalışmaları yapmalıdır. • B vücut tipine sah ‖ 43. Bu metne göre aşağıdakilerden hangisi söylenemez? A) A vücut tipine sahip kişiler salı, B vücut tipine sahip kişiler çarşamba günü koşu egzersizi yapabilir. B) A ve C vücut tipine sahip kişiler haftanın aynı günleri mekik ve barfiks egzersizleri yapabilir. C) B vücut tipine sahip kişiler perşembe günü yürüyüş ve aerobik yapabilir.",
+   "answer": "D",
+   "solved": false,
+   "pre": [
+    {
+     "page": 18,
+     "bbox": [
+      44.6,
+      184.8,
+      574.2,
+      417.3
+     ],
+     "head": [
+      53.6,
+      189.5,
+      304.3,
+      203.4
+     ]
+    }
+   ],
+   "shared": "42-43"
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p19|q44",
+   "page": 19,
+   "n": 44,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    175.7
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "44. Modern düşünce çağında birtakım hayati kavramların etrafında geniş bir düşünce sahası açan metinleri ile İsmet Özel, edebiyat dünyasında sürekli genişleyen bir damar olarak varlığını hissettirmekte; şiirleri ve yazılarıyla ilgi odağı olmaya devam etmektedir. Bu cümledeki altı çizili sözlerle İsmet Özel’in sırasıyla hangi özelliklerine vurgu yapılmıştır? A) Planlı çalışmayı seven - İnsanların beğenisini kazanan B) Etki alanını artıran - Çevrenin yoğun dikkatini üzerinde toplayan C) Önemli konularla ilgili düşünceler geliştiren - Özgün bir nitelik taşıyan D) Üretme gücü olan, üretken - Etraf",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p19|q45",
+   "page": 19,
+   "n": 45,
+   "bbox": [
+    23.8,
+    293.1,
+    502.4,
+    461.6
+   ],
+   "num": [
+    27.8,
+    296.1,
+    41.1,
+    309.9
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "45. Aşağıdaki dizelerin hangisinde anlatılanlar yay ayraç içinde verilen sözcükle ilişkilendirilemez? A) Denize dönmek istiyorum Mavi aynasında suların Boy verip görünmek istiyorum (Hasret) B) Bir el ol ki oğul, yoksulu giydiresin Ayak olursan oğul karınca ezmeyesin (Merhamet) C) Düşünen alnımda benim her çizgi Baharı olmayan bir kışa benzer (Yalnızlık) D) Gün olur toprak uyanır, ağaç uyanır, uyanır böcekler Sarı bozkır titrer, çıplak ağaçlar yeşerir, gök yıkanır (Umut)",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p19|q46",
+   "page": 19,
+   "n": 46,
+   "bbox": [
+    23.8,
+    593.1,
+    574.2,
+    731.3
+   ],
+   "num": [
+    27.8,
+    596.1,
+    41.1,
+    610.0
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "46. Osman Hamdi Bey, Fransız Sanatçılar Derneğinin Paris’te düzenlediği sergide yer almak üzere bir tuval üzerine yağlı boya tekniğiyle yaptığı “Kaplumbağa Terbiyecisi” adlı tabloyu -sergideki asıl adı “Kaplumbağalı Adam”dır- Japonya’daki kaplumbağa terbiyecilerinden söz eden bir yazıdan esinlenerek oluşturmuştur. Bu cümleden hareketle “Kaplumbağa Terbiyecisi” adlı tablo ile ilgili aşağıdakilerden hangisi söylenebilir? A) İlham kaynağı, Osman Hamdi Bey’in okuduğu bir yazıdır. B) Birden fazla sergide farklı adlar kullanılarak sergilenmiştir. C) Osman Hamdi Bey, diğer tablolarından farklı bir te",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p20|q47",
+   "page": 20,
+   "n": 47,
+   "bbox": [
+    21.8,
+    33.6,
+    569.5,
+    488.2
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "47. Aşağıda bir kelime oyununun görseli verilmiştir. ? 5 A ? 6 4 2 2 1 1 3 3 3 2 6 4 N I 6 5 4 6 5 4 2 1 ? 5 1 3 Bu kelime oyununda soru işareti ile belirtilen yerlere çeşitli harfler getirilecektir. Amaç, ortadaki altıgenin 1 numaralı kenarına denk gelen altıgendeki harften başlayarak saat yönünde anlamlı bir kelime oluşturmaktır. Fakat harfleri boş- luklara getirirken ortadaki altıgenle diğer altıgenlerin birleştiği kenarlarda aynı sayıların yer alması zorunludur. Buna göre boş bırakılan yerlere sırasıyla getirilmesi gereken harfler aşağıdakilerin hangisinde verilmiştir? 6 4 5 6 4 5 A) B) L ",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p20|q48",
+   "page": 20,
+   "n": 48,
+   "bbox": [
+    23.8,
+    553.4,
+    574.2,
+    746.8
+   ],
+   "num": [
+    27.8,
+    556.4,
+    41.1,
+    570.3
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "48. Anlatımı birinci kişi ağzından yapmayı seçen yazar, dikkat çekici mekân betimlemeleriyle farklı bir öykü dünyası kur- muştur. Buna göre, I. İnsanların arasından sessizce çıktım, uysal bir ata binerek Karadağ’ın ormanlarına süzüldüm. Su gibi dingin olan at ansızın ürktü, dizginini koparıp dörtnala koşmaya başladı ve beni yere düşürdü. II. Salonun köşesinde, her gün oturup bahçeyi izlediği emektar bir koltuk vardı. Yavaşça oturdu koltuğa. Bahçedeki yıkılmış duvara, ayva ağacına ve kurumuş otlara iç çekerek baktı. III. Taşradaki evimiz bir yokuşun üzerindeydi. Evin alabildiğine büyük koridoru",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p21|q49",
+   "page": 21,
+   "n": 49,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    273.7
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "49. I. 1903 yılında Fransız bir kimyager, deney tüpünü laboratuvarının zeminine düşürdü. Tüp kırıldı ancak dağılma- dan tek parça hâlinde kalabildi. Kimyager, deney tüpünün içinde yer alan bir maddenin parçalanmayı engel- lediğini anladı ama üzerine fazla kafa yormadı. Ta ki bir aracın camının nasıl kırıldığını görene dek... Böylece kolay kırılmayan camı icat ettiğini fark etti. Bu buluşu 1920’lerde arabaların ön camında kullanılmaya başlandı. (Tesadüf) II. Lokantada sipariş ettiği patates kızartmasını beğenmeyen bir müşteri, patateslerin daha ince ve kızarmış olma- sı gerektiğini belirtti. Bu",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p21|q50",
+   "page": 21,
+   "n": 50,
+   "bbox": [
+    23.8,
+    312.4,
+    525.7,
+    754.7
+   ],
+   "num": [
+    27.8,
+    315.4,
+    41.1,
+    329.3
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "50. Bir orkestrada yer alan bazı müzik aletleri ve bunların sınıflandırması şu şekildedir: Yaylılar Vurmalılar Tahta Üflemeliler Bakır Üflemeliler Keman, viyola, Timpani, zil, marakas Flüt, obua, klarnet ve Kornet, trompet, viyolonsel ve kontrbas ve trampet fagot trombon ve tuba Orkestranın sahnedeki dizilimiyle ilgili bilinenler şunlardır: • 1. sırada vurmalı müzik aleti yoktur. • Yaylı müzik aletlerinin tümü farklı sıralarda ve art arda dizilmiştir. • Tahta üflemeli herhangi bir çalgı ile bakır üflemeli çalgı yan yana gelmemiştir. Bu bilgilere göre orkestranın sahnedeki doğru dizilimi aşağıd",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p22|q51",
+   "page": 22,
+   "n": 51,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    231.7
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "51. Yunancada “yaşam” anlamına gelen “bios” ve “taklit” anlamına gelen “mimesis” sözcüklerinden oluşan biyomimikri, tasarım yaparken ve yenilikçi teknolojiler geliştirirken doğadan esinlenmek olarak tanımlanabilir. Biyomimikri; mimari, yapay zekâ, robotik, endüstri, ulaşım gibi alanlarda kullanılan birçok ürünün, kısaca günümüz teknolojisinin temelini oluşturur. Bu metne göre aşağıdakilerden hangisi biyomimikriye örnek olamaz? A) En az malzemeyle en fazla yer inşa edilebilmesi amacıyla bal peteklerinin arılar tarafından altıgen şeklinde yapıl- ması B) Dalgıç giysilerinin, köpek balıklarının hı",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p22|q52",
+   "page": 22,
+   "n": 52,
+   "bbox": [
+    23.8,
+    309.7,
+    571.4,
+    495.8
+   ],
+   "num": [
+    27.8,
+    312.7,
+    41.1,
+    326.6
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "52. Sıfat-fiiller; fiil kök veya gövdelerine “-an, -ası, -maz, -ar, -dık, -acak, -mış...” ekleri getirilerek yapılır ve cümlede genel- likle sıfat görevinde kullanılır. Bu açıklamaya göre, Rusya’da bulunan bir araştırma enstitüsündeki bilim insanları, Sibirya’dan aldıkları buz örneği içerisinde yaklaşık I II 24.000 yıldır uyuyan bir tekerlekli hayvan buldu. Tatlı sularda yaşayan tekerlekli hayvan, mikroskobik boyutlarda bir canlı. Donmuş hayvanın laboratuvar ortamında uyandırılarak yaşamına geri döndürüldüğü belirtildi. III IV metninde numaralanmış sıfat-fiillerden hangisi sıfat görevinde kull",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p22|q53",
+   "page": 22,
+   "n": 53,
+   "bbox": [
+    23.8,
+    573.8,
+    574.2,
+    712.0
+   ],
+   "num": [
+    27.8,
+    576.8,
+    41.1,
+    590.6
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "53. İnsan vücudunda çok az bulunan iyot; süt, yumurta, balık gibi yiyeceklerin tüketimiyle vücuda alınıyor. Vücut, ona çok az miktarda ihtiyaç duysa da bir kişinin yaşamı için iyot büyük önem taşıyor. İyodun birçok alanda görevi bulunuyor: büyüme ve gelişme, sinir sisteminin normal çalışması, vücut ısısının düzenlenmesi, vücut enerjisinin kontrol edilmesi... Bu parçada aşağıda işlevi verilen noktalama işaretlerinden hangisinin örneği yoktur? A) Birbiri ardınca sıralanan eş görevli kelime ve kelime gruplarının arasına virgül konur. B) Alıntılarda başta, ortada ve sonda alınmayan kelime veya böl",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p23|q54",
+   "page": 23,
+   "n": 54,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    175.7
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "54. Yazarın en büyük başarısı, hikâye anlatıcısı olarak kendini gizleyip hikâyeyi karakterlerinin sürdürmesine olanak ver- mesidir. Onun hikâyelerinde hangi karakteri takdir etmesi, hangisini yermesi gerektiği konusunda okura yol gösteren herhangi bir ses yoktur. Okur; anlatı boyunca meraklanmalı, şaşırmalı hatta karmaşık duygularla boğuşmalıdır. Aşağıdakilerin hangisinde bu parçadaki altı çizili sözcüklerden herhangi birinin anlamca karşılığı yoktur? A) Doktorun önerdiği diyet programına altı ay süresince kararlı bir şekilde uydu. B) Hayalini kurduğumuz pek çok şeyi gerçek hayatta yapma imkân",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p23|q55",
+   "page": 23,
+   "n": 55,
+   "bbox": [
+    23.8,
+    234.1,
+    574.2,
+    537.6
+   ],
+   "num": [
+    27.8,
+    237.1,
+    41.1,
+    250.9
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "55. Eski Türkçede iki basamaklı sayılar okunurken farklı yöntemler kullanılırdı. Bu yöntemlerden birinde önce birler basa- mağındaki rakam okunur, ardından onlar basamağındaki rakamın bir fazlası kadar onluk söylenirdi. Örneğin “15” sayısı, “biş yigirmi” şeklinde okunurdu. Diğer bir yöntemde ise onlar basamağından sonra “artukı” sözcüğü getirilerek birler basamağındaki rakam söylenirdi. Örneğin “15” sayısı, “on artukı biş” şeklinde okunurdu. Aşağıda bazı sayıların Eski Türkçedeki okunuşu verilmiştir. 1 Bir 6 Altı 20 Yigirmi 70 Yitmiş 2 Eki 7 Yiti 30 Otuz 80 Sekiz on 3 Üç 8 Sekiz 40 Kırk 90 Tok",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p23|q56",
+   "page": 23,
+   "n": 56,
+   "bbox": [
+    23.8,
+    595.9,
+    574.2,
+    750.9
+   ],
+   "num": [
+    27.8,
+    598.9,
+    41.1,
+    612.8
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "56. I. 2050’ye gelindiğinde ormanlarda yaşayan hayvan türlerinin bazıları doğal yaşam alanlarının bir kısmını kaybede- bilir. II. Araştırmalara göre önümüzdeki 30 yıl içinde gıda ihtiyacını karşılayabilmek için ormanların dönüştürülmesiyle yeni tarım alanları elde edilecek. Yukarıda verilen II numaralı cümleyle ilgili aşağıdakilerden hangisi söylenebilir? A) I. cümlede anlatılan durumla ilgili bir örneğe yer verilmiştir. B) I. cümlede bahsedilen olası sorunun nedeni üzerinde durulmuştur. C) I. cümlede değinilen düşüncenin bilimsel olarak kanıtlandığı vurgulanmıştır. D) I. cümlede ifade edilen ",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p24|q57",
+   "page": 24,
+   "n": 57,
+   "bbox": [
+    21.8,
+    33.6,
+    574.2,
+    271.1
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "57. Belirli bir alanda bulunan canlılarla bunları saran çevrenin ilişkileri sonucu meydana gelen ve süreklilik gösteren sis- teme “ekosistem” denir. Her canlının, bulunduğu ekosistemde bir görevi vardır. Örneğin besin zincirinde üretici olan türler, canlılık için gereken organik besinleri üretir ve bazı canlılara yaşam alanı sağlar. Bunlar kilit taşı türlerdir. Buna göre, I. Denizyıldızları, su altında midyelerin doğal avcısıdır. Denizyıldızlarının sayısının azalması, midyelerin kont- rolsüz artışına neden olur. Kontrolsüz artan midyeler buradaki birçok canlının yaşam alanını işgal eder ve su ",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p24|q58",
+   "page": 24,
+   "n": 58,
+   "bbox": [
+    23.8,
+    309.7,
+    574.2,
+    526.2
+   ],
+   "num": [
+    27.8,
+    312.7,
+    41.1,
+    326.6
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "58. Aşağıdaki metinlerin hangisinde, sözü edilen festivalin “amacı, nerede, ne zaman ve nasıl yapıldığı” bilgilerinin tümüne yer verilmiştir? A) 28-31 Temmuz tarihleri arasında “61 Ülke El Ele, Hayde Horona!” sloganıyla düzenlenen Uluslararası Trabzon Ho- ron Festivali, Atatürk Alanı önünden kortej yürüyüşü ile başladı. Katılımcılar, Kahramanmaraş Caddesi üzerinden Hüseyin Avni Aker Millet Bahçesi’ne ulaştı. B) Çankırı’yı tanıtmak ve şehrin değerlerine sahip çıkmak için gerçekleştirilen Uluslararası Çankırı Tuz Festivali sona erdi. 26 Ağustos Cuma günü saat 15.00’te başlayıp 28 Ağustos Pazar a",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p24|q59",
+   "page": 24,
+   "n": 59,
+   "bbox": [
+    23.8,
+    564.9,
+    574.2,
+    745.1
+   ],
+   "num": [
+    27.8,
+    567.9,
+    41.1,
+    581.8
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "59. Bir insanı dinleyerek anlarsınız, dinleyerek ondan yeni bir şeyler öğrenirsiniz. Halk arasında “- - - -” diye bir söz vardır ki dinlemenin konuşmadan yeğ olduğunu vurgular. Bizler muhatabımıza ne kadar iyi kulak verirsek onu o kadar iyi anlarız. Hâlbuki “- - - -” sözünün aksine pek çoğumuz; bırakın anlamayı, karşımızdakini iki cümle bile dinlemeden onunla tama- men farklı düşüncelere sahip olduğumuzu iddia ederiz. Gerçek dinleme tüm peşin hükümleri bir kenara bırakmakla olur. Şu sözü duymuşsunuzdur: “- - - -” Ön yargısız bir buluşma için muhteşem bir reçete! Kafamdakileri bir kenara bırakı",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p25|q60",
+   "page": 25,
+   "n": 60,
+   "bbox": [
+    21.8,
+    33.6,
+    571.4,
+    209.4
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "60. Fiillere belirli eklerin getirilmesiyle türetilen, olumsuzu yapılabilen, isim-fiil, sıfat-fiil, zarf-fiil türleri bulunan adlara eylem- si denir. Bu açıklamaya göre, Raziye Begüm Sultan, Türk kadınının liderlik vasfının ne kadar güçlü olduğunu topluma göstermek adına I II önemli bir örnektir. Yaşı küçük olmasına rağmen ülkesini kısa süreliğine de olsa başarılı bir III IV şekilde yönetmiştir. metninde numaralanmış sözcüklerden hangisi eylemsi değildir? A) I B) II C) III D) IV",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p25|q61",
+   "page": 25,
+   "n": 61,
+   "bbox": [
+    23.8,
+    267.7,
+    574.2,
+    754.7
+   ],
+   "num": [
+    27.8,
+    270.7,
+    41.1,
+    284.6
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "61. Ay’ın şekli ve yansıttığı ışık miktarı her gün değişir. Ay’ın tam bir daire olduğunu (dolunay) gördüyseniz ay takvimine göre içinde bulunulan ayın on beşine yakın bir tarihtesiniz demektir. Dolunayın bir bölümü görünmüyorsa yani karanlık- sa dairenin hangi tarafının karanlık olduğuna bakın. Sol kenar karanlıksa henüz ayın on beşi olmamıştır, gün geçtikçe sol taraf dolacak ve yavaş yavaş dolunay oluşacaktır. Buna karşılık sağ kenarı karanlıksa ayın on beşi geçmiştir. Ay, aynı yönden sürekli eksilecek ve içinde bulunulan ayın sonunda kısa bir süre için gözden kaybolacak, başka bir deyişle ye",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p26|q62",
+   "page": 26,
+   "n": 62,
+   "bbox": [
+    21.8,
+    33.6,
+    559.8,
+    175.9
+   ],
+   "num": [
+    27.8,
+    40.6,
+    41.1,
+    54.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "62. İskoçya Ulusal Müzesinden yapılan bir açıklama da Vincent Van Gogh’a ait gizli bir otoportre (Kişinin kendini çizdiği I II resim.) keşfedildiği duyuruldu. Van Gogh’un daha önce bilinmeyen otoportresinin, “Köylü Kadın Başı” tablosunun III arkasındaki boşlukta olduğu tesadüfen belirlendi. Bu parçada numaralanmış bölümlerin hangilerinde yazım yanlışı yoktur? A) Yalnız I B) Yalnız II C) I ve III D) II ve III",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p26|q63",
+   "page": 26,
+   "n": 63,
+   "bbox": [
+    23.8,
+    430.9,
+    574.2,
+    625.1
+   ],
+   "num": [
+    27.8,
+    433.9,
+    41.2,
+    447.8
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "63. Ney dersi verdiğim dönemlerde, genç bir neyzen adayı ziyaretime gelmişti. Sesinin kendisini büyülediğini belirttiği bu enstrümanı öğrenmeyi çok istediğini söyledi. Öncelikle dersimizi dinlemesini ve dersimizin onun isteklerini karşılayıp karşılamadığını görmesini teklif ettim. Sonuna kadar sabırla takip etti. Nihayetinde dersi nasıl bulduğunu sorduğum- da düş kırıklığına uğradığını çünkü nota öğrenmenin sanatta özgürlüğü engelleyeceğini anlatmaya başladı. Ben de sadece nota değil aynı zamanda usul ve makam bilgisi de anlattığımızı ifade ettim ve ekledim: “Sanattaki ilkeler, akarsuların önü",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_meb_kitap_t2|p27|q64",
+   "page": 27,
+   "n": 64,
+   "bbox": [
+    21.8,
+    34.7,
+    570.5,
+    413.7
+   ],
+   "num": [
+    27.8,
+    41.7,
+    41.1,
+    55.6
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "",
+   "text": "64. MİLLÎ EĞİTİM BAKANLIĞI (MEB), CUMHURİYET’İN CUMHURİYETİMİZİN 100. YAŞINI ÇEŞİTLİ ETKİNLİKLERLE KUTLADI 100. YILI • Millî Eğitim Bakanlığınca Cumhuriyet’in 100. yılı dolayısıyla 81 il ve yurt dışı temsilciliklerinde Cumhuriyet kazanımlarının gelecek kuşaklara akta- rılması için yarışmalar, sempozyumlar, sanatsal ve kültürel faaliyetler dü- zenlendi. • Cumhuriyet’in 100. yaşına özel etkinliklerde; Cumhuriyet’in kurucusu Gazi Mustafa Kemal Atatürk başta olmak üzere Millî Mücadele kahramanlarıyla millî birlik, vatan sevgisi, yurt savunması temaları ele alındı. • Etkinliklerde Türk milletinin, ",
+   "answer": "B",
+   "solved": false
+  }
+ ],
+ "answers_filled": true
+}

@@ -306,9 +306,17 @@ def search(subject=None, exam=None, topic=None, text=None, level=None, kind=None
     return [{
         "qid": q["qid"], "book": b["id"], "kind": b["kind_name"], "topic": q["topic"],
         "level": q.get("level", ""), "rank": diff["rank"], "difficulty": diff, "osym": q.get("osym", ""),
-        "answer": q.get("answer", ""), "solved": q.get("solved", False), "text": q["text"][:220],
-        "skill": q.get("skill", ""), "topics2": q.get("topics2", []),
+        "answer": q.get("answer", ""), "solved": q.get("solved", False), "text": _show_text(q["text"])[:220],
+        "skill": q.get("skill", ""), "topics2": q.get("topics2", []), "shared": q.get("shared", ""),
     } for score, b, q, diff in res[:limit]]
+
+
+def _show_text(t: str) -> str:
+    """Ortak metinli soruda ("metin ‖ soru") önce soru, sonra metnin başı görünsün: kök hemen okunur."""
+    if "‖" in t:
+        passage, _, stem = t.partition("‖")
+        return f"{stem.strip()} [ortak metin: {passage.strip()[:90]}…]"
+    return t
 
 
 def diff_label(diff: dict) -> str:
@@ -348,15 +356,38 @@ def _doc(path: str):
     return _docs[path]
 
 
+def parts(q: dict) -> list[tuple[int, "pymupdf.Rect"]]:
+    """Sorunun görünen parçaları sırasıyla: (sayfa, kutu). Türkçede birden çok sorunun ortak metni ("pre")
+    sorunun önüne gelir; diğer sorularda tek parça."""
+    out = [(p["page"], pymupdf.Rect(p["bbox"])) for p in q.get("pre", [])]
+    return out + [(q["page"], pymupdf.Rect(q["bbox"]))]
+
+
+def stack_parts(q: dict, src) -> "pymupdf.Document":
+    """Parçaları alt alta tek sayfalık PDF'e dizer (vektör)."""
+    ps = parts(q)
+    w = max(r.width for _, r in ps)
+    doc = pymupdf.open()
+    page = doc.new_page(width=w, height=sum(r.height for _, r in ps) + 6 * (len(ps) - 1))
+    y = 0
+    for pno, r in ps:
+        page.show_pdf_page(pymupdf.Rect(0, y, r.width, y + r.height), src, pno - 1, clip=r)
+        y += r.height + 6
+    return doc
+
+
 def crop_png(qid: str, dpi: int = 130) -> Path | None:
     q = get_question(qid)
     if not q:
         return None
-    h = hashlib.md5(f"{qid}|{dpi}|{q['bbox']}".encode()).hexdigest()[:16]
+    h = hashlib.md5(f"{qid}|{dpi}|{q['bbox']}|{q.get('pre')}".encode()).hexdigest()[:16]
     out = CROP_DIR / f"{h}.png"
     if not out.exists():
-        page = _doc(q["book"]["path"])[q["page"] - 1]
-        page.get_pixmap(dpi=dpi, clip=pymupdf.Rect(q["bbox"])).save(out)
+        if q.get("pre"):
+            stack_parts(q, _doc(q["book"]["path"]))[0].get_pixmap(dpi=dpi).save(out)
+        else:
+            page = _doc(q["book"]["path"])[q["page"] - 1]
+            page.get_pixmap(dpi=dpi, clip=pymupdf.Rect(q["bbox"])).save(out)
     return out
 
 
@@ -498,6 +529,7 @@ def main(argv=None):
                   f"{diff_label(r['difficulty'])} | {r['osym'] or ''} | cevap={r['answer'] or '?'}"
                   f"{' | ÇÖZÜMLÜ ÖRNEK' if r['solved'] else ''}"
                   f"{' | ek konu: ' + '; '.join(r['topics2']) if r['topics2'] else ''}"
+                  f"{' | ortak=' + r['shared'] if r['shared'] else ''}"
                   f"{' | beceri: ' + r['skill'] if r['skill'] else ''}\n    {r['text'][:200] or '(metin yok, görsele bak: show)'}")
     elif a.cmd == "label":
         _print(label(json.loads(Path(a.file).read_text(encoding="utf-8"))))

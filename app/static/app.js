@@ -124,6 +124,15 @@ const pickedRoles = () => $$("input[name=role]:checked").map((x) => x.value);
   });
 }
 
+// ders (matematik / Türkçe): seçim hatırlanır
+{
+  const d = store.get("ders", "mat");
+  $$("input[name=ders]").forEach((x) => {
+    x.checked = x.value === d;
+    x.onchange = () => store.set("ders", x.value);
+  });
+}
+
 $("#runBrain").onclick = async () => {
   if (S.running) return stopBrain();
   await loadState();  // giriş sonradan yapılmış olabilir: sayfayı yenilemeden tekrar bak
@@ -131,7 +140,8 @@ $("#runBrain").onclick = async () => {
   if (S.state.claude_login === false)
     return toast("Claude Code'da giriş yapılmamış: terminalde `claude` çalıştırıp /login ile giriş yapın.", 7000);
   const body = { images: S.photos, note: $("#note").value, size: $("input[name=size]:checked").value,
-    roles: pickedRoles(), allow_repeat: $("#allowRepeat").checked, model: $("#model").value, deep: $("#deep").checked };
+    roles: pickedRoles(), allow_repeat: $("#allowRepeat").checked, model: $("#model").value, deep: $("#deep").checked,
+    ders: ($("input[name=ders]:checked") || {}).value || "mat" };
   try {
     const r = await api("/api/brain", { method: "POST", body });
     watchJob(r.job, true); loadRuns();

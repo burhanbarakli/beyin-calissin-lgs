@@ -1,0 +1,503 @@
+{
+ "book": {
+  "id": "lgs_tur_cikmis_2022",
+  "path": "kaynaklar/Turkce_Soru_Kitabim/00_LGS_Cikmis_Sorular/LGS_2022_Turkce.pdf",
+  "exam": "LGS",
+  "subject": "tur",
+  "subject_name": "Türkçe",
+  "kind": "lgs_cikmis",
+  "kind_name": "LGS Çıkmış",
+  "unit": "",
+  "code": "",
+  "title": "2022 LGS Türkçe (2021-2022 Merkezî Sınav, Sözel Bölüm)",
+  "level": "LGS",
+  "rank": 3
+ },
+ "pages": 10,
+ "key_pages": [
+  10
+ ],
+ "questions": [
+  {
+   "qid": "lgs_tur_cikmis_2022|p2|q1",
+   "page": 2,
+   "n": 1,
+   "bbox": [
+    28.7,
+    30.7,
+    290.8,
+    175.2
+   ],
+   "num": [
+    39.5,
+    37.7,
+    50.5,
+    54.3
+   ],
+   "topic": "",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "2022 LGS",
+   "text": "1. Aşağıdakilerin hangisinde altı çizili söz cümleye “belli bir sıra gözetmeksizin” anlamı katmıştır? A) Yaptığım işleri orada burada anlatıyor, beni yere göğe sığdıramıyordu. B) Romanın orasından burasından parçalar okuyor, yorumlamamızı istiyordu. C) Hayat bu zamana kadar beni oradan oraya sürük- leyip durdu. D) Odanın orasında burasında kıyafetler duruyordu.",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_cikmis_2022|p2|q2",
+   "page": 2,
+   "n": 2,
+   "bbox": [
+    30.7,
+    344.4,
+    287.8,
+    509.3
+   ],
+   "num": [
+    34.7,
+    347.4,
+    45.7,
+    364.1
+   ],
+   "topic": "",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "2022 LGS",
+   "text": "2. Yazar, eserinde günümüz dünyasının en tartışmalı sorunlarından biri olan internetin kullanımıyla ilgili çarpıcı tespitlerde bulunarak toplumun bu konudaki bulanık düşüncelerini berraklaştırmıştır. Bu cümledeki altı çizili sözle anlatılmak istenen aşağıdakilerden hangisi değildir? A) Kuşkudan kurtarmak B) Aydınlığa kavuşturmak C) Tereddütleri gidermek D) Yanlışlıkları düzeltmek",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_cikmis_2022|p2|q3",
+   "page": 2,
+   "n": 3,
+   "bbox": [
+    312.2,
+    34.7,
+    573.3,
+    326.7
+   ],
+   "num": [
+    316.2,
+    37.7,
+    327.1,
+    54.3
+   ],
+   "topic": "",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "2022 LGS",
+   "text": "3. (I) Kitaplar, dergiler, makaleler kısaca kâğıt üzerine düşmüş her sözcük anlaşılmak için okuyucudan gay- ret bekler. (II) Yazar ne kadar açık anlatırsa anlatsın, okurun kültür ve eğitim seviyesi ne kadar yüksek olursa olsun anlatılmak istenen anlaşılmayabilir veya farklı anlaşılabilir. (III) Bunda yazarla okurun hayata bakış açılarının, bilgi ve birikimlerinin farklı olmasının önemli bir etkisi vardır. (IV) Yazarla okur bir araya gelip yazılanlar üzerinde tartışmadığı sürece bu durum sürüp gider. Bu metindeki numaralanmış cümlelerle ilgili aşağıdakilerden hangisi söylenemez? A) I. cümlede, ",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_cikmis_2022|p3|q4",
+   "page": 3,
+   "n": 4,
+   "bbox": [
+    29.0,
+    31.5,
+    291.2,
+    226.4
+   ],
+   "num": [
+    35.0,
+    38.5,
+    45.9,
+    55.2
+   ],
+   "topic": "",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "2022 LGS",
+   "text": "4. (I) Şairlerin ilk şiir kitapları çok önemlidir. (II) Sanat hayatları boyunca yayımladıkları şiir kitaplarının sa- yısı da önemlidir. (III) Çünkü onlarda hem taptaze bir heves hem de uzun sürmesi arzulanan bir yolculuğa dair işaretler vardır. (IV) Şairlerin sanat hayatlarının başlangıcı olan kitaplar, zamanla açılıp serpilecek şiirlerinin şifresi gibidir. (V) Bir şairin şiir anlayışını daha iyi belirlemek için de onun ilk adımına bakmak gerekir. Bu metindeki numaralanmış cümlelerden hangi- si düşüncenin akışını bozmaktadır? A) II B) III C) IV D) V",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_cikmis_2022|p3|q5",
+   "page": 3,
+   "n": 5,
+   "bbox": [
+    32.1,
+    302.1,
+    291.9,
+    597.0
+   ],
+   "num": [
+    36.1,
+    305.1,
+    46.5,
+    321.7
+   ],
+   "topic": "",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "2022 LGS",
+   "text": "5. “Hayat Yaz Yağmuru Gibi” adlı tiyatro oyununda farklı insan karakterleri geçiş yapar sahneden. “- - - -” ilk çıkar sahneye. Hafif çiseleyen bir yaz yağmurunda bile elleri ayaklarına dolaşır onların. Pireyi deve yaparlar bir anda. Yaz yağmuru tufana dönüşürken kulakları tıkalı, gözleri kapalı olanlar da vardır. Evlerinin penceresinden izlerler etrafı, “- - - -” diye adlandırılırlar. Sırılsıklam ıslanma pahasına tufana göğüs gerenler de olur. Sel götürmesin diye etrafı, binbir türlü yol denerler. “- - - -” diye bilinir onlar. Bir de “- - - -” vardır ki yağmurun tufana dönmesini bekleyip kendi",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_cikmis_2022|p3|q6",
+   "page": 3,
+   "n": 6,
+   "bbox": [
+    311.9,
+    35.5,
+    574.2,
+    343.4
+   ],
+   "num": [
+    315.9,
+    38.5,
+    326.9,
+    55.2
+   ],
+   "topic": "",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "2022 LGS",
+   "text": "SK====melinW==$jelisI=burası=yüzlerce=yıl=önce=yaşanan=o==şehir=değil=artıkK=eâlâ=o=şehirdeymiş=gibi=o==zamanın=koşullarını=sürdürmeye=çalışarak==yaşaman=anlamsızK=_ugünü=anlamanI=doğru==değerlendirmen=için=bundan=kurtulmalısınK=jelisW==$lturduğumuz=mahalle=geçmiş=kokuyorI==geçmişin=izleri=yanı=başımızdaK=jesela==mahallemizin=adı=eancı=aeğirmeniI=derenin==kenarındaki=değirmenden=alıyor=adınıK=vüz=yıl==önce=de=buğday=öğütülüyormuşI=şimdi=deKKK==_u=süreklilik=gerçekten=etkilemiyor=mu=seni\\==_u=konuşmaya=göre=aşağıdakilerden=hangisi==söylenemez\\=^F=melin=insanınI=içinde=yaşadığı=çağın=şartlarına=",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_cikmis_2022|p4|q7",
+   "page": 4,
+   "n": 7,
+   "bbox": [
+    33.5,
+    34.2,
+    290.0,
+    536.6
+   ],
+   "num": [
+    39.5,
+    41.2,
+    50.5,
+    57.9
+   ],
+   "topic": "",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "2022 LGS",
+   "text": "7. Grafik: Ülke Dışına Çıkan Ziyaretçi Sayısı Kişi Sayısı (bin) 900 800 700 600 500 400 300 200 100 Ülkeler Amerika Gürcistan Fransa İtalya 2006 2008 2011 Bu grafik aşağıdaki haber metinlerinden hangisi- ni desteklemektedir? A) Günümüzdeki en büyük sorunlardan biri göç- tür. Her ne kadar Amerika, Fransa ve İtalya gibi gelişmiş ülkelerde göç edenlerin sayısı az gibi görünse de bu sayı hep artmıştır. B) Son yıllarda bazı ülkeleri ziyaret eden turist sayısı artmıştır. Bu anlamda 2006, 2008 ve 2011 yıllarında Amerika’ya gelen ziyaretçi sayısı Gür- cistan ve Fransa’nın gerisinde kalmıştır. C) İnter",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_cikmis_2022|p4|q8",
+   "page": 4,
+   "n": 8,
+   "bbox": [
+    313.7,
+    35.5,
+    572.9,
+    291.4
+   ],
+   "num": [
+    317.7,
+    38.5,
+    327.8,
+    55.2
+   ],
+   "topic": "",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "2022 LGS",
+   "text": "8. İnsanları bir arada en iyi ne tutabilir? Korku mu? Kor- ku bir süre sonra insanları ikiyüzlülüğe sürükler, çok geçmeden birbirine düşürür. Baskı veya zorbalık mı? Baskı ve zorbalık olanca sertliğiyle de ortaya çıksa gücü her yere, herkese erişemez. Diyelim ki erişti. Çok geçmeden korku kaplar ortalığı, yalnızlığa götürür insanı. Alışkanlıklar mı? Alışkanlıklar da zamanla yitirir değerini, gerçek bir bağ oluşturmaz insanlar arasında. Zayıflar, gevşer o bağlar. İnsanları bir arada en iyi sevgi tutabilir kanımca. İnsanları ürkütmeyen, zorlamayan; sevgidir ancak sarıp sarmalayabilen. Bu parça a",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_cikmis_2022|p5|q9",
+   "page": 5,
+   "n": 9,
+   "bbox": [
+    28.7,
+    31.5,
+    567.3,
+    545.0
+   ],
+   "num": [
+    34.7,
+    38.5,
+    45.7,
+    55.2
+   ],
+   "topic": "",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "2022 LGS",
+   "text": "9. Atların çeşitli yürüyüş biçimleri vardır. Birçok at ırkı doğuştan gelen yetenekle tırıs, rahvan, adeta, kenter ve dörtnal olarak adlandırılan biçimlerde yürüyebilir. Kenter yürüyüşünde atın ayak hareketlerinin aşamaları şunlardır: 1. aşama: Arka ayaklardan biri, örneğin sol arka ayak, yere basar ve atı öne doğru iter. Bu sırada diğer üç ayak havadadır ve ileri doğru hamle yapar. 2. aşama: Sağ arka ve çaprazındaki ayak yere basar, bu sırada diğer ayaklar havadadır. 3. aşama: Ön sağ ayak yere değerken çaprazındaki ayak yere basmaktadır. 4. aşama: At kısa bir süreliğine de olsa havada asılı ka",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_cikmis_2022|p6|q10",
+   "page": 6,
+   "n": 10,
+   "bbox": [
+    21.8,
+    31.5,
+    292.7,
+    506.7
+   ],
+   "num": [
+    27.8,
+    38.5,
+    45.5,
+    55.2
+   ],
+   "topic": "",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "2022 LGS",
+   "text": "10. I. Uzmanlar, Fransa’da Toulouse Müzesinde sek- sen yıldır sergilenen 17 bin yıllık deniz kabuğunu yeniden incelediler. II. İnceleme sonucunda deniz kabuğunun, türünün en eski üflemeli çalgısı olduğunu keşfettiler. III. Deniz kabuğu 1931’de Pirenelerdeki bir avcı-top- layıcı mağarasında bulunmuştu. Numaralanmış cümlelerin anlamca doğru bir biçimde birleştirilmiş hâli aşağıdakilerden han- gisidir? A) Fransa’da seksen yıldır sergilendiği Toulouse Müzesi uzmanları tarafından yeniden incelenen ve bu inceleme sonucunda türünün en eski üflemeli çalgısı olduğu keşfedilen 17 bin yıllık deniz kabuğu",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_cikmis_2022|p6|q11",
+   "page": 6,
+   "n": 11,
+   "bbox": [
+    305.9,
+    35.5,
+    572.8,
+    291.4
+   ],
+   "num": [
+    309.9,
+    38.5,
+    327.2,
+    55.2
+   ],
+   "topic": "",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "2022 LGS",
+   "text": "11. “Hem kemankeş hem çilekeş” deyiminin artık gün- delik hayatın içindeki konuşmalarda eskisi kadar kullanılmadığını fark ediyorum. Bu deyim acılarla yaşayan ve sıkıntı çeken insanlar için kullanılır. Ata- larımız ok attıkları yayın kavisli kısmına keman, yayı germeye yarayan ipe de kiriş veya çile demişlerdir. Dönemin askerlerinin ağzından “Çok çile çektik vesselam! Biz ne çileler çektik.” sözleri duyulduğun- da aslında “Kirişe asıldık.” demek istedikleri ancak “çile” sözcüğünün diğer anlamını da ima ettikleri anlaşılırmış. Bu metnin anlatımıyla ilgili aşağıdakilerden han- gisi söylenemez? A",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_cikmis_2022|p7|q12",
+   "page": 7,
+   "n": 12,
+   "bbox": [
+    22.1,
+    31.5,
+    293.0,
+    570.1
+   ],
+   "num": [
+    28.1,
+    38.5,
+    45.7,
+    55.2
+   ],
+   "topic": "",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "2022 LGS",
+   "text": "NOK====dazeteci&W==$molisiye=roman=türünde=oldukça=başarılıJ=sınızK=J=J=J=J\\=vazar&=W==eikâyeme=uygun=polisiye=olayları=kendim==kurguluyorumK=qeknik=ayrıntılar=için=adli==tıp=raporlarından=ve=gazete=haberlerinden==yararlanıyorumK=_azen=polis=kaynaklarına==geçmiş=olayları=da=inceliyorumK=dazeteci&W==J=J=J=J\\=vazar&=W==eiç=kimseninI=yazarken=kendini=kısıtlaJ=masından=yana=değilimK=^ma=benim=için==vicdanımI=yazarlığımdan=önce=geliyorK==Çünkü=ben=aynı=zamanda=bir=babayımI==torun=sahibiyim=ve=arkadaşlarım=varK=_enI==suçluyu=özendirici=olmaktan=uzak=duruyoJ=rumK=_u=konuşmada=boş=bırakılan=yerlere=dü",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_cikmis_2022|p7|q13",
+   "page": 7,
+   "n": 13,
+   "bbox": [
+    305.2,
+    35.5,
+    572.8,
+    226.4
+   ],
+   "num": [
+    309.2,
+    38.5,
+    326.9,
+    55.2
+   ],
+   "topic": "",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "2022 LGS",
+   "text": "13. Kekova, bu yaz tatilinde gezdiğim koylar içinde en güzel olanıydı. Aşağıdakilerden hangisi anlamca bu cümleye en yakındır? A) Bu yaz tatilinde gezdiğim Kekova kadar güzel bir koy yok. B) Bu yaz tatilinde gezdiğim koylardan hiçbiri, Keko- va kadar güzel değildi. C) Kekova, bu yaz tatilinde gezdiğim tek güzel koydu. D) Kekova, bu yaz tatilinde gezdiğim en güzel koy- lardan biriydi.",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_cikmis_2022|p7|q14",
+   "page": 7,
+   "n": 14,
+   "bbox": [
+    305.0,
+    443.8,
+    573.9,
+    629.0
+   ],
+   "num": [
+    309.0,
+    446.8,
+    326.7,
+    463.4
+   ],
+   "topic": "",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "2022 LGS",
+   "text": "14. I. Misafirler gittikten sonra babası bulaşıkları, annesi de evi süpürdü. II. İlk gençlik yıllarında okunan kitaplar unutulmaz bu yüzden hep saklarız. III. Önümüze çıkan bütün engelleri aşarak bugünlere gelindi. IV. Spora gidecek çocuklar için biraz zeytin, peynir biraz da yumurta haşladım. Numaralanmış cümlelerin hangilerinde aynı tür anlatım bozukluğu vardır? A) I ve II B) I ve IV C) II ve III D) III ve IV",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_cikmis_2022|p8|q15",
+   "page": 8,
+   "n": 15,
+   "bbox": [
+    22.1,
+    31.5,
+    561.7,
+    309.5
+   ],
+   "num": [
+    28.1,
+    38.5,
+    45.7,
+    55.2
+   ],
+   "topic": "",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "2022 LGS",
+   "text": "15. Dört kişilik bir arkadaş grubu tabloda verilen roman ve şiir kitaplarını belli bir sırayla dönüşümlü olarak okumuştur. Bununla ilgili bilinenler şunlardır: • Roman ve şiir kitaplarının dönüşüm sırası farklıdır. • Kişiler ayda bir tane roman, bir tane de şiir kitabı okumuştur. • Bir kişi okuduğu romanı her seferinde aynı arkadaşına vermiştir. • Bir kişi okuduğu şiir kitabını her seferinde aynı arkadaşına vermiştir. Kişilerin yaptıkları aylık kitap okuma etkinlik çizelgesinin ilk iki ayı şu şekildedir: Birinci Ay İkinci Ay Roman Şiir Kitabı Roman Şiir Kitabı Gizem Çalıkuşu Sevgilerde Küçük A",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_cikmis_2022|p8|q16",
+   "page": 8,
+   "n": 16,
+   "bbox": [
+    24.1,
+    443.8,
+    570.4,
+    746.3
+   ],
+   "num": [
+    28.1,
+    446.8,
+    45.7,
+    463.4
+   ],
+   "topic": "",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "2022 LGS",
+   "text": "16. Aşağıdaki tabloda Ege ve Marmara bölgelerimizde yer alan bazı illerimizdeki “İyi Tarım Uygulamaları” ile ilgili veriler bulunmaktadır. Bölge İller Üretici Sayısı Üretim Alanı (dönüm) Ürün Miktarı (ton) Afyonkarahisar 57 9.516 85 bin Aydın 427 43.534 93 bin Ege Denizli 300 32.060 45 bin Bölgesi İzmir 452 66.372 251 bin Toplam 1.236 151.482 474 bin Bursa 109 68.547 143 bin Çanakkale 132 46.351 55 bin Marmara Edirne 159 96.483 77 bin Bölgesi İstanbul 3 164 9 bin Toplam 403 211.545 284 bin Bu tablodan, I. Marmara Bölgesi’nde, Ege Bölgesi’ne göre üretici başına düşen üretim alanı daha büyüktür.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_cikmis_2022|p9|q17",
+   "page": 9,
+   "n": 17,
+   "bbox": [
+    22.1,
+    31.5,
+    287.7,
+    202.1
+   ],
+   "num": [
+    32.8,
+    38.5,
+    50.5,
+    55.2
+   ],
+   "topic": "",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "2022 LGS",
+   "text": "17. Aşağıdaki cümlelerin hangisinde yazım yanlışı vardır? A) Balkonumuz bir uçtan bir uca hurdalarla dolu olduğu için öyle oturulabilir bir yerde değil. B) Türkiye’de çevrenin korunması amacıyla 11 Ağustos 1983 tarihinde Çevre Kanunu yürürlüğe girmiştir. C) Yörede namı bilinen Çelikli Pehlivan, altmış beş yaşında olmasına rağmen çok dinç görünüyordu. D) Radyodaki ses mi beni etkiledi bilmiyorum, belki de batmakta olan akşam güneşi...",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_cikmis_2022|p9|q18",
+   "page": 9,
+   "n": 18,
+   "bbox": [
+    24.1,
+    463.8,
+    292.7,
+    680.7
+   ],
+   "num": [
+    28.1,
+    466.8,
+    45.7,
+    483.4
+   ],
+   "topic": "",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "2022 LGS",
+   "text": "18. “Ahmet yorgun olduğu için bugün erkenden uyu- du.” cümlesinde “uyudu” fiilini gerçekleştiren özne (Ahmet) bellidir. Bu yüzden fiil, öznesine göre etken; nesne almayan bir fiil olduğu için de nesnesine göre geçişsiz çatılıdır. Buna göre aşağıdakilerin hangisinde etken, ge- çişsiz bir fiil vardır? A) Kimi insanlar sadece davranışlarıyla kimi insanlar da konuşmalarıyla değerlendirilir. B) Kar taneleri ne güzel anlatıyor, birbirlerine zarar vermeden yol almanın mümkün olduğunu. C) Mutlu olmayı yarına bırakmak, karşıya geçmek için nehrin durmasını beklemeye benzetilir. D) En yükseğe erişmek içi",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_cikmis_2022|p9|q19",
+   "page": 9,
+   "n": 19,
+   "bbox": [
+    310.0,
+    35.5,
+    572.0,
+    268.2
+   ],
+   "num": [
+    314.0,
+    38.5,
+    331.7,
+    55.2
+   ],
+   "topic": "",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "2022 LGS",
+   "text": "19. Bilgi Yer tamlayıcısı cümlede yönelme (yaklaşma), bu- lunma (kalma), uzaklaşma (ayrılma) bildirerek yüklemi tamamlar. (I) Tropikal kuşaktaki okyanuslarda yılda ortalama 80 tropik fırtına meydana gelir. (II) Koşullara göre, bu şiddetli fırtınalar kasırgalara dönüşebilir. (III) Kasırgaların hızı saatte 119 km’yi aşabilir. (IV) Bu nedenle, Afrika’nın batı kıyılarında oluşan tropik bir fırtına Kuzey Amerika’nın doğu kıyılarına ulaşabilir. Bu parçadaki numaralanmış cümlelerin hangi- sinde yer tamlayıcısı yoktur? A) I B) II C) III D) IV",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_cikmis_2022|p9|q20",
+   "page": 9,
+   "n": 20,
+   "bbox": [
+    305.2,
+    431.3,
+    565.5,
+    609.2
+   ],
+   "num": [
+    309.2,
+    434.3,
+    326.9,
+    450.9
+   ],
+   "topic": "",
+   "level": "LGS",
+   "rank": 3,
+   "osym": "2022 LGS",
+   "text": "20. Akşamüstü şehir her zamankinden gürültülüydü ( ) araç kornaları ( ) seyyar satıcı bağırışları sarmıştı şehri ( ) Gençler meydanda hep bir ağızdan bağırı- yorlar ( ) Uğurlar ola ( ) Bu metinde yay ayraçla boş bırakılan yerlere sırasıyla aşağıdaki noktalama işaretlerinden hangisi getirilmelidir? A) (;) (,) (...) (“) (”) B) (;) (,) (.) (:) (!) C) (:) (;) (...) (“) (”) D) (:) (;) (.) (:) (!)",
+   "answer": "B",
+   "solved": false
+  }
+ ],
+ "answers_filled": true
+}

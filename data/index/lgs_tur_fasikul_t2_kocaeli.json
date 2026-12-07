@@ -1,0 +1,1103 @@
+{
+ "book": {
+  "id": "lgs_tur_fasikul_t2_kocaeli",
+  "path": "kaynaklar/Turkce_Soru_Kitabim/03_Calisma_Fasikulleri/8_2_turk_kocaeli.pdf",
+  "exam": "LGS",
+  "subject": "tur",
+  "subject_name": "Türkçe",
+  "kind": "fasikul",
+  "kind_name": "Çalışma Fasikülü",
+  "unit": "2. Tema: Millî Mücadele ve Atatürk",
+  "code": "",
+  "title": "2. Tema Çalışma Fasikülü (Kocaeli ÖDM)",
+  "level": "Öğretici",
+  "rank": 1
+ },
+ "pages": 46,
+ "key_pages": [
+  45
+ ],
+ "questions": [
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p3|q1",
+   "page": 3,
+   "n": 1,
+   "bbox": [
+    323.9,
+    121.7,
+    535.0,
+    156.0
+   ],
+   "num": [
+    327.9,
+    128.7,
+    335.8,
+    142.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "1. Arabanın lastiği patlayınca en yakın ilçeye kadar yürümek zorunda kaldık.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p3|q2",
+   "page": 3,
+   "n": 2,
+   "bbox": [
+    323.9,
+    152.0,
+    550.0,
+    186.3
+   ],
+   "num": [
+    327.9,
+    159.0,
+    335.8,
+    172.7
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "2. Otobüs, bizim yetişmemize yakın terminalden ayrılmış.",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p3|q3",
+   "page": 3,
+   "n": 3,
+   "bbox": [
+    323.9,
+    182.3,
+    558.9,
+    216.6
+   ],
+   "num": [
+    327.9,
+    189.3,
+    335.8,
+    203.0
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "3. Dedem yirmili yaşlara yakın gurbetçi olarak yurt dışına çıkmış.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p3|q4",
+   "page": 3,
+   "n": 4,
+   "bbox": [
+    323.9,
+    212.6,
+    543.3,
+    246.9
+   ],
+   "num": [
+    327.9,
+    219.6,
+    335.8,
+    233.2
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "4. Neredeyse otuz metrekareye yakın küçücük bahçeyi adeta cennete çevirmişti.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p3|q5",
+   "page": 3,
+   "n": 5,
+   "bbox": [
+    323.9,
+    242.9,
+    521.1,
+    277.1
+   ],
+   "num": [
+    327.9,
+    249.9,
+    335.8,
+    263.5
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "5. En yakınları bile onun bu sessiz hâlinin nedenini bilmiyordu.",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p3|q6",
+   "page": 3,
+   "n": 6,
+   "bbox": [
+    323.9,
+    273.1,
+    550.0,
+    312.8
+   ],
+   "num": [
+    327.9,
+    280.1,
+    335.8,
+    293.8
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "6. Her alanda başarıya ulaşmada emek ile sabır ve disiplin arasında yakın bir ilişki vardır.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p3|q7",
+   "page": 3,
+   "n": 7,
+   "bbox": [
+    323.9,
+    314.1,
+    552.2,
+    334.8
+   ],
+   "num": [
+    327.9,
+    317.1,
+    335.8,
+    330.8
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "7. Her birinin muhakkak bir yakın arkadaşı vardır.",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p3|q8",
+   "page": 3,
+   "n": 8,
+   "bbox": [
+    321.1,
+    332.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    327.9,
+    339.1,
+    335.8,
+    352.7
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "8. Tüm aileler, çocuklarının gösteri sırası geldikçe sırayla sahneye daha yakın oturuyordu. Cümleler 1. O gitmeyi bir kez kurdu mu artık durmaz. 2. Büyük annesinin evinden aldığı çalar saati her akşam heyecanla kuruyordu. 3. Yolda yaşanan aksilikler nedeniyle geç kalmışlar ve çadırlarını karanlıkta kurmuşlardı. 4. Öğretmen, sınıflar arası turnuvada oynayacak takımları kendi kurmuştu. 5. Misafirler için kurduğu sofrada kuş sütü eksikti. 6. Tarihin en büyük imparatorluklarından birini kuran bizim ecdadımızdı. 7. Her kış anneannemin özenle kurduğu turşuları keyifle yerdik.",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p4|q9",
+   "page": 4,
+   "n": 9,
+   "bbox": [
+    45.6,
+    514.8,
+    293.6,
+    554.6
+   ],
+   "num": [
+    51.6,
+    521.7,
+    59.6,
+    535.3
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "9. Yeni evimize gelince işçiler eşyalarımızı kamyondan indirmeye başladılar.",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p4|q10",
+   "page": 4,
+   "n": 10,
+   "bbox": [
+    329.1,
+    523.0,
+    571.7,
+    549.8
+   ],
+   "num": [
+    333.1,
+    529.2,
+    346.1,
+    542.8
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "10. Göstericiler binanın camlarını indirmişler.",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p4|q11",
+   "page": 4,
+   "n": 11,
+   "bbox": [
+    45.6,
+    550.8,
+    293.6,
+    594.0
+   ],
+   "num": [
+    51.6,
+    557.6,
+    65.0,
+    571.3
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "11. İkinci sınıfa geçtikten sonra derslerine daha fazla sarılmıştı.",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p4|q12",
+   "page": 4,
+   "n": 12,
+   "bbox": [
+    327.1,
+    550.8,
+    571.7,
+    594.0
+   ],
+   "num": [
+    333.1,
+    557.6,
+    347.7,
+    571.3
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "12. Düşmek üzere olan çocuğa sarıldı ve düşmesini engelledi.",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p4|q13",
+   "page": 4,
+   "n": 13,
+   "bbox": [
+    45.6,
+    594.1,
+    293.6,
+    629.9
+   ],
+   "num": [
+    51.6,
+    601.1,
+    65.6,
+    614.7
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "13. Müsabaka kuraları dün çekildi.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p4|q14",
+   "page": 4,
+   "n": 14,
+   "bbox": [
+    329.1,
+    594.9,
+    571.7,
+    621.7
+   ],
+   "num": [
+    333.1,
+    601.1,
+    347.6,
+    614.7
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "14. İskemleyi çekerek masaya oturdu.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p4|q15",
+   "page": 4,
+   "n": 15,
+   "bbox": [
+    45.6,
+    630.0,
+    293.6,
+    665.9
+   ],
+   "num": [
+    51.6,
+    637.0,
+    66.4,
+    650.7
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "15. Gemi limana demir atmış duruyordu.",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p4|q16",
+   "page": 4,
+   "n": 16,
+   "bbox": [
+    327.1,
+    622.7,
+    571.7,
+    665.9
+   ],
+   "num": [
+    333.1,
+    629.5,
+    346.1,
+    643.2
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "16. Türklerin yüzlerce yıl önceki kitabeleri hâlâ duruyor.",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p4|q17",
+   "page": 4,
+   "n": 17,
+   "bbox": [
+    45.6,
+    665.9,
+    293.6,
+    698.4
+   ],
+   "num": [
+    51.6,
+    672.9,
+    65.7,
+    686.6
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "17. Haftaya salıya kadar bütün uçaklar doludur.",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p4|q18",
+   "page": 4,
+   "n": 18,
+   "bbox": [
+    329.1,
+    666.8,
+    571.7,
+    693.6
+   ],
+   "num": [
+    333.1,
+    672.9,
+    346.4,
+    686.6
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "18. Su dolu şişe aniden kırılınca halı ıslandı.",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p4|q19",
+   "page": 4,
+   "n": 19,
+   "bbox": [
+    45.6,
+    694.4,
+    571.7,
+    734.3
+   ],
+   "num": [
+    51.6,
+    701.4,
+    65.5,
+    715.0
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "19. Türkiye’nin en iyi müzik hocalarından şan ders almak 20. Demokrasiyle ilgili sorunlara tanık olmuş ve dersi alıyordu. sorunlardan önemli dersler almıştı.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p4|q21",
+   "page": 4,
+   "n": 21,
+   "bbox": [
+    45.6,
+    730.3,
+    571.7,
+    774.3
+   ],
+   "num": [
+    51.6,
+    737.3,
+    65.8,
+    751.0
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "21. Son zamla beraber çalışanların maaşları iyileştirmek 22. Ümidi kalmayan hastayı, son gittiği doktor iyileştirildi. iyileştirdi.",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p32|q22",
+   "page": 32,
+   "n": 22,
+   "bbox": [
+    37.1,
+    31.3,
+    558.1,
+    171.1
+   ],
+   "num": [
+    43.1,
+    38.3,
+    58.0,
+    52.7
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "22. Gülmenin en iyi ilaç olduğunu duymayanımız yoktur. Beynimizin sadece belli başlı bölgelerinin ürünü olan diğer duygusal tepkilerin aksine, gülmek beynin tamamında hissedilir ve en önemli egzersizlerden biridir. Daniel Goleman “Gülmek, insanlara daha geniş düşünme ve daha özgür iletişim kurma olanağını tanır.” derken bunu dile getirmek istemiştir. Metindeki altı çizili sözcüklerden hangisi fiilimsi değildir? A) gülmenin B) duymayanımız C) hissedilir D) kurma",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p32|q23",
+   "page": 32,
+   "n": 23,
+   "bbox": [
+    39.1,
+    186.0,
+    559.5,
+    304.2
+   ],
+   "num": [
+    43.1,
+    189.0,
+    58.0,
+    203.3
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "23. Zarf-fiiller, fiil kök ve gövdelerinden bazı eklerle türetilip zarf görevinde kullanılan sözcüklerdir. Cümleleri zaman veya durum yönüyle tamamlar. Aşağıdakilerin hangisinde zarf-fiil, cümleye diğerlerinden farklı bir anlam katmıştır? A) Biz yemeği hazırlarken siz de salondaki masaya sofrayı kurun. B) Akide şekeri dükkânını gördükçe çocukluğumu anımsıyorum. C) Adana’ya giden otobüs, terminalden ayrılalı on dakika olmuştu. D) Sen de bilir bilmez her konuda söylenenler için yorum yapıyorsun.",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p32|q24",
+   "page": 32,
+   "n": 24,
+   "bbox": [
+    39.1,
+    351.4,
+    446.4,
+    460.5
+   ],
+   "num": [
+    43.1,
+    354.4,
+    58.0,
+    368.7
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "24. Zarf- fiiller, cümleleri zaman ve durum yönüyle tamamlar. Zarf-fiil, aşağıdaki cümlelerin hangisinde diğerlerinden farklı bir anlam katmıştır? A) Ovaya, çayıra, yaylaya bahar geleli kuş sesleri sardı etrafımızı. B) Gemimizin kaptanı dalgalarda bata çıka ilerlemeye çalışıyordu. C) Yaşlı kadın unutamadığı hatıralarını durup durup anlatıyordu. D) Genç adam sonunun ne olacağını düşünmeksizin hemen atıldı.",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p32|q25",
+   "page": 32,
+   "n": 25,
+   "bbox": [
+    39.1,
+    520.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    43.1,
+    523.2,
+    58.0,
+    537.5
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "25. Aktif Öğrenme Nedir? Bilişsel Gelişimde Notaların Yeri İş Birlikli Öğrenmenin Basamakları Öğrenme Sürecinde Sosyal Etkileşim Aşağıdaki metinlerden hangisi verilen başlıklardan birine ait olamaz? A) Çağdaş eğitimin vazgeçilmez unsurlarından biri olan müzik eğitiminin amaçları içerisinde; insan zekâsını ve yeteneklerini en üst düzeyde geliştirmek, yetkinleştirmek vardır. Eğitim sürecinin bir boyutu olarak müziğin, zekâ gelişimi üzerindeki etkileri de yıllardan beri araştırmalara konu olmuştur. B) İş birlikli öğrenme, çocukların ortak bir amaç için birlikte çalışmaları ile sağlanan bir öğrenm",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p33|q26",
+   "page": 33,
+   "n": 26,
+   "bbox": [
+    37.1,
+    33.5,
+    522.7,
+    231.9
+   ],
+   "num": [
+    43.1,
+    40.5,
+    58.0,
+    54.8
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "26. Tükenir elbet gökte yıldız, denizde kum tükenir, Bu vatan, bu topraklar cömert. Kutsal bir ateşim ki ben sönmez, İnanın Mustafa Kemaller tükenmez. Şiirin 1 ve 2. dizesinde farklı söz sanatları vardır. Verilen şiirlerden hangisinin 2 ve 3. dizesinde sırasıyla bu dizedeki söz sanatları kullanılmıştır? A) Şöyle bir doğruldu Mustafa Kemal. B) O günlerde bir ünlü ayak bastı Samsun’a, Kıratının üstünde göklere doğru, Yürüdü etrafına ümitler suna suna. Dağlar arasından yükselen, Bu, ateşler içinden geçip gelmiş bir erdi, Tunçtan bir heykele benziyordu. Göğsünde toplanmıştı milyonla Türk’ün derdi.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p33|q27",
+   "page": 33,
+   "n": 27,
+   "bbox": [
+    39.1,
+    302.4,
+    519.2,
+    444.6
+   ],
+   "num": [
+    43.1,
+    305.4,
+    58.0,
+    319.7
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "27. İstersen yağmurlardan anlamlar çıkar kendince, İstersen, dayanırsan ben susayım; sen dinle. Sensiz elbette ölmem ama çoğalır dertlerim, “-----” Şiirde boş bırakılan yere hangi dize getirilirse diğerlerinden farklı bir söz sanatı kullanılmış olur? A) Kalbim üzgün inan, alır başımı giderim B) Bir sokak kedisi gibi yitik bakar gözlerim C) Beni şefkatle kucaklar yalnız gecelerim D) Nerede olsam bulur, sobeler beni talihim",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p33|q28",
+   "page": 33,
+   "n": 28,
+   "bbox": [
+    39.1,
+    502.9,
+    587.3,
+    775.7
+   ],
+   "num": [
+    43.1,
+    505.9,
+    58.0,
+    520.3
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "28. Her spor dalında olduğu gibi kayak yaparken de istenmeyen kazalar yaşanabilir. Böyle bir durumda yaşanan yaralanma ve sakatlanma durumunda “-----” kayak merkezlerinde bulunan sağlık görevlilerine başvurmak en doğru yöntemdir. İhtiyaçlarımızı karşılamak için kullandığımız ürünlerin; sağlıklı, sağlam, hayatımızı tehlikeye atmayacak “-----” güvenli ürünler olduğundan nasıl emin olabiliriz? Dumlupınar’da Gazi Mustafa Kemal Paşa’nın ateş hatları arasında bizzat idare ettiği savaşta, düşman ordusu tamamen kontrol altına alınmış “-----” tasarlanan kesin sonuç beş gün içinde elde edilmiş ve hazırl",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p34|q29",
+   "page": 34,
+   "n": 29,
+   "bbox": [
+    39.9,
+    33.7,
+    587.3,
+    775.7
+   ],
+   "num": [
+    45.9,
+    40.7,
+    60.8,
+    55.0
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "29. Buharlı ütüler, ütünün içine ko yulan suyun elektrik sayesinde Balık çiftlikleri için ilk olarak doğal ütüyü, ütünün de suyu ısıtmasıyla alanlar inşa etmek gerekir. Deni çalışır. Ütünün üstünde bulunan zin içinde ve akarsular üzerinde bir düğmeye her basışınızda ütü inşa edilmiş olan çiftlikler en doğal den çıkan buhar, giysilerdeki kırı yetiştirme alanıdır. şıklıkların daha kolay açılmasını sağlar. Bugün dünya denizlerinde yaşa Düzensiz bir yapısı olan gök taş yan yedi tür deniz kaplumbağası larının şekli, yuvarlak değildir. Bir vardır. Yeşil deniz kaplumbağa çoğu demir-nikel metalinden o",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p35|q30",
+   "page": 35,
+   "n": 30,
+   "bbox": [
+    37.1,
+    34.2,
+    437.4,
+    469.8
+   ],
+   "num": [
+    43.1,
+    41.2,
+    58.0,
+    55.5
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "30. YOL GÖSTERİCİ Görsel ve başlık hangisiyle ilişkilendirilebilir? A) Planlı hareket etmek sonuca ulaşmak için atılan önemli bir adımdır. B) Nereye gideceğimiz kadar aslında nasıl gideceğimiz de önemlidir. C) Varmak istediğimiz noktaya ulaşmak için yol göstericimiz olmalıdır. D) Hedeflerimize ulaşmak için hayatta çoğu zaman tek bir yol vardır.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p35|q31",
+   "page": 35,
+   "n": 31,
+   "bbox": [
+    39.1,
+    561.3,
+    587.3,
+    775.7
+   ],
+   "num": [
+    43.1,
+    564.3,
+    58.0,
+    578.6
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "31. Meçhul asker Mehmetçik’i herkes tanır. O, barışta kara topraktan alnının teriyle altın başaklar üreten, kışlada canlı bir asker heykeli kesilen, savaşta kanını vatan için feda eden bir kahramandır. Yahya Kemal ondan “Ta Malazgirt Ovası’ndan yürüyen Türk oğlu” diye bahseder. Türk tarihini yaratan odur. O, Türk milletinin gönlünde yaşayan ebedi huzur ve güvenin kaynağıdır. Ya Elif? Mehmetçik’in sevgilisini, eşini, milyonlarca Türk çocuğunun anasını, uzak köy evlerinin kerpiç karanlığında kutsal aile ocağını, tezek ve gözyaşı ile asırlardan beri devam ettiren ebedi, sessiz sevgi timsalini tan",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p36|q32",
+   "page": 36,
+   "n": 32,
+   "bbox": [
+    37.1,
+    31.0,
+    587.3,
+    775.7
+   ],
+   "num": [
+    43.1,
+    38.0,
+    58.0,
+    52.3
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "32. I. Ülkemizde termal turizmde önemli bir yere sahip olan Kütahya, birçok kaplıcasıyla misafirlerini ağırlamaya devam etmektedir. Bu kaplıcalardan biri de Simav Eynal Kaplıcaları’dır. Yapılan araştırmalarda kaplıcanın; sağlığa olumlu etkileri olan sodyum, kalsiyum, sülfat, bromür ve bikarbonat yönünden zengin olduğu tespit edilmiştir. II. Kaplıcamızdaki sıcak su kuyularındaki suların sıcaklığı 97-162 derece arası olup debisi yaklaşık 270 lt/sn.dir. Ayrıca Eynal Kaplıcaları’ndaki 725 m derinlikteki 162 derece sıcak su ile Simav şehir merkezindeki 2000 konuta, jeotermal enerji ile merkezi ısıt",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p37|q33",
+   "page": 37,
+   "n": 33,
+   "bbox": [
+    37.1,
+    35.6,
+    587.3,
+    775.7
+   ],
+   "num": [
+    43.1,
+    42.6,
+    58.0,
+    56.9
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "33. Plastik Poşet I. Alüminyum, poşetten daha kısa sürede toprağa karışır. II. En uzun süre doğaya zarar veren, cam şişedir. III. Plastik bir tabak, yarım bin yılda toprağa karışır. IV. Toprağa karışımı en kolay olan madde, kola kutusudur. Görselden, verilen maddelerin toprağa karışma süreleri ile ilgili hangileri çıkarılabilir? A) II ve IV B) II, III ve IV C) I, III ve IV D) II ve III",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p38|q34",
+   "page": 38,
+   "n": 34,
+   "bbox": [
+    37.1,
+    32.2,
+    558.1,
+    309.6
+   ],
+   "num": [
+    43.1,
+    39.2,
+    58.0,
+    53.6
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "34. Köyün birinde öğretmensiz bir okul varmış. Köyün çocukları her gün köyün girişindeki kayalıklara çıkar, öğretmen gelecek mi diye beklerlermiş. Aylarca bıkmadan usanmadan devam etmişler beklemeye. Yine kayalıklarda umutla bekledikleri bir gün uzaktan tozların havalandığını görmüşler. Koşup yola inmişler. Bakmışlar ki gelen kişi; aylardır yolunu gözledikleri, hiç görmedikleri öğretmenleri değil köye sağlık taraması için gelen doktormuş. O günden sonra vazgeçmişler beklemekten. Aylar geçmiş. Kışın ilk karını toprağa indirmeye başladığı bir günde camın buğusunu minik elleriyle silmiş Nurcan. K",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p38|q35",
+   "page": 38,
+   "n": 35,
+   "bbox": [
+    39.1,
+    399.7,
+    559.5,
+    554.0
+   ],
+   "num": [
+    43.1,
+    402.7,
+    58.0,
+    417.1
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "35. Canlıların vücutlarındaki metabolik etkinlikler, günlük güneş ışığı miktarına ve güneş ışığının alınabilme saatlerine göre belirli bir döngüyü izliyor. Bazı bitkilerin çiçeklerinin açılıp kapanması, bazı hayvanların geceleri aktif hale geçmesi, buna verebileceğimiz en güzel örneklerdir. Özellikle hormon salgılarının böyle 24 saatlik ritimler halinde düzenlenmesi, \"biyolojik saat\" olarak adlandırılıyor. Herhangi bir nedenden ötürü bu döngüde düzensizlik yaşanması da biyolojik saatin şaşırmasına neden oluyor. Metne göre biyolojik saatle ilgili olarak aşağıdakilerden hangisi söylenemez? A) Ca",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p38|q36",
+   "page": 38,
+   "n": 36,
+   "bbox": [
+    39.1,
+    632.9,
+    587.3,
+    775.7
+   ],
+   "num": [
+    43.1,
+    635.9,
+    58.0,
+    650.2
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "36. Ben gençlik yıllarımdan beri sabahları çalışmaya gayret ettim. Okuyacaksam sabah okudum, yazacaksam sabahları yazdım. İnsan sabah okuduğu metinleri asla unutmaz. Bunun da basit bir sebebi var. Zihin boşken, vücut diriyken, kafa dinçken okumak; çalışmanın verimini kat kat arttırır. Herkesin kendine göre bir hayatı, bir yöntemi vardır; yaşayışı ve becerisi farklıdır ama diyebilirim ki sabahların bu havasından herkes istifade edebilir. Bu metinde aşağıdaki sorulardan hangisinin cevabı yoktur? A) Sizin çalışma şekliniz nasıldır? B) Size göre insanlar nasıl okumalı ve çalışmalıdır? C) Size göre",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p39|q37",
+   "page": 39,
+   "n": 37,
+   "bbox": [
+    37.1,
+    32.2,
+    559.5,
+    298.6
+   ],
+   "num": [
+    43.1,
+    39.2,
+    58.0,
+    53.6
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "37.Muhabir: (I) Yazar: İstanbul’u ben çocukluktan beri dolaşırım. Daha o zamanlar Karaköy’den çıkar; bir başıma eski İstanbul’a, Suriçi’ne yürürdüm. Ama tabi esas gezilerim 1960’larda başladı. Âşık olduğum İstanbul’u adım adım, sokak sokak gezdim. Bu gezilerim sayesinde hem bugün yitip gitmiş bir şehri öğrenmiş oldum hem de o şehri yazılarımda, kitaplarımda anlattım. Muhabir: (II) Yazar: Evet ikisi artık neredeyse tamamen farklı şehirler... Biliyor musun ben bu şehrin aslında ne olduğunu Suriçi İstanbul’a gidip geldikten, orada bir süre yaşadıktan sonra anladım. Ama artık o İstanbul’dan sadece",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p39|q38",
+   "page": 39,
+   "n": 38,
+   "bbox": [
+    39.1,
+    448.7,
+    587.3,
+    775.7
+   ],
+   "num": [
+    43.1,
+    451.7,
+    58.5,
+    466.0
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "38.Aşağıdakilerden hangisi, “yalnızlık” sorununun çözümü için “yalnızlığıyla barışık yaşamayı” seçtiğini söyleyen bir şaire ait olabilir? A) Çocuksu bakışlarında yorgunluk değil, Bir hasretin direnci var daha çok. Ama üşüyor, yalnızlıktan üşüyor. Tek düşmüşlüğün acımsı utancından, Boynu eğik bekliyor şafağı şimdi B) Yalnızlık bir döşekse yastığına başını koy. Saçını tara geçen gemilerin, Bulutun çalgısını duy, Bir yol başlarsa senden, biterse sende. Bir yalnızlıktan gidilir kalabalığa. C) Bilmezler yalnız yaşamayanlar, Nasıl korku verir sessizlik insana; İnsan nasıl konuşur kendisiyle; Nasıl k",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p40|q39",
+   "page": 40,
+   "n": 39,
+   "bbox": [
+    37.1,
+    34.3,
+    559.5,
+    236.9
+   ],
+   "num": [
+    43.1,
+    41.3,
+    58.0,
+    55.6
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "39. Ahmet Bey, bir gazetede gündemdeki olaylarla ilgili kendi bakış açısına göre kısa yazılar yazmaktadır. Türkiye- İzlanda maçını da dikkatle izleyip maç hakkında gazeteye bir yazı göndermiştir. Hangisi Ahmet Bey’in gazeteye gönderdiği yazıdan bir bölüm olabilir? A) Futbol, on birer kişiden oluşan iki takımın, futbol sahası adı verilen alanda gerçekleştirdikleri bir spordur. Futbol sahası 64-75 metre arasında, boyu ise 100-110 metre arasında olmalıdır. B) Euro 2020 Elemelerinde son düzlük. Türkiye grupta liderliğini sürdürüyor. Euro 2020 güncel puan durumuna göre 19 puanı bulunan A Milli Futb",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p40|q40",
+   "page": 40,
+   "n": 40,
+   "bbox": [
+    39.6,
+    343.8,
+    560.0,
+    513.8
+   ],
+   "num": [
+    43.6,
+    346.8,
+    58.5,
+    361.1
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "40. İshak Paşa Sarayı: Iğdır Hattuşaş: Çorum Divriği Ulu Camii: Sivas Etnografya Müzesi: İstanbul Zeynep Göknil, yapacağı proje çalışması için yukarıda verilen tarihî yerlerin bulunduğu şehirlerin eşleştirmesinde yanlışlıklar yapıldığını fark etmiştir. Bu konuda doğru ve güvenilir bilgiye ulaşmak isteyen Ayşe, hangi uzantılı internet sitesine bakmalıdır? A) www.kulturbakanlik.org B) www.kultur.gov.tr C) www.kulturbakanligi.com D) www.kulturhaber.net",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p40|q41",
+   "page": 40,
+   "n": 41,
+   "bbox": [
+    39.1,
+    586.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    43.1,
+    589.2,
+    58.0,
+    603.5
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "41. Zehra öğretmen, öğrencilerinden Kocaeli’nin nüfusu ve sanayisiyle ilgili bilgi toplamalarını istemiştir. Ama öğrencilerinin topladığı bilgiler arasında farklılık gören Zehra öğretmen, öğrencilerine uzantısı “gov” ve “edu” olan internet sitelerine bakmalarını tavsiye etmiştir. Zehra öğretmenin, öğrencilerine “gov” ve “edu” uzantılı internet sitelerini tavsiye etmesinin nedeni nedir? A) Bu uzantılı sitelere ulaşmak daha kolaydır. B) Bu uzantılı siteler çocukların seviyesine uygundur. C) Bu uzantılı siteler bilgi kaynakları açısından güvenilirdir. D) Diğer uzantılı sitelerin içeriğini bilmeme",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p41|q42",
+   "page": 41,
+   "n": 42,
+   "bbox": [
+    37.1,
+    34.3,
+    557.3,
+    474.2
+   ],
+   "num": [
+    43.1,
+    41.3,
+    58.0,
+    55.6
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "42. Barış Manço’nun hayatı ve eserleri hakkında araştırma Kocaeli Üniversitesini kazanan Ece, üniversiteyi daha yapan Aslı, www.barismanco.com adresini tercih yakından tanımak için www.kocaeli.edu.tr adresinden etmiştir. bilgi almıştır. Melike, müzik konusunda yetenekli bir çocuktur. Basketbolu çok seven Yavuz, bu sporla ilgili Müzik kurslarıyla ilgili ayrıntılı bilgiye sahip olabilmek kafasındaki bazı sorulara cevap bulmak için www.tbf. için www.muzikkurslari.net.tr adresinden araştırma org.tr uzantılı adresi incelemiştir. yapmıştır. Hafta sonu sinemaya gitmeye karar veren Orkun ve Büyük harf",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p41|q43",
+   "page": 41,
+   "n": 43,
+   "bbox": [
+    39.1,
+    578.3,
+    587.3,
+    775.7
+   ],
+   "num": [
+    43.1,
+    581.3,
+    58.0,
+    595.6
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "43. Deniz öğretmen, öğrencilerine araştırmalarını yaparken kullanabilecekleri internet site uzantılarından bahsederken şunları söylemiştir: İnternet sitelerinden alınan her bilgi doğru ve güvenilir değildir. Araştırmalarınızı yaparken kullandığınız internet sitelerinin uzantılarına mutlaka dikkat edin. Özellikle “-----” Metin hangi cümleyle devam ettirilmelidir? A) bazı internet sitelerinin çok eğlenceli olduğunu unutmayın. B) doğru bilgilere ulaşmak için “gen’’ uzantılı siteleri tercih etmelisiniz. C) site uzantısının “gov’’ ve “edu’’ olmasına dikkat etmelisiniz. D) herkes tarafından bilinen ",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p42|q44",
+   "page": 42,
+   "n": 44,
+   "bbox": [
+    37.1,
+    33.2,
+    559.5,
+    499.0
+   ],
+   "num": [
+    43.1,
+    40.2,
+    58.0,
+    54.5
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "44. uyumlu tavırlar “Çocukların sosyal çevreyle ilişkileri ne durumdadır?” konulu anket hazırlayan Rıdvan, bu ankette hangi sorulara mutlaka yer vermelidir? A) 1,3,6 B) 2,4,7 C) 1,4,7 D) 2,5,6",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p42|q45",
+   "page": 42,
+   "n": 45,
+   "bbox": [
+    39.1,
+    591.8,
+    587.3,
+    775.7
+   ],
+   "num": [
+    43.1,
+    594.8,
+    58.0,
+    609.2
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "45. Bağlaç olan “da/de” ayrı yazılır ve kendisinden önceki kelimenin son ünlüsüne bağlı olarak büyük ünlü uyumuna uyar. Kesinlikle benzeşmeye uğramaz ve “ta/ te” şeklinde yazılmaz. Hal eki olan “-da/-de” kendinden önceki kelimeyle bitişik yazılır. Benzeşme kuralına uğrayarak “-te/-ta” şeklinde yazılabilir. Bu bilgilere göre aşağıdaki cümlelerin hangisinde yanlışlık yapılmıştır? A) Acemi katır kapı önünde yük indirir. B) Acar tazı; çullu da belli olur, çulsuz da. C) Çalışanın, yatan da hakkı vardır. D) Gençliğin kıymeti ihtiyarlıkta anlaşılır.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_kocaeli|p43|q46",
+   "page": 43,
+   "n": 46,
+   "bbox": [
+    34.8,
+    33.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    40.8,
+    40.2,
+    55.7,
+    54.5
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "46. Kilimler Anadolu’da sözsüz iletişim araçlarıdır. Anadolu kilimleri üzerinde yer alan motifler, onları dokuyanların duygularını, düşüncelerini, gözlemlerini anlatma aracı olmuştur. Bu motiflerden bazıları şunlardır: Yaşamın sürekliliği ve arınmanın sembolüdür. Suyolu Kötülüklerden korunmayı ifade eder. Akrep Kahramanlık ve güç sembolüdür. Koçboynuzu Aile birlikteliğinin devamını simgeler. Bukağı Sonsuzluğun sembolüdür. Hayat Ağacı Buna göre; “Vatanın derdiyle coşan Mehmed’im, Huduttan hududa koşan Mehmed’im, Esaret ağından boşan Mehmed’im. Yolun sarp olsa da gülerek yürü. Yürü, bin düşmana ",
+   "answer": "C",
+   "solved": false
+  }
+ ],
+ "answers_filled": true
+}

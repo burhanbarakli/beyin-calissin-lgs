@@ -275,6 +275,60 @@ def source_label(q: dict) -> str:
     return " · ".join(parts)
 
 
+def flat(q: dict, src: pymupdf.Document, head_text: str | None = None) -> tuple[dict, pymupdf.Document]:
+    """Ortak metinli (Türkçe "pre") soruyu tek parçaya indirir: metin + soru alt alta tek sayfada;
+    soru numarasının kutusu da yeni yerine kaydırılır. Tek parçalı soru olduğu gibi döner.
+    head_text: metnin başlığı ("34 ve 35. soruları…") çalışma kâğıdındaki yeni numaralarla yeniden yazılır."""
+    if not q.get("pre"):
+        return q, src
+    doc = qbank.stack_parts(q, src)
+    page = doc[0]
+    pre = q["pre"][0]
+    if head_text and pre.get("head"):
+        pb, hb = pymupdf.Rect(pre["bbox"]), pymupdf.Rect(pre["head"])
+        r = pymupdf.Rect(hb.x0 - pb.x0 - 1, hb.y0 - pb.y0 - 1, hb.x1 - pb.x0 + 1, hb.y1 - pb.y0 + 1)
+        page.draw_rect(r, color=None, fill=(1, 1, 1), overlay=True)
+        reg, bold = _font_files()
+        kw = {"fontname": "B", "fontfile": bold} if bold else {"fontname": "hebo"}
+        page.insert_text((r.x0 + 2, r.y1 - (r.height - 9.5) / 2 - 2), head_text, fontsize=9.5, **kw)
+    qb = pymupdf.Rect(q["bbox"])
+    dy = page.rect.height - qb.height  # soru en altta
+    num = q.get("num")
+    if num:
+        num = [num[0] - qb.x0, num[1] - qb.y0 + dy, num[2] - qb.x0, num[3] - qb.y0 + dy]
+    return {**q, "page": 1, "bbox": [0, 0, page.rect.width, page.rect.height], "num": num}, doc
+
+
+def _shared_key(q: dict):
+    pre = q.get("pre")
+    return (q["book"]["id"], q.get("shared"), pre[0]["page"]) if pre else None
+
+
+def _shared_heads(items: list[dict]) -> dict[int, str]:
+    """Çalışma kâğıdındaki numarayla ortak metin başlığı: {ilk sorunun no: "2 ve 3. soruları …"}."""
+    out, run, number, prev = {}, [], 0, None
+
+    def close():
+        if run:
+            a, b = run[0], run[-1]
+            out[a] = (f"{a}. soruyu" if a == b else f"{a} ve {b}. soruları" if b == a + 1 else f"{a}-{b}. soruları") \
+                + " aşağıdaki metne göre cevaplayınız."
+    for it in items:
+        q = qbank.get_question(it["qid"])
+        if not q:
+            continue
+        number += 1
+        k = _shared_key(q)
+        if k and k == prev:
+            run.append(number)
+        else:
+            close()
+            run = [number] if k else []
+        prev = k
+    close()
+    return out
+
+
 def build(items: list[dict], title: str, student: str, out_name: str | None = None,
           wrong_images: list[dict] | None = None, show_source: bool = False, group_by_role: bool = True,
           book_refs: list[dict] | None = None) -> Path:
@@ -294,25 +348,33 @@ def build(items: list[dict], title: str, student: str, out_name: str | None = No
 
     rows, number = [], 0
     last_head = None
+    heads = _shared_heads(items)
+    prev_shared = None
     for it in items:
         q = qbank.get_question(it["qid"])
         if not q:
             continue
+        # aynı ortak metne bağlı art arda sorularda metin yalnızca ilkinde gösterilir
+        sk = _shared_key(q)
+        if sk and sk == prev_shared:
+            q = {**q, "pre": None}
+        prev_shared = sk
         role = it.get("role", "")
         title = ROLE_TITLES.get(role, "") if group_by_role else ""
         sub = it.get("group", "")
         head = (title, sub)
-        if (title or sub) and head != last_head:
-            _, qh, full = w.layout(q)
-            w.section(title or sub, ROLE_COLORS.get(role, (0.2, 0.2, 0.2)), sub if title else "", (qh + GAP, full))
-            last_head = head
         path = q["book"]["path"]
         if path not in docs:
             docs[path] = pymupdf.open(path)
+        qq, src = flat(q, docs[path], heads.get(number + 1))
+        if (title or sub) and head != last_head:
+            _, qh, full = w.layout(qq)
+            w.section(title or sub, ROLE_COLORS.get(role, (0.2, 0.2, 0.2)), sub if title else "", (qh + GAP, full))
+            last_head = head
         number += 1
-        w.question(number, q, docs[path], show_source)
+        w.question(number, qq, src, show_source)
         # çalışma kâğıdı alıştırmaları açık uçludur: tek harfli cevabı yok
-        ans = q.get("answer", "") or ("—" if q["book"].get("kind") == "calisma_kagidi" else "")
+        ans = q.get("answer", "") or ("—" if q["book"].get("kind") in ("calisma_kagidi", "fasikul") else "")
         rows.append((number, ans, source_label(q)))
 
     if book_refs:

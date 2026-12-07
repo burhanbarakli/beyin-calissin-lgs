@@ -179,6 +179,11 @@ class BrainReq(BaseModel):
     allow_repeat: bool = False
     model: str = ""               # "" = ayarlardaki; opus / sonnet / haiku
     deep: bool = False            # soru-analisti ajanıyla derin analiz
+    ders: str = "mat"             # mat / tur (Beyin Türkçe: brain/BRAIN_TURKCE.md)
+
+
+BRAIN_FILES = {"mat": "brain/BRAIN.md", "tur": "brain/BRAIN_TURKCE.md"}
+DERS_NAMES = {"mat": "Matematik", "tur": "Türkçe"}
 
 
 @app.post("/api/brain")
@@ -187,6 +192,7 @@ def brain(req: BrainReq):
               for im in req.images if im.get("path") and _resolve(im["path"]).is_file()]
     if not images:
         raise HTTPException(400, "Önce yapamadığı sorunun fotoğrafını yükleyin.")
+    ders = req.ders if req.ders in BRAIN_FILES else "mat"
     h, p, z = SIZES.get(req.size, SIZES["normal"])
     roles = [r for r in ROLES if r in req.roles] or list(ROLES)
     # seçilmeyen tipin hedefi 0: beyin o tipte soru aramaz (daha kısa sürer)
@@ -201,11 +207,14 @@ def brain(req: BrainReq):
         "max_topics": 4,
         "exclude_qids": [] if req.allow_repeat else _json(USED_FILE, []),
         "deep": req.deep,
+        "ders": ders,
     }
     title = f"{len(images)} soru fotoğrafı" + (" · derin analiz" if req.deep else "")
+    if ders != "mat":
+        title = f"{DERS_NAMES[ders]} · {title}"
     if len(roles) < len(ROLES):
         title += " · " + " + ".join(ROLE_NAMES[r] for r in roles)
-    prompt = ("brain/BRAIN.md dosyasındaki talimatları uygula. Görev dosyası: <RUN_DIR>/task.json. "
+    prompt = (f"{BRAIN_FILES[ders]} dosyasındaki talimatları uygula. Görev dosyası: <RUN_DIR>/task.json. "
               "RUN_DIR = <RUN_DIR>. Sonucu <RUN_DIR>/candidates.json dosyasına yaz. Türkçe çalış.")
     rid = runner.start("brain", title, prompt, req.model_dump() | {"images": images},
                        files={"task.json": task}, on_finish=_save_candidate_ratings, model=req.model)

@@ -1,0 +1,575 @@
+{
+ "book": {
+  "id": "lgs_tur_fasikul_t4_eskisehir",
+  "path": "kaynaklar/Turkce_Soru_Kitabim/03_Calisma_Fasikulleri/8_4_turk_eskisehir.pdf",
+  "exam": "LGS",
+  "subject": "tur",
+  "subject_name": "Türkçe",
+  "kind": "fasikul",
+  "kind_name": "Çalışma Fasikülü",
+  "unit": "4. Tema: Birey ve Toplum",
+  "code": "",
+  "title": "4. Tema Çalışma Fasikülü (Eskisehir ÖDM)",
+  "level": "Öğretici",
+  "rank": 1
+ },
+ "pages": 39,
+ "key_pages": [
+  38
+ ],
+ "questions": [
+  {
+   "qid": "lgs_tur_fasikul_t4_eskisehir|p2|q1",
+   "page": 2,
+   "n": 1,
+   "bbox": [
+    22.3,
+    33.7,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.3,
+    40.7,
+    36.3,
+    55.0
+   ],
+   "topic": "4. Tema: Birey ve Toplum",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "1. SERSERİ Yeryüzünde yalnız benim serseri, Yeryüzünde yalnız ben derbederim. Herkesin dünyada varsa bir yeri, Ben de bütün dünya benimdir derim. Yıllarca gezdirdim hoyrat başımı, Aradım bir ömür, arkadaşımı. Ölsem dikecek yok mezar taşımı; Hâlime ben bile hayret ederim. Gönlüm ne dertlidir ne de bahtiyar; Ne kendisine yâr ne kimseye yâr, Bir rüya uğrunda ben diyar diyar, Gölgemin peşinden yürür giderim... Necip Fazıl KISAKÜREK “Serseri” şiirinde geçen bazı kelimelerin anlamları aşağıda verilmiştir. Harfleri karışık olarak verilen bu kelimeleri bularak cümle içinde kullanınız. Belli bir işi ve",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t4_eskisehir|p3|q2",
+   "page": 3,
+   "n": 2,
+   "bbox": [
+    30.0,
+    33.7,
+    587.3,
+    775.7
+   ],
+   "num": [
+    36.0,
+    40.7,
+    44.0,
+    55.0
+   ],
+   "topic": "4. Tema: Birey ve Toplum",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "2. Aşağıdaki cümlelerde altı çizili sözcük gruplarının cümleye kattığı anlamı işaretleyiniz. a) Hiçbir şeyi sorgulamıyorduk ve hiçbir şeye karşı çıkmıyorduk. “Bana dokunmayan yılan bin yıl yaşasın!” diyor ama yılanın bize de dokunacağını hesap edemiyorduk. Sırf kendilerine zarar vermiyor diye Kötülük yapanın ömrü uzun olsun kötülük yapan kimselere engel diye çaba harcayan olmayan kişiler için kullanılan bir söz b) Başarının gayret etmekle bir alakasının olmadığını, daha çok çabanın işe yaramayacağını anlatan çok olmuştu ancak geldiğim nokta onları değil beni haklı çıkardı. Kuvvet vermek, cesar",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t4_eskisehir|p4|q4",
+   "page": 4,
+   "n": 4,
+   "bbox": [
+    32.0,
+    559.7,
+    587.3,
+    775.7
+   ],
+   "num": [
+    36.0,
+    562.7,
+    44.0,
+    577.1
+   ],
+   "topic": "4. Tema: Birey ve Toplum",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "4. Metindeki altı çizili cümlenin anlam özelliği (neden-sonuç/amaç sonuç/koşul/karşılaştırma) nedir? Siz de bu anlam özelliğine uygun iki örnek cümle yazınız. ............................................................................................................................................ 1- ............................................................................................................................................ 2- ............................................................................................................................................",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t4_eskisehir|p5|q5",
+   "page": 5,
+   "n": 5,
+   "bbox": [
+    30.0,
+    33.7,
+    566.2,
+    327.1
+   ],
+   "num": [
+    36.0,
+    40.7,
+    44.0,
+    55.0
+   ],
+   "topic": "4. Tema: Birey ve Toplum",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "5. Aşağıdaki cümlelerde geçen yabancı sözcüklerin Türkçe karşılıklarını cümlenin bağlamından hareketle bularak ilgili kutucuğa yazınız. Yarın akşamki konseri amatör bir müzik topluluğu düzenliyormuş. Arkadaşlarımla birlikteyken selfie çekmekten çok hoşlanıyorum. Okulumuzun tiyatro salonunu dizayn ederken bir mimardan yardım aldık. Ortaokullar arasında düzenlenen şarkı yarışması için bir demo hazırlamak gerekiyormuş. Arabanın benzin deposunun limitini öğrenmek gerekir. Sokakta gösteri yapan sanatçının kıyafeti oldukça marjinaldi. Arkadaşımla online oyun oynarken, karşı karşıya olduğumuz tehlike",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t4_eskisehir|p5|q6",
+   "page": 5,
+   "n": 6,
+   "bbox": [
+    32.0,
+    417.0,
+    587.3,
+    775.7
+   ],
+   "num": [
+    36.0,
+    420.0,
+    44.0,
+    434.3
+   ],
+   "topic": "4. Tema: Birey ve Toplum",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "6. Aşağıdaki cümlelerde geçen deyimlerin altını çizerek anlamlarını yazınız. a) Köyümüzün insanları eğlenceye düşkün olmalarıyla nam salmışlardı. .................................................................................................. b) Kardeşimin yaptığı şaka ödümü patlattı. ..................................................................................................",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t4_eskisehir|p11|q7",
+   "page": 11,
+   "n": 7,
+   "bbox": [
+    62.6,
+    417.8,
+    550.9,
+    471.9
+   ],
+   "num": [
+    68.6,
+    424.8,
+    76.6,
+    438.1
+   ],
+   "topic": "4. Tema: Birey ve Toplum",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "7) Bulutlar iyice dağıldı, sıcaklık artabilir. ..............................",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t4_eskisehir|p11|q8",
+   "page": 11,
+   "n": 8,
+   "bbox": [
+    62.6,
+    467.9,
+    550.9,
+    519.9
+   ],
+   "num": [
+    68.6,
+    474.9,
+    77.6,
+    488.2
+   ],
+   "topic": "4. Tema: Birey ve Toplum",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "8) Söylediğin saatte gelmedin, bari haber gönderseydin. ..............................",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t4_eskisehir|p11|q9",
+   "page": 11,
+   "n": 9,
+   "bbox": [
+    62.6,
+    515.9,
+    587.3,
+    775.7
+   ],
+   "num": [
+    68.6,
+    522.9,
+    77.3,
+    536.2
+   ],
+   "topic": "4. Tema: Birey ve Toplum",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "9) Bir sinema eleştirmeni olarak Nuri Bilge Ceylan’ın tüm filmlerini bir haftada seyretmeyi planlıyorum. ..............................",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t4_eskisehir|p33|q10",
+   "page": 33,
+   "n": 10,
+   "bbox": [
+    32.0,
+    237.0,
+    515.8,
+    292.5
+   ],
+   "num": [
+    36.0,
+    240.0,
+    49.3,
+    254.3
+   ],
+   "topic": "4. Tema: Birey ve Toplum",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "10. T .................................................... anpınar'ın s ඈnema ඈle ඈlgඈlඈ yazdıklarının ortaya çıkması Konu: ..... .................................... ..................................................................",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t4_eskisehir|p33|q11",
+   "page": 33,
+   "n": 11,
+   "bbox": [
+    32.0,
+    338.0,
+    532.1,
+    398.7
+   ],
+   "num": [
+    36.0,
+    341.0,
+    48.9,
+    355.4
+   ],
+   "topic": "4. Tema: Birey ve Toplum",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "11. Kullanılması gereken semboller: , , , , ...............................................................................................................................................................................................",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t4_eskisehir|p33|q12",
+   "page": 33,
+   "n": 12,
+   "bbox": [
+    32.0,
+    439.0,
+    98.6,
+    538.2
+   ],
+   "num": [
+    36.0,
+    442.0,
+    49.3,
+    456.4
+   ],
+   "topic": "4. Tema: Birey ve Toplum",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "12. 1- Nesnel 2- Nesnel 3- Öznel 4- Öznel 5- Öznel",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t4_eskisehir|p33|q13",
+   "page": 33,
+   "n": 13,
+   "bbox": [
+    32.0,
+    557.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    36.0,
+    560.1,
+    49.3,
+    574.4
+   ],
+   "topic": "4. Tema: Birey ve Toplum",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "13. Ya sabır çekmek Sabırlı olmak Sabrın sonu selamettir. Gözü doymamak Açgözlülük Deveyi yardan uçuran bir tutam ottur. Hesabını bilmek Tutumluluk Sakla samanı gelir zamanı. Çalışmak Gecesini gündüzüne katmak İşleyen demir ışıldar.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t4_eskisehir|p34|q14",
+   "page": 34,
+   "n": 14,
+   "bbox": [
+    30.0,
+    27.2,
+    542.3,
+    263.3
+   ],
+   "num": [
+    36.0,
+    34.2,
+    49.3,
+    48.5
+   ],
+   "topic": "4. Tema: Birey ve Toplum",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "14. 1 Aç doymam, tok acıkmam sanır. 2 İnsanlar küçük yaşta kolay eğ i t i l i r. 2 Ağaç yaş (f i dan) i ken eğ i l i r. 5 Elden kaçırılan fırsat gözde büyütülür. Aç i nsan elde ett i ğ i nden çoğunu i ster, varlıklı i nsan 3 Ne d i lersen eş i ne o gel i r başına. 1 i se el i ndek i h i ç b i tmeyecek d i ye düşünür. Sen başkaları i ç i n i y i şeyler d i le ve yap k i başkaları 3 4 Taşıma su i le değ i rmen dönmez. da sen i n i ç i n i y i şeyler d i les i n, yapsın. İş i yapacak olanda yeter i kadar güç bulunmadıkça 4 5 Kaçan balık büyük olur. başkalarının küçük katkılarıyla sürekl i ve büyü",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t4_eskisehir|p34|q15",
+   "page": 34,
+   "n": 15,
+   "bbox": [
+    32.0,
+    384.6,
+    587.3,
+    775.7
+   ],
+   "num": [
+    36.0,
+    387.6,
+    49.3,
+    401.9
+   ],
+   "topic": "4. Tema: Birey ve Toplum",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "15. 1- öz eleştiri 2- ön yargı 3- öneri 4- yakınma 5- beğenme 6- varsayım 7- ihtimal 8- sitem 9- tasarı",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t4_eskisehir|p35|q16",
+   "page": 35,
+   "n": 16,
+   "bbox": [
+    30.0,
+    28.8,
+    523.3,
+    547.2
+   ],
+   "num": [
+    36.0,
+    35.8,
+    49.3,
+    50.1
+   ],
+   "topic": "4. Tema: Birey ve Toplum",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "16. Şiir Söz Sanatı .................................................................. Kişileştirme Varsın bahçelerde rüzgâr gezinsin, .................................................................. Yağmur ince ince toprağa sinsin, .................................................................. Sevgili anneciğim .................................................................. .................................................................. Binlerce kez açıldım, binlerce kez kapan- Benzetme dım yokluğunda Kocaman bir dağ lalesi gibi ....................................................",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t4_eskisehir|p35|q17",
+   "page": 35,
+   "n": 17,
+   "bbox": [
+    32.0,
+    621.4,
+    127.6,
+    681.3
+   ],
+   "num": [
+    36.0,
+    624.4,
+    49.3,
+    638.8
+   ],
+   "topic": "4. Tema: Birey ve Toplum",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "17. 1- (“) (.) (”) (.) (.) 2- (,) (?) (,) (;) (.) 3- (,) (,) (.)",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t4_eskisehir|p35|q18",
+   "page": 35,
+   "n": 18,
+   "bbox": [
+    32.0,
+    700.1,
+    113.1,
+    759.9
+   ],
+   "num": [
+    36.0,
+    703.1,
+    49.3,
+    717.4
+   ],
+   "topic": "4. Tema: Birey ve Toplum",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "18. 1- Öyküleme 2- Açıklama 3- Betimleme",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t4_eskisehir|p36|q19",
+   "page": 36,
+   "n": 19,
+   "bbox": [
+    30.0,
+    45.4,
+    533.2,
+    179.5
+   ],
+   "num": [
+    36.0,
+    52.4,
+    49.3,
+    66.7
+   ],
+   "topic": "4. Tema: Birey ve Toplum",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "19. Konu Anaf ඈkඈ r Öğren ඈmde ezber bඈlgඈ ve yorumla elde Öğrenඈmde amaç ezberlemek değඈl edඈlen bඈlgඈnඈn farkı yorumlayarak daha ඈyඈye ulaşmaktı r.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t4_eskisehir|p36|q20",
+   "page": 36,
+   "n": 20,
+   "bbox": [
+    32.0,
+    305.1,
+    560.3,
+    538.8
+   ],
+   "num": [
+    36.0,
+    308.1,
+    49.3,
+    322.4
+   ],
+   "topic": "4. Tema: Birey ve Toplum",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "20. Gökbilimciler Dünya’daki en büyük gök taşı Hoba’yı 1920’de Namibya’da buldular. Zarf Özne Belirtili nesne tümleci Kuyruklu yıldız Güneş’e yaklaştıkça buharlaşarak hareketinin aksi yönünde oluşan kuyruğunu bize gösterir. Özne Zarf tümleci Belirtili nesne Aileler gençlerin astronomiyi daha detaylı öğrenmek için konuyla ilgili kulüpler kurduğunu ve konuyla ilgili yayınları takip Özne Belirtili nesne ettiğini belirtiyor. Bilim insanları gezegeni “kütlesi enerji üretmeyecek kadar küçük olan ve bir yıldızın etrafında dolanan gök cismi” olarak Özne Belirtili nesne Zarf tümleci tanımlamaktadır.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t4_eskisehir|p36|q21",
+   "page": 36,
+   "n": 21,
+   "bbox": [
+    32.0,
+    613.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    36.0,
+    616.4,
+    49.3,
+    630.7
+   ],
+   "topic": "4. Tema: Birey ve Toplum",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "21. a) öykü b) Anı c) gezi yazısı d) deneme",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t4_eskisehir|p37|q22",
+   "page": 37,
+   "n": 22,
+   "bbox": [
+    30.0,
+    36.7,
+    420.7,
+    301.6
+   ],
+   "num": [
+    36.0,
+    43.7,
+    49.3,
+    58.0
+   ],
+   "topic": "4. Tema: Birey ve Toplum",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "22. 1. Bu dönem derslerde gösterdiği gayret ile tüm öğretmenlerin gözüne girdi. 2. Haftalardır beklediğim tenis maçını bu sefer izleyebildim. 3. En büyük hayalim Anadolu insanını anlatan bir roman yazmaktı. 4. Sınav notunu öğrendikten sonra gözleri ışıl ışıldı. 5. Babam çalıştığı kurumun en sevilen ve sayılan çalışanıydı.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t4_eskisehir|p37|q23",
+   "page": 37,
+   "n": 23,
+   "bbox": [
+    30.0,
+    318.0,
+    369.2,
+    568.9
+   ],
+   "num": [
+    36.0,
+    321.0,
+    49.3,
+    335.3
+   ],
+   "topic": "4. Tema: Birey ve Toplum",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "23. Yer Zarf Yüklem Özne Nesne Tamlayıcısı Tamlayıcısı     ",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t4_eskisehir|p37|q24",
+   "page": 37,
+   "n": 24,
+   "bbox": [
+    30.0,
+    575.7,
+    587.3,
+    775.7
+   ],
+   "num": [
+    36.0,
+    578.7,
+    49.3,
+    593.0
+   ],
+   "topic": "4. Tema: Birey ve Toplum",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "24. Y Y D D D D",
+   "answer": "",
+   "solved": false
+  }
+ ],
+ "answers_filled": true
+}

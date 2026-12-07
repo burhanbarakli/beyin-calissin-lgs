@@ -1,0 +1,1343 @@
+{
+ "book": {
+  "id": "lgs_tur_fasikul_t6_kahramanmaras",
+  "path": "kaynaklar/Turkce_Soru_Kitabim/03_Calisma_Fasikulleri/8_6_turk_kahramanmaras.pdf",
+  "exam": "LGS",
+  "subject": "tur",
+  "subject_name": "Türkçe",
+  "kind": "fasikul",
+  "kind_name": "Çalışma Fasikülü",
+  "unit": "6. Tema: Millî Kültürümüz",
+  "code": "",
+  "title": "6. Tema Çalışma Fasikülü (Kahramanmaras ÖDM)",
+  "level": "Öğretici",
+  "rank": 1
+ },
+ "pages": 26,
+ "key_pages": [
+  25
+ ],
+ "questions": [
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p2|q1",
+   "page": 2,
+   "n": 1,
+   "bbox": [
+    28.0,
+    48.5,
+    523.4,
+    163.4
+   ],
+   "num": [
+    34.0,
+    55.5,
+    42.0,
+    69.9
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "1. Aşağıda verilen bilgiler doğru ise cümlelerin başına “D” , yanlış ise “Y” yazınız. a) “Şarkılar bu akşam hüznü çağırıyor.” cümlesinden olayı, zamanı ve kahramanı tespit edebiliriz. b) “Doğum gününde çiçek gönderildi.” cümlesinde kahraman bellidir. c) “Kayak merkezinde büyük bir heyecan yaşadık.” cümlesinde yer, kayak merkezidir. ç) “Çocuk, alınan hediyeye çok sevinmişti.” cümlesinde zaman bellidir. d) “Kızımın avuçları ter içinde kalmıştı.” cümlesinde zaman unsuru yoktur.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p2|q2",
+   "page": 2,
+   "n": 2,
+   "bbox": [
+    29.5,
+    254.5,
+    566.8,
+    435.3
+   ],
+   "num": [
+    34.0,
+    257.5,
+    42.0,
+    271.8
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "OK&=^şağda=verilen=cümlelerde=hangi=söz=sanatının=olduğunu=alttaki=kutucuklara=sırasıyla=yazınızK=fK====dözüm=yaşı=değ=-rmen-=yürütürK==ffK===eırçın=b-r=fırtınayı=düşünüyordu=den-zK==fffK==_en=de=gördüm=güneş-n=doğarken=battığınıK==fsK==vollar=köyler-=saran=esk-m-ş=çerçevelerd-rK==fK==KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK=ffK==KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK=fffK==KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK=fsK==KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p2|q3",
+   "page": 2,
+   "n": 3,
+   "bbox": [
+    30.0,
+    514.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    34.0,
+    517.1,
+    42.0,
+    531.5
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "PK&=serilen=metinlerdeki=anlatımların=kaçıncı=kişi=ağzından=yapıldığını=noktalı=yerlere=yazınızK=fK=jet=6n=ffK=jet6n=l=her=şey=5n=mutlaka=b5r=5z=bırakacağına==_=5r=gün=okuldan=dönünce=avlumuza==5nanıyorduI=5zs5z=şey=olamazdıK=huşların==5k5=yaban=atının=bağlanmış=olduğunu==b5le=5z5=vardı=gökyüzündeI=sözcükler5n==gördümK=byerler5neI=koşumlarına==d5şteI=bakışların=yüzde=olduğu=g5b5K=bakılırsa=dağlardan=gel5yordu=atlarK=................................................==................................................=",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p3|q4",
+   "page": 3,
+   "n": 4,
+   "bbox": [
+    28.0,
+    49.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    34.0,
+    56.2,
+    42.0,
+    70.6
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "QK&=^şağıdaki=parçalarda=ağırlıklı=olarak=hangi=anlatım=biçimlerinin=kullanıldığını=ilgili=boşluklara=yazınızK=aF=höyden==5stasyona=g5den=yolI=er5yen=karlarla=d5z=boyu=çamurduK=İk5=mızrak=boyu=yükselen=güneşI=tarlaları=hâlâ=örten=karların=üzer5nde=pırıltılarla=ve=göz=kamaştırarak=yanıyor=fakat=yoldak5=p5s=su=b5r5k5nt5ler5ne=vurunca=donuk=sarı=b5r=renk=alıp=boğuluyorduK==KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK=bF=_=5r=sabah=gözler5m=tavandaI=daha=henüz=hava=kararmamışI=şıkır=şıkır=dışarısıK=ver=yatağında=yağmurun=ne=zaman=başlayacağı",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p4|q5",
+   "page": 4,
+   "n": 5,
+   "bbox": [
+    28.0,
+    48.5,
+    568.0,
+    304.0
+   ],
+   "num": [
+    34.0,
+    55.5,
+    42.0,
+    69.9
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "5. Aşağıda verilen atasözlerinden abartma sanatı olanların numaralarını öğrencinin önündeki kartlara sırasıyla yazınız. I. Ak akçe kara gün içindir. II. Alçak yerde yatma sel alır, yüksek yerde yatma yel alır. III. Ayağını yorganına göre uzat. IV. Kusursuz dost arayan dostsuz kalır. V. Doğru söyleyeni dokuz köyden kovarlar. VI. Tatlı dil yılanı deliğinden çıkarır. VII. Sütten ağzı yanan yoğurdu üfleyerek yer. VIII. Zararın neresinden dönülse kârdır.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p4|q6",
+   "page": 4,
+   "n": 6,
+   "bbox": [
+    30.0,
+    337.4,
+    563.0,
+    518.1
+   ],
+   "num": [
+    34.0,
+    340.4,
+    42.0,
+    354.7
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "6. Aşağıdaki cümlelerde boş bırakılan yerleri çerçeve içinde verilen ifadelerden uygun olanları ile doldurunuz. yalnız ne var ki ilk olarak özellikle çünkü oysaki a) Ben geziye gelirim ................................... doğayı çok seviyorum. b) Tarladan verim alamadık ................................... her şeyi yapmıştık. c) Oyunumuza katılabilirsin ................................... ebe sen olacaksın. ç) Toplantı yapacaktık ................................... yeterli katılım olmadı. d) Kalabalık bir ortama girince ................................... selam vermeliyiz.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p4|q7",
+   "page": 4,
+   "n": 7,
+   "bbox": [
+    30.0,
+    555.5,
+    587.3,
+    775.7
+   ],
+   "num": [
+    34.0,
+    558.5,
+    42.0,
+    572.8
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "7. Aşağıdaki cümlelerde boş bırakılan yerleri “devrik, neden-sonuç, amaç-sonuç, destan, isim, büyük harf, abartma ” ifadelerinden uygun olanları ile doldurunuz. a) “Savaş yüzünden köyde kimse kalmamıştı.” ifadesi .............................. anlamı taşır. b) Tabela, levha ve levha niteliğindeki yazılarda geçen kelimeler .............................. ile başlar. c) Toplumu etkileyen olayları, olağanüstü özelliklerle şiirsel anlatan yazı türüne .............................. denir. ç) “Bu yaşlı adam eskiden saat satıcısıydı.” cümlesi, yükleminin türüne göre .............................. cüml",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p5|q8",
+   "page": 5,
+   "n": 8,
+   "bbox": [
+    28.0,
+    48.5,
+    568.0,
+    465.9
+   ],
+   "num": [
+    34.0,
+    55.5,
+    42.0,
+    69.9
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "8. Aşağıda bazı atasözlerinin kelimeleri karışık olarak verilmiştir. Atasözlerinin ilk kelimeleri ipucu olarak numaralandırılmıştır. İlk kelimeleri numaralandırılmış olan atasözlerini tablodaki uygun kelimelerle tamamlayarak ilgili boşluklara sırasıyla yazınız. 1. Dağ barut 6. Taşıma oturur diye kalkan söyler başından dengine 9. Son çalar kılavuz pişmanlık 4. Dost duman 10. Mum değirmen eksik bir zararla dengi 8. Yalancının yüzüne 5. Görünen inanmamış dostun evi vermez etmez 7. Öfkeyle köy fayda durmaz 3. Davul istemez suyla 2. Ateşle dibine olmaz ışık yanmış ayıbını yerde kimse dönmez 1. Dağ ",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p5|q9",
+   "page": 5,
+   "n": 9,
+   "bbox": [
+    30.0,
+    503.4,
+    555.0,
+    557.8
+   ],
+   "num": [
+    34.0,
+    506.4,
+    42.0,
+    520.7
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "9. “Konser iki saat sonra başlayacak.” cümlesini olumsuz soru biçiminde yazınız. ......................................................................................................................................................",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p5|q10",
+   "page": 5,
+   "n": 10,
+   "bbox": [
+    30.0,
+    615.7,
+    587.3,
+    775.7
+   ],
+   "num": [
+    34.0,
+    618.7,
+    49.4,
+    633.0
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "10. Aşağıda verilen cümlelerin yükleminin yerine ve türüne göre hangi cümle çeşidi olduğunu tablodaki ilgili boşluklara yazınız. Cümleler Yükleminin Yerine Göre Yükleminin Türüne Göre a) Adam şehrin en iyi doktoruymuş. b) Sağlığına hiç dikkat etmiyor. c) Sen yok muydun dünkü sınavda? ç) Sokaklarda amaçsızca dolaştı. d) İstanbul’u dinliyorum gözlerim kapalı. e) Yüksek sese tahammül edemiyordu.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p6|q11",
+   "page": 6,
+   "n": 11,
+   "bbox": [
+    28.0,
+    48.5,
+    564.7,
+    188.4
+   ],
+   "num": [
+    34.0,
+    55.5,
+    49.0,
+    69.9
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "11. Aşağıdaki numaralanmış cümlelerle anlamlı bir paragraf oluşturmak için sıralama nasıl olmalıdır? I. Annesi Kuzey’i kucağına alarak sevdi, sakinleştirdi ve besledi. II. Ama acıktığı için birden ağlamaya başladı. III. Kuzey bebek güne neşe içinde başlamıştı. IV. Karnı doyan Kuzey, beşiğinde mışıl mışıl uykuya daldı. V. İlk önce oyuncaklarıyla oynayarak daha da neşelendi. .......................................................................................................................................................................................",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p6|q12",
+   "page": 6,
+   "n": 12,
+   "bbox": [
+    30.0,
+    273.6,
+    511.4,
+    396.1
+   ],
+   "num": [
+    34.0,
+    276.6,
+    48.1,
+    290.9
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "NOK&^şağıdaki=kelimeleri=alfabetik=sıraya=göre=ilgili=boşluklara=yazınızK=k=;rem;t====k;rp;k===k;br;t==kavak====kerp;ç",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p6|q13",
+   "page": 6,
+   "n": 13,
+   "bbox": [
+    30.0,
+    490.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    34.0,
+    493.4,
+    48.8,
+    507.7
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "13. Aşağıdaki kelime ve kelime grupları ile anlamlı ve kurallı bir cümle oluşturunuz. • nüfusun çokluğu • ölçülür • ile değil • bir ulusun büyüklüğü • akıllı ve erdemli kişilerin sayısıyla .......................................................................................................................................................................................",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p7|q14",
+   "page": 7,
+   "n": 14,
+   "bbox": [
+    28.0,
+    48.5,
+    565.3,
+    248.0
+   ],
+   "num": [
+    34.0,
+    55.5,
+    49.1,
+    69.9
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "14. Aşağıdaki cümlelerde yer alan “de” ve “ki” lerin yazımları doğru ise cümlelerin başına “D” , yanlış ise “Y” yazınız. a) Söylenenlere gelde inanma. b) O kadar şaşırdım ki ne diyeceğimi bilemedim. c) Biz de cebimizdeki paraları harcadık. ç) Kitapta ki kahramanlar hakkında bilgi veriyordu. d) İstediği telefonu da alamamış. e) Balkondaki çiçekler susuzluktan kurumuş. f) Bu konuda ki düşüncelerimi henüz söylemedim. g) Masada ki bardakları toplamamış. ğ) Okuduğu kitaplar da ona iyi geliyordu. h) Görülüyor ki bu tartışma hiç bitmeyecek.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p7|q15",
+   "page": 7,
+   "n": 15,
+   "bbox": [
+    30.0,
+    288.1,
+    531.4,
+    415.6
+   ],
+   "num": [
+    34.0,
+    291.1,
+    48.1,
+    305.4
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "NRK&^şağıda=karışık=olarak=verilen=kelimeleri=anlam=ilişkilerine=göre=ait=oldukları=kutucuklara=yerleştirinizK=●=fazla====●=6ht6yar===●=yapıt==●=gece===●=kır==●=eser==●=eks=6k===●=gündüz===●=kel=6me==●=sözcük===●=el===●=genç=========================bş=^nlamlı=wıt=^nlamlı=bş=pesl=6",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p7|q16",
+   "page": 7,
+   "n": 16,
+   "bbox": [
+    30.0,
+    534.5,
+    587.3,
+    775.7
+   ],
+   "num": [
+    34.0,
+    537.5,
+    48.6,
+    551.8
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "16. Aşağıda verilen ifadeler doğru ise ifadelerin başına “D” , yanlış ise “Y” yazınız. a) Bir kelimenin olumsuzu aynı zamanda onun zıttıdır. b) Sesleri aynı, anlamları farklı olan kelimeler eş seslidir. c) Konu, bir yazıda yazarın neyden bahsettiğidir. ç) Bir kelimenin yakın anlamı onun eş anlamı değildir. d) Bir kelimenin birden fazla anlama gelmesi çok anlamlılıktır. e) “Yar” kelimesi, eş sesli bir kelimedir.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p8|q17",
+   "page": 8,
+   "n": 17,
+   "bbox": [
+    28.0,
+    48.5,
+    587.3,
+    775.7
+   ],
+   "num": [
+    34.0,
+    55.5,
+    48.7,
+    69.9
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "17. Aşağıda verilen bilgilerden hareketle bulmacada gizlenen sözcükleri örnekteki gibi çiziniz. 1. “Altmışlı yaşlarında başında kasketi, elinde bastonuyla biri girdi içeri. Sırtındaki solmuş ceketi garibanlığını fazlasıyla anlatıyordu. Nasırlı elleri emektar bir köylü olduğunun işaretiydi.” parçasındaki ağır basan anlatım biçimidir. 2. “Misafirleri büyük bir neşeyle karşıladı.” cümlesinin nesnesine göre çatısıdır. 3. Mağlubiyet sözcüğünün anlamdaşıdır. 4. “Akşamları gelir incir kuşları.” cümlesinin yüklemidir. 5. Milletlerin hayatında büyük yankılar uyandırmış tarihî, toplumsal veya doğal olay",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p9|q18",
+   "page": 9,
+   "n": 18,
+   "bbox": [
+    28.0,
+    48.5,
+    587.3,
+    775.7
+   ],
+   "num": [
+    34.0,
+    55.5,
+    49.6,
+    69.9
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "18. Aşağıdaki tabloda verilen yabancı sözleri ve Türkçe karşılıklarını, Türk Dil Kurumunun Yabancı Sözlere Karşılıklar Kılavuzu ’ndan da yararlanarak Türkçe karşılıkların numaralarını yabancı sözlerin başlarındaki boşluklara yazarak eşleştiriniz. Yabancı Sözler Türkçe Karşılıkları ( ) Bariyer 1. Etyemez ( ) Biyografi 2. Eğilim ( ) Dizayn 3. En az ( ) İce tea 4. Engel ( ) Limit 5. İleti ( ) Mesaj 6. Öz geçmiş ( ) Minimum 7. Buzlu çay ( ) Sürpriz 8. Sınır ( ) Şoför 9. Sürücü ( ) Trend 10. Şaşırtı ( ) Vejetaryen 11. Tasarım 12. Zor",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p10|q19",
+   "page": 10,
+   "n": 19,
+   "bbox": [
+    25.2,
+    46.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    31.2,
+    53.4,
+    45.5,
+    67.7
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "19. Balık kılçığında verilen bilgilerden hareketle boşluklara istenilen özelliklere uygun cümleler yazınız. CÜMLE TÜRLERİ Yükleminin Türüne Göre Yükleminin Yerine Göre İsim Cümlesi Kurallı Cümle Fiil Cümlesi Devrik Cümle Anlamına Göre Yapısına Göre Olumlu Cümle İçinde Fiilimsi Bulunmayan Tek Yüklemli Cümle Olumsuz Cümle İçinde Fiilimsi Bulunan Tek Yüklemli Cümle Soru Cümlesi Virgül ya da Noktalı Virgülle Ayrılmış Birden Çok Yüklemli Cümle Bağlaçlarla Bağlanmış Birden Çok Yüklemli Cümle",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p11|q20",
+   "page": 11,
+   "n": 20,
+   "bbox": [
+    22.3,
+    46.4,
+    572.8,
+    211.6
+   ],
+   "num": [
+    28.3,
+    53.4,
+    41.6,
+    67.7
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "20. Bir eğitim ve teknoloji firması maddi durumu hiç de iç açıcı olmayan, daha önce bilgisayar ile tanışmamış bir Hint mahallesine bir bilgisayar bırakır. Sokağın ortasında duran bu bilgisayar ilk olarak çocukların ilgisini çeker. Sanılanın aksine çocuklar bilgisayarı sopayla dürtüp kaçmazlar. Birkaç hafta içinde mahallenin çocuklarının hepsi bilgisayarı keşfetmiş, parçalarına kendilerince isimler koymuş, oyunlar oynamaya başlamıştır bile! Verilen metinde hikâye unsurlarından hangisi yer almamaktadır? A) Zaman B) Yer C) Olay D) Kahraman",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p11|q21",
+   "page": 11,
+   "n": 21,
+   "bbox": [
+    24.3,
+    268.0,
+    572.8,
+    429.2
+   ],
+   "num": [
+    28.3,
+    271.0,
+    41.6,
+    285.4
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "21. Onur, yeni şeyler öğrendikçe mutlu olduğu için bilgi yüklü kitaplar okumayı tercih etmektedir. Amacı doğrudan bilgi almak olan Onur’un dikkatini sanatlı söyleyişler, benzetmeler, abartmalar pek çekmez. Konunun açık, anlaşılır bir şekilde anlatılması onun için daha önemlidir. Parçada verilen bilgilere göre Onur’un okuyacağı kitap, aşağıda verilen anlatım biçimlerinden hangisiyle yazılmalıdır? A) Öyküleyici B) Betimleyici C) Açıklayıcı D) Tartışmacı",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p11|q22",
+   "page": 11,
+   "n": 22,
+   "bbox": [
+    24.3,
+    485.7,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.3,
+    488.7,
+    41.6,
+    503.0
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "22. Tartışmacı anlatımda herhangi bir düşünceyi savunmak, okuyucuyu ya da dinleyiciyi bu düşünceye inandırmak amaçlanır. Buna göre aşağıdakilerden hangisi tartışmacı anlatımla yazılmıştır? A) Çocuk uykuya dalmamak için direniyordu ama göz kapaklarını aralamaya gücü yetmiyordu. Yarı uyur yarı uyanık hâlde konuşmalara kulak veriyordu. B) İnsanın yalnızlığını gideren yalnızca diğer insanlar mıdır? Kitaplar da insanların arkadaşları değil midir? Onlar sıkıntıyı yok eden en etkili ilaçlardır. Kendinizi bir kitabın kucağına bıraktığınızda o sizi alır götürür yeni ufuklara. Kitapların arasında sıkılm",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p12|q23",
+   "page": 12,
+   "n": 23,
+   "bbox": [
+    22.3,
+    46.4,
+    352.8,
+    239.6
+   ],
+   "num": [
+    28.3,
+    53.4,
+    41.6,
+    67.7
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "23. Penceremin perdesini, Havalandıran rüzgâr. Denizleri köpük köpük Dalgalandıran rüzgâr. Gir içeri usul usul, Beni bu dertten kurtar... Bu dizelerde aşağıdaki söz sanatlarından hangisi kullanılmıştır? A) Benzetme B) Konuşturma C) Kişileştirme D) Tezat",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p12|q24",
+   "page": 12,
+   "n": 24,
+   "bbox": [
+    24.3,
+    296.0,
+    519.6,
+    415.2
+   ],
+   "num": [
+    28.3,
+    299.0,
+    41.6,
+    313.4
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "24. Bütün yorgunluğuna, içindeki bütün karanlığa karşın yüreğine bir yerlerden bir ışık, bir aydınlık sızıyordu. Bu cümlede kullanılan söz sanatı aşağıdakilerden hangisidir? A) Abartma B) Benzetme C) Kişileştirme D) Tezat",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p12|q25",
+   "page": 12,
+   "n": 25,
+   "bbox": [
+    24.3,
+    471.7,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.3,
+    474.7,
+    42.8,
+    489.0
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "25. Aşağıdakilerin hangisinde anlatım, birinci kişi ağzından yapılmıştır? A) Denizin derinliklerinde yaşlı balık on iki bin çocuğu ve torununu başına toplamış onlara masal anlatıyordu: Bir zamanlar annesiyle ırmakta yaşayan küçük bir karabalık vardı. Bu ırmak dağdaki bir kayadan doğuyor ve vadinin tabanında akıyordu. B) Köyün ağası, yıllar evvel topraklarının çoğunu küçük parçalara bölüp köylülere satmış ama bu bağı kendisine saklamıştı. Ağanın köylülere sattığı topraklar hem çorak hem de engebeliydi, üstelik köylülerin topraklarını sulayabilecekleri bir su kaynağı da yoktu. C) Güneş bağın her",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p13|q26",
+   "page": 13,
+   "n": 26,
+   "bbox": [
+    22.3,
+    46.4,
+    572.8,
+    261.9
+   ],
+   "num": [
+    28.3,
+    53.4,
+    42.8,
+    67.7
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "26. Aşağıdakilerin hangisinde öyküleyici anlatım kullanılmıştır? A) Otların yeşil olması, denizin mavi olması, gökyüzünün bulutsuz olması pekâlâ bir meseledir. Kim demiş mesele değildir, diye? Ya yağmur yağsaydı? Ya otların yeşili mor ya denizin mavisi kırmızı olsaydı? B) Mevsim geçişlerinde rahatlamak ve iyi hissetmek için bitki çayları tercih edilir. Fakat bu bitki çaylarının faydalarının yanında zararları da vardır. Örneğin tansiyon hastalığı olan birinin kekik çayı içmesi tansiyonunun düşmesine neden olur. Bu nedenle rahatsızlığı olan kişilerin bu bitki çaylarını tüketmeden önce düşünmeler",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p13|q27",
+   "page": 13,
+   "n": 27,
+   "bbox": [
+    24.3,
+    318.4,
+    572.8,
+    507.5
+   ],
+   "num": [
+    28.3,
+    321.4,
+    41.6,
+    335.7
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "27. Kına, Orta Doğu’da ve Akdeniz ikliminin görüldüğü yerlerde yetişen kına ağacının yapraklarının kurutulması ile elde edilen bir tozdur. Bir miktar su katılarak macunsu bir kıvam hâline getirilen bu toz; çoğunlukla el, ayak ve saça sürülür. Buna “kına yakmak” da denir. Eski çağlardan beri özellikle kadınlar tarafından daha çok, süslenmek için kullanılmaktadır. Kınanın cilt hastalıklarının tedavisinde, ayak mantarının giderilmesinde ve ağız iltihaplarının kurutulmasında etkili olduğu bilinmektedir. Türk kültüründe kurban edilecek hayvanlara, asker adaylarına ve evlenecek çiftlere adanmış olma",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p13|q28",
+   "page": 13,
+   "n": 28,
+   "bbox": [
+    24.3,
+    558.3,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.3,
+    561.3,
+    41.6,
+    575.6
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "28. Avcı toplayıcılarda çocuklar ergenlik çağına kadar oyun oynar. Kendi iradelerine güvendikleri ve becerilerini izleme yeteneği kazandıklarında kendiliğinden ailelerine yiyecek temin etmeye başlarlar. Hiç kimse çocuklara ne yapması gerektiğini söylemez. Ne yiyeceklerine ve ne zaman yatacaklarına karışmaz. Akşamları uykuları gelene dek ateşin etrafında herkesle birlikte oturabilirler. Büyükleri izlemelerine ve onları izlerken yine oyun oynamalarına izin verilir. Avcı toplayıcı kültürün çocukları; ebeveynin gözetiminden uzak, arkadaşları ile birlikte birçok şeyi deneme fırsatı bulur. Doğayı ok",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p14|q29",
+   "page": 14,
+   "n": 29,
+   "bbox": [
+    21.6,
+    45.7,
+    573.7,
+    222.0
+   ],
+   "num": [
+    27.6,
+    52.7,
+    40.9,
+    67.0
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "29. 1916-1987 yılları arasında yaşamış ünlü eleştiri ve çeviri yazarı Cemil Meriç, Cumhuriyet Dönemi’nin en önde gelen düşünürlerindendir. İlkokul öğretmenliği, nahiye müdürlüğü ve Tercüme Kalemi’nde reis muavinliği yapmıştır. Kırk Ambar ile Türkiye Millî Kültür Vakfı, Kültürden İrfana ile Türkiye Yazarlar Birliği ödüllerini kazanmıştır. Günlükleri Jurnal adlı eserinde vücut bulmuştur. Denemelerinde dilin bir milletin özü olduğunu savunmuş, sansüre ve yozlaşmaya şiddetle karşı çıkmıştır. Bu parçada Cemil Meriç ile ilgili aşağıdakilerden hangisine değinilmemiştir? A) Hangi türlerde yazdığına B)",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p14|q30",
+   "page": 14,
+   "n": 30,
+   "bbox": [
+    23.6,
+    278.5,
+    573.7,
+    495.6
+   ],
+   "num": [
+    27.6,
+    281.5,
+    40.9,
+    295.8
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "30. Kalp, vücudumuz için hayati öneme sahip bir organımızdır. Kalbimiz dört odacıktan oluşur. Kalbin kapakları tek yöne açılan kapılar gibi kanın dört odacıkta akışını sürekli kontrol etmektedir. Vücudumuza gerekli besin maddelerini ve oksijeni sağlayan kanı, dolaşım sistemimiz içinde hareket ettiren çok dayanıklı kas grubundan oluşan bir pompa görevindedir. Göğsümüzün ortasında göğüs kemiğinin hemen altında yer almaktadır. Koşma veya tırmanma gibi daha fazla fiziksel güç gerektiren durumlarla, heyecan ve kaygı gibi ruhsal durumlarda kalbimizin daha kuvvetli ve daha hızlı attığını hissederiz. ",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p14|q31",
+   "page": 14,
+   "n": 31,
+   "bbox": [
+    23.6,
+    552.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    27.6,
+    555.1,
+    40.9,
+    569.4
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "31. Bir zamanlar Aslantepe’de kızı ile birlikte yaşayan fakir bir kadın varmış. Kızın güzelliği dillere destanmış. Söylentiye göre civarda yaşayan kralın oğlu, kızın güzelliğini duyar ve görmeden kıza âşık olur. Babasını da kandırarak kızı istemeye elçi gönderir. Kız annesine sormadan “Evet.” der. Oysa annesinin hiç gönlü yoktur kızını vermeye. Günlerce düğünler yapılır, şerbetler içilir ve nihayet kızı almaya bir alay gelir. Gelini alıp yola koyulurlar. Kayaların bulunduğu yere gelince alay durur. Çünkü gelin, annesinin evinde oklavasını unutmuştur. İki atlı süratle oklavayı almaya gider. Yaş",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p15|q32",
+   "page": 15,
+   "n": 32,
+   "bbox": [
+    28.0,
+    49.8,
+    483.3,
+    411.0
+   ],
+   "num": [
+    34.0,
+    56.8,
+    47.3,
+    71.2
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "32. DİŞ SAĞLIĞINI ÖNEMSEMİYORUZ Kişi Başına Düşen Diş Macunu İsveç’te bir kişi yılda 2,5 diş fırçası kullanıyor. Tüketimi (Yıllık) İngiltere’de bir kişi yılda 2,4 diş fırçası kullanıyor. Türkiye 100 gram İtalya 270 gram Türkiye ’de dört kişi yılda 1 diş fırçası kullanıyor. İspanya 155 gram Türkiye ’de Nüfusun Dişlerini Fırçalama Sıklığı (Yüzde) Ara sıra 40 Günde 2-3 kez 26 Türkiye ’de hanelerin sadece yüzde 50 ’si diş macunu kullanıyor. Gelişmiş ülkelerde yılda ortalama 2 kez diş hekimine gidiliyor. Türkiye ’de nüfusun yüzde 10 ’u diş hekimine hiç gitmiyor. Bu bilgilerden hareketle aşağıdakile",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p15|q33",
+   "page": 15,
+   "n": 33,
+   "bbox": [
+    30.0,
+    489.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    34.0,
+    492.2,
+    47.3,
+    506.5
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "33. (1) Öğretmen derste öğrencilerine cümlede anlam konusunu anlatıyordu. (2) Bir süre sonra kuş, pencereden uçup gidince öğretmen ve öğrenciler derse kaldıkları yerden devam ettiler. (3) Sınıfın penceresinden içeri giren bir kuş herkesin dikkatini dağıtmıştı. (4) Öğretmen, öğrencilere sakin bir şekilde bütün pencereleri açmalarını söyledi ve sessizce beklemeye başladılar. (5) Herkes dikkatli bir şekilde öğretmeni dinlemekteydi. Numaralanmış cümleler anlamlı bir bütün oluşturacak biçimde sıralandığında hangileri yer değiştirmelidir? A) 1 - 2 B) 2 - 4 C) 2 - 5 D) 3 - 5",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p16|q34",
+   "page": 16,
+   "n": 34,
+   "bbox": [
+    28.0,
+    49.2,
+    475.1,
+    152.7
+   ],
+   "num": [
+    34.0,
+    56.2,
+    47.3,
+    70.6
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "34. “Ama” sözü, aşağıdaki cümlelerin hangisinde olumsuz bir durumu olumluya çevirmiştir? A) Cevizler çok büyüktü ama çoğunun içleri boştu. B) Yüzü hiç gülmüyordu ama bizi sevdiğini biliyorduk. C) Güneş güzel görünüyordu ama hava yine de soğuktu. D) Yarışmayı kazandı ama ödülünü hâlâ alamamış.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p16|q35",
+   "page": 16,
+   "n": 35,
+   "bbox": [
+    30.0,
+    203.5,
+    568.0,
+    378.7
+   ],
+   "num": [
+    34.0,
+    206.5,
+    47.3,
+    220.8
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "35. Sümbüller, menekşeler, papatyalar... Neler neler yapmıştı bu teknede! Hepsinin yeri farklıydı onun için ama ille de battal ebru... Renk renk boyaları birbiri üstüne atarken yıllarca gönlünde tuttuğu tüm duyguları aktarıyordu teknenin üzerine. Fırçayı vuruşundaki ahenk, ustalığıyla birleştiğinde tüm gizli duyguları suyun üzerinde bir anda görünür oluyordu. Kâğıdı tekneye yatırdı. Elini, okşar gibi gezdirdi kâğıtta. Nefesini tuttu ve kâğıdı köşesinden kaldırmaya başladı. Kalbi hızlı hızlı atıyordu. Bu parçada geçen altı çizili sözcüklerden hangisi geçiş ve bağlantı ifadesidir? A) ama B) tüm ",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p16|q36",
+   "page": 16,
+   "n": 36,
+   "bbox": [
+    30.0,
+    435.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    34.0,
+    438.1,
+    47.3,
+    452.5
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "36. Kasaba, bağlık bahçelik bir yerdi. (I) Portakal, limon, turunç bahçelerinin içinde düzgün, çok güzel, beyaz badanalı evler vardı. (II) Güzel camisi, ince mimarisi sülün gibiydi. (III) Büyük bir alanı, yeni yapılmış çarşısı, çakıl taşları döşenmiş caddeleri düzgündü. (IV) Ne var ki kasaba halkının hayata bakış açıları çok olumsuzdu. Numaralanmış cümlelerin hangisiyle parçada anlatılanların yönü değişmiştir? A) I B) II C) III D) IV",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p17|q37",
+   "page": 17,
+   "n": 37,
+   "bbox": [
+    28.0,
+    48.5,
+    568.0,
+    213.7
+   ],
+   "num": [
+    34.0,
+    55.5,
+    47.3,
+    69.9
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "37. Saatine baktı, telaşlandı. Akşama az kalmıştı. Buna rağmen yapılacak çok iş vardı. Daha tatlı yapacak, kapının önünü sulayacak, bahçeden biraz çiçek toplayacaktı. İki kilo elmayı rendeledi. Fırın tepsisini yağlayıp bolca şeker serpti. Rendelenmiş elmaları malzemelerle karıştırdı. Tepsideki şekerin üstüne yaydı. Kızarmasını beklediği eti fırından çıkardı, elmayı fırına attı. Bu parçanın anlatımı ile ilgili aşağıdakilerden hangisi söylenemez? A) Koşul cümlesine yer verilmiştir. B) Anlatım 3. kişi ağzından yapılmıştır. C) Geçiş ve bağlantı ifadesi kullanılmıştır. D) Öyküleme anlatım biçimi ku",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p17|q38",
+   "page": 17,
+   "n": 38,
+   "bbox": [
+    30.0,
+    270.2,
+    568.0,
+    431.3
+   ],
+   "num": [
+    34.0,
+    273.2,
+    47.3,
+    287.5
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "38. Yine bir eskiye özlemdir gidiyor. Yeniye kötü kötü bakıyorlar; mana yokmuş, güzel değilmiş, düşünmekten, çalışmaktan kaçınan kimselerin ne yaptıklarını bilmeden ortaya attıkları şeylermiş. Geçmişin büyük eserlerini inceleyip de onlardan örnek almalıymışız ---- asıl, yeni zordur. Bunun ---- alışkanlıklarımızı aşmak, dikkatimizi işletmek gerekir; ---- ne eskiyi ne de yeniyi okuyoruz. Bu da ayrı bir konu. Bu parçada boş bırakılan yerlere aşağıdaki geçiş ve bağlantı ifadelerinden hangileri sırasıyla getirilmelidir? A) sonuçta - rağmen - oysaki B) oysaki - için - ne var ki C) artık - lakin - çü",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p17|q39",
+   "page": 17,
+   "n": 39,
+   "bbox": [
+    30.0,
+    482.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    34.0,
+    485.1,
+    47.3,
+    499.4
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "39. Edebiyat, kişinin duygu ve düşüncelerini kendine özgü bir dil kullanarak estetik kurallar çerçevesinde yazılı veya sözlü olarak dile getirmesidir. Edebiyatın da bir yöntemi olduğundan o da bir bilimdir. Edebiyat bir bilimin yapması gereken anlama, yorumlama, değerlendirme, benzerleriyle karşılaştırma, yerleştirme basamaklarını yaptığı için bir bilimdir. Bu metne en uygun başlık aşağıdakilerden hangisidir? A) Düşünce ve Edebiyat B) Edebiyat Nedir? C) Edebiyatın Önemi D) Bilim ve Edebiyat",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p18|q40",
+   "page": 18,
+   "n": 40,
+   "bbox": [
+    28.0,
+    48.5,
+    587.3,
+    775.7
+   ],
+   "num": [
+    34.0,
+    55.5,
+    47.3,
+    69.9
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "40. Yeni bir ev sahibi olmak isteyen Fatma ve Hasan çiftinin istedikleri ev ile ilgili bilgiler şunlardır: • Evimiz 3 oda 1 salon olmalıdır. • Giriş kapısı doğuya, oturma odası ve salon güneye bakmalıdır. • İki banyosu bulunmalı, salon ile yatak odası arasında çocuk odası olmalıdır. • Mutfak ile oturma odasından balkona çıkılabilmelidir. • Tuvalet ile mutfak yan yana olmamalıdır. Buna göre Fatma ve Hasan çiftinin aşağıdaki planlardan hangisine ait evi alması beklenir? A) B) Banyo Balkon Yatak Odası Tuvalet Oturma Mutfak Odası Çocuk Odası Banyo Salon Giriş Giriş Salon Çocuk Odası Banyo Oturma M",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p19|q41",
+   "page": 19,
+   "n": 41,
+   "bbox": [
+    28.9,
+    47.8,
+    458.6,
+    443.3
+   ],
+   "num": [
+    35.0,
+    54.8,
+    48.2,
+    69.2
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "41. . . . . Bu görselde verilenlerden hareketle aşağıdaki yargılardan hangisine ulaşılamaz? A) Türkiye’nin, UNESCO Dünya Miras Listesi’nde kayıtlı birden fazla eseri vardır. B) Göbeklitepe, Dünya’da turistlerin en fazla ziyaret ettiği yerler arasında ilk sıradadır. C) Göbeklitepe’de, yaklaşık 12 bin yıl öncesine ait olduğu belirtilen insan heykelleri vardır. D) 1963 yılından önce Şanlıurfa’da Göbeklitepe’nin varlığı bilinmiyordu.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p19|q42",
+   "page": 19,
+   "n": 42,
+   "bbox": [
+    30.9,
+    514.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    34.9,
+    517.2,
+    48.2,
+    531.5
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "42. İki kişi ve on altışar paylaştırılmak üzere toplam otuz iki taşla oynanan oyunda oyuncular önlerine karşılıklı dörder çukur kazar ve her çukurun içine dört taş yerleştirir. Kura ile seçilen oyuncu, oyuna başlamaya hak kazanır. Başlayan oyuncu kendine ait çukurlardan dört taş alır. İstediği çukurdan başlayarak sırayla her çukura birer taş koyar. Diğer oyuncu da aynı eylemi tekrarlar. Bu taş yerleştirme esnasında kendi çukurunda bir taş bırakmayı başaran oyuncu, karşısındaki diğer oyuncunun çukurundaki bütün taşları almaya hak kazanır. Rakibin taşlarını toplamayı başaran oyuncu kazanır. Bu p",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p20|q43",
+   "page": 20,
+   "n": 43,
+   "bbox": [
+    28.0,
+    47.8,
+    568.0,
+    392.3
+   ],
+   "num": [
+    34.0,
+    54.8,
+    47.3,
+    69.2
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "43. Braille alfabesi, görme engelli kişilerin okuyup yazması için kullanılan kabartma yazı biçimidir. Koyu noktalar kabartma yapılan yerleri göstermektedir. Görme engelli kişiler, parmakları yardımıyla kabartmaları hissederek okuma yapabilmektedirler. Aşağıda görme engelliler için tasarlanmış Braille alfabesi verilmiştir. BRAILLE ALFABESİ BRAILLE ALFABESİ BRAILLE ALFABESİ BRAILLE ALFABESİ A B C Ç D E F G Ğ H I İ J K L M N O Ö P R S Ş T U Ü V Y Z Bu bilgilerden hareketle aşağıdakilerden hangisi “karma, kerem ve kemer” sözcüklerinden herhangi birinin Braille alfabesine göre yazımı değildir? A) B",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p20|q44",
+   "page": 20,
+   "n": 44,
+   "bbox": [
+    30.0,
+    456.5,
+    494.6,
+    556.0
+   ],
+   "num": [
+    34.0,
+    459.5,
+    47.3,
+    473.8
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "44. “Unutmak” sözcüğü aşağıdaki cümlelerin hangisinde “hatırlamamak” anlamında kullanılmıştır? A) Çocuğu arabada mı unutmuşlar? B) Yıllardır bildiğim tarifi unuttum. C) Yersiz davranışlarınızı çoktan unuttum. D) İyiliğinizi ömür boyu unutmayacağım.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p20|q45",
+   "page": 20,
+   "n": 45,
+   "bbox": [
+    30.0,
+    621.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    34.0,
+    624.2,
+    48.6,
+    638.5
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "45. Aşağıdaki cümlelerin hangisinde karşıt (zıt) anlamlı kelimeler bir arada kullanılmamıştır? A) Ağlarım hatıra geldikçe gülüştüklerimiz. B) İrili ufaklı taşlar arasından ilerliyorduk. C) Bir severim, bir sevmem yersiz duygularımı. D) İncecik elleriyle kavramıştı kalın sopasını.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p21|q46",
+   "page": 21,
+   "n": 46,
+   "bbox": [
+    28.0,
+    46.4,
+    311.2,
+    211.6
+   ],
+   "num": [
+    34.0,
+    53.4,
+    47.3,
+    67.7
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "46. Tarihin dilinden düşmez bu destan Nehirler gazidir, dağlar kahraman Her taşı bir yakut olan bu vatan Can verme sırrına erenlerindir Bu dizelerin ana duygusu aşağıdakilerden hangisidir? A) Vatan sevgisi B) Karamsarlık C) Memleket özlemi D) Ölüm korkusu",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p21|q47",
+   "page": 21,
+   "n": 47,
+   "bbox": [
+    30.0,
+    289.8,
+    431.9,
+    408.9
+   ],
+   "num": [
+    34.0,
+    292.8,
+    47.3,
+    307.1
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "47. Bir zaman sonra sen de hüzünle bakacaksın maziye. Bu cümledeki altı çizili kelimenin eş anlamlısı aşağıdakilerin hangisinde vardır? A) Güzel günler, geçmişini unutmayanların olacaktır. B) Gelecek bizim, ufuk bizim, yol bizimdir artık. C) Boşa geçen zamanlarımı hüzünle hatırlarım. D) Hatırlar mısın kırlarda koştuğumuz günleri?",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p21|q48",
+   "page": 21,
+   "n": 48,
+   "bbox": [
+    30.0,
+    492.8,
+    587.3,
+    775.7
+   ],
+   "num": [
+    34.0,
+    495.8,
+    47.3,
+    510.1
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "48. Bu oda, eski Ankara evlerinin süslemeli odalarından alınan bir ilhamla yapılmalıdır. Eski Türk süsleme sanatının gayet ince desenli örnekleri vardır. Fakat benim istediğim onların taklidi değildir. Ankara evlerindeki süsleme daha sade ve daha başka renklerdedir. Kısacası bu oda, Ankara evleri gibi ---- ve benzersiz olmalıdır. Bu parçada boş bırakılan yere aşağıdakilerden hangisi getirilmelidir? A) özgü B) özellikli C) özel D) özgün",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p22|q49",
+   "page": 22,
+   "n": 49,
+   "bbox": [
+    28.0,
+    48.5,
+    568.0,
+    227.7
+   ],
+   "num": [
+    34.0,
+    55.5,
+    47.3,
+    69.9
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "49. Kitabı yazmaya başladığımda hiç fantastik roman okumamıştım. Kitabı tamamladıktan sonra kendimi geliştirmek için Harry Potter ’ı okumaya başladım. Tüm seriyi okudum ama hiç beğenmedim. Cadılar, büyücüler gibi defalarca işlenmiş konulardan bahsettiği için çok sıradan ve tatsız geldi bana. Yeni bir fantastik romanda zihinde yeni oluşturulmuş, yepyeni unsurlar yer almalı. Benim kitabımda da cadılar, büyücüler var ama onları bildiğimiz hâlleriyle yansıtmadım. Onlara yeni bedenler kazandırdım. Bu parçadaki altı çizili sözle anlatılmak istenen aşağıdakilerden hangisidir? A) Hiç bilinmeyen yepyen",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p22|q50",
+   "page": 22,
+   "n": 50,
+   "bbox": [
+    30.0,
+    298.6,
+    568.1,
+    459.7
+   ],
+   "num": [
+    34.0,
+    301.6,
+    47.3,
+    315.9
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "50. I. Bir şeyi kapalı durumdan açık duruma getirmek II. Sıkılganlığını, utangaçlığını gidermek III. Birbirinden uzaklaştırmak “Açmak” sözcüğü aşağıdaki cümlelerin hangisinde numaralanmış anlamlarından herhangi biriyle kullanılmamıştır? A) Pencereyi açarak odayı havalandırdık. B) Kardeşini kursa yazdırarak onu biraz açmak istiyordu. C) Burası beni açmadı, bir daha gelmeyelim. D) Kollarını iki yana açarak yolun ortasında durdu.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p22|q51",
+   "page": 22,
+   "n": 51,
+   "bbox": [
+    30.0,
+    516.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    34.0,
+    519.2,
+    47.3,
+    533.5
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "51. (I) Gülizar, kendilerini yetiştirip başarılı insanlar olmaları için çabalayan öğretmenine gün geçtikçe daha çok alışıyordu. (II) Okumaya başladığı gün dün gibi aklındaydı. (III) Hele sınıfta ilk okuyan kişinin kendisi olup da öğretmeninin onu bir kitapla ödüllendirişini hiç unutmuyordu. (IV) Birdenbire okumaya başlamıştı. Numaralanmış cümlelerin hangisinde aşamalı bir durum söz konusudur? A) I B) II C) III D) IV",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p23|q52",
+   "page": 23,
+   "n": 52,
+   "bbox": [
+    28.0,
+    48.5,
+    337.3,
+    152.0
+   ],
+   "num": [
+    34.0,
+    55.5,
+    49.0,
+    69.9
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "52. Aşağıdakilerden hangisi “devrik, olumlu bir isim” cümlesidir? A) Yağmur suları trafiği yine aksattı. B) Mahsur kalan araçlar vardır muhakkak. C) Türkiye’de yağışlı hava hâkim değildir. D) Yollar kesin örtülmüştür çamur tabakasıyla.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p23|q53",
+   "page": 23,
+   "n": 53,
+   "bbox": [
+    30.0,
+    222.9,
+    426.8,
+    322.4
+   ],
+   "num": [
+    34.0,
+    225.9,
+    48.9,
+    240.2
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "53. Aşağıdaki cümlelerden hangisi yükleminin türüne göre diğerlerinden farklıdır? A) Oyun, çocuklar için çok ciddi bir iştir. B) Oynayan çocuk, canlılığın ve sevincin sembolüdür. C) Oyun bitince şah da piyon da aynı kutuya konur. D) İyi bir oyunun son söze ihtiyacı yoktur.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p23|q54",
+   "page": 23,
+   "n": 54,
+   "bbox": [
+    30.0,
+    393.2,
+    494.0,
+    492.7
+   ],
+   "num": [
+    34.0,
+    396.2,
+    48.5,
+    410.6
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "54. Aşağıdaki cümlelerden hangisinin özne-yüklem ilişkisine göre çatı özelliği yanlış verilmiştir? A) Dünyanın en lezzetli dondurması Kahramanmaraş’ta üretilmektedir. (Edilgen) B) Malatya kayısısı yabancı ülkelerde de yapılan fuarlarda tanıtılıyor. (Etken) C) Karadeniz’in yaylalarında yayla evi yapımı günden güne artıyor. (Etken) D) Mardin’in tarihî evleri Vakıflar Müdürlüğü tarafından onarıldı. (Edilgen)",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_kahramanmaras|p23|q55",
+   "page": 23,
+   "n": 55,
+   "bbox": [
+    30.0,
+    563.6,
+    587.3,
+    775.7
+   ],
+   "num": [
+    34.0,
+    566.6,
+    48.7,
+    580.9
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "55. Aşağıdaki cümlelerin hangisi nesne-yüklem ilişkisi bakımından diğerlerinden farklıdır? A) Hayatın basamaklarını birer birer çıktığınızda kendinize ve insanlara karşı daha duyarlı olursunuz. B) “Gülerseniz dünya güler, ağlarsanız yalnız ağlarsınız.” sözünü hatırlatınca konuşmaktan vazgeçtim. C) Kültürel değerlerimizin araştırılıp gelecek kuşaklara aktarılması için gerekli çalışmalar yapılmalı. D) Bana çocukken verdikleriniz yanında benden istediklerinizin çok olmadığını şimdi daha iyi anlıyorum.",
+   "answer": "",
+   "solved": false
+  }
+ ],
+ "answers_filled": true
+}

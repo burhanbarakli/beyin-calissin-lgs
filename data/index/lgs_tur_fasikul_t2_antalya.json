@@ -1,0 +1,527 @@
+{
+ "book": {
+  "id": "lgs_tur_fasikul_t2_antalya",
+  "path": "kaynaklar/Turkce_Soru_Kitabim/03_Calisma_Fasikulleri/8_2_turk_antalya.pdf",
+  "exam": "LGS",
+  "subject": "tur",
+  "subject_name": "Türkçe",
+  "kind": "fasikul",
+  "kind_name": "Çalışma Fasikülü",
+  "unit": "2. Tema: Millî Mücadele ve Atatürk",
+  "code": "",
+  "title": "2. Tema Çalışma Fasikülü (Antalya ÖDM)",
+  "level": "Öğretici",
+  "rank": 1
+ },
+ "pages": 25,
+ "key_pages": [
+  24
+ ],
+ "questions": [
+  {
+   "qid": "lgs_tur_fasikul_t2_antalya|p3|q1",
+   "page": 3,
+   "n": 1,
+   "bbox": [
+    22.3,
+    61.5,
+    570.9,
+    324.0
+   ],
+   "num": [
+    28.3,
+    68.5,
+    36.3,
+    82.8
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "1. Gerçek anlam, bir kelimenin aklımıza ilk gelen anlamıdır. Bir ilgi veya benzetme sonucu kelimenin gerçek anlamından tamamen uzaklaşarak kazandığı yeni anlamlara mecaz anlam denir. Bir kelimenin bilim, sanat, spor ya da meslek alanına özgü kazandığı anlama terim anlam adı verilir. Bu bilgilere göre aşağıdaki ifadelerden doğru olanların başına (D), yanlış olanların başına (Y) yazınız. .............. \"Gözlüğünü kaldırıp sinirli sinirli bana baktı.\" cümlesinde \"baktı\" sözcüğü mecaz anlamda kullanılmıştır. .............. \"Atatürk, bilgisizliği kısa yoldan çözmek için birçok yenilik yaptı.\" cümle",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_antalya|p3|q2",
+   "page": 3,
+   "n": 2,
+   "bbox": [
+    24.3,
+    339.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.3,
+    342.4,
+    36.3,
+    356.7
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "2. İlk hedef olarak Alçıtepe seçilmişti. Bu tepeyi ele geçirmek istiyorlardı. Serçetepe, Kanlısırt ve Türk ordularının tek ikmal yolu olan Şarapnel Vadisi, hem bizim açımızdan hem de düşman açısından son derece önemliydi. Her iki taraf da buralara sahip olmak istiyordu. Zaman zaman her iki tarafın birlikleri birbirlerine birkaç metre mesafeye kadar yaklaştılar. Her iki taraftan da büyük zayiat verildi.Özellikle İngiliz ve Fransız zayiatı, komutanlara,\"Yeni takviyeler gelmezse burada tutunamayacağız.\" diye feryat ettirecek kadar ağırdı. 27 Nisan 1915 günü saat 16.00 sıralarında, donanmanın ateş",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_antalya|p4|q3",
+   "page": 4,
+   "n": 3,
+   "bbox": [
+    22.3,
+    32.2,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.3,
+    39.2,
+    36.3,
+    53.6
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "PK&=^şağıdaki=deyimleri=anlamlarıyla=eşleştirinizK=aK&= =hulp=takmak=KKKKKKKK=Çok=tatlı=konuşmak==hendisinden=üstün=birinin=çıkmasıyla==bK&= =^ğzı=kulaklarına=varmak=KKKKKKKK=gözden=düşmek==cK&= =^lıcı=gözüyle=bakmak=KKKKKKKK=dideriniI=gelirine=uydurmak=dK&= =^ğzından=bal=damlamak=KKKKKKKK=biriniI=duyarlı=olduğu=bir=konuda=kızdırmak=eK&= =_aklayı=ağzından=çıkarmak=KKKKKKKK=Çok=korkmak== =^yağını=yorganına=göre==fK&=KKKKKKKK=bski=değeri=kalmamak=uzatmak=gK&= =aamarına=basmak=KKKKKKKK=İnceden=inceye=gözden=geçirmek=açık=söylemekten=kaçındığı=bir=sorunu==hK&= =dözden=düşmek=KKKKKKKK=sonunda=açıkl",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_antalya|p5|q4",
+   "page": 5,
+   "n": 4,
+   "bbox": [
+    22.3,
+    32.2,
+    573.7,
+    407.1
+   ],
+   "num": [
+    28.3,
+    39.2,
+    36.3,
+    53.6
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "4. Kar ışığında epeyce ilerledikten sonra, evler görünmeye başladı. Tek tük insanlar gördü evlerinden çıkan. Ciğerlerinin sıcağını ağızlarından vere vere yürüyorlardı. Onlar da erkenciydiler. Erken kalkmayana ekmek yoktu. O hep erken kalkardı. Askerlikte alışmış, bir daha hiç bozmamıştı. Yatsı vaktiyle yatar, güneşten önce kalkardı. Dükkânlar kapalıydı. O saatte sadece fırıncılar çalışıyordu. Buram buram ekmek kokuyordu içinden geçtiği çarşı meydanı. Kar dinmişti. Hava aydınlanmaya meylediyordu ama daha vardı. Şimdi gece desen değil, sabah desen değildi ama ayaz keskindi. Gözlerini kapatarak y",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_antalya|p5|q5",
+   "page": 5,
+   "n": 5,
+   "bbox": [
+    24.3,
+    439.8,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.3,
+    445.0,
+    36.3,
+    459.3
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "5. Sıfat-fiilin nitelediği isim düşer ve sıfat-fiil tek başına kullanılırsa buna \"adlaşmış sıfat-fiil\" denir. Aşağıdaki cümlelerde fiilimsiler yer almaktadır. Bu fiilimsilerden adlaşmış sıfat-fiil olanları boşluklara yazınız. Kaybettiklerimi hatırladıkça üzülüyorum. Gelecekte bunları düşünüp düşünüp güleriz artık. İnsan sevdiğine naz yaparmış. Pazarda bir sürü tanıdık gördüm. Okulun koridorunda bağıran bendim.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_antalya|p6|q6",
+   "page": 6,
+   "n": 6,
+   "bbox": [
+    22.3,
+    32.2,
+    563.3,
+    343.4
+   ],
+   "num": [
+    28.3,
+    39.2,
+    36.3,
+    53.6
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "6. Aşağıdaki cümlelerde sıfat-fiil varsa \"V\"yi, yoksa \"Y\"yi takip ederek doğru çıkışı bulunuz. Dışarıda içimizi huzurla dolduran bir bahar havası vardı. V Y Düşündüklerini hemen söylerdi. Aramadan hiçbir zaman uyanmazdı. V Y V Y Makası tutuşundan Kaybolan resmini Eve gelir gelmez Teyzem bana uçan acemi olduğu yıllar sonra buldu. ağlamaya başladı. balon aldı. belliydi. V Y V Y V Y V Y 1. çıkış 2. çıkış 3. çıkış 4. çıkış 5. çıkış 6. çıkış 7. çıkış 8. çıkış",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_antalya|p6|q7",
+   "page": 6,
+   "n": 7,
+   "bbox": [
+    24.3,
+    416.3,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.3,
+    419.3,
+    36.3,
+    433.6
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "7. Aşağıda verilen \"geçiş ve bağlantı\" ifadelerini cümlelerdeki anlamlarına göre uygun boşluklara yerleştiriniz. başka bir deyişle ilk olarak özellikle son olarak kısaca böylece 1) Mustafa Kemal Atatürk Samsun’a çıktıktan sonra düşüncesini ................................... Amasya Genelgesi ile halka duyurdu. 2) Atatürk, 1928 sonrası tarih programları ve ders kitapları sorunu üzerine .................. eğilmişti. 3) Programımızda ....................................... okul korosu cumhuriyet şarkılarıyla sizlerle olacak. 4) Başkomutanlık yasası meclisten oy birliğiyle geçti ..................",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_antalya|p7|q8",
+   "page": 7,
+   "n": 8,
+   "bbox": [
+    22.3,
+    45.5,
+    571.4,
+    320.8
+   ],
+   "num": [
+    28.3,
+    52.5,
+    36.3,
+    66.9
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "Geçiş ve bağlantı ifadeleri; düşüncenin yönünü değiştiren, destekleyici, açıklayıcı, özetleyen, sonuç bildiren 8. ifadelerdir. Aynı zamanda cümleler içinde bağlayıcı özelliğe sahiptir. Bu açıklamaya göre aşağıdaki ifadeleri anlamına uygun olarak boşluklara yerleştiriniz. oysaki başka bir deyişle özellikle böylece ilk olarak ancak son olarak 1) Ödevimi bitirdim ........................................... kontrol etmem gerek. 2) İşe .......................................... mutfağı temizleyerek başladım. 3) Yer tamlayıcısı ....................................... dolaylı tümleç konusunu işledik.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_antalya|p7|q9",
+   "page": 7,
+   "n": 9,
+   "bbox": [
+    24.3,
+    399.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.3,
+    402.1,
+    36.3,
+    416.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "9. Aşağıda verilen tanılayıcı dallanmış ağaç şeması doğru tamamlandığında hangi seçeneğe ulaşılır? Ülkemiz bu yıl turizmde tüm zamanların döviz rekorunu kırdı. Benzetme Cümlesi Karşılaştırma Cümlesi Yazarın bu kitabı Anadolu köylüsünü Yazarın etkileyici bir üslubu var. anlatıyor. Amaç-sonuç Öznel cümle Nesnel cümle Neden-sonuç A B C D",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_antalya|p8|q10",
+   "page": 8,
+   "n": 10,
+   "bbox": [
+    24.3,
+    495.8,
+    571.3,
+    572.3
+   ],
+   "num": [
+    28.3,
+    498.8,
+    41.6,
+    513.1
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "10 ve 11. soruları aşağıdaki şiire göre cevaplayınız.. Ben bir Türk'üm dinim, cinsim uludur Sinem, özüm ateş ile doludur İnsan olan vatanının kuludur Türk evlâdı evde durmaz, giderim. Bu topraklar ecdâdımın ocağı Evim köyüm hep bu yurdun bucağı İşte vatan! İşte Tanrı kucağı! Ata yurdun evlât bulmaz, giderim. Yaradanın kitabını kaldırtmam Osmancığın bayrağını aldırtmam Düşmanımı vatanıma saldırtmam ‖ 10. Şiirin ana duygusu nedir?",
+   "answer": "",
+   "solved": false,
+   "pre": [
+    {
+     "page": 8,
+     "bbox": [
+      22.3,
+      32.4,
+      426.7,
+      481.8
+     ],
+     "head": [
+      53.9,
+      39.4,
+      283.8,
+      53.1
+     ]
+    }
+   ],
+   "shared": "10-11"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_antalya|p8|q11",
+   "page": 8,
+   "n": 11,
+   "bbox": [
+    24.3,
+    588.6,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.3,
+    591.6,
+    41.2,
+    605.9
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "10 ve 11. soruları aşağıdaki şiire göre cevaplayınız.. Ben bir Türk'üm dinim, cinsim uludur Sinem, özüm ateş ile doludur İnsan olan vatanının kuludur Türk evlâdı evde durmaz, giderim. Bu topraklar ecdâdımın ocağı Evim köyüm hep bu yurdun bucağı İşte vatan! İşte Tanrı kucağı! Ata yurdun evlât bulmaz, giderim. Yaradanın kitabını kaldırtmam Osmancığın bayrağını aldırtmam Düşmanımı vatanıma saldırtmam ‖ 11. Bu şiire uygun başlıklar bulunuz. › › Tek kelimeden oluşan başlık: › › Sözcük grubundan oluşan başlık:",
+   "answer": "",
+   "solved": false,
+   "pre": [
+    {
+     "page": 8,
+     "bbox": [
+      22.3,
+      32.4,
+      426.7,
+      481.8
+     ],
+     "head": [
+      53.9,
+      39.4,
+      283.8,
+      53.1
+     ]
+    }
+   ],
+   "shared": "10-11"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_antalya|p9|q12",
+   "page": 9,
+   "n": 12,
+   "bbox": [
+    22.3,
+    47.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.3,
+    54.1,
+    41.6,
+    68.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "12. _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ İstanbul’da doğdu. Ankara Devlet Konservatuvarı yazarın yanısıra Melih Cevdet Anday, Necati Yüksek Bölümünü sınıf atlayarak bitirdi. Cumalı, Güner Sümer, Adalet Ağaoğlu, On bir yıl Ankara Devlet Tiyatrosunda Zeki Özturanlı, Güngör Dilmen, çalıştı. American Theatre Winng, Muzaffer İzgü gibi pek çok Neighbourhood Play House ve Türk yazarının oyunlarını da Actor’s Studio’da oyunculuk sahneye koydu, oynadı. ve oyunculuk öğretiminde 1981’de \"Devlet Sanatçısı\" yeni teknikler üzerine olarak ödüllendirildi. çalışmalar yaptı. Ankara 1984 de Roma’daki De",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_antalya|p10|q13",
+   "page": 10,
+   "n": 13,
+   "bbox": [
+    22.3,
+    29.3,
+    573.7,
+    297.2
+   ],
+   "num": [
+    28.3,
+    36.3,
+    41.6,
+    50.6
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "13. Aşağıda \"dilimize girmiş, henüz yerleşmemiş olan yabancı sözcükler\" ve Türkçe karşılıklarının olduğu örnek cümleler verilmiştir. Bu sözcükleri anlamına uygun olarak verilen boşluklara yazınız. global brifing empoze agresif check-in defans Dış ülkelerin saldırgan tutumları milletimizin daha çok kenetlenmesine neden oldu. ...................... Son alınan askeri teçhizatlarla savunma sistemimiz güçlendirildi. ...................... Öğrenci değişimi kapsamında Avrupa’ya gidecek öğrenciler giriş işlemlerini önceden yapsınlar. ...................... Avrupa kültürünü bütünüyle gençlerimize dayat",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_antalya|p10|q14",
+   "page": 10,
+   "n": 14,
+   "bbox": [
+    24.3,
+    320.9,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.3,
+    323.9,
+    41.6,
+    338.2
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "14. DOĞRU BİLGİYE ULAŞMAK ELİMİN ALTINDA AMA... .gov : Resmi siteler, en güvenilir olanlardır. .edu: Eğitim veren sitelerin kullanıldığı adreslerdir ve güvenilirdir. .com: Ticari sitelerdir, yanlış bilgiler olabilir. .org: Kâr amacı olmayan kuruluşlara aittir fakat buradaki bilgiler başka kaynaklarla onaylanmalıdır. Aşağıdaki tabloda verilmiş internet adresleri güvenli ise artı (+) güvenli değilse eksi (-) işareti koyunuz. www.anadolu.edu.tr www.ege.edu.tr www.turkiye.gov.tr www.akilliadam.com www.gonullucalisan.org www.kamucalismasi.com www.mehmetcik.org.tr www.kizilay.org.tr www.istanbul.edu",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_antalya|p11|q15",
+   "page": 11,
+   "n": 15,
+   "bbox": [
+    24.3,
+    378.1,
+    573.7,
+    648.1
+   ],
+   "num": [
+    28.3,
+    381.1,
+    41.6,
+    395.4
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "15 ve 16. soruları aşağıdaki grafiğe göre cevaplayınız. Marketlerdeki poşetleri tüketiciye ücret karşılığı veren bölgelerde plastik poşet kullanımının azalma oranları %90 %75-80 %73 %60 %55 %40 %40 %27 İrlanda Yunanistan Portekiz Washington Danimarka Hollanda Endonezya Kolombiya D.C. ‖ 15. Ülkemizde plastik poşet kullanımı 1 Ocak 2019 tarihinden başlanarak ücretli hâle getirilmiştir. Görselden hareketle konu hakkında bilgilendirici bir metin yazınız.",
+   "answer": "",
+   "solved": false,
+   "pre": [
+    {
+     "page": 11,
+     "bbox": [
+      22.3,
+      32.4,
+      485.8,
+      362.5
+     ],
+     "head": [
+      53.9,
+      39.4,
+      294.0,
+      53.1
+     ]
+    }
+   ],
+   "shared": "15-16"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_antalya|p11|q16",
+   "page": 11,
+   "n": 16,
+   "bbox": [
+    24.3,
+    678.6,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.3,
+    681.6,
+    41.6,
+    695.9
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "15 ve 16. soruları aşağıdaki grafiğe göre cevaplayınız. Marketlerdeki poşetleri tüketiciye ücret karşılığı veren bölgelerde plastik poşet kullanımının azalma oranları %90 %75-80 %73 %60 %55 %40 %40 %27 İrlanda Yunanistan Portekiz Washington Danimarka Hollanda Endonezya Kolombiya D.C. ‖ 16. Yazdığınız bilgilendirici metne uygun bir başlık belirleyip, yazınız.",
+   "answer": "",
+   "solved": false,
+   "pre": [
+    {
+     "page": 11,
+     "bbox": [
+      22.3,
+      32.4,
+      485.8,
+      362.5
+     ],
+     "head": [
+      53.9,
+      39.4,
+      294.0,
+      53.1
+     ]
+    }
+   ],
+   "shared": "15-16"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_antalya|p12|q17",
+   "page": 12,
+   "n": 17,
+   "bbox": [
+    22.8,
+    32.2,
+    574.1,
+    365.4
+   ],
+   "num": [
+    28.8,
+    39.2,
+    42.0,
+    53.6
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "NTK&=^şağıdaki=tabloda=verilen=yabancı=dillerden=alınmışI=dilimize=henüz=yerleşmemiş=sözcükleri=qürkçe=karşılıkları==ile=eşleştirinizK=aK&= =lptimist=_ölüm=KKKKKKKKKKK=bK&= =jonoton=serim=KKKKKKKKKKK=cK&= =aepartman=kesil=KKKKKKKKKKK=dK&= =oanduman=İyimser=KKKKKKKKKKK=eK&= =generasyon=lturum=KKKKKKKKKKK=fK&= =peans=Çözümleme=KKKKKKKKKKK=gK&= =hriter=eesap=cişi==KKKKKKKKKKK=hK&= =merspektif=qek=aüzeI=eep=^ynı=KKKKKKKKKKK=iK&= =^naliz=Ölçüt=KKKKKKKKKKK=jK&= =^disyon=_akış=^çısı=KKKKKKKKKKK",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t2_antalya|p12|q18",
+   "page": 12,
+   "n": 18,
+   "bbox": [
+    24.8,
+    414.6,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.8,
+    417.6,
+    42.0,
+    431.9
+   ],
+   "topic": "2. Tema: Millî Mücadele ve Atatürk",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "18. Aşağıdaki cümlelerde verilen bilgilerin doğru olanların başına (D) yanlış olanların başına (Y) yazınız. 1. \"Atatürk’ün yanına gelen çocuk oldukça mahcuptu.\" cümlesinde \"gelen\" sözcüğü sıfat-fiildir. 2. \"En yakın arkadaşına dağ gibi vücudunu siper etmiş daha yirmi birinde bir ana kuzusuydu.\" cümlesinde \"abartma\" vardır. 3. \"İzmir yolunda ilerliyorduk. Otomobil durdu. O sırada otomobilin yanına sokulan sakallı bir ihtiyarın, koynundan muşamba rengini almış buruşuk bir kâğıt çıkardığını gördüm. Önce kâğıdı, sonra dikkatle Atatürk’ü süzdü. Yine kâğıda yine Atatürk’e baktı...\" ifadelerinde anla",
+   "answer": "",
+   "solved": false
+  }
+ ],
+ "answers_filled": true
+}

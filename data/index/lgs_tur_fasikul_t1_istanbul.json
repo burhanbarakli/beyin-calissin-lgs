@@ -1,0 +1,168 @@
+{
+ "book": {
+  "id": "lgs_tur_fasikul_t1_istanbul",
+  "path": "kaynaklar/Turkce_Soru_Kitabim/03_Calisma_Fasikulleri/8_1_turk_istanbul.pdf",
+  "exam": "LGS",
+  "subject": "tur",
+  "subject_name": "Türkçe",
+  "kind": "fasikul",
+  "kind_name": "Çalışma Fasikülü",
+  "unit": "1. Tema: Erdemler",
+  "code": "",
+  "title": "1. Tema Çalışma Fasikülü (Istanbul ÖDM)",
+  "level": "Öğretici",
+  "rank": 1
+ },
+ "pages": 45,
+ "key_pages": [
+  41,
+  44
+ ],
+ "questions": [
+  {
+   "qid": "lgs_tur_fasikul_t1_istanbul|p6|q2",
+   "page": 6,
+   "n": 2,
+   "bbox": [
+    58.9,
+    662.6,
+    587.3,
+    775.7
+   ],
+   "num": [
+    64.9,
+    669.6,
+    140.9,
+    683.3
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "müstakil : 1. Kullanış yönünden belli bir kişi veya kişiler için ayrılmış olan. 2. Kullanış yönünden başka bir yapı ile bağlantısı olmayan. gayriihtiyari : İstenmeksizin, düşünmeden, elinde olmayarak. muamma : Anlaşılmayan, bilinmeyen şey. şahsiyet : Kişilik, belirgin özellik.",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_istanbul|p20|q5",
+   "page": 20,
+   "n": 5,
+   "bbox": [
+    382.3,
+    410.8,
+    548.2,
+    571.7
+   ],
+   "num": [
+    397.8,
+    417.8,
+    407.1,
+    431.5
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "5. Elif gibi boyu var Gözümün bebeği yar Mihnet ile kazandım Elimin emeği yar ...............................",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_istanbul|p20|q7",
+   "page": 20,
+   "n": 7,
+   "bbox": [
+    382.3,
+    576.7,
+    587.3,
+    775.7
+   ],
+   "num": [
+    397.8,
+    583.7,
+    407.1,
+    597.3
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "7. Güle naz Bülbül eyler güle naz Girdim bir dost bağına Ağlayan çok gülen az ...............................",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_istanbul|p40|q8",
+   "page": 40,
+   "n": 8,
+   "bbox": [
+    45.6,
+    319.4,
+    555.2,
+    360.0
+   ],
+   "num": [
+    49.6,
+    326.4,
+    58.8,
+    340.0
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "8. Üç noktanın son dizedeki kullanım amacı: \"Sözün bir yerde kesilerek geri kalan bölümün okuyucunun hayal dünyasına bırakıldığını göstermek veya ifadeye",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_istanbul|p40|q9",
+   "page": 40,
+   "n": 9,
+   "bbox": [
+    45.6,
+    367.4,
+    254.2,
+    408.0
+   ],
+   "num": [
+    49.6,
+    374.4,
+    58.2,
+    388.0
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "9. İsim: zekâ, dünyamızda, insan, fırsatlar Ad-eylem: tartışılmaya, sergileme, yürütme",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t1_istanbul|p40|q10",
+   "page": 40,
+   "n": 10,
+   "bbox": [
+    45.6,
+    415.4,
+    571.2,
+    634.0
+   ],
+   "num": [
+    49.6,
+    422.4,
+    63.4,
+    436.0
+   ],
+   "topic": "1. Tema: Erdemler",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "10. Yelkenleri suya indirmek deyiminin ortaya çıkış hikâyesi: İlk zamanlarda yükseklerde uçan kimselerin daha sonra durumlarının farkına vararak eski hâllerinden vazgeçtiklerini anlatmak için kullanılan bir deyimdir. Eskiden gemiler, rüzgârlı havalarda yelkenle yürütülürdü ve geleneğe göre bir gemi, yabancı bir ülkenin sınırlarına girdiğinde saygı gereği yelkenlerini indirmek zorundaydı. Bir gün Fatih Sultan Mehmed, Rumelihisarı'nda gezerken bir Ceneviz gemisi Hisar'a yaklaşır ancak yelkenleri indirilmez. Kaptana yelken leri indirmesi hatırlatılmasına rağmen geminin yelkenleri indirilmeyince F",
+   "answer": "",
+   "solved": false
+  }
+ ],
+ "answers_filled": true
+}

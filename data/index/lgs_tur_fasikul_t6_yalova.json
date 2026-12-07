@@ -1,0 +1,1019 @@
+{
+ "book": {
+  "id": "lgs_tur_fasikul_t6_yalova",
+  "path": "kaynaklar/Turkce_Soru_Kitabim/03_Calisma_Fasikulleri/8_6_turk_yalova.pdf",
+  "exam": "LGS",
+  "subject": "tur",
+  "subject_name": "Türkçe",
+  "kind": "fasikul",
+  "kind_name": "Çalışma Fasikülü",
+  "unit": "6. Tema: Millî Kültürümüz",
+  "code": "",
+  "title": "6. Tema Çalışma Fasikülü (Yalova ÖDM)",
+  "level": "Öğretici",
+  "rank": 1
+ },
+ "pages": 17,
+ "key_pages": [
+  14
+ ],
+ "questions": [
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p3|q1",
+   "page": 3,
+   "n": 1,
+   "bbox": [
+    21.3,
+    33.2,
+    564.3,
+    385.1
+   ],
+   "num": [
+    28.5,
+    40.2,
+    36.5,
+    54.5
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "1. Aşağıdaki cümlelerin özne-yüklem ve nesne-yüklem ilişkisine göre çatı özelliklerini tabloda “+” ile işaretleyi niz. ÖZNE-YÜKLEM NESNE-YÜKLEM İLİŞKİSİNE GÖRE İLİŞKİSİNE GÖRE FİİL ÇATISI FİİL ÇATISI ETKEN EDİLGEN GEÇİŞLİ GEÇİŞSİZ Kuru yosunlardan kuş yuvaları yapıldı. Bozcaada’nın bu yakasından gemi geçmiyordu. Hemen insanların arasına katıldım. Ben bu kitabı geçen yaz okumuştum. Topladığı çiçekleri vazoya yerleştirdi. Geleceğe her zaman umutla bakardı. En güzel kıyafetler ona hediye edilmiş. Hastalandığımı öğrenince pek üzülmüş.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p3|q2",
+   "page": 3,
+   "n": 2,
+   "bbox": [
+    23.3,
+    405.1,
+    486.4,
+    522.8
+   ],
+   "num": [
+    27.3,
+    408.1,
+    35.2,
+    422.4
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "2. Aşağıdaki cümlelerden doğru olanların başına “ D ”, yanlış olanların başına “ Y ” yazınız. ( ) a) “Postacı kapıyı iki kere çalar.” cümlesi öznesine göre etkendir. ( ) b) “Ömrüm rüzgâr gibi geçti.” cümlesi nesnesine göre geçişlidir. ( ) c) “Bu yazarımızın dili çok yalındır.” cümlesinde çatı aranmaz. ( ) ç) “En sevdiğim yazarın yeni çıkan kitabını hemen aldım.” cümlesi nesnesine göre geçişsizdir. ( ) d) “Köpek, akşamüstü yürüyüşe çıkarıldı.” cümlesi öznesine göre edilgendir.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p3|q3",
+   "page": 3,
+   "n": 3,
+   "bbox": [
+    24.5,
+    558.5,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    561.5,
+    36.5,
+    575.8
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "3. Aşağıdaki metinlerde anlatımın kaçıncı kişi ağzından yapıldığını ilgili boşluklara yazınız. I. METİN II. METİN Sokağın başında ne olup bittiğinden emin Kapıdan çıkarken soluk yüzlü, iri yarı bir olmayan gözlerle en uç köşedeki yeşil boyalı adam karşımda dikildi. Adamın gözleri ben- eve dikkatlice baktı. Bir an babasının sesini den hesap sorar gibiydi. Aldırmadan yoluma duyduğunu zannetti. O anlamsız bakışlar; devam etmeye çalıştım. Adamın suratını yerini durgunluk, telaş ve korkuya bıraktı. aklıma kazıdım ve onun bakışlarındaki derin anlamı çözme gayretiyle saatlerce yürüdüm. ..............",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p4|q4",
+   "page": 4,
+   "n": 4,
+   "bbox": [
+    22.5,
+    35.1,
+    568.9,
+    189.1
+   ],
+   "num": [
+    28.5,
+    42.1,
+    36.5,
+    56.4
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "4. Aşağıda verilen noktalama işaretleri ile ilgili bilgilerden doğru olanlar için cümlelerin başına “ D ”, yanlış olan lar için ise “ Y ” yazınız. ( ) a) Satıra sığmayan kelimeler bölünürken satır sonuna kesme işareti (‘) konur. ( ) b) Bilinmeyen, kesin olmayan veya şüpheyle karşılanan yer, tarih vb. durumlar için soru işareti (?) kullanılır. ( ) c) Başka bir kimseden veya yazıdan olduğu gibi aktarılan sözler tırnak (“ ”) içine alınır. ( ) ç) Tırnak içinde olmayan alıntı cümlelerinden sonra virgül (,) konur. ( ) d) Sayılardan sonra sıra bildirmek için iki nokta (:) konur. ( ) e) Hitap için kul",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p4|q5",
+   "page": 4,
+   "n": 5,
+   "bbox": [
+    24.5,
+    217.8,
+    543.9,
+    335.5
+   ],
+   "num": [
+    28.5,
+    220.8,
+    36.5,
+    235.1
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "5. Aşağıdaki ifadelerden hayal unsuru olanların başına “ H ”, gerçek unsur olanların başına ise “ G ” yazınız. ( ) a) Bulutların dalgınlığının sebebini merak ediyordu. ( ) b) Bahçedeki kuşlar çocuklara masal anlatıyordu. ( ) c) Çocuklar keyifle top oynuyorlar. ( ) ç) Küçük tavşan otların arasından etrafa bakıyordu. ( ) d) Bulutlar bir araya gelmiş neşeyle gülüşüyordu.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p4|q6",
+   "page": 4,
+   "n": 6,
+   "bbox": [
+    24.5,
+    379.9,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    382.9,
+    37.9,
+    397.3
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "6. Yukarıdaki görselden hareketle betimleyici bir paragraf yazınız. ......................................................................................................................................................... ......................................................................................................................................................... ......................................................................................................................................................... ......................................................................",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p5|q7",
+   "page": 5,
+   "n": 7,
+   "bbox": [
+    22.3,
+    35.1,
+    293.6,
+    171.1
+   ],
+   "num": [
+    28.5,
+    42.1,
+    36.5,
+    56.4
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "7. Aşağıdaki cümlelerin hangisinde çatı özelliği aran maz? A) Her yerde yine kar vardı. B) Hırs, kurtların iliklerine işlemişti. C) Beni anladığını biliyorum. D) İlkbaharda bitkiler yeşerir.",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p5|q8",
+   "page": 5,
+   "n": 8,
+   "bbox": [
+    24.3,
+    197.7,
+    289.0,
+    333.3
+   ],
+   "num": [
+    28.3,
+    200.7,
+    36.3,
+    215.0
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "8. I. İngiliz sporcu koşuda bütün atletleri geride bıraktı. II. Bugünkü etkinliğimizde müzeleri gezdik. III. Adam, yalnız başına deniz kenarında yürüyordu. IV. Suçlu, uzun çabalar sonucunda tutuklandı. Numaralanmış cümlelerden hangisi özne-yüklem ilişkisi bakımından ötekilerden farklıdır? A) I B) II C) III D) IV",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p5|q9",
+   "page": 5,
+   "n": 9,
+   "bbox": [
+    24.3,
+    391.5,
+    280.9,
+    505.0
+   ],
+   "num": [
+    28.3,
+    394.5,
+    36.3,
+    408.8
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "9. Aşağıdaki cümlelerden hangisinin sonuna soru işareti konmaz? A) Akşam oldu mu sürüler döner B) Benimle ders çalışmak ister misin C) Bu soru ile ilgili ne düşünüyorsun D) Gümrükteki memurla görüşmüş mü",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p5|q10",
+   "page": 5,
+   "n": 10,
+   "bbox": [
+    25.7,
+    548.3,
+    293.6,
+    757.1
+   ],
+   "num": [
+    29.7,
+    551.3,
+    43.0,
+    565.6
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "10. Yumuşak çimenlerin üzerine oturmuş, gözlerinden birbiri ardınca yuvarlanan gözyaşları arasından bana bakıyor. Oturduğu yerdeki çimenlerin sarı, yeşil parıltısı gözlerimi kamaştırdı. Gerideki bahçe duvarını gözden saklayan mor leylaklardan hafif serin bir koku yayılıyordu. Bu parçada hangi duyumuzla ilgili bir ayrıntıya yer verilmemiştir? A) Görme B) Tatma C) Dokunma D) Koklama",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p5|q11",
+   "page": 5,
+   "n": 11,
+   "bbox": [
+    302.3,
+    37.6,
+    568.7,
+    241.4
+   ],
+   "num": [
+    306.3,
+    40.6,
+    319.1,
+    54.9
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "11. Günlerden bir gün Oğuz Kağan, Tanrı’ya yalvarırken karanlık bastı. Gökten bir gök ışık indi. Güneşten ve aydan daha parlaktı. Bu ışığın içinde alnında kutup yıldızı gibi parlak bir ben bulunan çok güzel bir kız duruyordu. Bu kız gülünce Gök Tanrı da gülüyor, kız ağlayınca Gök Tanrı da ağlıyordu. Oğuz bu kızı sevdi ve bu kızla evlendi. Günler ve gecelerden sonra bu kız, üç oğlan çocuk doğurdu. Çocuklara Gün, Ay ve Yıldız isimlerini verdiler. Bu parça aşağıdaki yazı türlerinin hangisinden alınmış olabilir? A) Masal B) Roman C) Destan C) Efsane",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p5|q12",
+   "page": 5,
+   "n": 12,
+   "bbox": [
+    301.2,
+    329.7,
+    550.0,
+    443.2
+   ],
+   "num": [
+    305.2,
+    332.7,
+    318.5,
+    347.0
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "12. Aşağıdakilerden hangisi anlamca olumsuz bir cümledir? A) Sen çağırırsın da ben gelmez miyim? B) Anlattıklarınıza inanmıyor değilim. C) Çocuklarının okumasını istemiyor değildi. D) Bu küçücük çocuğa bunca iş yaptırılır mı?",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p5|q13",
+   "page": 5,
+   "n": 13,
+   "bbox": [
+    299.3,
+    547.3,
+    587.3,
+    775.7
+   ],
+   "num": [
+    303.3,
+    550.3,
+    318.2,
+    564.6
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "13. I. Çarşıdan elma ve portakal aldı. II. Yazar yeni bir kitap çıkarmış. III. Bu istediğini yapmayacak değilim. IV. Annen sana kızar mı hiç? Numaralanmış cümlelerden hangisi anlamına göre diğerlerinden farklıdır? A) I B) II C) III D) IV",
+   "answer": "D",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p6|q14",
+   "page": 6,
+   "n": 14,
+   "bbox": [
+    32.9,
+    556.2,
+    549.6,
+    597.2
+   ],
+   "num": [
+    36.9,
+    559.2,
+    50.1,
+    573.5
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "14. Atatürk, karşılaştığı durumla ilgili nasıl bir çözüm önerisi getirmiştir? ................................................................................................................................................................................",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p6|q15",
+   "page": 6,
+   "n": 15,
+   "bbox": [
+    32.9,
+    601.2,
+    549.6,
+    640.6
+   ],
+   "num": [
+    36.9,
+    604.2,
+    50.1,
+    618.6
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "15. Metnin ana fikri nedir? ................................................................................................................................................................................",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p6|q16",
+   "page": 6,
+   "n": 16,
+   "bbox": [
+    32.9,
+    640.6,
+    549.6,
+    679.9
+   ],
+   "num": [
+    36.9,
+    643.6,
+    50.1,
+    657.9
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "16. Bu duruma sizin çözüm öneriniz ne olurdu? ...............................................................................................................................................................................",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p6|q17",
+   "page": 6,
+   "n": 17,
+   "bbox": [
+    32.9,
+    679.9,
+    587.3,
+    775.7
+   ],
+   "num": [
+    36.9,
+    682.9,
+    50.1,
+    697.2
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "17. Köşke neden “ Yürüyen Köşk ” denilmiştir? ...............................................................................................................................................................................",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p7|q18",
+   "page": 7,
+   "n": 18,
+   "bbox": [
+    22.5,
+    35.1,
+    451.5,
+    353.9
+   ],
+   "num": [
+    28.5,
+    42.1,
+    43.4,
+    56.4
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "18. ATATÜRK ORTAOKULU 8. SINIFLAR TÜRKÇE DERSİ YAZILI ORTALAMALARI 8-C 8-A 8-B 3,5 3 2,5 2 1,5 1 0,5 0 YAZILI 1. YAZILI 2. YAZILI 3. YAZILI ORTALAMALARI Bu tabloya göre aşağıdakilerden hangisine ulaşılamaz? A) 8-B sınıfı ikinci yazılıda en yüksek ortalamaya sahiptir. B) Birinci yazılıda en yüksek ortalamaya sahip sınıfın ikinci yazılıda ortalaması düşmüştür. C) 8-C sınıfının ortalaması sürekli artmıştır. D) 8-A ve 8-B sınıflarının birinci ve ikinci yazılı ortalamalarının toplamı eşittir.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p7|q19",
+   "page": 7,
+   "n": 19,
+   "bbox": [
+    24.5,
+    406.9,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    409.9,
+    41.8,
+    424.2
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "19. Aşağıdaki grafikte Fatih Mehmet Ortaokulu 8-A sınıfının Türkçe, matematik ve fen bilgisi derslerinden girmiş oldukları dört deneme sınavındaki ders başarı ortalaması verilmiştir. FATİH MEHMET ORTAOKULU 8-A SINIFI 4,5 4 3,5 3 2,5 2 1,5 1 0,5 0 YAZILI 1. DENEME SINAVI 2. DENEME SINAVI 3. DENEME SINAVI 4. DENEME SINAVI ORTALAMALARI TÜRKÇE MATEMATİK FEN BİLGİSİ Bu bilgilere göre aşağıdakilerden hangisine ulaşılamaz? A) Türkçe dersinde sınıfın ortalaması sürekli artmıştır. B) Fen bilgisi dersinde sınıf ortalaması sürekli artmamıştır. C) Sınıf, birinci denemede okulun en başarısız sınıfı olmuştu",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p8|q20",
+   "page": 8,
+   "n": 20,
+   "bbox": [
+    22.5,
+    33.1,
+    372.2,
+    198.6
+   ],
+   "num": [
+    28.5,
+    40.1,
+    41.8,
+    54.4
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "20. • Anlamına göre olumsuz cümle • Yüklemine göre fiil cümlesi • Yükleminin yerine göre devrik cümle Bu özelliklerin tamamını taşıyan cümle aşağıdakilerden hangisidir? A) Babam akşam uçakla gitti Adana’ya. B) Annesinin sözlerini yerine getirmedi. C) Futbolcu gol atamadı dünkü maçta. D) Çocuğun çantasında yoktu meyve.",
+   "answer": "C",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p8|q21",
+   "page": 8,
+   "n": 21,
+   "bbox": [
+    24.5,
+    278.3,
+    493.7,
+    465.2
+   ],
+   "num": [
+    28.5,
+    281.3,
+    43.4,
+    295.6
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "21. Cümleler İsim Cümlesi Fiil Cümlesi I. Ailesi ile dün akşam sinemaya gitti. X II. Bunu yapman için artık çok geç. X III. En sevdiği takım Beşiktaş’tı. X IV. Elinde üç tane kalem var. X Bu cümlelerden hangisi yükleminin türüne göre yanlış işaretlenmiştir? A) I B) II C) III D) IV",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p8|q22",
+   "page": 8,
+   "n": 22,
+   "bbox": [
+    24.5,
+    529.5,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.5,
+    532.5,
+    43.4,
+    546.8
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "22. Antibiyotikler sadece belirli hastalıkların etkeni olan bakterilere karşı etkilidir. Bu nedenle her hastalıkta kullanılmazlar. Yalnızca doktorların uygun gördüğü koşullarda ve onların önerdiği şekilde kullanılmaları gerekir. Antibiyotikler virüs lere karşı etkili olmadığından virüslerin yol açtığı hastalıklarda kullanılmamalıdır. Bilinçsiz kullanılmaları; bakterilerin direnç kazanmasına, antibiyotiklerin etkisiz kalmasına vb. durumlara neden olabilir. Bu durum insan vücudu için oldukça zararlıdır. Bu parçada antibiyotiklerle ilgili aşağıdakilerden hangisine değinilmemiştir? A) İnsan vücudu",
+   "answer": "A",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p9|q23",
+   "page": 9,
+   "n": 23,
+   "bbox": [
+    22.5,
+    32.9,
+    567.0,
+    442.2
+   ],
+   "num": [
+    28.5,
+    39.9,
+    43.4,
+    54.3
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "23. Salda Gölü; Burdur’un Yeşilova ilçesinin kuzey batısında, ilçe merkezine 4 km uzaklıkta, ormanla kaplı tepeler, kaya lık araziler ve küçük alüvyonal ovalarla çevrili hafif tuzlu tektonik bir göldür. Türkiye’nin en derin, en temiz, en berrak gölü olarak tanınır. Etrafında az sayıda yerleşim alanı bulunan göl kıyıları, yöredeki en önemli turizm merkezi olarak kullanılmaktadır. Göl içindeki suların çekilmesiyle görülmeye başlayan yedi beyaz ada, gölün güzelliğine bir başka güzellik katar. Bileşiminde magnezyum, soda ve kil bulunduğu için göl suyundan bazı cilt hastalıklarının tedavisin de yar",
+   "answer": "B",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p9|q24",
+   "page": 9,
+   "n": 24,
+   "bbox": [
+    25.8,
+    522.3,
+    587.3,
+    775.7
+   ],
+   "num": [
+    29.8,
+    525.3,
+    43.0,
+    539.7
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "24. Aşağıdaki cümlelerde yazımı yanlış olan sözlerin doğrularını cümlelerin karşısındaki boşluklara yazınız. CÜMLELER DOĞRU YAZIMI a) Hürriyet sokaktaki olayı gördün mü? b) Maç 17 Nisan perşembe gününe ertelendi. c) Biz de sorunlarımızla başbaşayız. ç) Hayatımızdaki güzellikleri farkedin. d) Öğrenciler TDK’nu ziyaret ettiler. e) Çocuklara 2’şer kalem hediye edildi.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p10|q25",
+   "page": 10,
+   "n": 25,
+   "bbox": [
+    21.6,
+    34.3,
+    564.4,
+    368.6
+   ],
+   "num": [
+    28.3,
+    41.3,
+    41.6,
+    55.7
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "25. Aşağıdaki deyim ve anlamları, anlamların numaralarını deyimlerin başlarındaki boşluklara yazarak eşleştiri- niz. ( ) aklını başına almak 1. Güç duruma düşmesine yol açmak. ( ) elini vicdanına koymak 2. Sözü uzatmamak. 3. Akılsızca davranışlarda bulunmaktan kendini kur ( ) kısa kesmek tarmak. 4. Her zaman bir arada olmak ve sıkı ilişki içinde bu ( ) başını yemek lunmak. ( ) sarı çizmeli Mehmet Ağa 5. Kim olduğu, nerede oturduğu bilinmeyen kimse. ( ) gözünün önünden gitmemek 6. Gereken önemi vermemek. 7. Yoğun işler yüzünden bir şeyle ilgilenme imkânı ( ) gözlerinin içi gülmek bulamamak. ( )",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p10|q26",
+   "page": 10,
+   "n": 26,
+   "bbox": [
+    23.6,
+    450.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    27.6,
+    453.4,
+    40.9,
+    467.7
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "26. Yüklemi ad soyundan olan veya ek fiille kurulan cümlelere “isim cümlesi”, bildirme veya isteme kiplerinden biriyle kurulan ve olumsuzu -ma/ -me eki ile yapılan cümlelere ise “fiil cümlesi” denir. Bu bilgiden hareketle aşağıdaki cümleleri yüklemlerinin türüne göre adlandırınız. a) Dayım oldukça uzun boyludur. ....................................................................................................... b) Dönüş yolunda radyoyu açtık. ....................................................................................................... c) Bu şehir eskiden çok daha güzelmiş. .......",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p11|q27",
+   "page": 11,
+   "n": 27,
+   "bbox": [
+    20.9,
+    33.2,
+    272.8,
+    184.4
+   ],
+   "num": [
+    26.9,
+    40.2,
+    40.2,
+    54.6
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "27. Anadolu’nun gönlü incinir Bu gönül sizinledir. Bu dizelerdeki yüklemlerin türü aşağıdakilerin hangisinde sırasıyla doğru olarak verilmiştir? A) İsim - isim B) İsim - fiil C) Fiil - fiil D) Fiil - isim",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p11|q28",
+   "page": 11,
+   "n": 28,
+   "bbox": [
+    24.3,
+    216.9,
+    283.1,
+    330.4
+   ],
+   "num": [
+    28.3,
+    219.9,
+    41.6,
+    234.3
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "28. Aşağıdakilerden hangisi yükleminin yerine göre diğerlerinden farklıdır? A) Uzun ince bir yoldayım B) Gidiyorum gündüz gece C) Bilmiyorum ne hâldeyim D) Gidiyorum gündüz gece",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p11|q29",
+   "page": 11,
+   "n": 29,
+   "bbox": [
+    25.1,
+    396.2,
+    283.8,
+    509.7
+   ],
+   "num": [
+    29.1,
+    399.2,
+    42.3,
+    413.6
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "29. Aşağıdaki cümlelerin hangisinde zıt anlamlı söz- cükler bir arada kullanılmıştır? A) Görür görmez tanımıştım onu. B) Küçük bir memurdu kendisi. C) Sen öyle varsın ki ben yok gibiyim. D) Yolumuz sevgi ve şefkat yoludur.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p11|q30",
+   "page": 11,
+   "n": 30,
+   "bbox": [
+    25.1,
+    581.7,
+    285.8,
+    723.9
+   ],
+   "num": [
+    29.1,
+    584.7,
+    44.0,
+    599.0
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "30. • Koşarken yere düştü. • Dağlara kar düştü. • Sen bu işin üstüne çok düştün. • Bu resim buraya iyi düştü. • Bakkala gitmek de bana düştü. Düşmek fiili bu cümlelerde kaç farklı anlamda kullanılmıştır? A) 2 B) 3 C) 4 D) 5",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p11|q31",
+   "page": 11,
+   "n": 31,
+   "bbox": [
+    303.2,
+    37.1,
+    567.0,
+    219.3
+   ],
+   "num": [
+    307.2,
+    40.1,
+    320.4,
+    54.4
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "31. Aşağıdaki cümlelerde altı çizili sözcüklerden me caz anlamlı olanlara “ M ”, gerçek anlamlı olanlara “ G ” yazınız. ( ) a) Ne tatlı bakıyordu küçük çocuk. ( ) b) Ağır sorumlulukları vardı onun da. ( ) c) Usta ellerde eşsiz bir esere dönüşebilir. ( ) ç) Acı poyraz kuvvetle esiyordu. ( ) d) Adamda yüz yok ki! ( ) e) Bayat esprileri bırakalım artık. ( ) f) Türk kültüründe kahve ikramı önemlidir.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p11|q32",
+   "page": 11,
+   "n": 32,
+   "bbox": [
+    303.1,
+    281.7,
+    571.3,
+    465.2
+   ],
+   "num": [
+    307.1,
+    284.7,
+    320.4,
+    299.0
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "32. Aşağıdaki ifadelerden doğru olanların başına “ D ”, yanlış olanların başına ise “ Y ” yazınız. ( ) a) “Vatan aşkı ile çalışan kafa / Muhakkak erişir öndeki safa” dizelerinde koşul anlamı vardır. ( ) b) “Olmak istiyorsan dünyada mesut / Hakka hal ka yarayacak bir iş tut.” dizelerinde sebep-so nuç ilişkisi vardır. ( ) c) “İnsan olmak için okumak gerek.” dizesinde koşul anlamı vardır. ( ) ç) “Yetişmek için menzile / Gidiyorum gündüz gece.” dizelerinde amaç-sonuç ilişkisi vardır.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p11|q33",
+   "page": 11,
+   "n": 33,
+   "bbox": [
+    302.3,
+    582.5,
+    587.3,
+    775.7
+   ],
+   "num": [
+    306.3,
+    585.5,
+    319.6,
+    599.8
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "33. Aşağıdaki cümlelerin hangisinde birleşik kelime- lerin yazımıyla ilgili bir yanlışlık yapılmıştır? A) Kitabın etkileyici bir ön sözü vardı. B) Hoşça kal, diyerek uzaklaştı yanımızdan. C) Müdürüne durumunu arzetmek istiyordu. D) Kaza sonrası bilirkişi raporu istendi.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p12|q34",
+   "page": 12,
+   "n": 34,
+   "bbox": [
+    21.6,
+    33.1,
+    571.7,
+    215.0
+   ],
+   "num": [
+    27.6,
+    40.1,
+    40.8,
+    54.4
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "34. “Yazarlıkta özgünlük çok önemlidir.” cümlesinin özelliklerini tabloya örnekteki gibi “X” ile işaretleyiniz. YÜKLEMİNİN YÜKLEMİNİN ANLAMINA GÖRE YAPISINA GÖRE TÜRÜNE GÖRE YERİNE GÖRE Virgül ya İçinde İçinde da Noktalı Bağlaçlarla Fiilimsi Fiilimsi Virgülle Bağlanmış Olumlu Olumsuz Fiil İsim Kurallı Devrik Bulunma Bulunan Tek Ayrılmış Birden Çok yan Tek Cümle Cümle Cümlesi Cümlesi Cümle Cümle Yüklemli Birden Çok Yüklemli Yüklemli Cümle Yüklemli Cümle Cümle Cümle X",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p12|q35",
+   "page": 12,
+   "n": 35,
+   "bbox": [
+    25.8,
+    249.8,
+    572.5,
+    515.9
+   ],
+   "num": [
+    29.8,
+    252.8,
+    43.0,
+    267.1
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "35. Aşağıdaki cümleleri yapılarına göre inceleyerek tabloda “X” ile işaretleyiniz. YAPILARINA GÖRE CÜMLELER Virgül ya da Noktalı İçinde Fiilimsi İçinde Fiilimsi Bağlaçlarla Virgülle Ayrılmış Bulunmayan Tek Bulunan Tek Bağlanmış Birden Birden Çok Yüklemli Yüklemli Cümle Yüklemli Cümle Çok Yüklemli Cümle Cümle a) Şehirde doğmuş ve büyümüş biri olarak ilk defa köyümüze gidecektim. b) Çok beğendiğim bu romanı tekrar okudum ve ar kadaşlarıma tavsiye ettim. c) Bazı anılarımızın yaşamımızda yeri büyüktür. ç) Tavşan dağa küsmüş, dağın haberi olmamış. d) Köyde çaresiz kalan, işi bozulan İstanbul’un yol",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p12|q36",
+   "page": 12,
+   "n": 36,
+   "bbox": [
+    24.3,
+    541.1,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.3,
+    544.1,
+    41.6,
+    558.4
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "36. Uzun süredir part-time bir iş arıyordu. Pek çok yere başvuru yapmıştı. Tam umudunu kesmişti ki bir e-mail aldı. Duru Plaza’ya gelip kendileriyle görüşmesini istiyorlardı. Eğer anlaşabilirlerse hemen işe başlayabilecekti. Bu parçadaki altı çizili yabancı sözlerin Türkçe karşılıklarını Türk Dil Kurumunun Yabancı Sözlere Karşılıklar Kılavuzu ’ndan yararlanarak yazınız. part-time : ..................................................................................................................................................................... e-mail : ........................................",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p13|q37",
+   "page": 13,
+   "n": 37,
+   "bbox": [
+    22.3,
+    148.2,
+    408.9,
+    251.7
+   ],
+   "num": [
+    28.5,
+    155.2,
+    41.8,
+    169.5
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "37 ve 38. soruları aşağıdaki parçaya göre cevaplayınız. Yüzyılları aşarak zamanımıza ulaşan, bilgeliğini nüktedanlığı ile süsleyen, Türk kültür dünyasının kuşkusuz en büyük isimlerinden biridir Nasreddin Hoca. Nasreddin Hoca birçok yerli ve Batılı kaynağa göre 1208 yılında Eskişehir İline bağlı Sivrihisar ilçesinin eski ismi Hortu (şimdiki ismi Nasreddin Hoca) olan köyünde dünyaya gelmiştir. Doğdu ‖ 37. Bu parçadaki koyu yazılmış sözlerden hangisinin anlamı yanlış verilmiştir? A) ihtilaf: Anlaşmazlık. B) arkeolojik: Kazmak. C) sicil: Resmî belgelerin kaydedildiği kütük. D) hemfikir: Aynı görüşte olan.",
+   "answer": "",
+   "solved": false,
+   "pre": [
+    {
+     "page": 13,
+     "bbox": [
+      22.3,
+      33.2,
+      571.1,
+      152.2
+     ],
+     "head": [
+      28.5,
+      40.2,
+      287.6,
+      54.5
+     ]
+    }
+   ],
+   "shared": "37-38"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p13|q38",
+   "page": 13,
+   "n": 38,
+   "bbox": [
+    24.5,
+    264.5,
+    522.3,
+    310.7
+   ],
+   "num": [
+    28.5,
+    267.5,
+    41.8,
+    281.8
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "37 ve 38. soruları aşağıdaki parçaya göre cevaplayınız. Yüzyılları aşarak zamanımıza ulaşan, bilgeliğini nüktedanlığı ile süsleyen, Türk kültür dünyasının kuşkusuz en büyük isimlerinden biridir Nasreddin Hoca. Nasreddin Hoca birçok yerli ve Batılı kaynağa göre 1208 yılında Eskişehir İline bağlı Sivrihisar ilçesinin eski ismi Hortu (şimdiki ismi Nasreddin Hoca) olan köyünde dünyaya gelmiştir. Doğdu ‖ 38. Bu parçada altı çizili sözcüklerin hangisinde büyük harflerin kullanımıyla ilgili yanlışlık yapılmıştır? A) Türk B) Batılı C) İline D) Sivrihisarlı",
+   "answer": "",
+   "solved": false,
+   "pre": [
+    {
+     "page": 13,
+     "bbox": [
+      22.3,
+      33.2,
+      571.1,
+      152.2
+     ],
+     "head": [
+      28.5,
+      40.2,
+      287.6,
+      54.5
+     ]
+    }
+   ],
+   "shared": "37-38"
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p13|q39",
+   "page": 13,
+   "n": 39,
+   "bbox": [
+    24.5,
+    340.5,
+    527.1,
+    508.0
+   ],
+   "num": [
+    28.5,
+    343.5,
+    41.8,
+    357.8
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "39. Aşağıdaki cümlelerde geçen altı çizili ikilemeleri oluşumlarına uygun olarak eşleştiriniz. CÜMLELER İKİLEMELERİN OLUŞUMLARI ( ) Uzun süredir kendisinden ses seda çıkmıyordu. 1. Aynı sözcüğün tekrarı ile ( ) Güzel güzel sohbet ettik arkadaşlarla. 2. Yakın anlamlı sözcükler ile ( ) İyi kötü kendine bir iş kurmuştu. 3. Eş anlamlı sözcükler ile ( ) Eski püskü bir elbise giymişti üzerine. 4. Biri anlamlı biri anlamsız sözcükler ile ( ) Abuk sabuk konuşarak dikkat çekmeye çalışıyordu. 5. Zıt anlamlı sözcükler ile ( ) Doğru dürüst konuşmayı bilmiyordu. 6. İkisi de anlamsız sözcükler ile",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t6_yalova|p13|q40",
+   "page": 13,
+   "n": 40,
+   "bbox": [
+    24.3,
+    535.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    28.3,
+    539.4,
+    43.2,
+    553.7
+   ],
+   "topic": "6. Tema: Millî Kültürümüz",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "• Yer adlarında ilk isimden sonra gelen ve deniz, nehir, göl, dağ, boğaz vb. tür bildiren ikinci isimler büyük harfle baş 40. lar. • Özel isimlere gelen çekim ekleri kesme işareti ile ayrılır. • Kişi adlarından önce ve sonra gelen unvanlar, saygı sözleri, rütbe adları ve lakaplar büyük harfle başlar. Aşağıdaki cümlelerden hangisi bu açıklamalara örnek oluşturmaz? A) Bir gün Uygur tahtına yeni bir hükümdar oturdu. B) Buğra Han’ın çocuklarından biri hakan seçildi. C) O çevrede Tanrı Dağı adında başka bir dağ vardı. D) Parçaları arabaya yükleyip Çin’e götürdüler.",
+   "answer": "",
+   "solved": false
+  }
+ ],
+ "answers_filled": true
+}

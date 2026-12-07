@@ -17,10 +17,11 @@ import pymupdf
 
 from . import config
 
-SUBJECTS = {"mat": "Matematik", "fen": "Fen Bilimleri"}
+SUBJECTS = {"mat": "Matematik", "fen": "Fen Bilimleri", "tur": "Türkçe"}
 # tür → (görünen ad, seviye etiketi, rank: 1 öğretici/temel · 2 orta/pekiştirme · 3 zor/LGS düzeyi)
 KINDS = {
     "calisma_kagidi": ("Çalışma Kağıdı", "Öğretici", 1),
+    "fasikul": ("Çalışma Fasikülü", "Öğretici", 1),
     "kazanim_testi": ("Kazanım Testi", "Temel", 1),
     "tarama": ("Konu Tarama", "Yeni Nesil", 2),
     "lgs_cikmis": ("LGS Çıkmış", "LGS", 3),
@@ -36,6 +37,8 @@ KEY_PAIR_RE = re.compile(r"(?<![\d,])(\d{1,2})\s*\.\s*([A-D])\b")
 INSTRUCTION_RE = re.compile(r"Bu testte|Cevaplarınızı|cevap kâğıdı|SINAV BAŞLAMADAN", re.I)
 SKIP_PAGE_RE = re.compile(r"SINAV BAŞLAMADAN|her hakkı saklıdır|Bu kitapçıkta \d+ soru", re.I)
 SUBJECT_HEAD_RE = re.compile(r"FEN BİLİMLERİ|MATEMATİK")
+# Türkçe: birden çok sorunun ortak metni — "34 ve 35. soruları aşağıdaki metne göre cevaplayınız."
+PASSAGE_RE = re.compile(r"^\s*(\d{1,3})\s*(?:ve|-|–|ila)\s*(\d{1,3})\s*\.?\s*soruları\s", re.I)
 
 
 def fix_text(s: str) -> str:
@@ -54,9 +57,11 @@ def norm(s: str) -> str:
 
 
 # ---------------------------------------------------------------- Soru tespiti
-def detect_questions(page, tp=None, ignore=(), bottom=0.925) -> list[dict]:
+def detect_questions(page, tp=None, ignore=(), bottom=0.925, passages=None) -> list[dict]:
     """ignore: kırpıma girmemesi gereken süs alanları (katalogdaki "ignore_rects": sayfa numarası vb.)
-    bottom: altbilginin başladığı yer (sayfa yüksekliğinin oranı; katalogdaki "bottom")"""
+    bottom: altbilginin başladığı yer (sayfa yüksekliğinin oranı; katalogdaki "bottom")
+    passages: verilirse ortak metinler ("34 ve 35. soruları aşağıdaki metne göre…") buraya eklenir:
+    {"from", "to", "bbox", "text"}; ortak metin önceki sorunun kırpımına girmez."""
     W, H = page.rect.width, page.rect.height
     mid = W / 2
     top_limit, bottom_limit = H * 0.04, H * bottom  # başlıksız kitaplarda ilk soru y≈41
@@ -71,6 +76,13 @@ def detect_questions(page, tp=None, ignore=(), bottom=0.925) -> list[dict]:
             if not spans:
                 continue
             lines.append((ln["bbox"], spans))
+
+    heads = []  # ortak metin başlıkları
+    for bbox, spans in lines:
+        m = PASSAGE_RE.match(norm(" ".join(s["text"] for s in spans)))
+        if m and top_limit <= bbox[1] <= bottom_limit and int(m.group(1)) < int(m.group(2)) <= int(m.group(1)) + 6:
+            heads.append({"from": int(m.group(1)), "to": int(m.group(2)), "x0": bbox[0], "y0": bbox[1],
+                          "col": 0 if bbox[0] < mid - 10 else 1, "hb": [round(v, 1) for v in bbox]})
 
     cands = []
     for bbox, spans in lines:
@@ -90,7 +102,7 @@ def detect_questions(page, tp=None, ignore=(), bottom=0.925) -> list[dict]:
         bold = bool(first["flags"] & 16) or "bold" in first["font"].lower() or "black" in first["font"].lower()
         # "1. ADIM", "2020 TYT" vb. yanlış pozitifleri ele
         rest = norm(" ".join(s["text"] for s in spans))
-        if re.search(r"ADIM|TEST|BÖLÜM|ÜNİTE|DENEME", rest, re.I) and len(rest) < 20:
+        if re.search(r"ADIM|TEST|BÖLÜM|ÜNİTE|DENEME|TEMA", rest, re.I) and len(rest) < 20:
             continue
         if INSTRUCTION_RE.search(rest):
             continue
@@ -108,7 +120,7 @@ def detect_questions(page, tp=None, ignore=(), bottom=0.925) -> list[dict]:
         num = [round(x0, 1), round(y0, 1), round(nx1 + 1, 1), round(first["bbox"][3], 1)]
         cands.append({"n": n, "x0": x0, "y0": y0, "bold": bold, "col": 0 if x0 < mid - 10 else 1, "num": num})
 
-    if not cands:
+    if not cands and not heads:
         return []
     # her sütunda soru numaraları sol kenara hizalıdır: en soldaki x0'a yakın olanları al
     # sağ sütun, ancak numaraları sol sütundakilerin devamıysa gerçektir (yoksa şekil içi madde: "15.")
@@ -117,7 +129,7 @@ def detect_questions(page, tp=None, ignore=(), bottom=0.925) -> list[dict]:
     if left_ns and not any(min(left_ns) < c["n"] <= max(left_ns) + 4 for c in cands if c["col"] == 1):
         cands = [c for c in cands if c["col"] == 0]
     result = []
-    two_col = any(c["col"] == 1 for c in cands)
+    two_col = any(c["col"] == 1 for c in cands + heads)
     for col in (0, 1):
         cc = [c for c in cands if c["col"] == col]
         if not cc:
@@ -152,6 +164,11 @@ def detect_questions(page, tp=None, ignore=(), bottom=0.925) -> list[dict]:
             y1 = min(below, default=bottom_limit)
             c["full"] = any(x0 < mid - 20 and x1 > mid + 20 and c["y0"] - 4 <= y0 < y1 - 8  # alttakinin ilk satırı değil
                             for (x0, y0, x1, _), _ in lines)
+    for h in heads:  # ortak metin sütun ortasını geçiyorsa tam genişliktedir
+        below = [o["y0"] for o in result + heads if o["col"] == h["col"] and o["y0"] > h["y0"] + 2]
+        y1 = min(below, default=bottom_limit)
+        h["full"] = not two_col or (h["col"] == 0 and any(
+            x0 < mid - 20 and x1 > mid + 20 and h["y0"] - 4 <= y0 < y1 - 8 for (x0, y0, x1, _), _ in lines))
     out = []
     for c in result:
         if c["full"]:
@@ -164,7 +181,7 @@ def detect_questions(page, tp=None, ignore=(), bottom=0.925) -> list[dict]:
         else:
             cx0, cx1 = c["left"] - 6, W - 8
         # alttaki sınır: aynı sütundaki sonraki soru ya da (sağ sütunda) alttaki tam genişlikli soru
-        same = [o for o in result if (o["col"] == c["col"] or o["full"]) and o["y0"] > c["y0"] + 2]
+        same = [o for o in result + heads if (o["col"] == c["col"] or o["full"]) and o["y0"] > c["y0"] + 2]
         y_end = min([o["y0"] for o in same], default=bottom_limit) - 7  # numara simgesi yazıdan yukarıda başlar
         clip = pymupdf.Rect(cx0, c["y0"] - 4, cx1, y_end)
         # içeriğe sıkıştır
@@ -180,6 +197,19 @@ def detect_questions(page, tp=None, ignore=(), bottom=0.925) -> list[dict]:
         out.append({"n": c["n"], "col": c["col"], "bbox": [round(v, 1) for v in rect], "num": c["num"],
                     "text": text, "above": above})
     out.sort(key=lambda q: (q["col"], q["bbox"][1]))
+    if passages is not None:
+        for h in heads:
+            if h["full"] or not two_col:
+                cx0, cx1 = min([h["x0"]] + [c["left"] for c in result]) - 6, W - 8
+            else:
+                cx0, cx1 = (h["x0"] - 6, mid - 4) if h["col"] == 0 else (max(mid - 4, h["x0"] - 6), W - 8)
+            nxt = [o["y0"] for o in result + heads if (o["col"] == h["col"] or o["full"] or h["full"])
+                   and o["y0"] > h["y0"] + 2]
+            clip = pymupdf.Rect(cx0, h["y0"] - 4, cx1, min(nxt, default=bottom_limit) - 7)
+            tight = content_rect(items, clip, next_below=bool(nxt), ignore=ignore) or clip
+            rect = pymupdf.Rect(max(clip.x0, tight.x0 - 4), tight.y0 - 3, min(clip.x1, tight.x1 + 4), tight.y1 + 4)
+            passages.append({"from": h["from"], "to": h["to"], "bbox": [round(v, 1) for v in rect],
+                             "head": h["hb"], "text": lines_text(lines, rect)})
     return out
 
 
@@ -223,6 +253,8 @@ def content_rect(items, clip, next_below=False, ignore=()):
             continue
         # arka plan / sayfa genişliğindeki çerçeveleri sayma
         if it.width > clip.width * 1.2 or it.height > clip.height * 1.5:
+            continue
+        if it.width > 480 and it.height > 650:  # sayfanın tamamını saran süs çerçevesi (MEB sınav kitapçığı)
             continue
         # soru alanını boydan boya saran kutu (sayfa çerçevesi) içerik değildir
         if it.x0 <= clip.x0 + 6 and it.x1 >= clip.x1 - 20 and it.y0 <= clip.y0 + 6 and it.y1 >= clip.y1 - 6:
@@ -384,7 +416,9 @@ def is_key_page(text: str) -> bool:
     return pairs >= 8 and len(text) < 900 or pairs >= 4 and "CEVAP ANAHTAR" in text.upper()
 
 
-def page_subject(text: str) -> str:
+def page_subject(text: str, subject: str = "mat") -> str:
+    if subject not in ("mat", "fen"):  # Türkçe metinlerde "MATEMATİK" geçebilir; ders ayrımı yalnızca Sayısal Bölüm için
+        return ""
     m = SUBJECT_HEAD_RE.search(text[:300])
     if not m:
         return ""
@@ -397,6 +431,7 @@ def index_book(path: Path, progress=None) -> dict:
     topic = book_topic(meta)
     year = re.search(r"20\d\d", path.stem) if meta["kind"] == "lgs_cikmis" else None
     questions, key, key_pages = [], {}, []
+    shared = []  # ortak metinler: {"from", "to", "page", "bbox", "text"}
     cat = load_catalog(path)
     ignore = [pymupdf.Rect(r) for r in cat.get("ignore_rects", [])]
     for i in range(doc.page_count):
@@ -411,10 +446,12 @@ def index_book(path: Path, progress=None) -> dict:
             continue
         if SKIP_PAGE_RE.search(text):
             continue
-        ps = page_subject(text)
+        ps = page_subject(text, meta["subject"])
         if ps and ps != meta["subject"]:  # Sayısal Bölüm kitapçığında diğer dersin sayfaları
             continue
-        found = [] if meta["kind"] == "tarama" else detect_questions(page, tp, ignore, cat.get("bottom", 0.925))
+        pas = []
+        found = [] if meta["kind"] == "tarama" else detect_questions(page, tp, ignore, cat.get("bottom", 0.925), pas)
+        shared += [{**p, "page": i + 1} for p in pas]
         if not found or not readable(" ".join(q["text"] for q in found)):
             found = [{**b, "text": ""} for b in detect_badges(page)]
         # sayfa içinde numara sırasıyla: bazı kitapçıklarda sıra sol, sağ, sonra yine sol sütundur
@@ -449,6 +486,13 @@ def index_book(path: Path, progress=None) -> dict:
     key = key or {int(n): a for n, a in load_catalog(path).get("key", {}).items()}
     for q in questions:
         q["answer"] = key.get(q["n"], "")
+    # ortak metin: "34 ve 35. soruları…" → 34 ve 35'e "pre" (sorudan önce gösterilen parça) eklenir
+    for q in questions:
+        for p in shared:
+            if p["from"] <= q["n"] <= p["to"] and p["page"] <= q["page"] <= p["page"] + 1:
+                q["pre"] = [{"page": p["page"], "bbox": p["bbox"], "head": p["head"]}]
+                q["shared"] = f"{p['from']}-{p['to']}"
+                q["text"] = (p["text"][:400] + " ‖ " + q["text"])[:900]
     return {"book": meta, "pages": doc.page_count, "key_pages": key_pages, "questions": questions,
             "answers_filled": bool(key)}
 
@@ -462,7 +506,8 @@ def list_source_pdfs() -> list[Path]:
     for src in config.get()["sources"]:
         p = Path(src)
         if p.is_dir():
-            out += sorted(p.rglob("*.pdf"))
+            # katalogda "skip": true olanlar (ör. başka kaynağın birebir kopyası) indekse girmez
+            out += [f for f in sorted(p.rglob("*.pdf")) if not load_catalog(f).get("skip")]
     return out
 
 

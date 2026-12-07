@@ -1,0 +1,359 @@
+{
+ "book": {
+  "id": "lgs_tur_fasikul_t5_kirsehir",
+  "path": "kaynaklar/Turkce_Soru_Kitabim/03_Calisma_Fasikulleri/8_5_turk_kirsehir.pdf",
+  "exam": "LGS",
+  "subject": "tur",
+  "subject_name": "Türkçe",
+  "kind": "fasikul",
+  "kind_name": "Çalışma Fasikülü",
+  "unit": "5. Tema: Zaman ve Mekân",
+  "code": "",
+  "title": "5. Tema Çalışma Fasikülü (Kirsehir ÖDM)",
+  "level": "Öğretici",
+  "rank": 1
+ },
+ "pages": 48,
+ "key_pages": [
+  47
+ ],
+ "questions": [
+  {
+   "qid": "lgs_tur_fasikul_t5_kirsehir|p2|q2",
+   "page": 2,
+   "n": 2,
+   "bbox": [
+    61.2,
+    130.1,
+    310.6,
+    149.1
+   ],
+   "num": [
+    65.2,
+    137.1,
+    74.5,
+    151.4
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "2. Olanları ona anlatmak için yola çıkmıştı.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_kirsehir|p2|q3",
+   "page": 2,
+   "n": 3,
+   "bbox": [
+    61.2,
+    145.1,
+    268.3,
+    164.1
+   ],
+   "num": [
+    65.2,
+    152.1,
+    74.5,
+    166.4
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "3. Derslerine düzenli çalışırsa başarılı olur.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_kirsehir|p2|q4",
+   "page": 2,
+   "n": 4,
+   "bbox": [
+    61.2,
+    160.1,
+    268.3,
+    179.1
+   ],
+   "num": [
+    65.2,
+    167.1,
+    74.5,
+    181.4
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "4. Kazlar perde ayaklı canlılardır.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_kirsehir|p2|q5",
+   "page": 2,
+   "n": 5,
+   "bbox": [
+    61.2,
+    175.1,
+    275.0,
+    194.1
+   ],
+   "num": [
+    65.2,
+    182.1,
+    74.5,
+    196.4
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "5. Ali bütün bu olaylara karşı kör ve sağırdır.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_kirsehir|p2|q6",
+   "page": 2,
+   "n": 6,
+   "bbox": [
+    59.2,
+    190.1,
+    547.8,
+    557.7
+   ],
+   "num": [
+    65.2,
+    197.1,
+    74.5,
+    211.4
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "6. Ağır çantayı kaldırmakta zorlanıyordu. Cümlelere İlişkin Yargılar Doğru Yanlış 1. cümle amaç cümlesidir. 2. cümle sebep-sonuç cümlesidir. 3. cümle koşul-sonuç cümlesidir. 4. cümlede terim anlamlı bir sözcük kullanılmıştır. 5. cümlede mecaz anlamlı sözcükler vardır. 6. cümledeki “ağır” sözcüğü mecaz anlamda kullanılmıştır. Etkinlik 2 “atınız. Aşağıdaki tabloda yer alan cümleleri anlam özelliklerine göre değerlendirip ilgili sütuna “ GERÇEK MECAZ TERİM CÜMLELER ANLAM ANLAM ANLAM 1. Ağır poşetleri taşımaktan nefes nefese kalmış. 2. Tencere çok sıcak olduğu için onu yere düşürdü. 3. Kara haber ",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_kirsehir|p2|q7",
+   "page": 2,
+   "n": 7,
+   "bbox": [
+    59.2,
+    553.7,
+    531.1,
+    575.2
+   ],
+   "num": [
+    76.1,
+    560.7,
+    85.4,
+    575.0
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "7. Tiyatronun son perdesinde sözlerini unuttu.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_kirsehir|p2|q8",
+   "page": 2,
+   "n": 8,
+   "bbox": [
+    59.2,
+    571.2,
+    531.1,
+    592.6
+   ],
+   "num": [
+    76.1,
+    578.2,
+    85.4,
+    592.5
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "8. Futbolcu kırmızı kart gördü.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_kirsehir|p2|q9",
+   "page": 2,
+   "n": 9,
+   "bbox": [
+    59.2,
+    588.6,
+    531.1,
+    610.0
+   ],
+   "num": [
+    76.1,
+    595.6,
+    85.4,
+    609.9
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "9. Onun her sözü bana batar.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_kirsehir|p2|q10",
+   "page": 2,
+   "n": 10,
+   "bbox": [
+    59.2,
+    606.0,
+    587.3,
+    775.7
+   ],
+   "num": [
+    76.1,
+    613.0,
+    91.0,
+    627.4
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "10. Buraya anıt dikilecek.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_kirsehir|p5|q11",
+   "page": 5,
+   "n": 11,
+   "bbox": [
+    57.5,
+    393.7,
+    572.7,
+    423.2
+   ],
+   "num": [
+    63.8,
+    400.7,
+    78.1,
+    415.0
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "Programla ilgili kitapçığı revize etmelisin. Düzeltmek 11. ı.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_kirsehir|p5|q12",
+   "page": 5,
+   "n": 12,
+   "bbox": [
+    59.5,
+    420.4,
+    396.0,
+    451.1
+   ],
+   "num": [
+    63.5,
+    427.4,
+    78.4,
+    441.7
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "Olayları provoke eden bir grup, Kırşehir’de yaka 12. i. Kışkırtmak landı.",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_kirsehir|p5|q13",
+   "page": 5,
+   "n": 13,
+   "bbox": [
+    57.5,
+    447.1,
+    572.7,
+    473.2
+   ],
+   "num": [
+    63.5,
+    454.1,
+    78.4,
+    468.4
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "13. Spor salonunda çok fazla efor harcıyorsun. j. Tam",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_kirsehir|p5|q14",
+   "page": 5,
+   "n": 14,
+   "bbox": [
+    57.5,
+    469.2,
+    572.7,
+    495.4
+   ],
+   "num": [
+    63.5,
+    476.2,
+    78.4,
+    490.6
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "14. Yarışmada Ali’yi ekarte eden Mehmet birinci oldu. k. Sürüm",
+   "answer": "",
+   "solved": false
+  },
+  {
+   "qid": "lgs_tur_fasikul_t5_kirsehir|p5|q15",
+   "page": 5,
+   "n": 15,
+   "bbox": [
+    57.5,
+    491.4,
+    587.3,
+    775.7
+   ],
+   "num": [
+    63.5,
+    498.4,
+    78.4,
+    512.7
+   ],
+   "topic": "5. Tema: Zaman ve Mekân",
+   "level": "Öğretici",
+   "rank": 1,
+   "osym": "",
+   "text": "15. Bu oyunun yeni bir versiyonu çıkmış. l. Bağlantı, ilişim 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15",
+   "answer": "",
+   "solved": false
+  }
+ ],
+ "answers_filled": true
+}
