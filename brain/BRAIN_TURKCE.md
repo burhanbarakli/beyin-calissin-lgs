@@ -13,13 +13,17 @@ Dosya okumak için Read, yazmak için Write kullan. Her aramada `--subject tur` 
 
 ## Soru bankası (Türkçe)
 
-Kaynaklar MEB'in (ODSGM) açık kaynaklarıdır: `kaynaklar/Turkce_Soru_Kitabim/`.
+Kaynaklar MEB'in (ODSGM) açık kaynakları (`kaynaklar/Turkce_Soru_Kitabim/`) ve, bu bilgisayarda öğretmen kitaplığı
+bağlıysa, yayınevi kitaplarıdır (kitap kimliği `kit_tur_...`; aramada kendiliğinden çıkar).
 
 | Tür (`--kind`) | Ne işe yarar | Seviye |
 |---|---|---|
 | `fasikul` — Çalışma Fasikülü | İl ÖDM'lerinin tema fasikülleri (30 kitapçık, ~1600 madde): etkinlik, eşleştirme, doğru/yanlış, boşluk doldurma ve test soruları. Kavramı adım adım öğretir. Bir kısmı cevaplı. | 1 · öğretici |
 | `meb_kitap` — MEB LGS Çalışma Kitabı | 2026 LGS Çalışma Kitabı Türkçe, 8 tema (495 soru), cevaplı. MEB örnek soruları ve kazanım kavrama testleri. | 2-3 · pekiştirme/zorlayıcı |
 | `lgs_cikmis` — LGS Çıkmış | 2019-2026 LGS Türkçe soruları (160 soru), cevaplı. | 3 · zorlayıcı |
+| `yayin_sb` — Yayınevi Soru Bankası | Öğretmen kitaplığı: Paraf Mor (fiilimsiler, sözcükte anlam), Yanıt (cümlede ve parçada anlam, sözel mantık), Paraf Paragraf ve Sözel Mantık. Konu konu testler, cevaplı, etiketli. | 1-3 · her rol (etikete bak) |
+| `yayin_deneme` — Yayınevi Denemesi | Elit Karma: Paraf, Yanıt ve VİP'in 20'şer soruluk Türkçe denemeleri, cevaplı. | 2-3 · pekiştirme/zorlayıcı |
+| `mebi_derleme` — MEBİ Deneme Derlemesi | "500'e Giden Yol": MEBİ denemelerinin Türkçe soruları konu konu (259 soru), cevaplı. MEB üslubunda; LGS'ye en yakın kaynaklardan. | 3 · zorlayıcı |
 
 - Konu etiketi yoksa sorunun konusu tema adıdır (`1. Tema: Erdemler`); bu konu **değildir**, yalnızca kitap bölümüdür.
   Etiketlenmiş sorularda `konu: Alan: Konu` ve `beceri:` vardır. Etiket yoksa **soru kökünden** ara (aşağıda).
@@ -128,7 +132,7 @@ Görev dosyası: `<RUN_DIR>/task.json` (yolu prompt'ta verilir). Alanlar matemat
    - Öğretici: `python -m app.qbank search --subject tur --text "zarf-fiil" --seviye kolay --limit 30`
      (fasikül etkinlikleri ve kitabın temel soruları; `--kind fasikul` ile yalnız fasikül)
    - Pekiştirme: aynı arama `--seviye pekistirme` (çoğu `meb_kitap`)
-   - Zorlayıcı: `--seviye zor`, ayrıca `--kind lgs_cikmis` ve `--kind meb_kitap` ile
+   - Zorlayıcı: `--seviye zor`, ayrıca `--kind lgs_cikmis`, `--kind mebi_derleme` ve `--kind meb_kitap` ile
    - Konu etiketi varsa `--topic "Fiilimsiler"`; birden çok konu için `--topic-all "grafik,paragraf"`.
 4. **Doğrula.** Önereceğin her sorunun görseline bak: `python -m app.qbank show "<qid>" "<qid>"` → PNG'leri Read ile
    aç. Ortak metinli sorularda metnin kırpımda olduğunu gör. Kesimi bozuk, öncülü başka yerde kalmış ya da kalıba

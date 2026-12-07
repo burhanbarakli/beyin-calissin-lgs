@@ -247,7 +247,9 @@
    "skill": "parçanın hangi metin türüne (deneme) örnek olduğunu belirleme",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_cikmis_2022|p5|q9",
@@ -513,7 +515,9 @@
    "skill": "cümlelerden yazım yanlışı olanı bulma",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_cikmis_2022|p9|q18",

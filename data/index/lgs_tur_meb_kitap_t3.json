@@ -2116,7 +2116,9 @@
    "skill": "metindeki çiftçinin direnen tutumunu karşılayan deyimi seçme",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p31|q68",
@@ -2235,7 +2237,9 @@
    "skill": "altı çizili sözcüğün cümlede kazandığı anlamı bulma",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p33|q72",

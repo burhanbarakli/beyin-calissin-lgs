@@ -265,7 +265,8 @@ class Writer:
 
 def source_label(q: dict) -> str:
     b = q["book"]
-    parts = [f"{b['exam']} {b['subject_name']} {b['kind_name']}", f"s.{q['page']} no {q['n']}"]
+    head = b["title"] if b.get("private") else f"{b['exam']} {b['subject_name']} {b['kind_name']}"
+    parts = [head, f"s.{q['page']} no {q['n']}"]
     if q.get("topic"):
         parts.append(q["topic"][:50])
     if q.get("level"):

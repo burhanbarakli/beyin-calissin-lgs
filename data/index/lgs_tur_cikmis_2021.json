@@ -44,7 +44,9 @@
    "skill": "vurmak sözcüğünün olumsuz yönde etkilemek anlamında kullanıldığı cümleyi bulma",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_cikmis_2021|p2|q2",
@@ -333,7 +335,9 @@
    "skill": "metinde vurgulanan ana düşünceyi bulma",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_cikmis_2021|p5|q12",

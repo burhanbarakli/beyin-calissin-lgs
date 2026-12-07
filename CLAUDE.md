@@ -92,6 +92,9 @@ adımları izle. Soru bankası komutları için: `python -m app.qbank --help`. K
 - `kaynaklar/Ankara/ankara_8_mat_gsb_2025.tsv` — aynı biçimde Ankara Yayıncılık 2025 8. Sınıf Matematik Güçlendiren
   Soru Bankası indeksi (1009 soru, kitap kodu `Ankara`). `app/fenomen.py` iki kitap setini birlikte okur;
   `qbank fenomen --book Ankara`. Güncellemede bu klasörü de kopyala.
+- `app/kitaplik_tur.py` — öğretmen kitaplığındaki Türkçe yayınevi kitapları (`<kitaplik_dir>/türkçe/` +
+  `katalog.json`) → soru indeksi `<kitaplik_dir>/veri/index/kit_tur_*.json` (Drive'da, GitHub'a gitmez). qbank bu
+  dizini de okur (yol `kitaplik:türkçe/...`). `indeksle`, `etiketle` (Claude konu/zorluk), `ozet`.
 - `app/indexer.py` — kaynak PDF'lerden yapay zekâsız soru indeksi (sayfa, kırpma kutusu, konu, seviye, cevap
   anahtarı) → `data/index/*.json`. Metni bozuk PDF'lerde soruları renkli numara kutularından bulur.
 - `app/qbank.py` — soru bankası sorgu/CLI aracı (beyin bunu kullanır), birleşik zorluk hesabı;

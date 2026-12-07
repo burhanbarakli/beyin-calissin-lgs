@@ -251,7 +251,9 @@
    "skill": "verilen açıklamaya göre sıfat-fiil kullanılan cümleyi seçme",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_meb_kitap_t1|p4|q9",
@@ -401,7 +403,9 @@
    "skill": "mesajlaşma görselinde yazım yanlışı bulunan bölümü bulma",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_meb_kitap_t1|p7|q14",
@@ -665,7 +669,9 @@
    "skill": "numaralanmış cümlelerden nesnel anlatımlı olanı bulma",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_meb_kitap_t1|p11|q23",
@@ -1444,7 +1450,9 @@
    "skill": "olumsuz kök: altı çizili sözcüklerden isim-fiil olmayanı bulma",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_meb_kitap_t1|p21|q47",
@@ -1826,7 +1834,9 @@
    "skill": "özlü sözle anlatılmak isteneni seçme",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_meb_kitap_t1|p26|q60",

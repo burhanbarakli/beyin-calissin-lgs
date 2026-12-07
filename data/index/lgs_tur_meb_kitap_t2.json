@@ -73,7 +73,9 @@
    "skill": "medya metinlerinden öznel anlatıma başvurulanı bulma",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_meb_kitap_t2|p2|q3",

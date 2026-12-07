@@ -28,6 +28,10 @@ KINDS = {
     "deneme": ("MEBİ Deneme", "LGS", 3),
     "meb_kitap": ("MEB Çalışma Kitabı", "LGS", 3),
     "meb_fasikul": ("MEB Tekrar Fasikülü", "LGS", 3),
+    # öğretmen kitaplığındaki yayınevi kitapları (app/kitaplik_tur.py; indeksleri Drive'da)
+    "yayin_sb": ("Yayınevi Soru Bankası", "Orta", 2),
+    "yayin_deneme": ("Yayınevi Denemesi", "LGS", 3),
+    "mebi_derleme": ("MEBİ Deneme Derlemesi", "LGS", 3),
 }
 
 TP_FLAGS = pymupdf.TEXTFLAGS_DICT & ~pymupdf.TEXT_PRESERVE_IMAGES
@@ -514,7 +518,7 @@ def list_source_pdfs() -> list[Path]:
 
 # indeks yenilenince korunacak, sonradan eklenen alanlar: cevap (Claude) ve etiket (`qbank label`)
 KEEP_ANSWER = ("answer", "answer_source")
-KEEP_LABEL = ("topic", "skill", "role", "broken", "labeled", "topics2")
+KEEP_LABEL = ("topic", "skill", "role", "broken", "labeled", "topics2", "claude")
 
 
 def run(paths=None, force=False, log=print):

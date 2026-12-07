@@ -1310,7 +1310,9 @@
    "skill": "olumsuz kök: Taşhan ile ilgili söz edilmeyen bilgiyi bulma",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_meb_kitap_t5|p22|q44",
@@ -1338,7 +1340,9 @@
    "skill": "ki, birleşik fiil ve tarih yazımına göre yazım yanlışı olmayan cümleyi bulma",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_meb_kitap_t5|p22|q45",
@@ -1486,7 +1490,9 @@
    "skill": "cümlede sözcüğün kazandığı anlamı yanlış verileni bulma",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_meb_kitap_t5|p23|q50",
@@ -1601,7 +1607,9 @@
    "skill": "numaralı cümlelerden bağlaç yazım yanlışı olanı bulma",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_meb_kitap_t5|p24|q54",

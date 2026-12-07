@@ -309,7 +309,9 @@
    "skill": "verilen açıklamaya göre sıfat-fiil kullanılan cümleyi seçme",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_cikmis_2019|p6|q11",

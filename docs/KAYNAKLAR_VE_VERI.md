@@ -84,6 +84,16 @@ Ankara ve diğerleri). Kullanıcının beyanına göre bu kitaplar öğretmen ol
 - **GitHub'a gitmeyenler:** PDF'ler, OCR metni, sayfa görselleri ve kitaplık indeksi. Yalnızca kod (`app/kitaplik.py`) gider.
 - **Komutlar:** `python -m app.kitaplik tara` (OCR; yeni PDF eklenince yalnızca yenileri okur), `siniflandir` (konu indeksi), `ozet`, `ara`, `sayfa`, `soru` (sorunun kırpılmış görseli). Gerekenler: Tesseract OCR (`C:\Program Files\Tesseract-OCR`) ve `tuna beyin/tessdata/tur.traineddata`.
 
+### Türkçe kitaplar (2.12.0)
+
+- **Yer:** `Öğretmen Kitaplığı/türkçe/` (Paraf Mor, Yanıt, Paraf Paragraf ve Sözel Mantık, Elit Karma Deneme,
+  500'e Giden Yol MEBİ arşivi; 994 soru). Klasördeki `katalog.json` her kitabın kimliğini (`kit_tur_...`), türünü ve
+  test başlığı desenini verir.
+- **İndeks:** `app/kitaplik_tur.py` metin katmanından soruları tek tek bulur (OCR yalnızca metni olmayan 27 soruda).
+  Testler 1'den başladığı için cevap anahtarı (bölüm, test) ile eşleşir. Dizin `veri/index/kit_tur_*.json`'da,
+  data/index ile aynı biçimde; program ikisini birlikte okur. Etiket (konu, beceri, rol, zorluk) Claude Sonnet'ten.
+- **GitHub'a gitmez:** PDF'ler, soru metinleri ve dizin. Yalnızca kod (`app/kitaplik_tur.py`) gider.
+
 ## 3. Öğrenci verisi
 
 | Veri | Yer | Ne zaman oluşur |

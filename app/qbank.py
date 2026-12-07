@@ -45,8 +45,25 @@ def fold(s: str) -> str:
 
 
 # ------------------------------------------------------------------ veri
+def _private_dir():
+    """Öğretmen kitaplığındaki (Drive) yayınevi kitaplarının indeksleri: <kitaplik_dir>/veri/index."""
+    from .kitaplik_tur import index_dir
+    d = index_dir()
+    return d if d and d.is_dir() else None
+
+
 def _index_files():
-    return sorted(config.INDEX_DIR.glob("*.json"))
+    files = sorted(config.INDEX_DIR.glob("*.json"))
+    priv = _private_dir()
+    return files + (sorted(priv.glob("*.json")) if priv else [])
+
+
+def _index_file(book_id: str) -> Path:
+    p = config.INDEX_DIR / f"{book_id}.json"
+    priv = _private_dir()
+    if not p.exists() and priv and (priv / f"{book_id}.json").exists():
+        return priv / f"{book_id}.json"
+    return p
 
 
 def _name_key(name: str) -> str:
@@ -68,6 +85,9 @@ def _source_pdfs(sources: tuple) -> dict:
 def resolve_pdf(path: str) -> str:
     """Kitap PDF'ini bulur: göreli yol program klasörüne göre; o yoksa (başka bilgisayarın yolu, taşınan
     kurulum) ayarlardaki kaynak klasörlerinde, alt klasörler dahil, dosya adıyla aranır."""
+    if path.startswith("kitaplik:"):
+        from .kitaplik_tur import resolve
+        return resolve(path)
     p = Path(path)
     if not p.is_absolute():
         p = config.ROOT / p
@@ -85,13 +105,24 @@ def _load(path: str, mtime: float) -> dict:
 
 
 def load_book(book_id: str) -> dict:
-    p = config.INDEX_DIR / f"{book_id}.json"
+    p = _index_file(book_id)
     return _load(str(p), p.stat().st_mtime)
 
 
 def save_book(data: dict) -> None:
-    p = config.INDEX_DIR / f"{data['book']['id']}.json"
-    data = {**data, "book": {**data["book"], "path": config.rel(data["book"]["path"])}}
+    p = _index_file(data["book"]["id"])
+    path = data["book"]["path"]
+    if data["book"].get("private"):   # Drive'daki kitap: "kitaplik:türkçe/x.pdf" olarak sakla
+        from .kitaplik_tur import kitap_dir
+        root = kitap_dir()
+        if root and not path.startswith("kitaplik:"):
+            try:
+                path = "kitaplik:" + Path(path).relative_to(root).as_posix()
+            except ValueError:
+                pass
+    else:
+        path = config.rel(path)
+    data = {**data, "book": {**data["book"], "path": path}}
     p.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
@@ -154,7 +185,7 @@ def level_rank(book: dict, q: dict) -> int:
     return int(q.get("rank") or book.get("rank") or 2)
 
 
-ROLE_RANK = {"ogretici": 1, "pekistirme": 2, "zorlayici": 3}
+ROLE_RANK = {"ogretici": 1, "hatirlatici": 1, "pekistirme": 2, "zorlayici": 3}
 
 
 def label(items: list[dict]) -> dict:
@@ -191,6 +222,8 @@ def label(items: list[dict]) -> dict:
                 q["role"] = it["role"]
             q["broken"] = it.get("ok") is False
             q["labeled"] = True
+            if it["qid"] in ratings:
+                q["claude"] = ratings[it["qid"]]["claude"]
         save_book(d)
     if ratings:
         update_store("ratings", ratings)
@@ -240,7 +273,7 @@ def difficulty(book: dict, q: dict, stores: dict | None = None) -> dict:
     base = BOOK_DIFF[level_rank(book, q)]
     info = {"book": base}
     d = base
-    r = stores["ratings"].get(qid)
+    r = stores["ratings"].get(qid) or ({"claude": q["claude"]} if q.get("claude") else None)
     if r and r.get("claude"):
         d = float(r["claude"])
         info["claude"] = r["claude"]

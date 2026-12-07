@@ -76,8 +76,12 @@ def short_name(path: Path) -> str:
 
 
 def books() -> list[Path]:
+    """Matematik kitaplığı. Türkçe klasörü (katalog.json'lu; app/kitaplik_tur.py okur) ve veri/ hariç."""
     d = kitap_dir()
-    return sorted(d.rglob("*.pdf")) if d.is_dir() else []
+    if not d.is_dir():
+        return []
+    skip = [x for x in d.iterdir() if x.is_dir() and (x.name == "veri" or (x / "katalog.json").exists())]
+    return sorted(p for p in d.rglob("*.pdf") if not any(s in p.parents for s in skip))
 
 
 # ------------------------------------------------------------------ OCR

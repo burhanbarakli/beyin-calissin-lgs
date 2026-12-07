@@ -42,7 +42,9 @@
    "skill": "üç sözcüğün çağrıştırdığı ortak kavramı şekildeki boşluklara yerleştirme",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_meb_kitap_t6|p2|q2",
@@ -422,7 +424,9 @@
    "skill": "benzetmede 'solmuş gül yaprağı' sözüyle kastedilen varlığı bulma",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_meb_kitap_t6|p7|q15",
@@ -939,7 +943,9 @@
    "skill": "olumsuz kök: posta tatarlarıyla ilgili değinilmeyen bilgiyi bulma",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_meb_kitap_t6|p14|q31",
@@ -1411,7 +1417,9 @@
    "skill": "parçada başvurulan düşünceyi geliştirme yolunu bulma",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_meb_kitap_t6|p19|q46",
@@ -1439,7 +1447,9 @@
    "skill": "numaralı sözlerden yazım yanlışı yapılanı bulma",
    "topics2": [],
    "broken": true,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_meb_kitap_t6|p19|q47",

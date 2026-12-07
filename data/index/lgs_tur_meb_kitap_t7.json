@@ -191,7 +191,9 @@
    "skill": "Haçiko ile ilgili metinde değinilen bilgiyi bulma",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_meb_kitap_t7|p5|q7",
@@ -1027,7 +1029,9 @@
    "skill": "olumsuz kök: uzay çöpleriyle ilgili değinilmeyen bilgiyi bulma",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_meb_kitap_t7|p17|q34",
@@ -1115,7 +1119,9 @@
    "skill": "olumsuz kök: parçada cevabı bulunmayan soruyu belirleme",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_meb_kitap_t7|p18|q37",
@@ -1473,7 +1479,9 @@
    "skill": "olumsuz kök: denizin kişileştirilmediği dizeleri bulma",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_meb_kitap_t7|p22|q48",
@@ -1530,7 +1538,9 @@
    "skill": "sıfat-fiil bulunan cümleyi seçme",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_meb_kitap_t7|p23|q50",

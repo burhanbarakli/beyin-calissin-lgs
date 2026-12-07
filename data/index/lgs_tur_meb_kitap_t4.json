@@ -902,7 +902,9 @@
    "skill": "açıklamalara göre cümlede önemi vurgulanan anlatım özelliğini bulma",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_meb_kitap_t4|p16|q30",
@@ -1993,7 +1995,9 @@
    "skill": "altı çizili mecazlı sözle anlatılmak isteneni bulma",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   },
   {
    "qid": "lgs_tur_meb_kitap_t4|p31|q66",

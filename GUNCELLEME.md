@@ -8,6 +8,29 @@ En yeni sürüm en üstte. Kurulu sürüm `VERSION` dosyasında ve arayüzde ba�
 
 ---
 
+## 2.12.0 · 7 Aralık 2026 · Öğretmen kitaplığında Türkçe kitaplar
+
+**Yeni**
+- **Türkçe yayınevi kitapları Beyin Türkçe'de:** Öğretmen kitaplığının `türkçe` klasöründeki 5 kitap okundu: Paraf Mor
+  Türkçe (1-2. bölüm), Yanıt Türkçe (2-3. ünite), Paraf Paragraf ve Sözel Mantık, Elit Karma Türkçe Deneme (Paraf,
+  Yanıt, VİP) ve "500'e Giden Yol" MEBİ deneme arşivi. **994 soru**, hepsi kitabın kendi cevap anahtarıyla cevaplı.
+  Sorular MEB kitapları gibi tek tek kırpılır, PDF'e konur; Claude her soruya konu, beceri, rol ve zorluk etiketi verdi.
+- Yeni soru türleri: `yayin_sb` (Yayınevi Soru Bankası), `yayin_deneme` (Yayınevi Denemesi), `mebi_derleme` (MEBİ
+  Deneme Derlemesi).
+- Bu kitapların PDF'leri ve soru dizini **yalnızca özel Drive'da** durur (`Öğretmen Kitaplığı/türkçe/` ve
+  `veri/index/`); GitHub'a gitmez. Yeni Türkçe kitap eklemek için PDF'i `türkçe` klasörüne koyup klasördeki
+  `katalog.json`'a kaydını yazın, sonra `python -m app.kitaplik_tur indeksle` ve `python -m app.kitaplik_tur etiketle`.
+
+**Düzeltmeler**
+- Claude'un "hatırlatıcı" (kolay) rol etiketi kaydedilmiyordu; artık kaydedilir.
+- Matematik kitaplığı taraması Türkçe klasörünü okumaz.
+
+**Yapmanız gereken:** Güncellemeden sonra sunucuyu yeniden başlatın. Google Drive açık olmalı ve `config.json` →
+`kitaplik_dir` Drive'daki "Öğretmen Kitaplığı" klasörünü göstermeli (bu bilgisayarda `G:\Drive'ım\Öğretmen Kitaplığı`,
+başka bilgisayarda harf farklı olabilir). Drive kapalıysa Türkçe beyin yalnızca MEB kitaplarıyla çalışır.
+
+---
+
 ## 2.11.0 · 7 Aralık 2026 · Beyin Türkçe
 
 **Yeni**

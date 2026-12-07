@@ -603,7 +603,9 @@
    "skill": "numaralı cümlelerden yazım yanlışı (sayıların yazımı) olanı bulma",
    "topics2": [],
    "broken": false,
-   "labeled": true
+   "labeled": true,
+   "role": "hatirlatici",
+   "claude": 2
   }
  ],
  "answers_filled": true
