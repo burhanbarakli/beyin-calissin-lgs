@@ -11,7 +11,27 @@
    225,
    236
   ],
-  "bottom": 0.89
+  "bottom": 0.907,
+  "ignore_rects": [
+   [
+    268,
+    752,
+    328,
+    816
+   ],
+   [
+    522,
+    752,
+    592,
+    822
+   ],
+   [
+    10,
+    752,
+    75,
+    822
+   ]
+  ]
  },
  "00_LGS_Cikmis_Sorular/LGS_2020_Turkce.pdf": {
   "subject": "tur",
@@ -25,7 +45,27 @@
    237,
    248
   ],
-  "bottom": 0.89
+  "bottom": 0.907,
+  "ignore_rects": [
+   [
+    268,
+    752,
+    328,
+    816
+   ],
+   [
+    522,
+    752,
+    592,
+    822
+   ],
+   [
+    10,
+    752,
+    75,
+    822
+   ]
+  ]
  },
  "00_LGS_Cikmis_Sorular/LGS_2021_Turkce.pdf": {
   "subject": "tur",
@@ -39,7 +79,27 @@
    249,
    258
   ],
-  "bottom": 0.89
+  "bottom": 0.907,
+  "ignore_rects": [
+   [
+    268,
+    752,
+    328,
+    816
+   ],
+   [
+    522,
+    752,
+    592,
+    822
+   ],
+   [
+    10,
+    752,
+    75,
+    822
+   ]
+  ]
  },
  "00_LGS_Cikmis_Sorular/LGS_2022_Turkce.pdf": {
   "subject": "tur",
@@ -53,7 +113,27 @@
    259,
    268
   ],
-  "bottom": 0.89
+  "bottom": 0.907,
+  "ignore_rects": [
+   [
+    268,
+    752,
+    328,
+    816
+   ],
+   [
+    522,
+    752,
+    592,
+    822
+   ],
+   [
+    10,
+    752,
+    75,
+    822
+   ]
+  ]
  },
  "00_LGS_Cikmis_Sorular/LGS_2023_Turkce.pdf": {
   "subject": "tur",
@@ -67,7 +147,27 @@
    269,
    280
   ],
-  "bottom": 0.89
+  "bottom": 0.907,
+  "ignore_rects": [
+   [
+    268,
+    752,
+    328,
+    816
+   ],
+   [
+    522,
+    752,
+    592,
+    822
+   ],
+   [
+    10,
+    752,
+    75,
+    822
+   ]
+  ]
  },
  "00_LGS_Cikmis_Sorular/LGS_2024_Turkce.pdf": {
   "subject": "tur",
@@ -81,7 +181,27 @@
    281,
    292
   ],
-  "bottom": 0.89
+  "bottom": 0.907,
+  "ignore_rects": [
+   [
+    268,
+    752,
+    328,
+    816
+   ],
+   [
+    522,
+    752,
+    592,
+    822
+   ],
+   [
+    10,
+    752,
+    75,
+    822
+   ]
+  ]
  },
  "00_LGS_Cikmis_Sorular/LGS_2025_Turkce.pdf": {
   "subject": "tur",
@@ -95,7 +215,27 @@
    293,
    306
   ],
-  "bottom": 0.89
+  "bottom": 0.907,
+  "ignore_rects": [
+   [
+    268,
+    752,
+    328,
+    816
+   ],
+   [
+    522,
+    752,
+    592,
+    822
+   ],
+   [
+    10,
+    752,
+    75,
+    822
+   ]
+  ]
  },
  "00_LGS_Cikmis_Sorular/LGS_2026_Turkce.pdf": {
   "subject": "tur",
@@ -109,7 +249,27 @@
    307,
    317
   ],
-  "bottom": 0.89
+  "bottom": 0.907,
+  "ignore_rects": [
+   [
+    268,
+    752,
+    328,
+    816
+   ],
+   [
+    522,
+    752,
+    592,
+    822
+   ],
+   [
+    10,
+    752,
+    75,
+    822
+   ]
+  ]
  },
  "01_MEB_LGS_Calisma_Kitabi/1_Tema_Erdemler.pdf": {
   "subject": "tur",
@@ -187,7 +347,27 @@
    "61": "D",
    "62": "D"
   },
-  "bottom": 0.9
+  "bottom": 0.93,
+  "ignore_rects": [
+   [
+    268,
+    752,
+    328,
+    816
+   ],
+   [
+    522,
+    752,
+    592,
+    822
+   ],
+   [
+    10,
+    752,
+    75,
+    822
+   ]
+  ]
  },
  "01_MEB_LGS_Calisma_Kitabi/2_Tema_Milli_Mucadele_ve_Ataturk.pdf": {
   "subject": "tur",
@@ -267,7 +447,27 @@
    "63": "A",
    "64": "B"
   },
-  "bottom": 0.9
+  "bottom": 0.93,
+  "ignore_rects": [
+   [
+    268,
+    752,
+    328,
+    816
+   ],
+   [
+    522,
+    752,
+    592,
+    822
+   ],
+   [
+    10,
+    752,
+    75,
+    822
+   ]
+  ]
  },
  "01_MEB_LGS_Calisma_Kitabi/3_Tema_Bilim_ve_Teknoloji.pdf": {
   "subject": "tur",
@@ -357,7 +557,27 @@
    "73": "C",
    "74": "B"
   },
-  "bottom": 0.9
+  "bottom": 0.93,
+  "ignore_rects": [
+   [
+    268,
+    752,
+    328,
+    816
+   ],
+   [
+    522,
+    752,
+    592,
+    822
+   ],
+   [
+    10,
+    752,
+    75,
+    822
+   ]
+  ]
  },
  "01_MEB_LGS_Calisma_Kitabi/4_Tema_Birey_ve_Toplum.pdf": {
   "subject": "tur",
@@ -465,7 +685,27 @@
    "91": "C",
    "92": "D"
   },
-  "bottom": 0.9
+  "bottom": 0.93,
+  "ignore_rects": [
+   [
+    268,
+    752,
+    328,
+    816
+   ],
+   [
+    522,
+    752,
+    592,
+    822
+   ],
+   [
+    10,
+    752,
+    75,
+    822
+   ]
+  ]
  },
  "01_MEB_LGS_Calisma_Kitabi/5_Tema_Zaman_ve_Mekan.pdf": {
   "subject": "tur",
@@ -535,7 +775,27 @@
    "53": "A",
    "54": "A"
   },
-  "bottom": 0.9
+  "bottom": 0.93,
+  "ignore_rects": [
+   [
+    268,
+    752,
+    328,
+    816
+   ],
+   [
+    522,
+    752,
+    592,
+    822
+   ],
+   [
+    10,
+    752,
+    75,
+    822
+   ]
+  ]
  },
  "01_MEB_LGS_Calisma_Kitabi/6_Tema_Milli_Kulturumuz.pdf": {
   "subject": "tur",
@@ -609,7 +869,27 @@
    "57": "A",
    "58": "B"
   },
-  "bottom": 0.9
+  "bottom": 0.93,
+  "ignore_rects": [
+   [
+    268,
+    752,
+    328,
+    816
+   ],
+   [
+    522,
+    752,
+    592,
+    822
+   ],
+   [
+    10,
+    752,
+    75,
+    822
+   ]
+  ]
  },
  "01_MEB_LGS_Calisma_Kitabi/7_Tema_Doga_ve_Evren.pdf": {
   "subject": "tur",
@@ -678,7 +958,27 @@
    "52": "B",
    "53": "C"
   },
-  "bottom": 0.9
+  "bottom": 0.93,
+  "ignore_rects": [
+   [
+    268,
+    752,
+    328,
+    816
+   ],
+   [
+    522,
+    752,
+    592,
+    822
+   ],
+   [
+    10,
+    752,
+    75,
+    822
+   ]
+  ]
  },
  "01_MEB_LGS_Calisma_Kitabi/8_Tema_Vatandaslik.pdf": {
   "subject": "tur",
@@ -732,7 +1032,27 @@
    "37": "D",
    "38": "C"
   },
-  "bottom": 0.9
+  "bottom": 0.93,
+  "ignore_rects": [
+   [
+    268,
+    752,
+    328,
+    816
+   ],
+   [
+    522,
+    752,
+    592,
+    822
+   ],
+   [
+    10,
+    752,
+    75,
+    822
+   ]
+  ]
  },
  "02_Kazanim_Kavrama_Testleri/Cevap_Anahtari.pdf": {
   "subject": "tur",

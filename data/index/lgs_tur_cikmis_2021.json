@@ -34,13 +34,17 @@
     50.5,
     55.7
    ],
-   "topic": "",
+   "topic": "Sözcükte Anlam: Gerçek, Mecaz ve Terim Anlam",
    "level": "LGS",
    "rank": 3,
    "osym": "2021 LGS",
    "text": "1. “Vurmak” sözcüğü aşağıdakilerin hangisinde “olumsuz yönde etkilemek” anlamında kullanılmış- tır? A) Ayağını kanepenin kenarına sertçe vurdu ve baş- parmağını incitti. B) O akşam sokağın bütün gürültüsü odama vuru- yordu. C) Yeni yolun açılması, eski yol üzerindeki benzin- likleri vurdu. D) Yılların yorgunluğu yaşlı adamın yüzüne vurmuş- tu.",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "vurmak sözcüğünün olumsuz yönde etkilemek anlamında kullanıldığı cümleyi bulma",
+   "topics2": [],
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2021|p2|q2",
@@ -58,13 +62,18 @@
     45.7,
     400.0
    ],
-   "topic": "",
+   "topic": "Sözcükte Anlam: Söz Öbekleri",
    "level": "LGS",
    "rank": 3,
    "osym": "2021 LGS",
    "text": "2. Tipik bir Selçuklu şehri olan Sivas’ı gezerken günlük yaşamla tarihin iç içe olduğunu görebilirsiniz. Altı çizili söz öbeğinin bu cümleye kattığı anlam aşağıdakilerden hangisi olamaz? A) Birbirine karışmak B) Bir bütün olmak C) Aynı noktada buluşmak D) Karmaşık hâle gelmek",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: altı çizili söz öbeğinin cümleye katamayacağı anlamı bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2021|p2|q3",
@@ -82,13 +91,18 @@
     325.5,
     55.7
    ],
-   "topic": "",
+   "topic": "Sözcükte Anlam: Deyimler ve Atasözleri",
    "level": "LGS",
    "rank": 3,
    "osym": "2021 LGS",
    "text": "3. I. Kendini paralamadan da hedeflerine ulaşabilece- ğini düşünüyorum. II. Daha bu aşamada kendini harap edersen sonra- sında ne yapacaksın? III. İşler istediği gibi gitmediği için kendini yiyip bitiri- yor. IV. Bu şarkıyı ne zaman dinlesem kendimi kaybedi- yorum. Numaralanmış cümlelerdeki deyimlerin hangile- rinde “üzüntü” anlamı vardır? A) I ve II B) I ve IV C) II ve III D) III ve IV",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "numaralı cümlelerden üzüntü anlamı taşıyan deyimleri bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2021|p2|q4",
@@ -106,13 +120,18 @@
     327.1,
     401.7
    ],
-   "topic": "",
+   "topic": "Sözcükte Anlam: Bağlamdan Anlam Çıkarma",
    "level": "LGS",
    "rank": 3,
    "osym": "2021 LGS",
    "text": "4. Sürekli göç veren ilçemizin sessizleşmesinin en önemli sebebi elbette ekonomik sıkıntılar. - - - - ilçe- miz, ziyaretçilerin beğenisine sunulacak eşsiz doğal değerlere sahip. Kısa zamanda turizm yoluyla bir kalkınma sağlamak mümkün. Boş bırakılan yere aşağıdakilerden hangisi geti- rilirse metnin anlam bütünlüğü bozulur? A) Çünkü B) Halbuki C) Ancak D) Oysa",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: boşluğa getirilince anlam bütünlüğünü bozan bağlacı bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2021|p3|q5",
@@ -130,13 +149,18 @@
     50.6,
     55.2
    ],
-   "topic": "",
+   "topic": "Cümlede Anlam: Örtülü Anlam ve Çıkarım",
    "level": "LGS",
    "rank": 3,
    "osym": "2021 LGS",
    "text": "5. “Çok sevdiğim şehirlerden biri olan Erzurum’u bir kez daha gezecek olmaktan mutluluk duyu yorum.” diyen biriyle ilgili, I. Erzurum’dan başka şehirleri de gezmiştir. II. Erzurum’u ikinci kez gezecektir. III. Sevdiği başka şehirler de vardır. yargılarından hangilerine kesinlikle ulaşılır? A) Yalnız I B) Yalnız III C) I ve II D) II ve III",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "verilen cümleden kesinlikle ulaşılabilecek yargıları seçme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2021|p3|q6",
@@ -154,13 +178,18 @@
     44.3,
     396.1
    ],
-   "topic": "",
+   "topic": "Cümlede Anlam: Cümle Yorumlama",
    "level": "LGS",
    "rank": 3,
    "osym": "2021 LGS",
    "text": "6. I. Bilgisizliğini ortaya koymaktansa saklamak iyidir. II. Çok bilen, bilgisini herkese göstermez. III. İnsan ne kadar az bilirse o kadar çok bildiğini sanır. IV. İnsanın bilmediği bir şey için bilmiyorum demesi de bir ilimdir. Numaralanmış özdeyişlerden hangileri anlamca birbirleriyle çelişmektedir? A) I ve II B) I ve IV C) II ve III D) III ve IV",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "numaralı özdeyişlerden anlamca birbiriyle çelişenleri bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2021|p3|q7",
@@ -178,13 +207,18 @@
     326.9,
     55.2
    ],
-   "topic": "",
+   "topic": "Cümlede Anlam: Cümle Yorumlama",
    "level": "LGS",
    "rank": 3,
    "osym": "2021 LGS",
    "text": "TK====puatW==$=_ence=hayata=bakış=açını=değiştirmelisinK=pelviW=$&=^ma=ben=böyleyimI=değişemiyorumK=heşke==değişebilsemK=mastanın=biteceğinden=korkaJ=rak=tadını=alamıyorumK===_u=konuşmaya=göre=pelviDnin=içinde=bulunduğu==durumu=aşağıdakilerden=hangisi=en=iyi=tanımlaJ=maktadır\\=^F=İyi=başlayan=bir=şeyin=iyi=sonuçlanmayacağını==düşünmektedirK=_F=jutlu=olduğu=zamanlarda=üzücü=anılarını=hatırlaJ=maktadırK=`F=_ir=işin=sonunda=hayal=kırıklığına=uğramaktan==çekinmektedirK=aF=llumsuz=düşünceleri=güzellikleri=yaşamasına==engel=olmaktadırK",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "konuşmadaki mecazlı söze göre kişinin durumunu en iyi tanımlayan yargıyı seçme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2021|p3|q8",
@@ -202,13 +236,18 @@
     326.9,
     383.4
    ],
-   "topic": "",
+   "topic": "Cümlede Anlam: Cümle Yorumlama",
    "level": "LGS",
    "rank": 3,
    "osym": "2021 LGS",
-   "text": "8. Balzac, yazmakta olduğu romanda geçen kahrama- nın ağır bir hastalığa yakalanmasına çok üzülüyor- muş. Bunu öğrenen bir dostu: “Kurgu senin değil mi, iyileştiriver!” deyince Balzac: “Ben romanın kaderini değiştiremem!” diye cevap vermiş. Bu metindeki altı çizili sözle anlatılmak istenen aşağıdakilerden hangisidir? A) Roman yazarı, tasarladığı ana kurgunun dışına her istediğinde çıkamaz. B) Romandaki olaylar, gerçek hayattan alınmışsa gerçeklerden uzaklaşılamaz. C) Roman kahramanlarının kişiliği, gerçek hayata uygun şekillendirilir. D) Yazar, romanını kurgularken çevresindeki kişiler- den et",
+   "text": "8. Balzac, yazmakta olduğu romanda geçen kahrama- nın ağır bir hastalığa yakalanmasına çok üzülüyor- muş. Bunu öğrenen bir dostu: “Kurgu senin değil mi, iyileştiriver!” deyince Balzac: “Ben romanın kaderini değiştiremem!” diye cevap vermiş. Bu metindeki altı çizili sözle anlatılmak istenen aşağıdakilerden hangisidir? A) Roman yazarı, tasarladığı ana kurgunun dışına her istediğinde çıkamaz. B) Romandaki olaylar, gerçek hayattan alınmışsa gerçeklerden uzaklaşılamaz. C) Roman kahramanlarının kişiliği, gerçek hayata uygun şekillendirilir. D) Yazar, romanını kurgularken çevresindeki kişiler- den etkilenmez.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "metindeki altı çizili cümleyle anlatılmak isteneni bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2021|p4|q9",
@@ -226,13 +265,18 @@
     42.8,
     55.2
    ],
-   "topic": "",
+   "topic": "Cümlede Anlam: Cümle Yorumlama",
    "level": "LGS",
    "rank": 3,
    "osym": "2021 LGS",
-   "text": "9. • Tesla’nın bulduğu dalgalı akım, Edison’un önce- den keşfettiği doğru akımdan çok daha üstündü. • Doğru akım uzun mesafelere aktarıldığında telleri eritiyordu. Bu iki cümlenin anlamca doğru bir biçimde bir- leştirilmiş hâli aşağıdakilerden hangisidir? A) Tesla’nın bulduğu dalgalı akım, Edison’un ön- ceden keşfettiği, uzun mesafelere aktarıldığında telleri eriten doğru akımdan çok daha üstündü. B) Tesla’nın bulduğu dalgalı akımdan önce Edi- son’un keşfettiği doğru akım uzun mesafelere aktarıldığında telleri eritiyordu. C) Tesla’nın bulduğu dalgalı akım uzun mesafele- re aktarıldığında telle",
+   "text": "9. • Tesla’nın bulduğu dalgalı akım, Edison’un önce- den keşfettiği doğru akımdan çok daha üstündü. • Doğru akım uzun mesafelere aktarıldığında telleri eritiyordu. Bu iki cümlenin anlamca doğru bir biçimde bir- leştirilmiş hâli aşağıdakilerden hangisidir? A) Tesla’nın bulduğu dalgalı akım, Edison’un ön- ceden keşfettiği, uzun mesafelere aktarıldığında telleri eriten doğru akımdan çok daha üstündü. B) Tesla’nın bulduğu dalgalı akımdan önce Edi- son’un keşfettiği doğru akım uzun mesafelere aktarıldığında telleri eritiyordu. C) Tesla’nın bulduğu dalgalı akım uzun mesafele- re aktarıldığında telleri erittiğinden, Edison’un önceden keşfettiği doğru akım ondan çok daha üstündü. D) Tesla’nın bulduğu, uzun mesafelere aktarıldığın- da telleri eriten dalgalı akım, Edison’un önceden keşfettiği doğru akımdan çok daha üstündü.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "iki cümlenin anlamca doğru birleştirilmiş hâlini seçme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2021|p4|q10",
@@ -250,13 +294,18 @@
     326.9,
     55.2
    ],
-   "topic": "",
+   "topic": "Paragraf: Ana Düşünce ve Konu",
    "level": "LGS",
    "rank": 3,
    "osym": "2021 LGS",
-   "text": "10. Bir çiftçinin baltası kaybolmuş. Çiftçi, komşusunun oğlundan şüphelenmiş çünkü çocuk bir hırsız gibi yürüyor, davranıyor ve bir hırsız gibi konuşuyormuş. Çiftçi ertesi gün baltasını aletlerin arasında bulmuş. Daha sonra komşusunun oğlunu arkadaşlarıyla oynarken görmüş. Çocuk bütün arkadaşları gibi yürüyor, davranıyor ve onlar gibi konuşuyormuş. Bu metinde asıl anlatılmak istenen aşağıdakiler- den hangisidir? A) Ön yargıyla hareket etmek haksızlığa sebep olur. B) Mutsuzluğun kaynağı, insanlardan boş yere şüp- he edilmesidir. C) Gerçekler gizlenemez, eninde sonunda ortaya çıkar. D) İnsan nas",
+   "text": "10. Bir çiftçinin baltası kaybolmuş. Çiftçi, komşusunun oğlundan şüphelenmiş çünkü çocuk bir hırsız gibi yürüyor, davranıyor ve bir hırsız gibi konuşuyormuş. Çiftçi ertesi gün baltasını aletlerin arasında bulmuş. Daha sonra komşusunun oğlunu arkadaşlarıyla oynarken görmüş. Çocuk bütün arkadaşları gibi yürüyor, davranıyor ve onlar gibi konuşuyormuş. Bu metinde asıl anlatılmak istenen aşağıdakiler- den hangisidir? A) Ön yargıyla hareket etmek haksızlığa sebep olur. B) Mutsuzluğun kaynağı, insanlardan boş yere şüp- he edilmesidir. C) Gerçekler gizlenemez, eninde sonunda ortaya çıkar. D) İnsan nasıl düşünüyorsa hayatı ve insanları öyle algılar.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "kısa hikâyede asıl anlatılmak istenen düşünceyi bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2021|p4|q11",
@@ -274,13 +323,17 @@
     327.4,
     402.1
    ],
-   "topic": "",
+   "topic": "Paragraf: Ana Düşünce ve Konu",
    "level": "LGS",
    "rank": 3,
    "osym": "2021 LGS",
-   "text": "11. Arşimet “Acaba bu kap, suyun üzerinde nasıl duru- yor?” diye düşünmeseydi ve suyun kaldırma kuvveti yasasını bulmasaydı bugün koca koca gemiler suyun üzerinde yüzdürülemezdi. Veya insanoğlu kuşların nasıl uçtuğu sorusu üzerine kafa yormasaydı dev gövdeli uçaklara biniyor olamazdık. Her buluşun ar- kasında kafasına bu tür soruları takıp bunlara cevap arayan insanlar vardır. Bu metinde vurgulanan düşünce aşağıdakiler- den hangisidir? A) Tabiat olayları bilimsel gelişmelere ilham vermiş- tir. B) Buluşlar, ancak uzun süren bilimsel araştırmalar sonucunda ortaya çıkar. C) Buluşları doğuran, ins",
+   "text": "11. Arşimet “Acaba bu kap, suyun üzerinde nasıl duru- yor?” diye düşünmeseydi ve suyun kaldırma kuvveti yasasını bulmasaydı bugün koca koca gemiler suyun üzerinde yüzdürülemezdi. Veya insanoğlu kuşların nasıl uçtuğu sorusu üzerine kafa yormasaydı dev gövdeli uçaklara biniyor olamazdık. Her buluşun ar- kasında kafasına bu tür soruları takıp bunlara cevap arayan insanlar vardır. Bu metinde vurgulanan düşünce aşağıdakiler- den hangisidir? A) Tabiat olayları bilimsel gelişmelere ilham vermiş- tir. B) Buluşlar, ancak uzun süren bilimsel araştırmalar sonucunda ortaya çıkar. C) Buluşları doğuran, insanın merak duygusudur. D) Uygarlığı bilim insanları geliştirmiştir.",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "metinde vurgulanan ana düşünceyi bulma",
+   "topics2": [],
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2021|p5|q12",
@@ -298,13 +351,18 @@
     45.7,
     55.2
    ],
-   "topic": "",
+   "topic": "Paragraf: Metinden Çıkarılabilecek/Çıkarılamayacak Yargı",
    "level": "LGS",
    "rank": 3,
    "osym": "2021 LGS",
-   "text": "12. Bir kitabım, okuyanı düşünmeye sevk etmezse, çabucak anlaşılırsa yazdıklarım kusurlu demektir. Okuyucular üslubumu basitleştirmemi isteseler de ben okuyucunun eserim üzerine kafa yormasını, gerekirse onu tekrar tekrar okumasını isterim. Eser- lerimdeki yoğunluğun, anlam çeşitliliğinin nedeni budur. Bu yüzden eserlerimin çok satılmamasını hiç önemsemiyorum. Düşüncelerini bu şekilde dile getiren yazarla ilgili aşağıdakilerden hangisi söylenemez? A) Okurların ilgisini çekmeyen konulara değinir. B) Anlaşılması için üzerinde çok düşünülmesi gere- ken eserler kaleme alır. C) Maddi kaygı gözetmed",
+   "text": "12. Bir kitabım, okuyanı düşünmeye sevk etmezse, çabucak anlaşılırsa yazdıklarım kusurlu demektir. Okuyucular üslubumu basitleştirmemi isteseler de ben okuyucunun eserim üzerine kafa yormasını, gerekirse onu tekrar tekrar okumasını isterim. Eser- lerimdeki yoğunluğun, anlam çeşitliliğinin nedeni budur. Bu yüzden eserlerimin çok satılmamasını hiç önemsemiyorum. Düşüncelerini bu şekilde dile getiren yazarla ilgili aşağıdakilerden hangisi söylenemez? A) Okurların ilgisini çekmeyen konulara değinir. B) Anlaşılması için üzerinde çok düşünülmesi gere- ken eserler kaleme alır. C) Maddi kaygı gözetmeden kitap yazar. D) Okuyucunun beklentilerini önemsemez.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: yazarın görüşlerinden onunla ilgili söylenemeyecek yargıyı bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2021|p5|q13",
@@ -322,13 +380,18 @@
     46.0,
     389.1
    ],
-   "topic": "",
+   "topic": "Paragraf: Anlatım Biçimleri",
    "level": "LGS",
    "rank": 3,
    "osym": "2021 LGS",
-   "text": "13. Mevsim kış, ortalık soğuk. İstiyoruz ki bir helva sohbe- ti yapalım. Kış günlerine uygun düşer. Bildiğiniz helva, tahin helvası... Kışın yenir. Yazın yiyene de yasak yok. Olsa da yesek diyenler vardır. Lezzeti güzeldir. Eskiden sohbeti de güzelmiş. Amaç sohbet, helva bahane. “Tatlı yiyelim, tatlı söyleyelim.” deyip helva sohbetine bir giriş yapalım. Sabırla koruk, helva olur- muş. Ama helva helva demekle ağız tatlanmazmış. Sohbet için sohbet ehli dostlar gerektiğini biliyoruz. Bu yüzden de helva eşliğinde tatlı sohbetler yapacak dostlar arıyoruz. Bu metnin dil ve anlatımıyla ilgili aşağıda",
+   "text": "13. Mevsim kış, ortalık soğuk. İstiyoruz ki bir helva sohbe- ti yapalım. Kış günlerine uygun düşer. Bildiğiniz helva, tahin helvası... Kışın yenir. Yazın yiyene de yasak yok. Olsa da yesek diyenler vardır. Lezzeti güzeldir. Eskiden sohbeti de güzelmiş. Amaç sohbet, helva bahane. “Tatlı yiyelim, tatlı söyleyelim.” deyip helva sohbetine bir giriş yapalım. Sabırla koruk, helva olur- muş. Ama helva helva demekle ağız tatlanmazmış. Sohbet için sohbet ehli dostlar gerektiğini biliyoruz. Bu yüzden de helva eşliğinde tatlı sohbetler yapacak dostlar arıyoruz. Bu metnin dil ve anlatımıyla ilgili aşağıdakiler- den hangisi söylenemez? A) Kısa cümleler kullanılmıştır. B) Olaya dayalı bir anlatım yapılmıştır. C) Özlü sözlerden yararlanılmıştır. D) Kişisel görüşlere yer verilmiştir.",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: metnin dil ve anlatımıyla ilgili söylenemeyecek özelliği bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2021|p5|q14",
@@ -346,13 +409,18 @@
     327.4,
     55.2
    ],
-   "topic": "",
+   "topic": "Paragraf: Paragrafın Yapısı",
    "level": "LGS",
    "rank": 3,
    "osym": "2021 LGS",
-   "text": "14. (I) Saatlerde akrep ve yelkovan başladığı noktaya dö- ner daima. (II) Bu iki “Başlangıç” arasında zaman akıp giderken sahneye farklı hayat hikâyeleriyle insanlar girip çıkıyor. (III) Çünkü eserin ilk bölümü olan “Başlan- gıç”, sona geldiğimizde karşımıza tekrar “Başlangıç” adıyla çıkıyor. (IV) Ayşegül Genç, “Kuğu Boynu” adlı romanında saatteki bu mekanik düzeni model almış bence. (V) Sevinçler, üzüntüler, yalnızlıklar, mutluluklar kısacası hayatlarla yoğrulmuş hikâyeler bunlar. Bu metindeki düşünce akışını sağlamak için numaralanmış cümlelerden hangileri yer değiş- tirmelidir? A) II ve III",
+   "text": "14. (I) Saatlerde akrep ve yelkovan başladığı noktaya dö- ner daima. (II) Bu iki “Başlangıç” arasında zaman akıp giderken sahneye farklı hayat hikâyeleriyle insanlar girip çıkıyor. (III) Çünkü eserin ilk bölümü olan “Başlan- gıç”, sona geldiğimizde karşımıza tekrar “Başlangıç” adıyla çıkıyor. (IV) Ayşegül Genç, “Kuğu Boynu” adlı romanında saatteki bu mekanik düzeni model almış bence. (V) Sevinçler, üzüntüler, yalnızlıklar, mutluluklar kısacası hayatlarla yoğrulmuş hikâyeler bunlar. Bu metindeki düşünce akışını sağlamak için numaralanmış cümlelerden hangileri yer değiş- tirmelidir? A) II ve III B) II ve IV C) III ve V D) IV ve V",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "düşünce akışını sağlamak için yer değiştirmesi gereken cümleleri bulma",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2021|p5|q15",
@@ -370,13 +438,18 @@
     326.9,
     376.1
    ],
-   "topic": "",
+   "topic": "Paragraf: Ana Düşünce ve Konu",
    "level": "LGS",
    "rank": 3,
    "osym": "2021 LGS",
-   "text": "15. Ticaret denince akla ilk gelen unsurlardan biri tabi ki sipariş edilen malın teslimidir. Tekerleğin ve kağnı- nın icadı, atın evcilleştirilmesi, çok daha sonra bu- har makinesinin icat edilmesi... Gemi, tren, kamyon derken mesafeler kısalmaya, yük taşıma kapasitesi de artmaya başladı. Uçaklarla da malın teslim süresi en aza indi. Böylece pazarlama imkânları, yaşanan şehrin ve ülkenin sınırlarını aşmış oldu. Bu metnin konusu aşağıdakilerden hangisidir? A) Ulaşım araçlarının gelişimi B) Alışveriş alışkanlıklarının değişimi C) İcatların günlük hayatı kolaylaştırması D) Nakliye araçlarının tic",
+   "text": "15. Ticaret denince akla ilk gelen unsurlardan biri tabi ki sipariş edilen malın teslimidir. Tekerleğin ve kağnı- nın icadı, atın evcilleştirilmesi, çok daha sonra bu- har makinesinin icat edilmesi... Gemi, tren, kamyon derken mesafeler kısalmaya, yük taşıma kapasitesi de artmaya başladı. Uçaklarla da malın teslim süresi en aza indi. Böylece pazarlama imkânları, yaşanan şehrin ve ülkenin sınırlarını aşmış oldu. Bu metnin konusu aşağıdakilerden hangisidir? A) Ulaşım araçlarının gelişimi B) Alışveriş alışkanlıklarının değişimi C) İcatların günlük hayatı kolaylaştırması D) Nakliye araçlarının ticarete etkisi",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "metnin konusunu belirleme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2021|p6|q16",
@@ -394,13 +467,18 @@
     45.7,
     55.2
    ],
-   "topic": "",
+   "topic": "Paragraf: Metinden Çıkarılabilecek/Çıkarılamayacak Yargı",
    "level": "LGS",
    "rank": 3,
    "osym": "2021 LGS",
    "text": "16. Ben eski sokakları arzuluyorum, çocukluğumun geç- tiği sokakları... O sokaklar yok artık ama en azından biz o sokaklarda yaşadık çocukluğumuzu. Ya bizden sonrakiler? Onlar, günün birinde karşımıza çıkıp on- lardan çaldığımız sokakları isterlerse ne yapacağız, ne cevap vereceğiz onlara? Aşağıdaki kavramlardan hangisi bu metinde anlatılanlarla ilişkilendirilemez? A) Umut B) Özlem C) Teselli D) Kaygı",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: metinle ilişkilendirilemeyecek duygu kavramını bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2021|p6|q17",
@@ -418,13 +496,18 @@
     45.9,
     321.2
    ],
-   "topic": "",
+   "topic": "Sözel Mantık: Sözel Mantık ve Muhakeme",
    "level": "LGS",
    "rank": 3,
    "osym": "2021 LGS",
-   "text": "17. Ömer, Uğur, Yeşim ve Zehra “Sınır Tanımayan Dok- torlar” teşkilatı aracılığıyla gönüllü olarak Filipinler, Kamboçya, Mozambik ve Somali’de beslenme uz- manı, doktor, eczacı ve iletişim uzmanı olarak görev yapmaktadırlar. Bu kişilerin meslekleri ve görev yaptıkları ülkelerle ilgili bilinenler şunlardır: • Herkesin mesleği farklıdır ve kişiler farklı ülkelerde görev yapmaktadır. • Filipinler’e giden kişi eczacıdır ve bu Yeşim değil- dir. • Zehra iletişim uzmanıdır ve Mozambik’e gitmemiş- tir. • Uğur doktor değildir ve Somali’de görev yapmak- tadır. Bu bilgilere göre aşağıdakilerden hangisi d",
+   "text": "17. Ömer, Uğur, Yeşim ve Zehra “Sınır Tanımayan Dok- torlar” teşkilatı aracılığıyla gönüllü olarak Filipinler, Kamboçya, Mozambik ve Somali’de beslenme uz- manı, doktor, eczacı ve iletişim uzmanı olarak görev yapmaktadırlar. Bu kişilerin meslekleri ve görev yaptıkları ülkelerle ilgili bilinenler şunlardır: • Herkesin mesleği farklıdır ve kişiler farklı ülkelerde görev yapmaktadır. • Filipinler’e giden kişi eczacıdır ve bu Yeşim değil- dir. • Zehra iletişim uzmanıdır ve Mozambik’e gitmemiş- tir. • Uğur doktor değildir ve Somali’de görev yapmak- tadır. Bu bilgilere göre aşağıdakilerden hangisi doğru- dur? A) Somali’de bulunan kişi iletişim uzmanıdır. B) Ömer, Kamboçya’da görev yapmaktadır. C) Yeşim’in mesleği doktorluktur. D) Mozambik’e giden kişi beslenme uzmanıdır.",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "kişi-meslek-ülke koşullarını eşleştirip doğru yargıyı bulma",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2021|p6|q18",
@@ -442,13 +525,18 @@
     326.9,
     55.2
    ],
-   "topic": "",
+   "topic": "Görsel Okuma: Grafik ve Tablo Okuma",
    "level": "LGS",
    "rank": 3,
    "osym": "2021 LGS",
    "text": "18. Bir ilimizin 2018 ve 2019 yıllarında aylık kuru yemiş ihracat miktarı grafikte gösterilmiştir. Ton 2018 2019 50 45 40 35 30 25 20 15 10 5 Aylar Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık Bu grafiğe göre aşağıdakilerden hangisi söyle- nebilir? A) 2018 Kasım ayı ve sonraki iki ayın ihracat miktarı eşittir. B) Her iki yılın nisan-ağustos ayları arasında ihracat miktarları düzenli olarak artmıştır. C) 2018-2019 yıllarında ihracat miktarları arasındaki farkın en fazla olduğu ay ekimdir. D) En fazla ihracat yapılan ay her iki yılda da aynı- dır.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "iki yıllık çizgi grafiğine göre söylenebilecek yargıyı bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2021|p7|q19",
@@ -466,13 +554,20 @@
     46.3,
     55.5
    ],
-   "topic": "",
+   "topic": "Görsel Okuma: Grafik ve Tablo Okuma",
    "level": "LGS",
    "rank": 3,
    "osym": "2021 LGS",
-   "text": "NVK====NUQM=kişiyle=yapılan=bir=ankette=yer=alan=sorular=ve=bu=sorulara=verilen=cevapların=dağılımı=tablolarda=gösterilmiştirK=NK=eangi=yaş=aralığındasınız\\=hişi=sayısı=OK=$vemek=yapmayı=kimden=öğrendiniz\\=hişi=sayısı=ONJPM=RQM=^ile=büyüklerinden=SOM=PNJQM=QNM=qelevizyondan=OOM=QNJRM=PPM=İnternetten=QRM=RNJSM=PMM=vemek=kitaplarından=NUM=SNJTM=OSM=hendim=OUM=qoplam=NUQM=vemek=yapmayı=bilmiyorumK=VM=qoplam=NUQM=PK=ke=sıklıkla=yemek=yaparsınız\\=hişi=sayısı=eiç=yapmıyorumK=OUM=kadiren=yapıyorumK=PRM=^ra=sıra=yapıyorumK=NUM=pık=sık=yapıyorumK=QNM=eer=zaman=yapıyorumK=SOM=qoplam=NUQM=_u=anket=uygula",
+   "text": "NVK====NUQM=kişiyle=yapılan=bir=ankette=yer=alan=sorular=ve=bu=sorulara=verilen=cevapların=dağılımı=tablolarda=gösterilmiştirK=NK=eangi=yaş=aralığındasınız\\=hişi=sayısı=OK=$vemek=yapmayı=kimden=öğrendiniz\\=hişi=sayısı=ONJPM=RQM=^ile=büyüklerinden=SOM=PNJQM=QNM=qelevizyondan=OOM=QNJRM=PPM=İnternetten=QRM=RNJSM=PMM=vemek=kitaplarından=NUM=SNJTM=OSM=hendim=OUM=qoplam=NUQM=vemek=yapmayı=bilmiyorumK=VM=qoplam=NUQM=PK=ke=sıklıkla=yemek=yaparsınız\\=hişi=sayısı=eiç=yapmıyorumK=OUM=kadiren=yapıyorumK=PRM=^ra=sıra=yapıyorumK=NUM=pık=sık=yapıyorumK=QNM=eer=zaman=yapıyorumK=SOM=qoplam=NUQM=_u=anket=uygulamasına=göre=aşağıdakilerden=hangisi=kesinlikle=doğrudur\\=^F=“eer=zaman=yapıyorumK”=cevabını=verenler=yemek=yapmayı=aile=büyüklerinden=öğrenmiştirK=_F=vaş=ilerledikçe=yemek=yapan=kişi=sayısı=azalmaktadırK=`F=PPM=kişiI=yemek=yapmayı=QNJRM=yaş=aralığında=öğrenmiştirK=aF=vemek=yapmayı=öğrenmiş=kişilerden=“eiç=yapmıyorumK”=cevabını=verenler=vardırK",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "anket tablolarını ilişkilendirip kesinlikle doğru olan yargıyı bulma",
+   "topics2": [
+    "Sözel Mantık: Sözel Mantık ve Muhakeme"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2021|p8|q20",
@@ -490,13 +585,20 @@
     46.3,
     55.5
    ],
-   "topic": "",
+   "topic": "Sözel Mantık: Sözel Mantık ve Muhakeme",
    "level": "LGS",
    "rank": 3,
    "osym": "2021 LGS",
-   "text": "20. Görselde bir kasanın şifre mekanizması verilmiştir. Sol Sağ 120 110 115 5 10 0 15 105 20 100 95 25 90 30 35 85 80 40 45 75 70 50 65 55 60 Kasa, şifre mekanizması üzerindeki ok sağa, sola çevrilerek açılmaktadır. Bu mekanizmada 30 birim, çeyreği; 60 birim, yarımı ifade etmektedir. Kasayı açmak için 0 (sıfır) noktasında bulunan ok, sırasıyla aşağıdaki yönergeler takip edilerek hareket ettirilmektedir: I. Çeyrek tur sağa döndürünüz. II. Yarım tur sola çeviriniz. III. Bir yarım bir de çeyrek tur sağa döndürünüz. IV. 10 birim sağa çeviriniz. Buna göre kasa açıldığında ok hangi sayıyı gösterir? ",
+   "text": "20. Görselde bir kasanın şifre mekanizması verilmiştir. Sol Sağ 120 110 115 5 10 0 15 105 20 100 95 25 90 30 35 85 80 40 45 75 70 50 65 55 60 Kasa, şifre mekanizması üzerindeki ok sağa, sola çevrilerek açılmaktadır. Bu mekanizmada 30 birim, çeyreği; 60 birim, yarımı ifade etmektedir. Kasayı açmak için 0 (sıfır) noktasında bulunan ok, sırasıyla aşağıdaki yönergeler takip edilerek hareket ettirilmektedir: I. Çeyrek tur sağa döndürünüz. II. Yarım tur sola çeviriniz. III. Bir yarım bir de çeyrek tur sağa döndürünüz. IV. 10 birim sağa çeviriniz. Buna göre kasa açıldığında ok hangi sayıyı gösterir? A) 50 B) 60 C) 70 D) 80",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "şifre kadranında yönergeleri sırayla uygulayıp okun son yerini bulma",
+   "topics2": [
+    "Görsel Okuma: Görsel-Metin İlişkisi"
+   ],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   }
  ],
  "answers_filled": true

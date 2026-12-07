@@ -32,13 +32,20 @@
     35.8,
     54.4
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Sözcükte Anlam: Deyimler ve Atasözleri",
    "level": "LGS",
    "rank": 3,
    "osym": "",
    "text": "1. • Ateş, düştüğü yeri yakar. • Ayağını yorganına göre uzat. • Güneş balçıkla sıvanmaz. • Ağaç, yaprağıyla gürler. Aşağıdakilerden hangisi, bu atasözlerindeki altı çizili sözcüklerin karşıladığı anlamlardan biri değildir? A) Gerçekler B) Dert C) Akraba D) Meslek",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: atasözlerindeki sözcüklerin mecaz anlamlarından olmayanı bulma",
+   "topics2": [
+    "Sözcükte Anlam: Gerçek, Mecaz ve Terim Anlam"
+   ],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p2|q2",
@@ -56,13 +63,18 @@
     35.8,
     206.6
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Cümlede Anlam: Cümle Yorumlama",
    "level": "LGS",
    "rank": 3,
    "osym": "",
    "text": "2. • Daha az izle, daha fazla yap. • Daha az kork, daha fazla dene. • Daha az yargıla, daha fazla kabul et. Aşağıdaki özdeyişlerden hangisi bu cümlelerin herhangi biriyle anlamca ilişkilendirilemez? A) Elindekiyle yetinmeyen, elde edeceği ile de yetinmez. B) Güllerin dikeni olduğundan yakınma, dikenlerin gülü olduğuna şükret. C) Seni hayallerine ulaştıracak en önemli şey cesaretindir. D) Hayata seyirci kalmaktansa çaba gösteren bir oyuncu ol.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: verilen öğütlerle anlamca ilişkilendirilemeyen özdeyişi bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p2|q3",
@@ -80,13 +92,18 @@
     35.8,
     385.1
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Paragraf: Ana Düşünce ve Konu",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "3. İki hayalî çay markasının lezzet testine tabi tutulduğu bir araştırmada, markaların ilk üç harfi, katılımcıların adlarındaki harflerden oluşmaktaydı. Örneğin Tarık ve Demet isimli katılımcıların deneyeceği çayların markaları “Tarçay” ve “Dem- lik”ti. Katılımcılar çayların tadına bakmış, ikisi üzerinde de dikkatle düşünmüş ve neredeyse her seferinde isimlerine benzer harflerle başlayan çay markasını yeğlemişlerdi. Yani Demet, “Demlik” markalı çayı; Tarık “Tarçay” markalı çayı lezzetli bulmuştu. Bir başkası da yine adına göre uydurulmuş bir diğer markanın çayını... Katılımcılar bu harf bağlan",
+   "text": "3. İki hayalî çay markasının lezzet testine tabi tutulduğu bir araştırmada, markaların ilk üç harfi, katılımcıların adlarındaki harflerden oluşmaktaydı. Örneğin Tarık ve Demet isimli katılımcıların deneyeceği çayların markaları “Tarçay” ve “Dem- lik”ti. Katılımcılar çayların tadına bakmış, ikisi üzerinde de dikkatle düşünmüş ve neredeyse her seferinde isimlerine benzer harflerle başlayan çay markasını yeğlemişlerdi. Yani Demet, “Demlik” markalı çayı; Tarık “Tarçay” markalı çayı lezzetli bulmuştu. Bir başkası da yine adına göre uydurulmuş bir diğer markanın çayını... Katılımcılar bu harf bağlantı- sının açık bir biçimde farkında değillerdi. Seçtikleri çayın tadının daha iyi olduğuna inanıyorlardı yalnızca. Bilmedikleri ise iki çay fincanının da aynı çaydanlıktan doldurulmuş olmasıydı. Bu metinden hareketle aşağıdaki yargıların hangisine ulaşılabilir? A) İnsanoğlu çeşitli olaylar karşısında empati kurmakta zorlanır. B) Birçok insan peşin hükümlü davranmayı alışkanlık hâline getirmiştir. C) İkilemde kalan insan bu durumdan bir an önce kurtulmak ister. D) İnsanlar, kendileriyle ilgili unsurlarla yakınlık kurma eğilimindedir.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "deney anlatan metinden ulaşılabilecek genel yargıyı bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p2|q4",
@@ -96,7 +113,7 @@
     23.8,
     601.1,
     574.2,
-    754.7
+    758.8
    ],
    "num": [
     27.8,
@@ -104,13 +121,18 @@
     35.7,
     617.9
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Paragraf: Metinden Çıkarılabilecek/Çıkarılamayacak Yargı",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "4. Küresel Tohum Deposu, Norveç’te bulunuyor. Burada, dünyanın her köşesinden toplanan 4,5 milyon bitki tohumunun her birinden beş yüz, toplamda 2,25 milyar örneğin depolanması hedefleniyor. İstenen çeşitliliğe ve sayıya ulaşıldıktan sonra depo kapılarının kapatılması, gerekli olmadıkça da depoya giriş ve çıkışların durdurulması planlanıyor. Bir sığı- nağı andıran bu depo, her biri yirmi yedi metre uzunluğunda, on metre genişliğinde ve altı metre yüksekliğinde üç ana bölümden oluşuyor. Yerin yüz yirmi metre altında bulunmasına rağmen deniz seviyesinin üstünde kalan depo, buzullar erise dahi, y",
+   "text": "4. Küresel Tohum Deposu, Norveç’te bulunuyor. Burada, dünyanın her köşesinden toplanan 4,5 milyon bitki tohumunun her birinden beş yüz, toplamda 2,25 milyar örneğin depolanması hedefleniyor. İstenen çeşitliliğe ve sayıya ulaşıldıktan sonra depo kapılarının kapatılması, gerekli olmadıkça da depoya giriş ve çıkışların durdurulması planlanıyor. Bir sığı- nağı andıran bu depo, her biri yirmi yedi metre uzunluğunda, on metre genişliğinde ve altı metre yüksekliğinde üç ana bölümden oluşuyor. Yerin yüz yirmi metre altında bulunmasına rağmen deniz seviyesinin üstünde kalan depo, buzullar erise dahi, yükselen deniz sularının altında kalmayacak ve kutuplardan gelen soğuklardan faydalanacak şekilde özenle konumlandırılmış. Nem düzeyi düşük bir ortamda ve -18 derece sıcaklıkta korunan bitki tohumlarının, içinde bulunduk- ları ortamda yıllarca bozulmadan kalacağı düşünülüyor. Bu metinde “Küresel Tohum Deposu” ile ilgili aşağıdakilerden hangisine değinilmemiştir? A) Yapı özelliklerine B) Taşıdığı öneme C) Kuruluş amacına D) Ortam koşullarına",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: tohum deposuyla ilgili değinilmeyen bilgiyi bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p3|q5",
@@ -128,13 +150,20 @@
     35.8,
     54.4
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Paragraf: Metinden Çıkarılabilecek/Çıkarılamayacak Yargı",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "5. Köyünden çıkıp zaman zaman aramıza katılan ve büyük bir halk şairi olan Âşık Veysel’le Ankara’da tanışmıştım. Olgunluğu, dürüstlüğü ve inceliğiyle beni kendisine hayran bırakan şair; bildiğini tam biliyor, bilmediğini samimiyetle söylüyordu. Hayatında önemli bir yere sahip olan sazını çalarken, ektiği buğdayı biçen bir köylü kadar doğaldı. Aynı doğallığı sazına şiir söylerken de gösteren şairin şiirlerinin çıkış noktasını insan ve vatan sevgisi, yaşama sevinci, kar- deşlik duygusu ve barış özlemi oluşturur. Yenilikleri ve bilimsel gelişmeleri dikkatle takip eden Âşık Veysel, şiirlerinde bu ",
+   "text": "5. Köyünden çıkıp zaman zaman aramıza katılan ve büyük bir halk şairi olan Âşık Veysel’le Ankara’da tanışmıştım. Olgunluğu, dürüstlüğü ve inceliğiyle beni kendisine hayran bırakan şair; bildiğini tam biliyor, bilmediğini samimiyetle söylüyordu. Hayatında önemli bir yere sahip olan sazını çalarken, ektiği buğdayı biçen bir köylü kadar doğaldı. Aynı doğallığı sazına şiir söylerken de gösteren şairin şiirlerinin çıkış noktasını insan ve vatan sevgisi, yaşama sevinci, kar- deşlik duygusu ve barış özlemi oluşturur. Yenilikleri ve bilimsel gelişmeleri dikkatle takip eden Âşık Veysel, şiirlerinde bu konulara da yer vermiştir. Şiirlerini, yaşadığı topraktan beslenerek oluşturan Veysel’in ne kadar kendine mahsus bir tadı olduğunu ona yakından bakan herkes fark eder. Âşık Veysel’e ait aşağıdaki dörtlüklerden hangisi, bu metinde sözü edilen konulardan biriyle ilişkilendirilemez? A) Avrupa Asya ayrı bir kıta Bir yıllık yol idi deveye ata Uçaklar sığdırdı beş on saate Daha neler çıkar, dur belli değil B) Her ferdin hakkı var, bizimdir vatan Babamız, dedemiz döktüler al kan Hudut boylarında can verip yatan Saygıyla anarız, şehit diyerek C) Gezdim dere tepe niceler gibi Yağmurlu karanlık geceler gibi Bir gemi deryada bocalar gibi Geçirdim günümü gaflet içinde D) Benim her derdime ortak sen oldun Ağlarsam ağladın, gülersem güldün Sazım bu sesleri turnadan mı aldın Pençe vurup sarı teli sızlatma",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: metinde sayılan şiir konularıyla ilişkilendirilemeyen dörtlüğü bulma",
+   "topics2": [
+    "Cümlede Anlam: Cümle Yorumlama"
+   ],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p3|q6",
@@ -152,13 +181,18 @@
     35.8,
     486.9
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Sözel Mantık: Sözel Mantık ve Muhakeme",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "6. Rıdvan, kitap sipariş etmek için bir siteye üye olacaktır. Bunun için şifre oluşturması gerekmektedir. Şifre belirleme kuralları aşağıda verilmiştir. ● Şifreniz en az bir büyük harf, bir küçük harf, bir özel karakter (#, @, &, ?, !) ve bir rakam içermelidir. ŞİFRE ● Şifrenizde, alfabetik sıralamada art arda gelen harfler (AB, ab, Ab, aB gibi) yan yana yer almamalıdır. ● Şifreniz en az beş, en çok dokuz karakter uzunluğunda olmalıdır. ● Şifrenizde “ç, ğ, ı, ö, ü, ş” harfleri olmamalıdır. Buna göre Rıdvan, aşağıdaki şifrelerden hangisini oluşturursa siteye üye olabilir? A) 46KkLL!S B) n27@ıRY",
+   "text": "6. Rıdvan, kitap sipariş etmek için bir siteye üye olacaktır. Bunun için şifre oluşturması gerekmektedir. Şifre belirleme kuralları aşağıda verilmiştir. ● Şifreniz en az bir büyük harf, bir küçük harf, bir özel karakter (#, @, &, ?, !) ve bir rakam içermelidir. ŞİFRE ● Şifrenizde, alfabetik sıralamada art arda gelen harfler (AB, ab, Ab, aB gibi) yan yana yer almamalıdır. ● Şifreniz en az beş, en çok dokuz karakter uzunluğunda olmalıdır. ● Şifrenizde “ç, ğ, ı, ö, ü, ş” harfleri olmamalıdır. Buna göre Rıdvan, aşağıdaki şifrelerden hangisini oluşturursa siteye üye olabilir? A) 46KkLL!S B) n27@ıRY C) B?vM34c1 D) a#Ez60T9&G",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "şifre kurallarının tümüne uyan şifreyi seçme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p4|q7",
@@ -176,13 +210,18 @@
     35.8,
     54.4
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Görsel Okuma: Grafik ve Tablo Okuma",
    "level": "LGS",
    "rank": 3,
    "osym": "",
    "text": "7. Aşağıda yazılı medya istatistikleri ile ilgili bir görsel verilmiştir. Bu görselden hareketle, I. 2017’de yayımlanan gazete sayısının aynı yıl yayımlanan dergi sayısına oranı II. 2015-2017 yılları arasında yayımlanan yerel gazetelerin baskı sayısı III. 2016 yılında gazete ve dergi okuyucularının oranı IV. 2013-2017 arasında Türkiye’de yayımlanan dergilerin yıllara göre sayısal dağılımı bilgilerinden hangilerine kesinlikle ulaşılır? A) I ve II B) I ve IV C) II ve III D) III ve IV",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "yazılı medya infografiğinden kesinlikle ulaşılabilecek bilgileri seçme",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p5|q8",
@@ -200,13 +239,18 @@
     35.8,
     54.4
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Metin ve Söz Sanatları: Metin Türleri",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "8. Eleştiri yazı türünün amacı bir edebiyat veya sanat eserini her yönüyle değerlendirerek anlaşılmasını sağlamaktır. Bu açıklamaya göre aşağıdakilerden hangisi bir eleştiriden alınmış olabilir? A) Anadolu Türk’ünün başarısını sadece savaş meydanlarındaki zaferlerle izaha kalkışmak çok yanlış bir görüştür. Anadolu Türk devlet ve medeniyetini kuranlar sadece gaziler değildir. Mevlâna, Hacı Bektaş-ı Veli ve Yunus Emre gibi bütün insanlığı bir felsefe etrafında birleştiren velilerin de bunda büyük rolü vardır. B) Hüzün düşkünlerinden değilim. Bu hâlden hoşlanmam, ona değer de vermem. Ama çokları ",
+   "text": "8. Eleştiri yazı türünün amacı bir edebiyat veya sanat eserini her yönüyle değerlendirerek anlaşılmasını sağlamaktır. Bu açıklamaya göre aşağıdakilerden hangisi bir eleştiriden alınmış olabilir? A) Anadolu Türk’ünün başarısını sadece savaş meydanlarındaki zaferlerle izaha kalkışmak çok yanlış bir görüştür. Anadolu Türk devlet ve medeniyetini kuranlar sadece gaziler değildir. Mevlâna, Hacı Bektaş-ı Veli ve Yunus Emre gibi bütün insanlığı bir felsefe etrafında birleştiren velilerin de bunda büyük rolü vardır. B) Hüzün düşkünlerinden değilim. Bu hâlden hoşlanmam, ona değer de vermem. Ama çokları hüznü büyük bir değer kabul eder; onu olgun, erdemli, kafalı insanların bir özelliği sayar. C) “Türkçe Bilen Aranıyor” çok hacimli ve titizlikle hazırlanmış bir kitap. Dili, imrenilecek derecede güzel ve akıcı. Bir yandan okuyucuyu bilgilendirirken öte yandan Türkçenin zevkini tattırıyor. D) Türkiye Futbol Federasyonunun geçen hafta aldığı kararla yabancı sayısına sınırlama getirmesi uzun vadede Türk Millî Takımı’na fayda sağlayacaktır. Türk futbolcular, takımlarında daha çok oynama şansı bulacağından artık Millî Takım’a oyuncu seçme konusunda bir sıkıntı yaşanmayacaktır.",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "tanımdan hareketle eleştiri türünden alınmış parçayı seçme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p5|q9",
@@ -224,13 +268,18 @@
     35.8,
     287.3
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Görsel Okuma: Görsel-Metin İlişkisi",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "9. Hayvanlara Antibiyotik antibiyotik bakterilerde bakterilerde antibiyotik direnci hayvandan elde edilen ette de dirençli bakteri bulunabilir, et uygun dirençli bakteri tarım ürünlerine geçer. dirençli bakteri yayılır. bakteri insana geçer. Tarım ürünleri insanlar dirençli bakteri midelerinde kalır. Bu şekilde belirtilen sorunla ilgili aşağıdakilerden hangisi bir çözüm önerisi olamaz? A) Tarımda hayvansal gübre kullanımı yaygınlaştırılmalıdır. B) Antibiyotik kullanan kişiler, başkalarıyla yakın temastan kaçınmalıdır. C) Et ve et ürünleri, doğru yöntemlerle pişirilerek tüketilmelidir. D) Sebze",
+   "text": "9. Hayvanlara Antibiyotik antibiyotik bakterilerde bakterilerde antibiyotik direnci hayvandan elde edilen ette de dirençli bakteri bulunabilir, et uygun dirençli bakteri tarım ürünlerine geçer. dirençli bakteri yayılır. bakteri insana geçer. Tarım ürünleri insanlar dirençli bakteri midelerinde kalır. Bu şekilde belirtilen sorunla ilgili aşağıdakilerden hangisi bir çözüm önerisi olamaz? A) Tarımda hayvansal gübre kullanımı yaygınlaştırılmalıdır. B) Antibiyotik kullanan kişiler, başkalarıyla yakın temastan kaçınmalıdır. C) Et ve et ürünleri, doğru yöntemlerle pişirilerek tüketilmelidir. D) Sebze ve meyveler, denetimden geçirildikten sonra tüketiciye sunulmalıdır.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: antibiyotik direnci şemasındaki soruna çözüm olmayan öneriyi bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p6|q10",
@@ -248,13 +297,20 @@
     41.1,
     54.4
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Metin ve Söz Sanatları: Şiir Bilgisi",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "10. • Tüm dizelerin sonunda ses benzerliği vardır. • İnsan dışındaki bir varlığa insana ait özellik yüklenmiştir. • Bütün dizelerin hece sayıları eşittir. Aşağıdaki dörtlüklerden hangisi bu özelliklerin tümünü içerir? A) İçimiz sevgi dolu, neşeler saçacağız B) Yuvası saçakta kalan kırlangıç Beyaz güvercin olup göklerde uçacağız Yavrusu dallara emanet serçe Dünyaya, insanlığa barış dağıtacağız Derken camiler üstünde güvercin Bugün küçüğüz ama yarın büyüyeceğiz Minareler katından geçiyorum C) Yürüyordum, ağlıyordu ırmaklar D) Yaşamak güzel şey doğrusu Yürüyordum, düşüyordu yapraklar Üstelik hava",
+   "text": "10. • Tüm dizelerin sonunda ses benzerliği vardır. • İnsan dışındaki bir varlığa insana ait özellik yüklenmiştir. • Bütün dizelerin hece sayıları eşittir. Aşağıdaki dörtlüklerden hangisi bu özelliklerin tümünü içerir? A) İçimiz sevgi dolu, neşeler saçacağız B) Yuvası saçakta kalan kırlangıç Beyaz güvercin olup göklerde uçacağız Yavrusu dallara emanet serçe Dünyaya, insanlığa barış dağıtacağız Derken camiler üstünde güvercin Bugün küçüğüz ama yarın büyüyeceğiz Minareler katından geçiyorum C) Yürüyordum, ağlıyordu ırmaklar D) Yaşamak güzel şey doğrusu Yürüyordum, düşüyordu yapraklar Üstelik hava da güzelse Yürüyordum, sararmıştı yaylalar Hele gücün kuvvetin yerindeyse Yürüyordum, ekilmişti tarlalar Elin ekmek tutmuşsa bir de",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "uyak, kişileştirme ve eşit hece özelliklerinin tümünü taşıyan dörtlüğü bulma",
+   "topics2": [
+    "Metin ve Söz Sanatları: Söz Sanatları"
+   ],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p6|q11",
@@ -272,13 +328,18 @@
     40.7,
     290.0
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Dil Bilgisi: Anlatım Bozuklukları",
    "level": "LGS",
    "rank": 3,
    "osym": "",
    "text": "11. Birden çok yüklemli cümlelerde öznenin bütün yüklemlerle uyumlu olması gerekir. Aksi takdirde özne eksikliğinden kaynaklanan anlatım bozukluğu ortaya çıkar. Aşağıdakilerin hangisinde bu açıklamaya uygun bir anlatım bozukluğu vardır? A) Herkes doğayı korumak için elinden geleni yapmalı, sorumluluktan kaçmamalıdır. B) Akşamları ben müzik dinlemeyi, kardeşim ise kitap okumayı tercih ediyordu. C) Memleketime bir an önce dönmek istiyorum çünkü çok özledim. D) Güneş her gün dünyamızı aydınlatıyor, sevinç ve mutluluk veriyordu.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "özne eksikliğinden kaynaklanan anlatım bozukluğu olan cümleyi bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p6|q12",
@@ -296,13 +357,18 @@
     41.1,
     435.2
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Paragraf: Ana Düşünce ve Konu",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "12. Aşağıdakilerden hangisi “Kutup bölgelerinde hayatta kalmak için almamız gereken tedbirler nelerdir?” sorusunun cevaplarından biri olamaz? A) Vücudumuz, ısısını üretirken oldukça fazla enerji harcar. Bu enerjiyi tekrar toplamak için de beslenmeye ihtiyaç du- yar. Soğuk iklimlerin hâkim olduğu bölgelerde yaşayanlar enerjiye çok fazla ihtiyaç duydukları için et, balık gibi yağlı ve çikolata gibi yüksek kalorili yiyecekleri tercih eder. B) Buzla kaplı bir coğrafyanın zorlu koşullarında susuz kalmamak çok önemlidir. Böyle yerlerde içme suyu bulmak so- run olabilir çünkü bu koşullarda su, kısa s",
+   "text": "12. Aşağıdakilerden hangisi “Kutup bölgelerinde hayatta kalmak için almamız gereken tedbirler nelerdir?” sorusunun cevaplarından biri olamaz? A) Vücudumuz, ısısını üretirken oldukça fazla enerji harcar. Bu enerjiyi tekrar toplamak için de beslenmeye ihtiyaç du- yar. Soğuk iklimlerin hâkim olduğu bölgelerde yaşayanlar enerjiye çok fazla ihtiyaç duydukları için et, balık gibi yağlı ve çikolata gibi yüksek kalorili yiyecekleri tercih eder. B) Buzla kaplı bir coğrafyanın zorlu koşullarında susuz kalmamak çok önemlidir. Böyle yerlerde içme suyu bulmak so- run olabilir çünkü bu koşullarda su, kısa sürede donar. Karların eritilmesiyle su elde edilmesi buralarda sık kullanılan bir yöntemdir. C) Hipotermi; vücudumuzun soğuk hava, rüzgâr ve suya uzun süre maruz kalması sonucu ısı kaybetmesi nedeniyle ortaya çıkan bir durumdur. Hava sıcaklığının -20 ila -30 °C arasında olduğu bölgelerde hipotermi görülebilir. D) Soğuk iklimlerde vücut ısısını korumak ve kuru kalmayı sağlamak için doğru giyinmek önemlidir. Bu nedenle tek kat giyinmek yerine kat kat giyinmek tercih edilmelidir. Böylece giysiler arasındaki hava ile ısı yalıtımı sağlanır.",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: kutupta alınacak tedbirler sorusuna cevap olmayan parçayı bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p6|q13",
@@ -312,7 +378,7 @@
     23.8,
     627.8,
     574.2,
-    754.7
+    766.0
    ],
    "num": [
     27.8,
@@ -320,13 +386,18 @@
     41.1,
     644.7
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Paragraf: Paragraf Tamamlama",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "13. - - - - Ben bu konuda ne bulursam okurum: Şölen ve davetlerde neler yendiğini, sokak satıcılarını, tat ustalarını... Ya- zılanlara bakılırsa ekmek, eski zamanlarda da başlıca yiyecekti. Yunanlılar arpa, Romalılar buğday ekmeğine rağbet ederlerdi. Yunan ve Roma mutfağının baskın tatları ise bal, sirke, mayalanmış balık sosu ve bol miktarda baharattı. Bu metnin başına düşüncenin akışına göre aşağıdakilerden hangisi getirilmelidir? A) Eski dönemlerin yeme içme alışkanlıklarının neler olduğuyla ilgili fikriniz var mı? B) Yemek tarifleri üzerine yazılmış eski eserleri okumayı sever misiniz? C) ",
+   "text": "13. - - - - Ben bu konuda ne bulursam okurum: Şölen ve davetlerde neler yendiğini, sokak satıcılarını, tat ustalarını... Ya- zılanlara bakılırsa ekmek, eski zamanlarda da başlıca yiyecekti. Yunanlılar arpa, Romalılar buğday ekmeğine rağbet ederlerdi. Yunan ve Roma mutfağının baskın tatları ise bal, sirke, mayalanmış balık sosu ve bol miktarda baharattı. Bu metnin başına düşüncenin akışına göre aşağıdakilerden hangisi getirilmelidir? A) Eski dönemlerin yeme içme alışkanlıklarının neler olduğuyla ilgili fikriniz var mı? B) Yemek tarifleri üzerine yazılmış eski eserleri okumayı sever misiniz? C) İnsanlık tarihinde mutfak kültürü en zengin medeniyet hangisiydi dersiniz? D) Yunan ve Roma mutfağının Türk mutfağına benzeyen yönlerini merak ettiniz mi hiç?",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "düşüncenin akışına göre metnin başına uygun soruyu getirme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p7|q14",
@@ -344,13 +415,18 @@
     41.1,
     54.4
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Cümlede Anlam: Cümle Yorumlama",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "14. Yayıncı: Bir seçme şiirler kitabı yayımladınız. Bu kitabı oluştururken gözettiğiniz ilke neydi? Şair: Öncelikle şunu belirtmek isterim ki şiirleri seçmemi yayıncı olarak siz istediniz, beni oyuna getirmeye çalışmayın. Şiirleri, belirlediğiniz sayfa sayısına göre seçtim. Aslında ben yaşayan bir şairin şiirlerinin böyle seçmelere maruz kal- masına karşıyım. Ha, madem istemediğim bir şeydi; neden bunu yaptım? Herhâlde kıramadım sizi. Bu metinde şair altı çizili ifadeyle aşağıdakilerden hangisini vurgulamak istemiştir? A) Yaşayan bir şairin eserlerini yayımlamanın doğru olmadığını B) Seçme şii",
+   "text": "14. Yayıncı: Bir seçme şiirler kitabı yayımladınız. Bu kitabı oluştururken gözettiğiniz ilke neydi? Şair: Öncelikle şunu belirtmek isterim ki şiirleri seçmemi yayıncı olarak siz istediniz, beni oyuna getirmeye çalışmayın. Şiirleri, belirlediğiniz sayfa sayısına göre seçtim. Aslında ben yaşayan bir şairin şiirlerinin böyle seçmelere maruz kal- masına karşıyım. Ha, madem istemediğim bir şeydi; neden bunu yaptım? Herhâlde kıramadım sizi. Bu metinde şair altı çizili ifadeyle aşağıdakilerden hangisini vurgulamak istemiştir? A) Yaşayan bir şairin eserlerini yayımlamanın doğru olmadığını B) Seçme şiirler kitabı yayımlama fikrinin kendisinden çıkmadığını C) Şiirleri yayıncının belirlediği sayfa sayısına göre seçmenin yanlışlığını D) Şiirleri arasından seçme yaparak bir kitap yayımlamaktan pişmanlık duyduğunu",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "şairin altı çizili ifadeyle vurgulamak istediğini belirleme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p7|q15",
@@ -368,13 +444,18 @@
     41.1,
     241.3
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Paragraf: Metinden Çıkarılabilecek/Çıkarılamayacak Yargı",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "15. Çevre ve Şehircilik Bakanlığı, e-atıkların (elektronik atıkların) toplanması ve dönüştürülmesi için bazı kuruluşlara so- rumluluk vermiştir. Bu kuruluşlar, topladıkları e-atıkları geri dönüşüm tesislerine götürüyor ve işlemleri takip ediyor. Pek çok okul, belediye ve alışveriş merkezine e-atık toplama kutuları yerleştirildi. Siz de e-atıklarınızı bu kutulara bırakabi- lirsiniz. Bazen çamaşır makinesi, buzdolabı gibi büyük aygıtlar da atık hâline gelebiliyor. Bu durumda belediyeler ya da aygıtın yenisini aldığınız satıcılar, istediğiniz takdirde e-atıklarınızı evinizden alarak gereken yerle",
+   "text": "15. Çevre ve Şehircilik Bakanlığı, e-atıkların (elektronik atıkların) toplanması ve dönüştürülmesi için bazı kuruluşlara so- rumluluk vermiştir. Bu kuruluşlar, topladıkları e-atıkları geri dönüşüm tesislerine götürüyor ve işlemleri takip ediyor. Pek çok okul, belediye ve alışveriş merkezine e-atık toplama kutuları yerleştirildi. Siz de e-atıklarınızı bu kutulara bırakabi- lirsiniz. Bazen çamaşır makinesi, buzdolabı gibi büyük aygıtlar da atık hâline gelebiliyor. Bu durumda belediyeler ya da aygıtın yenisini aldığınız satıcılar, istediğiniz takdirde e-atıklarınızı evinizden alarak gereken yerlere ulaştırıyor. Bu parçadan aşağıdaki yargıların hangisi çıkarılamaz? A) E-atıkların geri dönüşümü konusunda yapılan çalışmalar yeterlidir. B) E-atıkların toplanması, belediyelerin görev alanları içindedir. C) Büyük e-atıkların evlerden alınması için ilgili kurumlara bilgi verilmesi gerekmektedir. D) Çevre ve Şehircilik Bakanlığı e-atıkların geri dönüşümü konusunda yetkilidir.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: e-atık parçasından çıkarılamayan yargıyı bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p7|q16",
@@ -392,13 +473,18 @@
     41.1,
     436.4
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Paragraf: Metinden Çıkarılabilecek/Çıkarılamayacak Yargı",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "16. Konuşurken, şarkı söylerken hatta ağzımızı açmadan mırıldanırken bile sesimizi kullanırız. Bazen bağırarak, bazen fısıldayarak, bazen yumuşak, bazen sert tonlarda sesler çıkarabilmemiz için titreşim gereklidir. Titreşim, soluk borumu- zun üst kısmında bulunan ses tellerimizde oluşur. Bunu sağlayan da soluk verirken akciğerlerimizden çıkan havadır. Bu havanın ses tellerimizi titreştirmesiyle oluşan ses dalgaları ağzımıza gelir. Ağzımızın içinde de özellikle dilimizin ve dudaklarımızın farklı hareketleriyle değişime uğrar. Bu sayede değişik tonlarda sesler çıkarabiliriz. Bu parçada aşağıdaki",
+   "text": "16. Konuşurken, şarkı söylerken hatta ağzımızı açmadan mırıldanırken bile sesimizi kullanırız. Bazen bağırarak, bazen fısıldayarak, bazen yumuşak, bazen sert tonlarda sesler çıkarabilmemiz için titreşim gereklidir. Titreşim, soluk borumu- zun üst kısmında bulunan ses tellerimizde oluşur. Bunu sağlayan da soluk verirken akciğerlerimizden çıkan havadır. Bu havanın ses tellerimizi titreştirmesiyle oluşan ses dalgaları ağzımıza gelir. Ağzımızın içinde de özellikle dilimizin ve dudaklarımızın farklı hareketleriyle değişime uğrar. Bu sayede değişik tonlarda sesler çıkarabiliriz. Bu parçada aşağıdaki sorulardan hangisinin cevabı yoktur? A) Sesin oluşumunda ses tellerinin rolü var mıdır? B) Sesin kişiye özgü oluşunun nedeni nedir? C) Sesin oluşumu nasıl gerçekleşmektedir? D) Ağızdan farklı seslerin çıkması nasıl olmaktadır?",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: sesin oluşumu parçasında cevabı bulunmayan soruyu bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p7|q17",
@@ -408,7 +494,7 @@
     23.8,
     610.7,
     574.2,
-    754.7
+    762.9
    ],
    "num": [
     27.8,
@@ -416,13 +502,20 @@
     41.0,
     627.6
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Metin ve Söz Sanatları: Metin Türleri",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "17. İnsanın, içini dökmek istediği zamanlar olur. Bir dost, bu anlara erişilmez bir değer katar ancak bazı şeyler bir dosta bile söylenmez ki! İşte böyle durumlarda insan -özellikle de içinin gizli kıvrımlarını görmeyi bilen usta bir yazarsa- masası- nın başına geçip kalemi eline almadan edemez. Yazmak, insanın kendi kendisiyle alçak sesle konuşmasını gerektiren böyle zamanlarda büyük bir kurtarıcıdır. Bu metinle ilgili aşağıdaki açıklamalardan hangisi doğrudur? A) Bir kişinin başından geçen olaylar, yer ve zaman belirtilerek aktarılmıştır. B) Fikirler, kanıtlama amacı güdülmeden kişisel bir ü",
+   "text": "17. İnsanın, içini dökmek istediği zamanlar olur. Bir dost, bu anlara erişilmez bir değer katar ancak bazı şeyler bir dosta bile söylenmez ki! İşte böyle durumlarda insan -özellikle de içinin gizli kıvrımlarını görmeyi bilen usta bir yazarsa- masası- nın başına geçip kalemi eline almadan edemez. Yazmak, insanın kendi kendisiyle alçak sesle konuşmasını gerektiren böyle zamanlarda büyük bir kurtarıcıdır. Bu metinle ilgili aşağıdaki açıklamalardan hangisi doğrudur? A) Bir kişinin başından geçen olaylar, yer ve zaman belirtilerek aktarılmıştır. B) Fikirler, kanıtlama amacı güdülmeden kişisel bir üslupla ifade edilmiştir. C) Gerçekleşmesi mümkün olmayan olaylar abartılarak anlatılmıştır. D) Okuyucuyu bir konuda ikna etmek amacıyla yazılmıştır.",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "metnin anlatım ve tür özelliğiyle ilgili doğru açıklamayı seçme",
+   "topics2": [
+    "Paragraf: Anlatım Biçimleri"
+   ],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p8|q18",
@@ -440,11 +533,11 @@
     41.1,
     239.1
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Cümlede Anlam: Cümle Yorumlama",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "18 ve 19. soruları aşağıdaki metne göre cevaplayınız. Bir saat, her zaman bir saatlik zaman dilimi olarak hissedilmez; kimi zaman uzayıp bir gün olur, kimi zaman birkaç savruk dakika. İnsan, sevdiği bir eylemi gerçekleştirirken akrep ve yelkovan yarışa koyulur. Su gibidir zaman o an; akıp gider, fark edilmez. Bazen de kaplumbağanın dünya turu misali ağır aksak yürür. Saniyeler dakika, dakikalar sa ‖ 18. Bu parçadaki altı çizili sözle aşağıdakilerden hangisi anlatılmak istenmiştir? A) Zamanın bir an önce geçmesinin istendiği B) İşlerin vaktinde yapılması için gayret edildiği C) Yaşanan mutluluğun bitmesinden korkulduğu D) Her dakikanın dolu dolu geçirilmesinin amaçlandığı",
+   "text": "18 ve 19. soruları aşağıdaki metne göre cevaplayınız. Bir saat, her zaman bir saatlik zaman dilimi olarak hissedilmez; kimi zaman uzayıp bir gün olur, kimi zaman birkaç savruk dakika. İnsan, sevdiği bir eylemi gerçekleştirirken akrep ve yelkovan yarışa koyulur. Su gibidir zaman o an; akıp gider, fark edilmez. Bazen de kaplumbağanın dünya turu misali ağır aksak yürür. Saniyeler dakika, dakikalar saattir o vakit ve gözler her daim akrep ile yelkovanın üzerinde. Kim bilir ömür hırsızı ne anları vardır insanın, zamanından zaman çalan. İnsanın yaşadığı süreden, geçmek bilmeyen o anlar çıkarıldığında artakalan şey ömürdür. ‖ 18. Bu parçadaki altı çizili sözle aşağıdakilerden hangisi anlatılmak istenmiştir? A) Zamanın bir an önce geçmesinin istendiği B) İşlerin vaktinde yapılması için gayret edildiği C) Yaşanan mutluluğun bitmesinden korkulduğu D) Her dakikanın dolu dolu geçirilmesinin amaçlandığı",
    "answer": "A",
    "solved": false,
    "pre": [
@@ -464,7 +557,12 @@
      ]
     }
    ],
-   "shared": "18-19"
+   "shared": "18-19",
+   "skill": "parçadaki altı çizili sözle anlatılmak isteneni bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p8|q19",
@@ -482,11 +580,11 @@
     41.1,
     407.6
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Paragraf: Ana Düşünce ve Konu",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "18 ve 19. soruları aşağıdaki metne göre cevaplayınız. Bir saat, her zaman bir saatlik zaman dilimi olarak hissedilmez; kimi zaman uzayıp bir gün olur, kimi zaman birkaç savruk dakika. İnsan, sevdiği bir eylemi gerçekleştirirken akrep ve yelkovan yarışa koyulur. Su gibidir zaman o an; akıp gider, fark edilmez. Bazen de kaplumbağanın dünya turu misali ağır aksak yürür. Saniyeler dakika, dakikalar sa ‖ 19. Bu metinde yazar, I. Zamanın akış hızı görecelidir. II. Ömür, insanın yaşadığı sürenin tamamı değildir. III. Mutlu olduğu anlar, insana çok uzun gelir. yargılarından hangilerine vurgu yapmaktadır? A) Yalnız I B) Yalnız III C) I ve II D) II ve III",
+   "text": "18 ve 19. soruları aşağıdaki metne göre cevaplayınız. Bir saat, her zaman bir saatlik zaman dilimi olarak hissedilmez; kimi zaman uzayıp bir gün olur, kimi zaman birkaç savruk dakika. İnsan, sevdiği bir eylemi gerçekleştirirken akrep ve yelkovan yarışa koyulur. Su gibidir zaman o an; akıp gider, fark edilmez. Bazen de kaplumbağanın dünya turu misali ağır aksak yürür. Saniyeler dakika, dakikalar saattir o vakit ve gözler her daim akrep ile yelkovanın üzerinde. Kim bilir ömür hırsızı ne anları vardır insanın, zamanından zaman çalan. İnsanın yaşadığı süreden, geçmek bilmeyen o anlar çıkarıldığında artakalan şey ömürdür. ‖ 19. Bu metinde yazar, I. Zamanın akış hızı görecelidir. II. Ömür, insanın yaşadığı sürenin tamamı değildir. III. Mutlu olduğu anlar, insana çok uzun gelir. yargılarından hangilerine vurgu yapmaktadır? A) Yalnız I B) Yalnız III C) I ve II D) II ve III",
    "answer": "C",
    "solved": false,
    "pre": [
@@ -506,7 +604,12 @@
      ]
     }
    ],
-   "shared": "18-19"
+   "shared": "18-19",
+   "skill": "yazarın zamanla ilgili vurguladığı yargıları belirleme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p9|q20",
@@ -524,13 +627,18 @@
     41.1,
     54.4
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Görsel Okuma: Görsel-Metin İlişkisi",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "20. İtalyancada domates anlamına gelen pomodoro, bir çalışma sürecinde zamanı verimli kullanmak için geliştirilen zaman yönetim tekniğidir. Bu teknikte zaman yönetimi, pomodoro sayacıyla yapılır. Pomo- doro tekniğinin uygulama aşamaları şu şekildedir: Aynı döngüyü üç kez daha tekrarla, Üzerinde çalışılacak konuyla ilgili he- 1 4 toplamda dört pomodoro zaman defleri belirle, konuyu alt başlıklara ayır. dilimini tamamla. Dört pomodoro sonrası 15-30 dakika Pomodoro sayacını 25 dakikaya 5 2 mola ver. Bu uzun molayı her dört po- ayarla, bu süre boyunca yalnızca modorodan sonra tekrarla. (Bir günde ",
+   "text": "20. İtalyancada domates anlamına gelen pomodoro, bir çalışma sürecinde zamanı verimli kullanmak için geliştirilen zaman yönetim tekniğidir. Bu teknikte zaman yönetimi, pomodoro sayacıyla yapılır. Pomo- doro tekniğinin uygulama aşamaları şu şekildedir: Aynı döngüyü üç kez daha tekrarla, Üzerinde çalışılacak konuyla ilgili he- 1 4 toplamda dört pomodoro zaman defleri belirle, konuyu alt başlıklara ayır. dilimini tamamla. Dört pomodoro sonrası 15-30 dakika Pomodoro sayacını 25 dakikaya 5 2 mola ver. Bu uzun molayı her dört po- ayarla, bu süre boyunca yalnızca modorodan sonra tekrarla. (Bir günde konunun ilk bölümüne odaklan. en fazla on iki pomodoro uygulanabilir.) 25 dakika dolunca 5 dakika mola ver. Hedeflenen çalışma tamamlandıktan 3 6 Bu molayı çalışılan konu dışındaki bir sonra hedefin gerçekleşip gerçekleş- etkinlikle değerlendirdikten sonra ça- mediğini değerlendir. lışmaya geri dön. 1 pomodoro=30 dakika Buna göre fiilimsiler konusunu çalışırken pomodoro tekniğini uygulayan bir öğrencinin aşağıdaki davranışla- rından hangisi yanlıştır? A) Fiilimsiler konusunu bölümlere ayırarak ilk 25 dakika konunun birinci bölümünü çalışmıştır. B) 5 dakikalık molada, sevdiği şarkıyı sözlerinde geçen fiilimsileri bulmak için dinlemiştir. C) Her dört pomodoro arasında 20 dakikalık molalar vererek konuyu on pomodoro süresinde tamamlamıştır. D) Çalışma sonunda fiilimsilerle ilgili soru çözüp anlamadığı bölümleri tespit etmiştir.",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: pomodoro infografiğine göre yanlış uygulamayı bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p9|q21",
@@ -548,13 +656,18 @@
     41.1,
     581.6
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Paragraf: Paragraf Tamamlama",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "21. Hayat ile bağı olan edebiyat, samimi bir edebiyattır. Hayatı karışık yönleriyle anlatmayan, duyguları saf bir şekilde duyurmayan, elemleri açıkça yansıtmayan edebiyat ürünleri samimi olarak nitelendirilemez. Böyle ürünler kış bahçele- rinde yetişen iri yapraklı, parlak renkli çiçeklere benzer. Nasıl ki bu çiçekler çok sıcak bir havaya ya da sert bir rüzgâra dayanamazsa - - - - Bu parçanın sonuna düşüncenin akışına göre aşağıdakilerden hangisi getirilmelidir? A) edebî yönden eksiklikleri bulunan eserlerin de zaman içinde unutulup gitmesi kaçınılmazdır. B) sadece belirli bir kesime hitap ede",
+   "text": "21. Hayat ile bağı olan edebiyat, samimi bir edebiyattır. Hayatı karışık yönleriyle anlatmayan, duyguları saf bir şekilde duyurmayan, elemleri açıkça yansıtmayan edebiyat ürünleri samimi olarak nitelendirilemez. Böyle ürünler kış bahçele- rinde yetişen iri yapraklı, parlak renkli çiçeklere benzer. Nasıl ki bu çiçekler çok sıcak bir havaya ya da sert bir rüzgâra dayanamazsa - - - - Bu parçanın sonuna düşüncenin akışına göre aşağıdakilerden hangisi getirilmelidir? A) edebî yönden eksiklikleri bulunan eserlerin de zaman içinde unutulup gitmesi kaçınılmazdır. B) sadece belirli bir kesime hitap eden edebiyat da toplumun beklentilerini karşılamadığı için rağbet görmez. C) yaşamla ilgisi olmayan edebiyat da zamanın sonsuz kasırgaları önünde savrulup gitmeye mahkûm olur. D) üslup itibarıyla kusursuz olan edebiyat da içerik bakımından zayıf olduğunda kurak iklimlerdeki güller gibi solar.",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "benzetmeyle kurulan parçanın sonuna düşünce akışına uygun cümleyi getirme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p10|q22",
@@ -572,13 +685,20 @@
     41.1,
     54.4
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Paragraf: Metinden Çıkarılabilecek/Çıkarılamayacak Yargı",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "22. Doğada farklı türden pek çok canlı, belli ortamlarda birlikte yaşar. Canlıların, yaşamlarını ortak olarak devam ettirme- sini sağlayan bu duruma ortak yaşama (simbiyoz) denir. Ortak yaşamanın yaygın görülen üç çeşidi vardır. Bunlardan karşılıklı birliktelik adı verilen çeşidinde iki farklı tür de birbirinden yarar sağlar. Bir diğer ortak yaşama çeşidi olan tek taraflı birliktelikte bir taraf yarar sağlarken diğeri fayda ya da zarar görmez. Parazitlik adı verilen çeşidinde ise konuklar durumdan memnunken ev sahipleri olumsuz etkilenir. Aşağıda ortak yaşama çeşitlerine örnekler verilmiştir. ",
+   "text": "22. Doğada farklı türden pek çok canlı, belli ortamlarda birlikte yaşar. Canlıların, yaşamlarını ortak olarak devam ettirme- sini sağlayan bu duruma ortak yaşama (simbiyoz) denir. Ortak yaşamanın yaygın görülen üç çeşidi vardır. Bunlardan karşılıklı birliktelik adı verilen çeşidinde iki farklı tür de birbirinden yarar sağlar. Bir diğer ortak yaşama çeşidi olan tek taraflı birliktelikte bir taraf yarar sağlarken diğeri fayda ya da zarar görmez. Parazitlik adı verilen çeşidinde ise konuklar durumdan memnunken ev sahipleri olumsuz etkilenir. Aşağıda ortak yaşama çeşitlerine örnekler verilmiştir. I. Karıncaların, kendilerine yuva sağlayan akasya ağaçlarının dayanıklılığını azaltan filizlerle beslenmesi II. Orkidelerin, güneş ışığını daha fazla alabilmek için tutunduğu ağaçların bu durumdan etkilenmemesi III. Yaprak bitlerinin, üzerine tutunduğu bitkinin öz suyunu emdiği için bitkinin besin kaybetmesi Bu metne göre, numaralanmış örneklerin ait olduğu ortak yaşama çeşitleri aşağıdakilerin hangisinde doğru işaretlenmiştir? A) B) Tek Taraflı Karşılıklı Parazitlik Tek Taraflı Karşılıklı Parazitlik Birliktelik Birliktelik Birliktelik Birliktelik I. I. II. II. III. III. C) D) Tek Taraflı Karşılıklı Parazitlik Tek Taraflı Karşılıklı Parazitlik Birliktelik Birliktelik Birliktelik Birliktelik I. I. II. II. III. III.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "tanımlardan hareketle ortak yaşama örneklerini doğru işaretlenen tabloyu seçme",
+   "topics2": [
+    "Görsel Okuma: Grafik ve Tablo Okuma"
+   ],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p10|q23",
@@ -596,13 +716,20 @@
     41.1,
     455.4
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Paragraf: Paragrafın Yapısı",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "23. Defne, bir arkadaşının kendisine gönderdiği yazının ilk paragrafı ile ilgili şu önerilerde bulunmuştur: • İkinci cümlen anlama bir katkı sağlamadığından paragraftan çıkarılabilir. • İddianı ispatlamak üzere bir atasözü veya özdeyişten yararlanmalısın. • Anlatımını birinci kişi ağzıyla gerçekleştirmen, üslubuna içtenlik kazandırabilmende yarar sağlayacaktır. Buna göre Defne’nin önerilerde bulunduğu paragraf aşağıdakilerden hangisidir? A) Mütevazı bir insan, tevazu sahibi olduğunu öne sürmez. Başka bir deyişle alçak gönüllülük suyun akışı, yağmurun yağışı gibi kendiliğinden olur; niyetle değ",
+   "text": "23. Defne, bir arkadaşının kendisine gönderdiği yazının ilk paragrafı ile ilgili şu önerilerde bulunmuştur: • İkinci cümlen anlama bir katkı sağlamadığından paragraftan çıkarılabilir. • İddianı ispatlamak üzere bir atasözü veya özdeyişten yararlanmalısın. • Anlatımını birinci kişi ağzıyla gerçekleştirmen, üslubuna içtenlik kazandırabilmende yarar sağlayacaktır. Buna göre Defne’nin önerilerde bulunduğu paragraf aşağıdakilerden hangisidir? A) Mütevazı bir insan, tevazu sahibi olduğunu öne sürmez. Başka bir deyişle alçak gönüllülük suyun akışı, yağmurun yağışı gibi kendiliğinden olur; niyetle değil. Nitekim bir düşünürün “Tevazu gösterdiğinin farkındaysan kibirden kur- tulamadın.” sözü tam da bu noktaya işaret eder. B) Araştırmalara göre iletişim esnasında sarf edilen sözler, fikirlerin en fazla yüzde kırkını yansıtabiliyor. Bu durum dilin, düşünceleri aktarmada yetersiz olduğu anlamına geliyor. İlginçtir ki iletişimin geri kalanı genellikle bilinç dışı unsurlar üzerinden gerçekleştiriliyor. C) Kendilerinin zarar göreceğini bilseler de sözlerinde duran insanlara dürüst denir. Dürüst insanlar, çıkarlarına ters olsa da sözlerini tutarlar. Onlar, her türlü etki karşısında sonuna kadar direnirler. Düşündükleri, söyledikleri ve yap- tıkları hep uyum içindedir. D) Kendi davranışlarımızı nesnel bir gözle tartmakta bir hayli zorluk çekeriz çünkü duygularımız, resmi net bir şekilde yorumlamamızın önüne geçer. Kendimize, başka insanların bizi gördüğü açıdan bakabilseydik hatalı davranışları- mızı daha kolay düzeltebilirdik.",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "üç düzeltme önerisinin tümünün geçerli olduğu paragrafı bulma",
+   "topics2": [
+    "Paragraf: Düşünceyi Geliştirme Yolları"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p11|q24",
@@ -620,13 +747,18 @@
     41.1,
     54.4
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Sözel Mantık: Sözel Mantık ve Muhakeme",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "24. A, B, C, D, E ve F cihazlarını aynı anda bilgisayara bağlamak için aşağıdaki çoğaltıcı kullanılmıştır. Bu çoğaltıcıda nu- maralanmış girişlerin ikisi siyah, dördü mavi renktedir ve aynı renk girişler yan yana sıralanmıştır. ÇOĞALTICI 1 2 3 4 5 6 CİHAZLAR A B C D E F Cihazlar ve bağlandıkları girişlerle ilgili şunlar bilinmektedir: • A ve D cihazları farklı renkteki girişlere yan yana bağlanmıştır. • B ve E cihazları aynı renkteki girişlere bağlanmıştır. • C cihazı 3 numaralı mavi girişe bağlanmıştır. • F ile A cihazının girişleri yan yana değildir. Buna göre aşağıdakilerden hangisi kesinli",
+   "text": "24. A, B, C, D, E ve F cihazlarını aynı anda bilgisayara bağlamak için aşağıdaki çoğaltıcı kullanılmıştır. Bu çoğaltıcıda nu- maralanmış girişlerin ikisi siyah, dördü mavi renktedir ve aynı renk girişler yan yana sıralanmıştır. ÇOĞALTICI 1 2 3 4 5 6 CİHAZLAR A B C D E F Cihazlar ve bağlandıkları girişlerle ilgili şunlar bilinmektedir: • A ve D cihazları farklı renkteki girişlere yan yana bağlanmıştır. • B ve E cihazları aynı renkteki girişlere bağlanmıştır. • C cihazı 3 numaralı mavi girişe bağlanmıştır. • F ile A cihazının girişleri yan yana değildir. Buna göre aşağıdakilerden hangisi kesinlikle doğrudur? A) A cihazı 1 numaralı siyah girişe bağlanmıştır. B) D cihazı 4 numaralı mavi girişe bağlanmıştır. C) E cihazı 2 numaralı mavi girişe bağlanmıştır. D) F cihazı 6 numaralı siyah girişe bağlanmıştır.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "renk ve yan yanalık koşullarından kesinlikle doğru bağlantıyı bulma",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p11|q25",
@@ -644,13 +776,18 @@
     41.1,
     525.6
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Paragraf: Metinden Çıkarılabilecek/Çıkarılamayacak Yargı",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "25. Eskiden polisiye romana değer verilmediği gibi polisiye yazarları da bu alanı sahiplenmiyordu. Çünkü bu roman türü, kendini toplumsal meselelerden soyutlamıştı. Fakat 1990’lı yıllarda durum değişti. Bu dönemde birçok polisiye yazarı, artık toplumla iç içe olduğu için göğsünü gere gere “Ben polisiye yazarıyım.” diyebildi. Bugün dünyada milyonlarca insanın polisiye okuduğuna, bu türde binlerce roman yazıldığına, dizilere ve sinema filmlerine uyarlanan romanların çoğunun polisiye olduğuna bakılırsa polisiye romanın, olması gereken noktaya eriştiği söylenebilir. Bu metinden hareketle polisiye ",
+   "text": "25. Eskiden polisiye romana değer verilmediği gibi polisiye yazarları da bu alanı sahiplenmiyordu. Çünkü bu roman türü, kendini toplumsal meselelerden soyutlamıştı. Fakat 1990’lı yıllarda durum değişti. Bu dönemde birçok polisiye yazarı, artık toplumla iç içe olduğu için göğsünü gere gere “Ben polisiye yazarıyım.” diyebildi. Bugün dünyada milyonlarca insanın polisiye okuduğuna, bu türde binlerce roman yazıldığına, dizilere ve sinema filmlerine uyarlanan romanların çoğunun polisiye olduğuna bakılırsa polisiye romanın, olması gereken noktaya eriştiği söylenebilir. Bu metinden hareketle polisiye romanla ilgili aşağıdaki sorulardan hangisine “Farklı sanat dallarına kaynaklık etmesi, büyük bir okur kitlesinin bulunması ve çok sayıda eser yazılmasıdır.” şeklinde cevap verilebilir? A) Hak ettiği yere geldiğinin göstergelerini sıralayabilir misiniz? B) Dünyada en çok okunan türlerden biri olmasını neye bağlıyorsunuz? C) Toplumsal sorunlara yönelme gerekçelerini belirtebilir misiniz? D) Geçmişte seçkin bir roman türü olmamasının sebepleri nelerdir?",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "verilen cevabın metne göre hangi soruya karşılık geldiğini bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p12|q26",
@@ -668,13 +805,20 @@
     41.1,
     54.4
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Dil Bilgisi: Anlatım Bozuklukları",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "26. İçinde fiilimsi bulunan bazı cümlelerde yüklem ile fiilimsi, çatı bakımından uyumlu olmalıdır. Örneğin “Çuvalları teker teker dışarı taşıyarak dükkân tamamen boşaltıldı.” cümlesinde fiilimsi olan “taşıyarak” sözcüğü etken çatılıyken “boşal- tıldı” yüklemi edilgen çatılı olduğu için anlatım bozukluğu vardır. Buna göre, (I) Dünyanın en büyük karbondioksit toplama tesisi İzlanda’da faaliyete geçti. (II) Bu tesisteki filtre sistemiyle havadan toplanan karbondioksit suyla karıştırıp yerin bin metre altında depolanıyor. (III) Yer altında depolanan karbondioksit bir süre sonra taşlaşıyor. (IV) Bi",
+   "text": "26. İçinde fiilimsi bulunan bazı cümlelerde yüklem ile fiilimsi, çatı bakımından uyumlu olmalıdır. Örneğin “Çuvalları teker teker dışarı taşıyarak dükkân tamamen boşaltıldı.” cümlesinde fiilimsi olan “taşıyarak” sözcüğü etken çatılıyken “boşal- tıldı” yüklemi edilgen çatılı olduğu için anlatım bozukluğu vardır. Buna göre, (I) Dünyanın en büyük karbondioksit toplama tesisi İzlanda’da faaliyete geçti. (II) Bu tesisteki filtre sistemiyle havadan toplanan karbondioksit suyla karıştırıp yerin bin metre altında depolanıyor. (III) Yer altında depolanan karbondioksit bir süre sonra taşlaşıyor. (IV) Bir yılda yaklaşık 4 bin ton karbondioksidin havadan toplanması planlanıyor. metninde numaralanmış cümlelerin hangisinde çatı uyumsuzluğundan kaynaklanan bir anlatım bozukluğu var- dır? A) I B) II C) III D) IV",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "fiilimsi ile yüklem arasında çatı uyumsuzluğu olan cümleyi bulma",
+   "topics2": [
+    "Dil Bilgisi: Fiilde Çatı"
+   ],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p12|q27",
@@ -692,13 +836,18 @@
     41.1,
     250.1
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Yazım ve Noktalama: Noktalama İşaretleri",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "27. Yazmak başka, konuşmak başkadır (I) Söz gelimi Nurullah Ataç ne güzel konuşurdu (II) Ağzından çıkan tek sözcüğü bile kaçırmak istemezdik. Yazılarını da söyleşi üslubuyla yazardı zaten. Ama kalabalık karşısında bir kez bile konuşma- mış yazar ve şairler de var (III) Sait Faik Abasıyanık (IV) Fazıl Hüsnü Dağlarca... Bu metinde numaralanmış yerlere getirilmesi gereken noktalama işaretleriyle ilgili aşağıdaki açıklamalardan hangisi yanlıştır? A) I numaralı yere tamamlanmış cümlenin sonunda bulunduğu için nokta getirilmelidir. B) II numaralı yere soru sözü içeren cümlenin sonu olduğu için soru ",
+   "text": "27. Yazmak başka, konuşmak başkadır (I) Söz gelimi Nurullah Ataç ne güzel konuşurdu (II) Ağzından çıkan tek sözcüğü bile kaçırmak istemezdik. Yazılarını da söyleşi üslubuyla yazardı zaten. Ama kalabalık karşısında bir kez bile konuşma- mış yazar ve şairler de var (III) Sait Faik Abasıyanık (IV) Fazıl Hüsnü Dağlarca... Bu metinde numaralanmış yerlere getirilmesi gereken noktalama işaretleriyle ilgili aşağıdaki açıklamalardan hangisi yanlıştır? A) I numaralı yere tamamlanmış cümlenin sonunda bulunduğu için nokta getirilmelidir. B) II numaralı yere soru sözü içeren cümlenin sonu olduğu için soru işareti getirilmelidir. C) III numaralı yere kendisiyle ilgili örnek verilecek cümlenin sonu olduğu için iki nokta getirilmelidir. D) IV numaralı yere eş görevli sözlerin arasında bulunduğu için virgül getirilmelidir.",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "numaralı yerlere getirilecek noktalama işaretleriyle ilgili yanlış açıklamayı bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p12|q28",
@@ -716,13 +865,18 @@
     41.1,
     428.9
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Sözcükte Anlam: Sözcükler Arası Anlam İlişkileri",
    "level": "LGS",
    "rank": 3,
    "osym": "",
    "text": "28. Ben akşam oturur, sabaha kadar satırları hislerime tercüman ederek şiir yazardım. Sabahleyin ise şiiri okur ama be- ğenmezdim. Onu yırtar, sabahtan akşama kadar yeni bir şiir kaleme alırdım. Çünkü insan, istediği şiiri ilk denemede I elde edemez; gönlünden geçen dizeleri kâğıda dökmekte zorlanır. Yazdıklarını defalarca silip tekrar yazar. Dizelerin, II III kalbinin aynası olduğuna kanaat getirdiğinde ise “Şimdi taşlar yerine oturdu ve yazdıklarım şiir oldu.” der. IV Bu metinde numaralanmış sözlerden hangileri anlamca birbirine en yakındır? A) I ve II B) I ve III C) II ve IV D) III ve IV",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "metindeki numaralı sözlerden anlamca birbirine en yakın olanları bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p12|q29",
@@ -732,7 +886,7 @@
     23.8,
     593.1,
     574.2,
-    754.7
+    759.3
    ],
    "num": [
     27.8,
@@ -740,13 +894,20 @@
     40.9,
     610.0
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Cümlede Anlam: Cümle Yorumlama",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "29. (I) Avusturya’nın incisi Salzburg; etkileyici yapıları, yemyeşil doğası, görkemli dağları ve kulakların pasını silen klasik müziği ile ziyaretçilerine her daim masalsı bir atmosfer sunuyor. (II) Kışın burada dağ yürüyüşlerine çıkabilir, ellerinizle geyik besleyebilir ya da şehir merkezinde buz pateni yapabilirsiniz. (III) Klasik müzik sevdalısıysanız Mozart’ın doğduğu bu kentte festivallere katılabilir ya da bir restoranda akşam yemeğinizi canlı müzik eşliğinde yiyebilirsiniz. (IV) Salzburg’a kadar gelmişken, yeryüzü cennetlerinden biri olan Hallstatt’ı ziyaret ederek kendinizi harikalar d",
+   "text": "29. (I) Avusturya’nın incisi Salzburg; etkileyici yapıları, yemyeşil doğası, görkemli dağları ve kulakların pasını silen klasik müziği ile ziyaretçilerine her daim masalsı bir atmosfer sunuyor. (II) Kışın burada dağ yürüyüşlerine çıkabilir, ellerinizle geyik besleyebilir ya da şehir merkezinde buz pateni yapabilirsiniz. (III) Klasik müzik sevdalısıysanız Mozart’ın doğduğu bu kentte festivallere katılabilir ya da bir restoranda akşam yemeğinizi canlı müzik eşliğinde yiyebilirsiniz. (IV) Salzburg’a kadar gelmişken, yeryüzü cennetlerinden biri olan Hallstatt’ı ziyaret ederek kendinizi harikalar diyarında hissedebilirsiniz. Bu parçada numaralanmış cümlelerle ilgili aşağıdakilerden hangisi yanlıştır? A) I. cümlede betimleme yapılmıştır. B) II. cümle amaç-sonuç cümlesidir. C) III. cümlede koşul anlamı vardır. D) IV. cümlede benzetme yapılmıştır.",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "numaralı cümlelerin anlam özellikleriyle ilgili yanlış yargıyı bulma",
+   "topics2": [
+    "Cümlede Anlam: Neden-Sonuç, Amaç-Sonuç, Koşul"
+   ],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p13|q30",
@@ -764,13 +925,18 @@
     41.1,
     54.4
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Paragraf: Metinden Çıkarılabilecek/Çıkarılamayacak Yargı",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "30. Hiçbir ülkeye ait olmayan Antarktika kıtası, 1959’da imzalanan Antarktika Antlaşması’yla bilime adanmıştır. Dünyanın her yerinden bilim insanları buraya gelip araştırmalar yapıyor ve bilime katkıda bulunuyor. Burada farklı ülkelere ait yak- laşık 100 bilim üssü var. Bunlardan bazıları hava koşullarının daha elverişli olduğu yaz döneminde çalışmalar yürütüyor. Üstü açık, yaşayan, hareket hâlinde bir laboratuvar burası. Elde edilen verilerden tüm dünya yararlanıyor. Düşünsenize kullandığınız bir ilaç Antarktika’da yapılan çalışmaların ürünü olabilir. Bu parçada Antarktika’daki bilimsel araşt",
+   "text": "30. Hiçbir ülkeye ait olmayan Antarktika kıtası, 1959’da imzalanan Antarktika Antlaşması’yla bilime adanmıştır. Dünyanın her yerinden bilim insanları buraya gelip araştırmalar yapıyor ve bilime katkıda bulunuyor. Burada farklı ülkelere ait yak- laşık 100 bilim üssü var. Bunlardan bazıları hava koşullarının daha elverişli olduğu yaz döneminde çalışmalar yürütüyor. Üstü açık, yaşayan, hareket hâlinde bir laboratuvar burası. Elde edilen verilerden tüm dünya yararlanıyor. Düşünsenize kullandığınız bir ilaç Antarktika’da yapılan çalışmaların ürünü olabilir. Bu parçada Antarktika’daki bilimsel araştırmalarla ilgili, I. Her ülkenin farklı bir bölgede çalıştığına II. Evrensel fayda sağladığına III. Dünya barışına katkı sunduğuna IV. Pek çok ülkeden bilim insanının yer aldığına bilgilerinden hangilerine değinilmiştir? A) I ve II B) I ve III C) II ve IV D) III ve IV",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "Antarktika araştırmalarıyla ilgili değinilen bilgileri seçme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p13|q31",
@@ -788,13 +954,18 @@
     41.1,
     301.4
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Görsel Okuma: Grafik ve Tablo Okuma",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "31. İnsanın, doğumunu takip eden 6. aydan itibaren çıkmaya başlayıp genellikle 36. ayda tamamlanan dişlerine süt dişi denir. Süt dişleri tamamlanmış bir kişide alt çenede 10, üst çenede 10 olmak üzere toplam 20 diş bulunmaktadır. Aşağıdaki tabloda, alt ve üst süt dişlerinin çıkma ve dökülme zamanları verilmiştir. Süt Dişi Çıkma ve Dökülme Zamanları Üst Dişler Çıkma Zamanı Dökülme Zamanı Ön kesiciler 8-12 ay 6-7 yaş Yan kesiciler 9-13 ay 7-8 yaş Köpek dişleri 16-22 ay 10-12 yaş Üst Dişler İlk azı dişleri 13-19 ay 9-11 yaş İkinci azı dişleri 25-36 ay 10-12 yaş Alt Dişler Çıkma Zamanı Dökülme Zam",
+   "text": "31. İnsanın, doğumunu takip eden 6. aydan itibaren çıkmaya başlayıp genellikle 36. ayda tamamlanan dişlerine süt dişi denir. Süt dişleri tamamlanmış bir kişide alt çenede 10, üst çenede 10 olmak üzere toplam 20 diş bulunmaktadır. Aşağıdaki tabloda, alt ve üst süt dişlerinin çıkma ve dökülme zamanları verilmiştir. Süt Dişi Çıkma ve Dökülme Zamanları Üst Dişler Çıkma Zamanı Dökülme Zamanı Ön kesiciler 8-12 ay 6-7 yaş Yan kesiciler 9-13 ay 7-8 yaş Köpek dişleri 16-22 ay 10-12 yaş Üst Dişler İlk azı dişleri 13-19 ay 9-11 yaş İkinci azı dişleri 25-36 ay 10-12 yaş Alt Dişler Çıkma Zamanı Dökülme Zamanı Alt Dişler Ön kesiciler 6-10 ay 6-7 yaş Yan kesiciler 10-16 ay 9-11 yaş Köpek dişleri 17-23 ay 9-12 yaş İlk azı dişleri 14-18 ay 9-11 yaş İkinci azı dişleri 23-31 ay 10-12 yaş Diş gelişimi bu tabloya uyumlu olan Ayşe, Kerem, Melek ve Tarık adlı çocukların yaşları aşağıda verilmiştir. • Melek 13 aylıktır. • Ayşe 22 aylıktır. • Kerem 8 yaşındadır. • Tarık 12 yaşındadır. Buna göre çocukların süt dişleriyle ilgili aşağıdakilerden hangisi yanlıştır? A) Ayşe’nin üst ve alt ilk azı dişleri çıkmıştır. B) Kerem’in üst ve alt ön kesici dişleri dökülmemiştir. C) Melek’in üst ve alt köpek dişleri henüz çıkmamıştır. D) Tarık’ın üst ve alt yan kesici dişleri dökülmüştür.",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: süt dişi tablosunu çocukların yaşlarına uygulayıp yanlış yargıyı bulma",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p14|q32",
@@ -812,13 +983,18 @@
     41.1,
     54.4
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Paragraf: Metinden Çıkarılabilecek/Çıkarılamayacak Yargı",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "32. Bienal, Fransızca “yılaşırı” anlamına gelen ve iki yılda bir düzenlenen etkinliklere verilen addır. Çoğunlukla kültürel veya sanatsal faaliyetler için kullanılan bir terimdir. En eski bienal 1895’ten beri İtalya’da düzenlenen Venedik Bienali’dir. Türkiye’de de 1987 yılından beri düzenlenen Uluslararası İstanbul Bienali bulunmaktadır. Bienal etkinliklerini yöneten kişiye küratör denir. Küratör, bienalde sergilenecek eserlerin seçiminden gösterim alanlarının belirlenmesine kadar pek çok sorumluluğu üstlenir. Her bienalin kendine özgü bir teması vardır ve sergilenecek eserler bu tema üzerine ",
+   "text": "32. Bienal, Fransızca “yılaşırı” anlamına gelen ve iki yılda bir düzenlenen etkinliklere verilen addır. Çoğunlukla kültürel veya sanatsal faaliyetler için kullanılan bir terimdir. En eski bienal 1895’ten beri İtalya’da düzenlenen Venedik Bienali’dir. Türkiye’de de 1987 yılından beri düzenlenen Uluslararası İstanbul Bienali bulunmaktadır. Bienal etkinliklerini yöneten kişiye küratör denir. Küratör, bienalde sergilenecek eserlerin seçiminden gösterim alanlarının belirlenmesine kadar pek çok sorumluluğu üstlenir. Her bienalin kendine özgü bir teması vardır ve sergilenecek eserler bu tema üzerine kurgu- lanır.Tema belirlendikten sonra katılım sağlamaları için sanatçılara duyuru yapılır. Duyuruda bienalin teması ve tarihi açık bir şekilde belirtilir. Bu metne göre “bienal” etkinlikleriyle ilgili aşağıdakilerden hangisi söylenebilir? A) Belli bir konu çerçevesinde düzenlenir. B) Kültürel ve sanatsal faaliyetlerle sınırlıdır. C) İlk örneği Fransa’da görülmüştür. D) Temasını belirleyen kişi küratördür.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "bienal metnine göre söylenebilecek yargıyı seçme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p14|q33",
@@ -836,13 +1012,18 @@
     41.1,
     287.3
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Metin ve Söz Sanatları: Metin Türleri",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "33. Aşağıdaki medya metinlerinden hangisinin işlevi yay ayraç içinde yanlış verilmiştir? A) Yurdumuz, yarından itibaren Balkanlardan gelen soğuk hava dalgasının etkisine giriyor. Yağışlı havanın hafta sonu- na kadar etkisini sürdürmesi bekleniyor. Güneyden esen rüzgârın şiddetinin artacağı konusunda uyarılar yapılıyor. (Bilgilendirme) B) Kargın beldesinde boş bir arazide yaralı ve bitkin bir durumda kanat çırpmaya çalışan leyleğe bir hayvansever sahip çıktı. Leyleği tedavi ettirdikten sonra durumu Erzincan Doğa Koruma ve Millî Parklar Müdürlüğüne bildirdi. Koruma altı- na alınan leylek, yapıla",
+   "text": "33. Aşağıdaki medya metinlerinden hangisinin işlevi yay ayraç içinde yanlış verilmiştir? A) Yurdumuz, yarından itibaren Balkanlardan gelen soğuk hava dalgasının etkisine giriyor. Yağışlı havanın hafta sonu- na kadar etkisini sürdürmesi bekleniyor. Güneyden esen rüzgârın şiddetinin artacağı konusunda uyarılar yapılıyor. (Bilgilendirme) B) Kargın beldesinde boş bir arazide yaralı ve bitkin bir durumda kanat çırpmaya çalışan leyleğe bir hayvansever sahip çıktı. Leyleği tedavi ettirdikten sonra durumu Erzincan Doğa Koruma ve Millî Parklar Müdürlüğüne bildirdi. Koruma altı- na alınan leylek, yapılan tedavinin ardından doğaya salındı. Geçmişten günümüze miras olan bu canlılara sahip çıkan böyle insanlar olduğu müddetçe onları gelecek nesillere emanet edebilmemiz hiç zor olmayacak. (Olay yorumlama) C) Tarihi MÖ 3000’li yıllara dayanan telkâri, ince gümüş tellerin birleştirilmesiyle oluşturulan bir gümüş işleme sanatıdır. Bu sanatta teller kendi etrafında yuvarlak biçimde sarılarak bazı işlemlerden geçirilmektedir. Özellikle Mardin yöre- sinde meşhur olan telkâri sanatı, Ankara’nın Beypazarı ilçesinde 80 ila 120 arasında atölye ile temsil edilmektedir. (Kültür aktarma) D) Bir yerlerde hikâyenin kahramanları olarak perdenin açılmasını bekliyoruz. Zaman su gibi akıp gidiyor. Görmezden gelemediğimiz gerçeklere el sallıyoruz hayat gemisinin güvertesinden. Martılar eşlik ediyor gökyüzüne, bulutlar bize bakıyor. Demli bir çayı yudum yudum içerken çiçeklerin kokusu masamıza esinti oluyor. (İkna etme)",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "medya metinlerinden işlevi ayraç içinde yanlış verileni bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p14|q34",
@@ -852,7 +1033,7 @@
     23.8,
     559.2,
     574.2,
-    754.7
+    759.1
    ],
    "num": [
     27.8,
@@ -860,13 +1041,18 @@
     41.1,
     576.1
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Paragraf: Ana Düşünce ve Konu",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "34. • Ekran başında gereğinden fazla vakit geçirdiğinizde, farkında olmadan yanlış pozisyonlarda oturabiliyorsunuz. Bu durum, boyun ve sırt ağrıları yaşamanıza neden olabilir. • Televizyondaki renkli ve hareketli içeriklerle aşırı ilgilenmek, dikkatle ilgili problemler yaşamanıza yol açabilir. Örneğin çok sayıda rengin kullanıldığı hareketli bir içerik izledikten sonra kitap okumak ya da ders dinlemek gibi hareketsiz işlere odaklanmakta zorluk yaşayabilirsiniz. • Yapılan birçok araştırmada akıllı telefonla çok fazla zaman geçirmenin, uyku sorunlarına neden olduğu belirtiliyor. Bunun özellikle ",
+   "text": "34. • Ekran başında gereğinden fazla vakit geçirdiğinizde, farkında olmadan yanlış pozisyonlarda oturabiliyorsunuz. Bu durum, boyun ve sırt ağrıları yaşamanıza neden olabilir. • Televizyondaki renkli ve hareketli içeriklerle aşırı ilgilenmek, dikkatle ilgili problemler yaşamanıza yol açabilir. Örneğin çok sayıda rengin kullanıldığı hareketli bir içerik izledikten sonra kitap okumak ya da ders dinlemek gibi hareketsiz işlere odaklanmakta zorluk yaşayabilirsiniz. • Yapılan birçok araştırmada akıllı telefonla çok fazla zaman geçirmenin, uyku sorunlarına neden olduğu belirtiliyor. Bunun özellikle uykudan hemen önce yapıldığında uyku kalitesini azalttığı görülüyor. Bu parçalar aşağıdaki sorulardan hangisinin ortak cevabı olabilir? A) Hareketsiz bir yaşam, hayatımızda ne gibi olumsuzluklara yol açabilir? B) Uyku ve odaklanma arasında nasıl bir ilişki vardır? C) Uzun süre ekrana bakmanın insan üzerinde ne tür etkileri vardır? D) Ekran bağımlılığının, insan psikolojisine yansımaları nelerdir?",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "üç parçanın ortak cevabı olabilecek soruyu bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p15|q35",
@@ -884,13 +1070,20 @@
     41.1,
     54.4
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Görsel Okuma: Grafik ve Tablo Okuma",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "35. Yaş seviyesine uygun kitaplar okumak, kitaba karşı olumlu tutum geliştirmenin birinci koşuludur. Her yaş grubu, farklı türde kitaplara ilgi duymaktadır. Yapılan bir araştırmanın sonuçları ile ilgili bilinenler şunlardır: • 7-9 yaş grubundaki çocuklar en çok, eğitici kitapları; en az, gençlik kitaplarını tercih etmektedir. Macera kitaplarına ise biyografik kitaplardan daha fazla ilgi duymaktadır. • 10-12 yaş grubu çocuklar biyografik kitapları eğitici kitaplardan daha fazla tercih etmektedir. Ancak biyografik kitaplar en çok tercih ettikleri tür değildir. En az tercih ettikleri tür ise genç",
+   "text": "35. Yaş seviyesine uygun kitaplar okumak, kitaba karşı olumlu tutum geliştirmenin birinci koşuludur. Her yaş grubu, farklı türde kitaplara ilgi duymaktadır. Yapılan bir araştırmanın sonuçları ile ilgili bilinenler şunlardır: • 7-9 yaş grubundaki çocuklar en çok, eğitici kitapları; en az, gençlik kitaplarını tercih etmektedir. Macera kitaplarına ise biyografik kitaplardan daha fazla ilgi duymaktadır. • 10-12 yaş grubu çocuklar biyografik kitapları eğitici kitaplardan daha fazla tercih etmektedir. Ancak biyografik kitaplar en çok tercih ettikleri tür değildir. En az tercih ettikleri tür ise gençlik kitaplarıdır. • 13-15 yaş grubu çocuklar gençlik kitaplarını macera kitaplarından çok, eğitici kitaplardan az tercih etmektedir. Ve bu kitap türlerinin hiçbiri en çok tercih ettikleri tür değildir. Bu parçada anlatılanları gösteren grafik aşağıdakilerden hangisi olabilir? A) B) Okuma Oranı Okuma Oranı Yaş Grupları Yaş Grupları 7-9 10-12 13-15 7-9 10-12 13-15 EĞİTİCİ KİTAPLAR MACERA KİTAPLARI EĞİTİCİ KİTAPLAR MACERA KİTAPLARI BİYOGRAFİK KİTAPLAR GENÇLİK KİTAPLARI BİYOGRAFİK KİTAPLAR GENÇLİK KİTAPLARI C) D) Okuma Oranı Okuma Oranı Yaş Grupları Yaş Grupları 7-9 10-12 13-15 7-9 10-12 13-15 EĞİTİCİ KİTAPLAR MACERA KİTAPLARI EĞİTİCİ KİTAPLAR MACERA KİTAPLARI BİYOGRAFİK KİTAPLAR GENÇLİK KİTAPLARI BİYOGRAFİK KİTAPLAR GENÇLİK KİTAPLARI",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "yaş gruplarının kitap tercihi koşullarına uyan grafiği seçme",
+   "topics2": [
+    "Sözel Mantık: Sözel Mantık ve Muhakeme"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p16|q36",
@@ -908,13 +1101,18 @@
     41.1,
     54.4
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Dil Bilgisi: Fiilimsiler",
    "level": "LGS",
    "rank": 3,
    "osym": "",
    "text": "36. Açıklama Cümlede zaman ve durum bildiren fiilimsiler zarf-fiildir. Örnekler: • Soruyu doğru cevaplayınca çok sevindi. zaman bildiren zarf-fiil • Geç kaldığı için okula koşarak gitmiş. durum bildiren zarf-fiil Aşağıdaki dizelerin hangisinde zarf-fiil kullanılmamıştır? A) Bu kez herkesten evvel almıştı yükünü Doğrulmuştu yola, önceden önceden B) Gidiyordum, gurbeti gönlümle duya duya Ulukışla yolundan Orta Anadolu’ya C) Yüzüm gülümsüyor ya yeter mutluyum, şenim Bırak dere taşmışken ıslansın paçam, yenim D) Sorardım sırrını hiç düşünmeden Bu fani gönlümün sevinci neden",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: zarf-fiil kullanılmayan dizeleri bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p16|q37",
@@ -932,13 +1130,18 @@
     41.1,
     449.9
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Yazım ve Noktalama: Noktalama İşaretleri",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "37. 1 Şubat 1999’da hayata gözlerini yuman Barış Manço, dilden dile dolaşan şarkıları ve TRT’de yayımlanan 7’den 77’ye programıyla herkesin gönlünde taht kurmuştur. O, Türkiye’mizin yetiştirdiği ender sanatçılardan biridir. Adam olacak çocukların ağabeyi Barış Manço, çağının ozanı olmuş; saçı, kıyafetleri, takıları, özellikle de yüzükleriyle sıra dışı bir sanatçı olmayı başarmıştır. Bu parçada kesme işaretinin (’) aşağıdaki görevlerinden hangisinin örneği yoktur? A) Sayılara getirilen ekleri ayırmak için konur. B) Özel adlara getirilen iyelik, durum ve bildirme ekleri kesme işaretiyle ayrılır.",
+   "text": "37. 1 Şubat 1999’da hayata gözlerini yuman Barış Manço, dilden dile dolaşan şarkıları ve TRT’de yayımlanan 7’den 77’ye programıyla herkesin gönlünde taht kurmuştur. O, Türkiye’mizin yetiştirdiği ender sanatçılardan biridir. Adam olacak çocukların ağabeyi Barış Manço, çağının ozanı olmuş; saçı, kıyafetleri, takıları, özellikle de yüzükleriyle sıra dışı bir sanatçı olmayı başarmıştır. Bu parçada kesme işaretinin (’) aşağıdaki görevlerinden hangisinin örneği yoktur? A) Sayılara getirilen ekleri ayırmak için konur. B) Özel adlara getirilen iyelik, durum ve bildirme ekleri kesme işaretiyle ayrılır. C) Kısaltmalara getirilen ekleri ayırmak için konur. D) Belirli bir tarih bildiren ay ve gün adlarına gelen ekleri ayırmak için konur.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: parçada örneği olmayan kesme işareti görevini bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t8|p17|q38",
@@ -956,13 +1159,18 @@
     41.1,
     54.4
    ],
-   "topic": "8. Tema: Vatandaşlık",
+   "topic": "Görsel Okuma: Görsel-Metin İlişkisi",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "38. Trafikte meydana gelen kazalarda araç sürücüleri “Maddi Hasarlı Trafik Kazası Tespit Tutanağı” doldurmaktadır. Tuta- nak, kaza yapan araçların türlerine (motosiklet, otomobil, ağır vasıta) ve araçların kaza sırasındaki konumlarına uygun olarak doldurulmalıdır. 99 ZT 4987 ve 99 AD 2004 plakalı araçların yaptığı bir kazada, araç sürücülerinden birinin tuta- nağa yazdığı sürücü ifadesi şu şekildedir: 99 AD 2004 plakalı otomobilimle Atatürk Caddesi üzerinde ilerlerken Kutlubey Sokağı’na dönmek istedim. Sokağa dö- nerken kendi şeridimi takip edip içerden dönmediğim için otomobilimin sağ ön tara",
+   "text": "38. Trafikte meydana gelen kazalarda araç sürücüleri “Maddi Hasarlı Trafik Kazası Tespit Tutanağı” doldurmaktadır. Tuta- nak, kaza yapan araçların türlerine (motosiklet, otomobil, ağır vasıta) ve araçların kaza sırasındaki konumlarına uygun olarak doldurulmalıdır. 99 ZT 4987 ve 99 AD 2004 plakalı araçların yaptığı bir kazada, araç sürücülerinden birinin tuta- nağa yazdığı sürücü ifadesi şu şekildedir: 99 AD 2004 plakalı otomobilimle Atatürk Caddesi üzerinde ilerlerken Kutlubey Sokağı’na dönmek istedim. Sokağa dö- nerken kendi şeridimi takip edip içerden dönmediğim için otomobilimin sağ ön tarafıyla Kutlubey Sokağı’ndan gelen 99 ZT 4987 plakalı otomobilin sol ön tarafına çarptım. Buna göre aşağıdakilerden hangisinin bu sürücünün doldurmuş olduğu tutanak olması gerekir? A) ARAÇ A: 99 ZT 4987 ARAÇ B: 99 AD 2004 Aracın ilk darbe aldığı yeri bir ok (  ) ile gösteriniz. Aracın ilk darbe aldığı yeri bir ok (  ) ile gösteriniz. Ön Ön Sol Sağ Sol Sağ Arka Arka Motosiklet Otomobil Ağır vasıta Ağır vasıta Otomobil Motosiklet Çarpışma yerinin ve Kutlubey Sok. A anının taslağını çiziniz. B Atatürk Caddesi B) ARAÇ A: 99 ZT 4987 ARAÇ B: 99 AD 2004 Aracın ilk darbe aldığı yeri bir ok (  ) ile gösteriniz. Aracın ilk darbe aldığı yeri bir ok (  ) ile gösteriniz. Ön Ön Sol Sağ Sol Sağ Arka Arka Motosiklet Otomobil Ağır vasıta Ağır vasıta Otomobil Motosiklet Çarpışma yerinin ve Kutlubey Sok. anının taslağını çiziniz. B A Atatürk Caddesi C) ARAÇ A: 99 ZT 4987 ARAÇ B: 99 AD 2004 Aracın ilk darbe aldığı yeri bir ok (  ) ile gösteriniz. Aracın ilk darbe aldığı yeri bir ok (  ) ile gösteriniz. Ön Ön Sol Sağ Sol Sağ Arka Arka Motosiklet Otomobil Ağır vasıta Ağır vasıta Otomobil Motosiklet Çarpışma yerinin ve Kutlubey Sok. A anının taslağını çiziniz. B Atatürk Caddesi D) ARAÇ A: 99 ZT 4987 ARAÇ B: 99 AD 2004 Aracın ilk darbe aldığı yeri bir ok (  ) ile gösteriniz. Aracın ilk darbe aldığı yeri bir ok (  ) ile gösteriniz. Ön Ön Sol Sağ Sol Sağ Arka Arka Motosiklet Otomobil Ağır vasıta Ağır vasıta Otomobil Motosiklet Çarpışma yerinin ve Kutlubey Sok. anının taslağını çiziniz. B Atatürk Caddesi A",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "sürücü ifadesine göre darbe yerleri ve kaza taslağı doğru tutanağı seçme",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   }
  ],
  "answers_filled": true

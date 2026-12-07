@@ -32,13 +32,18 @@
     35.8,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Sözcükte Anlam: Bağlamdan Anlam Çıkarma",
    "level": "LGS",
    "rank": 3,
    "osym": "",
    "text": "1. Aksaray’daki bir muhasebe bürosunda kurulan sete bacaklarım titreyerek gittim. Masanın arkasındaki deri koltuğa otur- duğum o ana kadar oyunculukla ilgili hiçbir tecrübeye sahip değildim. Ancak kamera karşısına çıkmadan önce, usta bir oyuncu olan rol arkadaşımın söylediği şu sözler beni biraz rahatlattı: “Sakın rol yapmaya kalkma! Sinemanın oynayan bir oyuncuya ihtiyacı yok.” Bu parçada geçen “oynayan bir oyuncu” sözüyle anlatılmak istenen aşağıdakilerden hangisidir? A) Doğallıktan uzak olmak B) Senaryoya bağlı kalmamak C) İşinin hakkını vermemek D) Role kendi yorumunu katmak",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "tırnak içindeki sözün bağlamda anlatmak istediği anlamı bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p2|q2",
@@ -56,13 +61,18 @@
     35.8,
     304.3
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Görsel Okuma: Görsel-Metin İlişkisi",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "2. Kültürümüzün koruyucusu dildir. Dili korumak, kültürü korumak demektir. Bu yüzden konuşurken veya yazarken yaban- cı sözcüklere mümkün olduğunca yer vermemeliyiz. Ama ne yazık ki çevremize baktığımızda durumun hiç de böyle ol- madığını görüyoruz. Çarşıya çıkmak acı veriyor artık insana; mağazaların, dükkânların adları ya İngilizce sözcüklerden oluşuyor ya da Türkçe isimler bile İngilizce sözcükmüş gibi yazılıyor. İnsanlar, konuşurken aralara yabancı sözcükler sıkıştırmayı marifet sayıyorlar. Aşağıdaki görsel ve afişlerden hangisi bu parçada yakınılan durumla ilgili değildir? A) B) Birileri ",
+   "text": "2. Kültürümüzün koruyucusu dildir. Dili korumak, kültürü korumak demektir. Bu yüzden konuşurken veya yazarken yaban- cı sözcüklere mümkün olduğunca yer vermemeliyiz. Ama ne yazık ki çevremize baktığımızda durumun hiç de böyle ol- madığını görüyoruz. Çarşıya çıkmak acı veriyor artık insana; mağazaların, dükkânların adları ya İngilizce sözcüklerden oluşuyor ya da Türkçe isimler bile İngilizce sözcükmüş gibi yazılıyor. İnsanlar, konuşurken aralara yabancı sözcükler sıkıştırmayı marifet sayıyorlar. Aşağıdaki görsel ve afişlerden hangisi bu parçada yakınılan durumla ilgili değildir? A) B) Birileri stop fonksiyon desin artık avantaj bu duruma. antipatik dizayn analiz bye bye TÜRKÇE! C) D) Bu yazılar bana tanıdık geliyor. Ama yine de bir tuhaflık var.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: parçadaki yakınmayla ilgisi olmayan afiş ya da görseli bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p3|q3",
@@ -80,13 +90,18 @@
     35.8,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Paragraf: Paragraf Tamamlama",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "3. Çamaşırcı bir kadının kızı, okumak için benden kitap isteyince hoşuna gider diye düşünerek ona Orhan Kemal’in “Ça- maşırcının Kızı” adlı öykü kitabını verdim. Ertesi sabah yanıma gelip kitabı bana uzatınca “Ne o, hemen getirdin kitabı, beğenmedin mi yoksa?” dedim. Kız, gözlerimin içine bakarak “- - - -” dedi ve ekledi: “Ben okuduğum her kitapta yeni bir dünyayla tanışmak istiyorum.” Bu metinde boş bırakılan yere düşüncenin akışına göre aşağıdakilerden hangisi getirilmelidir? A) Önce yazarını tanımalıyım. B) Ben bunları biliyorum zaten. C) Bana sıkıntılarımı hatırlatıyor. D) O kadar akıcıydı",
+   "text": "3. Çamaşırcı bir kadının kızı, okumak için benden kitap isteyince hoşuna gider diye düşünerek ona Orhan Kemal’in “Ça- maşırcının Kızı” adlı öykü kitabını verdim. Ertesi sabah yanıma gelip kitabı bana uzatınca “Ne o, hemen getirdin kitabı, beğenmedin mi yoksa?” dedim. Kız, gözlerimin içine bakarak “- - - -” dedi ve ekledi: “Ben okuduğum her kitapta yeni bir dünyayla tanışmak istiyorum.” Bu metinde boş bırakılan yere düşüncenin akışına göre aşağıdakilerden hangisi getirilmelidir? A) Önce yazarını tanımalıyım. B) Ben bunları biliyorum zaten. C) Bana sıkıntılarımı hatırlatıyor. D) O kadar akıcıydı ki bir çırpıda bitirdim.",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "diyalogdaki boşluğa düşüncenin akışına uygun cümleyi getirme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p3|q4",
@@ -104,13 +119,18 @@
     35.8,
     264.9
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Metin ve Söz Sanatları: Metin Türleri",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "4. Haber yazıları, bir olay ya da olguyla ilgili bilgilerin 5N1K kuralına göre yazılı metin hâline getirilmesiyle oluşur. 5N1K kuralı, haberin “ne, nasıl, niçin, nerede, ne zaman, kim” sorularına göre kurgulanmasıdır. Bu açıklamaya göre aşağıdakilerin hangisi 5N1K kuralına göre yazılmış bir haber yazısıdır? A) Gazetedeki köşemizde bir reçete yazdık ya, birçok dostumuz aradı. Yeşillik dediğin sadece yemlik, kuzukulağı, madımaktan mı ibarettir; daha sayılsa neler neler vardır, diye uyardılar beni. Ben ne yemek ustasıyım ne de salata uzmanı. Bahar geldi, tabiat kendini yeniledi; siz de şöyle bir ",
+   "text": "4. Haber yazıları, bir olay ya da olguyla ilgili bilgilerin 5N1K kuralına göre yazılı metin hâline getirilmesiyle oluşur. 5N1K kuralı, haberin “ne, nasıl, niçin, nerede, ne zaman, kim” sorularına göre kurgulanmasıdır. Bu açıklamaya göre aşağıdakilerin hangisi 5N1K kuralına göre yazılmış bir haber yazısıdır? A) Gazetedeki köşemizde bir reçete yazdık ya, birçok dostumuz aradı. Yeşillik dediğin sadece yemlik, kuzukulağı, madımaktan mı ibarettir; daha sayılsa neler neler vardır, diye uyardılar beni. Ben ne yemek ustasıyım ne de salata uzmanı. Bahar geldi, tabiat kendini yeniledi; siz de şöyle bir silkinin, kış uykunuzu üstünüzden atın, demek istedim sadece. B) “Askerlik süresi kısaltılıyor. Temel askerlik eğitimi alan herkes, vatani görevini tamamlamış sayılacak. İsteyen, maaş karşılığında ordudaki görevine devam edecek. Yeni yasa, Resmî Gazete’de yayımlanmasının ardından yürürlüğe girecek.” haberini okuyan babam gülümsedi. Başladı askerlik anılarını anlatmaya. Biz de her defasında olduğu gibi büyük bir heyecanla dinledik onu. C) Bilmem duydunuz mu, Sultanahmet Camii’nin halıları yenilendi. Nasıl bir desen tutturacaklar diye merak ediyordum doğrusu. Sonuç olumlu çıktı. Sevindim. Caminin güzelliğini buradan tekrar anlatmaya gerek yok. Çinilerinin hâkim rengi ile “Mavi Cami” olarak anılıyor. Yapılan süslemeler, bu hâkim renge yer yer lacivert ve kırmızılar eklenerek tamamlanmış. D) Kastamonu’da bir aile beş kuşaktır şimşir kaşık üretiyor. Çocukluğundan beri ağaçları yontarak mutfak araç ve ge- reçleri yapan Mehmet Bey, dede mesleğini yaşatmak için çalışıyor. Bakteri üremesini engelleyen bir özelliğe sahip olduğu için sağlık açısından da tercih edilen bu kaşıklar, kayalıklarda yetişen ve değerli bir ağaç olan şimşirden yapılıyor.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "5N1K kuralına göre yazılmış haber metnini seçeneklerden ayırt etme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p3|q5",
@@ -128,13 +148,18 @@
     35.7,
     615.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Dil Bilgisi: Cümlenin Ögeleri",
    "level": "LGS",
    "rank": 3,
    "osym": "",
    "text": "5. Özne; yüklemin bildirdiği işi yapan, yüklemin bildirdiği durumu üzerine alan ögedir. Nesne ise cümlede öznenin yaptığı “eylemden” etkilenen ögedir. ‘‘Seda kütüphaneden kitap aldı.’’ cümlesinde alma işini yapan ‘‘Seda’’dır ve cümlenin öz- nesidir. Seda’nın alma eyleminden etkilenense ‘‘kitap’’tır ve cümlenin nesnesidir. Bu açıklamaya göre aşağıdaki cümlelerin hangisinde ‘‘nesne’’ yanlış gösterilmiştir? A) Dere kenarında bir güvercin su içiyordu. B) Karşı komşumuz kurabiyeyi çok güzel yapıyor. C) Babam ceketinin cebinden bir davetiye çıkardı. D) Her seferinde bize taze meyveler getirirdi.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "verilen tanıma göre nesnenin yanlış gösterildiği cümleyi bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p4|q6",
@@ -152,13 +177,18 @@
     35.8,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Görsel Okuma: Görsel-Metin İlişkisi",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "6. Belli bir bölgedeki bitki ve hayvan türlerinin zenginliğine “biyoçeşitlilik” denir. Gezegenimizi yaşanabilir hâle getiren biyo- çeşitlilik, insanların sağlığını ve çevreyi korur. Biyoçeşitliliğin korunması için alınabilecek önlemlerden bazıları şunlardır: • Tarım ilacı ve deterjan gibi kimyasal maddelerin kullanımı konusunda bilinçlendirme çalışmaları yapılmalıdır. • Biyohırsızlığa (bitki ve hayvan kaçakçılığı) yönelik önlemler alınmalıdır. • Doğal yaşam alanları ve su kaynakları korunmalıdır. • Organik tarım tercih edilmeli ve desteklenmelidir. • Ormanların tahrip edilmesinin önüne geçilme",
+   "text": "6. Belli bir bölgedeki bitki ve hayvan türlerinin zenginliğine “biyoçeşitlilik” denir. Gezegenimizi yaşanabilir hâle getiren biyo- çeşitlilik, insanların sağlığını ve çevreyi korur. Biyoçeşitliliğin korunması için alınabilecek önlemlerden bazıları şunlardır: • Tarım ilacı ve deterjan gibi kimyasal maddelerin kullanımı konusunda bilinçlendirme çalışmaları yapılmalıdır. • Biyohırsızlığa (bitki ve hayvan kaçakçılığı) yönelik önlemler alınmalıdır. • Doğal yaşam alanları ve su kaynakları korunmalıdır. • Organik tarım tercih edilmeli ve desteklenmelidir. • Ormanların tahrip edilmesinin önüne geçilmelidir. Bu metne göre aşağıdaki afişlerden hangisi biyoçeşitliliğin korunması ile ilgili değildir? A) B) DENİZ CANSIZLARININ YAŞAM SÜRELERİ Ülkemizde çöpe atılan ekmekler nedeniyle her yıl 542 bin ton buğday KARTON SÜT KUTUSU: 3 AY TENEKE KUTU: 50 YIL israf ediliyor. GAZETE: 6 HAFTA CAM ŞİŞE: 4000 YIL DOĞRU KULLAN! OLTA İPİ ALÜMİNYUM KUTU: PLASTİK ŞİŞE: (MİSİNA): 600 YIL 200 YIL 450 YIL PLASTİK POŞET: 1000 YIL PİL/BATARYA: STRAFOR ÇAY 300 YIL BARDAĞI: 50 YIL SAKIZ: 5 YIL PAMUKLU KUMAŞ: 2-5 AY C) D) Ülkemiz toprakları Dünya yüzeyinin %6’sının çölleşmiş, bitki ve hayvan türleri %29’unun da çölleşmeye başlamış açısından çok zengindir. olduğunu biliyor musunuz? Onları korumak, özellikle yabancılar tarafından izinsiz olarak doğadan toplanmasını engellemek hepimizin vatandaşlık görevidir. Doğasında Kalsın",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: biyoçeşitliliğin korunmasıyla ilgisiz afişi metne göre bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p5|q7",
@@ -176,13 +206,18 @@
     35.8,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Görsel Okuma: Görsel-Metin İlişkisi",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "7. Araştırmalara göre kar taneleri dört gruba ayrılır. Altı kenarlı düz bir levhaya benzeyen levha kar taneleri, donma nok- I tasının hemen altında; sütun benzeri bir yapısı olan sütun kar taneleri çok düşük sıcaklıkta oluşur. Uzun, ince iğneler II şeklinde görünen ve orta seviyedeki nemlilikte oluşan iğnemsi kar taneleri, sıkıştırılabilen yapısından dolayı kayak için III mükemmel bir zemin oluşturur. Yüksek nemin etkisiyle oluşan ve karmaşık bir yapısı olan dendrit kar tanelerinde IV buhar, nemden dolayı çok hızlı yoğunlaştığı için buz kristalleri dallanmış bir yapıya bürünür. Bu metinde numa",
+   "text": "7. Araştırmalara göre kar taneleri dört gruba ayrılır. Altı kenarlı düz bir levhaya benzeyen levha kar taneleri, donma nok- I tasının hemen altında; sütun benzeri bir yapısı olan sütun kar taneleri çok düşük sıcaklıkta oluşur. Uzun, ince iğneler II şeklinde görünen ve orta seviyedeki nemlilikte oluşan iğnemsi kar taneleri, sıkıştırılabilen yapısından dolayı kayak için III mükemmel bir zemin oluşturur. Yüksek nemin etkisiyle oluşan ve karmaşık bir yapısı olan dendrit kar tanelerinde IV buhar, nemden dolayı çok hızlı yoğunlaştığı için buz kristalleri dallanmış bir yapıya bürünür. Bu metinde numaralanmış kar tanesi türlerinin görselleri aşağıdakilerin hangisinde sırasıyla verilmiştir? I II III IV A) B) C) D)",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "metindeki kar tanesi tanımlarını görsellerle sırasıyla eşleştirme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p6|q8",
@@ -200,13 +235,18 @@
     35.8,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Paragraf: Paragrafın Yapısı",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "8. Aşağıda sinema filmi yapımının, sırasıyla “Geliştirim”, “Yapım Öncesi”, “Yapım”, “Yapım Sonrası” ve “Dağıtım” başlıkları altında incelenen beş aşaması karışık olarak verilmiştir. I. Düzgün ve kolay bir film çekimi için iyi bir hazırlık gerekir. Bu aşamada senaryoya uygun oyuncular belirlenir, dekorlar ve kostümler hazırlanır. II. Filmin hangi sinemalarda, ne zaman gösterime gireceğine karar verilir ve belirlenen sinema salonlarında göste- rimi tamamlandıktan sonra farklı ortamlarda satışı başlar. Bazı filmler de festivallere gönderilir. III. Çekimi tamamlanan sahneler bilgisayarda kurgulanı",
+   "text": "8. Aşağıda sinema filmi yapımının, sırasıyla “Geliştirim”, “Yapım Öncesi”, “Yapım”, “Yapım Sonrası” ve “Dağıtım” başlıkları altında incelenen beş aşaması karışık olarak verilmiştir. I. Düzgün ve kolay bir film çekimi için iyi bir hazırlık gerekir. Bu aşamada senaryoya uygun oyuncular belirlenir, dekorlar ve kostümler hazırlanır. II. Filmin hangi sinemalarda, ne zaman gösterime gireceğine karar verilir ve belirlenen sinema salonlarında göste- rimi tamamlandıktan sonra farklı ortamlarda satışı başlar. Bazı filmler de festivallere gönderilir. III. Çekimi tamamlanan sahneler bilgisayarda kurgulanır, filme görüntü ve ses efektleri ile müzik eklenir. Yapım eki- binin kontrolünden sonra film, izleyici ile buluşmaya hazır hâle gelir. IV. Her film bir fikirle başlar. Bu fikir; önce bir öyküye, sonra senaryoya ve daha sonra resimli taslağa dönüştürülür. Filmde, özel efektler ve fantastik ögeler kullanılacaksa bunları ekibin anlayacağı şekilde çizecek iyi bir ressama gereksinim duyulur. Daha sonra, masrafları üstlenecek bir yapımcı arayışına gidilir. V. Filmin bütün sahneleri, hazırlanan programa uygun şekilde çekilir. Bu sürecin sorunsuz geçmesi için görev dağı- lımının çok iyi yapılması gerekir. Bu aşamalar aşağıdakilerin hangisinde doğru sıralanmıştır? A) I - IV - V - II - III B) I - V - III - IV - II C) IV - I - V - III - II D) IV - V - II - I - III",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "film yapım aşamalarını anlatan bölümleri verilen başlık sırasına koyma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p6|q9",
@@ -224,13 +264,18 @@
     35.8,
     332.1
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Sözel Mantık: Sözel Mantık ve Muhakeme",
    "level": "LGS",
    "rank": 3,
    "osym": "",
    "text": "9. Üçgen, yıldız ve daireden oluşan bir kodlama sisteminde A, Ç, I, K, R harfleri aşağıdaki gibi gösterilmiştir. A ▲ ★ ▲ Ç ★ ▲ I ▲ ★ K ★ ▲▲ R ★ ● ▲ ★ Buna göre aşağıdaki beş harfli kelimelerden hangisi “ ★▲▲★★●▲★▲★▲★▲▲ ” şeklinde kodlanır? A) KIRAK B) KIRAÇ C) ÇIRAK D) ÇARIK",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "simgelerle verilen harf kodlarını çözerek kodlanan kelimeyi bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p6|q10",
@@ -240,7 +285,7 @@
     23.8,
     522.7,
     574.2,
-    754.7
+    758.9
    ],
    "num": [
     27.8,
@@ -248,13 +293,18 @@
     41.1,
     539.6
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Sözcükte Anlam: Sözcükler Arası Anlam İlişkileri",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "10. ‟İcat” ve ‟keşif” kelimeleri çoğu zaman aynı anlamda kullanılsa da aslında anlamları birbirinden çok farklıdır. Keşif, zaten var olan bir şeyin bulunmasıdır. Örneğin yer çekimi her zaman vardı ama biz onu Newton sayesinde fark ettik. İnsanlar olmasa da yer çekimi olacaktı. İcatta ise daha önce var olmayan bir şeyin ortaya çıkarılması söz konusudur. Buna göre aşağıdaki metinlerin hangisinde icat veya keşif kavramı yanlış kullanılmıştır? A) Pusula, temel olarak yeryüzünün manyetik alanına göre hareket eden bir iğneden oluşur. İğnenin ucu her zaman dünyanın kuzeyini gösterir. Çinliler tarafın",
+   "text": "10. ‟İcat” ve ‟keşif” kelimeleri çoğu zaman aynı anlamda kullanılsa da aslında anlamları birbirinden çok farklıdır. Keşif, zaten var olan bir şeyin bulunmasıdır. Örneğin yer çekimi her zaman vardı ama biz onu Newton sayesinde fark ettik. İnsanlar olmasa da yer çekimi olacaktı. İcatta ise daha önce var olmayan bir şeyin ortaya çıkarılması söz konusudur. Buna göre aşağıdaki metinlerin hangisinde icat veya keşif kavramı yanlış kullanılmıştır? A) Pusula, temel olarak yeryüzünün manyetik alanına göre hareket eden bir iğneden oluşur. İğnenin ucu her zaman dünyanın kuzeyini gösterir. Çinliler tarafından bulunup Araplar vasıtasıyla Avrupa’ya ulaşan bu keşif, günümüzde de kullanılmaya devam etmektedir. B) Yazıyı icat eden topluluğun Sümerler olduğu söylense de yazının ilk defa Mısır’da kullanıldığını iddia eden bilim insanları da var. Her ne olursa olsun yazının insanlık tarihinde bilim adına atılmış ilk ve en büyük adım olduğu söy- lenebilir. C) ‟Biyoçeşitlilik, Bilim ve Sürdürülebilirlik Enstitüsü” yeni türlerin keşfine ilişkin raporunda canlı sınıflandırmalarına yüz otuz üç yeni türün eklendiğini açıkladı. Bu türler arasında otuz altı böcek, yirmi üç balık, bir kum yosunu, bir kerten- kele, bir de vatoz yer alıyor. D) Graham Bell, işitme kaybı olan kişilerle ilgili çalışmaları sırasında seslerin havadaki titreşimlerle nasıl oluştuğunu araştırmaya yönelmiş. Bu araştırma onun, konuşmaları teller aracılığıyla ileten telefonu icat etmesini sağlamıştır.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "icat ve keşif tanımına göre kavramın yanlış kullanıldığı metni bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p7|q11",
@@ -272,13 +322,20 @@
     40.7,
     54.6
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Görsel Okuma: Görsel-Metin İlişkisi",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "11. GÖBEKLİTEPE UNESCO DÜNYA MİRAS LİSTESİ’NDE Dışişleri Bakanlığı, Şanlıurfa’daki Göbeklitepe Arkeolojik Alanı’nın, UNESCO Dünya Miras Listesi’ne girmesiyle Türkiye’nin söz konusu listeye kayıtlı alanlarının sayısının arttığını duyurdu. Göbeklitepe Şanlıurfa’ya 18 km mesafede ŞANLIURFA İLK KEZ 1963’TE FARK EDİLEN GÖBEKLİTEPE’DE BUGÜNE 8 ila 30 m çapında KADAR GÜN YÜZÜNE dünyanın en eski tapınak kalıntıları ÇIKARILAN BAZI ESERLER: 65 cm 3 ila 6 m Çok sayıda Yaklaşık 12 bin yıl Neolitik Dönem’e ait, yabani hayvan öncesine ait olduğu boyları 3 ila 6 m, ağırlıkları figürü, insan heykeli belirtile",
+   "text": "11. GÖBEKLİTEPE UNESCO DÜNYA MİRAS LİSTESİ’NDE Dışişleri Bakanlığı, Şanlıurfa’daki Göbeklitepe Arkeolojik Alanı’nın, UNESCO Dünya Miras Listesi’ne girmesiyle Türkiye’nin söz konusu listeye kayıtlı alanlarının sayısının arttığını duyurdu. Göbeklitepe Şanlıurfa’ya 18 km mesafede ŞANLIURFA İLK KEZ 1963’TE FARK EDİLEN GÖBEKLİTEPE’DE BUGÜNE 8 ila 30 m çapında KADAR GÜN YÜZÜNE dünyanın en eski tapınak kalıntıları ÇIKARILAN BAZI ESERLER: 65 cm 3 ila 6 m Çok sayıda Yaklaşık 12 bin yıl Neolitik Dönem’e ait, yabani hayvan öncesine ait olduğu boyları 3 ila 6 m, ağırlıkları figürü, insan heykeli belirtilen 65 cm uzunluğunda 40 ila 60 ton olan yabani hayvan insan heykeli figürlü, “T” biçimli dikili taşlar Göbeklitepe, 6 yıl önce UNESCO Bahreyn’de yapılan “dünyanın en eski tapınak Dünya Mirası Geçici 42’nci Dünya Miras Komitesi merkezi” kabul ediliyor. Listesi’ne alındı. Toplantısı’nda UNESCO Dünya Kültürel Miras Listesi’ne kabul edildi. Bu görseldeki bilgilerden hareketle Göbeklitepe ile ilgili, I. İnanç tarihine ait bilgileri altüst eden bir tapınaktır. II. İçindeki T biçimli ve hayvan figürlü dikili taşlar insanı temsil etmektedir. III. Türkiye’nin, Dünya Miras Listesi’nde Göbeklitepe dışında da eserleri vardır. yargılarından hangilerine ulaşılamaz? A) Yalnız I B) Yalnız III C) I ve II D) II ve III",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: infografikten ulaşılamayan yargıları öncüllerden belirleme",
+   "topics2": [
+    "Paragraf: Metinden Çıkarılabilecek/Çıkarılamayacak Yargı"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p7|q12",
@@ -296,13 +353,18 @@
     41.1,
     629.1
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Sözcükte Anlam: Bağlamdan Anlam Çıkarma",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "12. Ünlü sanatçının Türkçeye ilk kez çevrilen eseri kitapçılardaki yerini aldı. Bu kitap hem metni hem desenleri hem de içeriğiyle iyi ki ve nihayet dedirtecek. Bu parçadaki altı çizili ifadelerde, söz konusu kitapla ilgili vurgulanmak istenen aşağıdakilerin hangisinde sıra- sıyla verilmiştir? A) Yazarın bu tarzda bir kitap yazma konusunda geç kaldığı – Her okurun, kendisinden bir şeyler bulabileceği bir içeriği olduğu B) Eleştirmenlerden olumlu tepkiler geldiği – Şimdiye kadar bu alanda böyle bir kitap yazılmadığı C) Yazarın diğer eserlerinden daha iyi olduğu – Ele aldığı konunun daha önce iş",
+   "text": "12. Ünlü sanatçının Türkçeye ilk kez çevrilen eseri kitapçılardaki yerini aldı. Bu kitap hem metni hem desenleri hem de içeriğiyle iyi ki ve nihayet dedirtecek. Bu parçadaki altı çizili ifadelerde, söz konusu kitapla ilgili vurgulanmak istenen aşağıdakilerin hangisinde sıra- sıyla verilmiştir? A) Yazarın bu tarzda bir kitap yazma konusunda geç kaldığı – Her okurun, kendisinden bir şeyler bulabileceği bir içeriği olduğu B) Eleştirmenlerden olumlu tepkiler geldiği – Şimdiye kadar bu alanda böyle bir kitap yazılmadığı C) Yazarın diğer eserlerinden daha iyi olduğu – Ele aldığı konunun daha önce işlenmediği D) Yazılmasından memnuniyet duyulduğu – Uzun süredir bu nitelikte bir kitabın beklendiği",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "altı çizili ifadelerin kitapla ilgili vurguladığı anlamı sırasıyla bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p8|q13",
@@ -320,13 +382,18 @@
     41.1,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Görsel Okuma: Grafik ve Tablo Okuma",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "13. Bisikletin En Çok Kullanıldığı Ülkeler İsveç Finlandiya Danimarka Hollanda Belçika İsviçre Çin Almanya Dünyada 1950’lerde yılda 20 milyon bisiklet üretilirken 2000’lerde yılda 100 milyon bisiklet üretiliyor. Dünya genelinde 2 milyardan fazla bisiklet var. Türkiye’de 20-34 Yaş 34-44 Yaş 45-54 Yaş 20 Yaş Altı 55 Yaş Üstü Yaşa Göre Bisiklet %38 %24 %16 %14 %8 Kullanım Oranı Türkiye ’nin Bisiklet İhracatı 177 bin 412 2017 280 bin 442 2018 204 bin 694 2019 (Ocak-Temmuz) Bu metinden aşağıdaki yargıların hangisi çıkarılamaz? A) Türkiye’nin yurt dışına bisiklet satışı yıllara göre farklılaşmıştır.",
+   "text": "13. Bisikletin En Çok Kullanıldığı Ülkeler İsveç Finlandiya Danimarka Hollanda Belçika İsviçre Çin Almanya Dünyada 1950’lerde yılda 20 milyon bisiklet üretilirken 2000’lerde yılda 100 milyon bisiklet üretiliyor. Dünya genelinde 2 milyardan fazla bisiklet var. Türkiye’de 20-34 Yaş 34-44 Yaş 45-54 Yaş 20 Yaş Altı 55 Yaş Üstü Yaşa Göre Bisiklet %38 %24 %16 %14 %8 Kullanım Oranı Türkiye ’nin Bisiklet İhracatı 177 bin 412 2017 280 bin 442 2018 204 bin 694 2019 (Ocak-Temmuz) Bu metinden aşağıdaki yargıların hangisi çıkarılamaz? A) Türkiye’nin yurt dışına bisiklet satışı yıllara göre farklılaşmıştır. B) Dünyada bisiklet üretimi geçmişten bugüne artmıştır. C) İsviçre ve Hollanda, en çok bisiklet kullanılan ülkelerdendir. D) Türkiye’de bisiklet kullanım oranı yaş ilerledikçe azalmaktadır.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: bisiklet infografiğindeki verilerden çıkarılamayan yargıyı bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p9|q14",
@@ -344,13 +411,18 @@
     41.3,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Paragraf: Ana Düşünce ve Konu",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "14. Bazı cisimlerin tek bir rengi veya biçimi olduğunu kabul etme eğilimindeyiz. Mesela çocuklar kimi zaman, yıldızların -aslında öyle olmadıkları hâlde- beş köşeli olduğuna inanır. Bir tabloda gökyüzünün mavi, çayırın da yeşil olmasında ısrar eden birinin bu çocuklardan pek farkı yok bana göre. Bu kişiler, bir tabloda başka renkler görmekten rahatsız olur. Oysa göğe ve çayıra ilişkin duyduğumuz her şeyi unutmayı bir denesek, dünyayı ilk kez görüyor gibi olsak o zaman nesneler daha değişik ve şaşırtıcı renklerle görünebilir bize. Böylece daha etkileyici sonuçlar elde edebilir, daha özgün eserl",
+   "text": "14. Bazı cisimlerin tek bir rengi veya biçimi olduğunu kabul etme eğilimindeyiz. Mesela çocuklar kimi zaman, yıldızların -aslında öyle olmadıkları hâlde- beş köşeli olduğuna inanır. Bir tabloda gökyüzünün mavi, çayırın da yeşil olmasında ısrar eden birinin bu çocuklardan pek farkı yok bana göre. Bu kişiler, bir tabloda başka renkler görmekten rahatsız olur. Oysa göğe ve çayıra ilişkin duyduğumuz her şeyi unutmayı bir denesek, dünyayı ilk kez görüyor gibi olsak o zaman nesneler daha değişik ve şaşırtıcı renklerle görünebilir bize. Böylece daha etkileyici sonuçlar elde edebilir, daha özgün eserler verebiliriz. Aşağıdaki yargılardan hangisi bu parçada savunulan düşünceyi destekler? A) Sanat yapıtlarının tadına varılmasında alışkanlıklarımızı ve ön yargılarımızı aşmaktaki isteksizliğimizden daha bü- yük bir engel yoktur. Bilinen bir konuyu alışılmamış biçimde canlandıran bir resim, ‟doğru” olmadığı gibi bir gerek- çeyle körü körüne eleştirilir çoğu zaman. B) Bir tabloyu bize sevdiren veya bizi ondan uzaklaştıran, çoğu vakit bir figürün ifadesidir. Bize tanıdık gelen ve böylece bizde heyecan uyandıran bir görüntü çoğumuzun hoşuna gider. C) Görünen dünyayı olduğu gibi resmetmedeki sabır ve yeteneğin kuşkusuz övülmesi gerekir. Bu nedenle geçmişin büyük sanatçıları, en ufak ayrıntının bile özenle saptandığı yapıtlarına çok çaba harcamışlardır. D) Büyük yapıtlar, önünde her durduğumuzda değişik görünür. Onlar da insan denen canlı gibi tükenmez ve önceden kestirilemez. Kendi serüvenleri ve akıl ermez yasalarıyla başlı başına bir heyecan dünyası oluşturur. Bu yüzden hiç kimse sanat hakkında her şeyi bildiğini ileri sürmemelidir.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "parçada savunulan düşünceyi destekleyen uzun yargıyı seçeneklerden bulma",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p9|q15",
@@ -368,13 +440,20 @@
     41.1,
     376.9
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Paragraf: Düşünceyi Geliştirme Yolları",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "15. (I) Gelişim, insanın en temel ihtiyaçlarından biridir. (II) Ancak günümüzde bilgeliğin yerini bilgi, oyunun yerini yarışma aldığı gibi maalesef gelişimin yerini de başarı almış durumda. (III) Hâlbuki her gelişim bir başarıyken her başarı bir ge- lişim değildir. (IV) Kişi, ehliyet sınavından iyi bir puan alabilir ama bu, onun öğrendiği ve geliştiği anlamına gelmeyebilir. Bu parçada numaralanmış cümlelerle ilgili aşağıdakilerden hangisi söylenemez? A) I. cümlede karşılaştırma yapılmıştır. B) II. cümlede olumsuz bir eleştiri vardır. C) III. cümlede şarta bağlı bir durum söz konusudur. D) IV. ",
+   "text": "15. (I) Gelişim, insanın en temel ihtiyaçlarından biridir. (II) Ancak günümüzde bilgeliğin yerini bilgi, oyunun yerini yarışma aldığı gibi maalesef gelişimin yerini de başarı almış durumda. (III) Hâlbuki her gelişim bir başarıyken her başarı bir ge- lişim değildir. (IV) Kişi, ehliyet sınavından iyi bir puan alabilir ama bu, onun öğrendiği ve geliştiği anlamına gelmeyebilir. Bu parçada numaralanmış cümlelerle ilgili aşağıdakilerden hangisi söylenemez? A) I. cümlede karşılaştırma yapılmıştır. B) II. cümlede olumsuz bir eleştiri vardır. C) III. cümlede şarta bağlı bir durum söz konusudur. D) IV. cümlede örneklemeden faydalanılmıştır.",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: numaralı cümlelerin anlam özellikleriyle ilgili söylenemeyeni bulma",
+   "topics2": [
+    "Cümlede Anlam: Neden-Sonuç, Amaç-Sonuç, Koşul"
+   ],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p9|q16",
@@ -392,13 +471,18 @@
     41.1,
     573.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Paragraf: Düşünceyi Geliştirme Yolları",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "16. Tarihî ve doğal güzelliklerden ibaret değildir İstanbul sokakları. Aynı zamanda iç içe geçmiş sesler bütünüdür. Bu ses- lerle şekillenir İstanbul’un ahengi. Bu seslerledir İstanbul’un benzersiz bir orkestraya dönüşmesi. Bu parçaya, Bu bütünün parçaları Boğaz’da vapurların düdüklerinden dalga seslerine kadar uzanır. Kimi zaman bir dükkânın önündeki kafeste şakıyan şirin kanaryanın, kimi zaman bir adamın balkonda çaldığı udun, kimi zaman da karşı komşusunu çağıran bir teyzenin sesidir. metni eklendiğinde parçanın anlatımıyla ilgili aşağıdakilerden hangisi söylenebilir? A) Karşılaştırma yapıl",
+   "text": "16. Tarihî ve doğal güzelliklerden ibaret değildir İstanbul sokakları. Aynı zamanda iç içe geçmiş sesler bütünüdür. Bu ses- lerle şekillenir İstanbul’un ahengi. Bu seslerledir İstanbul’un benzersiz bir orkestraya dönüşmesi. Bu parçaya, Bu bütünün parçaları Boğaz’da vapurların düdüklerinden dalga seslerine kadar uzanır. Kimi zaman bir dükkânın önündeki kafeste şakıyan şirin kanaryanın, kimi zaman bir adamın balkonda çaldığı udun, kimi zaman da karşı komşusunu çağıran bir teyzenin sesidir. metni eklendiğinde parçanın anlatımıyla ilgili aşağıdakilerden hangisi söylenebilir? A) Karşılaştırma yapılmıştır. B) Anlatılanlar benzetme yoluyla somutlaştırılmıştır. C) Anlatıma nesnel bir boyut kazandırılmıştır. D) Ortaya konan düşünce örneklenmiştir.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "eklenen metnin parçaya kattığı düşünceyi geliştirme yolunu belirleme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p10|q17",
@@ -416,13 +500,18 @@
     41.1,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Görsel Okuma: Grafik ve Tablo Okuma",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "17. 2012-2016 yılları arasında iki ayrı ülkeye gelen yabancı ziyaretçilerin konaklama türleri incelendiğinde şu sonuçlara ulaşılmıştır: • I. ülkede, tatil köylerini tercih eden ziyaretçi sayısında yıllar itibarıyla keskin bir düşüş gözlenmezken II. ülkede durum inişli çıkışlı seyretmiştir. • I. ülkede pansiyonlarda kalan ziyaretçi sayısının yıllar içinde düşüş gösterdiği, II. ülkede ise arttığı tespit edilmiş- tir. • Otellerin iki ülkede de her yıl diğer konaklama türlerine göre daha çok tercih edildiği görülmüştür. Buna göre söz konusu yıllar arasında her iki ülkeye yurt dışından gelen ziyare",
+   "text": "17. 2012-2016 yılları arasında iki ayrı ülkeye gelen yabancı ziyaretçilerin konaklama türleri incelendiğinde şu sonuçlara ulaşılmıştır: • I. ülkede, tatil köylerini tercih eden ziyaretçi sayısında yıllar itibarıyla keskin bir düşüş gözlenmezken II. ülkede durum inişli çıkışlı seyretmiştir. • I. ülkede pansiyonlarda kalan ziyaretçi sayısının yıllar içinde düşüş gösterdiği, II. ülkede ise arttığı tespit edilmiş- tir. • Otellerin iki ülkede de her yıl diğer konaklama türlerine göre daha çok tercih edildiği görülmüştür. Buna göre söz konusu yıllar arasında her iki ülkeye yurt dışından gelen ziyaretçilerin konaklama türlerini doğru gösteren grafikler aşağıdakilerin hangisinde verilmiştir? I. Ülke II. Ülke A) Ziyaretçi Sayısı Ziyaretçi Sayısı Otel Otel Pansiyon Pansiyon 7000 7000 6000 6000 Tatil Köyü Tatil Köyü 5000 5000 4000 4000 3000 3000 2000 2000 1000 1000 Yıllar 0 Yıllar 0 2012 2013 2014 2015 2016 2012 2013 2014 2015 2016 B) Ziyaretçi Sayısı Ziyaretçi Sayısı Otel Otel 7000 Pansiyon 7000 Pansiyon 6000 6000 Tatil Köyü Tatil Köyü 5000 5000 4000 4000 3000 3000 2000 2000 1000 1000 Yıllar 0 Yıllar 0 2012 2013 2014 2015 2016 2012 2013 2014 2015 2016 C) Ziyaretçi Sayısı Ziyaretçi Sayısı Otel Otel Pansiyon Pansiyon 7000 7000 6000 6000 Tatil Köyü Tatil Köyü 5000 5000 4000 4000 3000 3000 2000 2000 1000 1000 Yıllar 0 Yıllar 0 2012 2013 2014 2015 2016 2012 2013 2014 2015 2016 D) Ziyaretçi Sayısı Ziyaretçi Sayısı Otel Otel Pansiyon Pansiyon 7000 7000 Tatil Köyü 6000 Tatil Köyü 6000 5000 5000 4000 4000 3000 3000 2000 2000 1000 1000 Yıllar 0 Yıllar 0 2012 2013 2014 2015 2016 2012 2013 2014 2015 2016",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "üç maddelik bilgiye uyan iki ülkenin konaklama grafiklerini seçme",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p11|q18",
@@ -440,13 +529,18 @@
     41.1,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Paragraf: Metinden Çıkarılabilecek/Çıkarılamayacak Yargı",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "18. Alan Turing, henüz 16 yaşındayken Einstein ve Newton’ın kuramlarının karşılaştırmasını özgün bir şekilde yazmıştır. Daha sonra ise matematiğin efsane isimlerinden Kurt Gödel’in geliştirmiş olduğu formülleri yeniden düzenleyerek yaz- dığı “Hesaplanabilir Sayılar” isimli makalesi ile matematik dünyasının unutulmaz isimlerinden biri olmuştur. Kendisinin en önemli özelliği, sayılar arasındaki ilişki olarak adlandırılan örüntüler konusunda üstün becerilere sahip olmasıdır. Turing, hayvanların beneklerinde bir örüntü olduğunu düşünerek bilim dünyasında fırtınalar koparmıştır. Bu parçadan Alan Tu",
+   "text": "18. Alan Turing, henüz 16 yaşındayken Einstein ve Newton’ın kuramlarının karşılaştırmasını özgün bir şekilde yazmıştır. Daha sonra ise matematiğin efsane isimlerinden Kurt Gödel’in geliştirmiş olduğu formülleri yeniden düzenleyerek yaz- dığı “Hesaplanabilir Sayılar” isimli makalesi ile matematik dünyasının unutulmaz isimlerinden biri olmuştur. Kendisinin en önemli özelliği, sayılar arasındaki ilişki olarak adlandırılan örüntüler konusunda üstün becerilere sahip olmasıdır. Turing, hayvanların beneklerinde bir örüntü olduğunu düşünerek bilim dünyasında fırtınalar koparmıştır. Bu parçadan Alan Turing ile ilgili aşağıdakilerden hangisi çıkarılamaz? A) Kabul görmüş bilimsel yargıları değiştirmiştir. B) Doğa ile matematik arasında ilişki kurmuştur. C) Genç yaşta bilimsel bir çalışma ortaya koymuştur. D) Ünlü matematikçiler arasında yer almıştır.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: Alan Turing hakkında parçadan çıkarılamayan yargıyı bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p11|q19",
@@ -464,13 +558,18 @@
     41.1,
     298.6
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Paragraf: Ana Düşünce ve Konu",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "19. Ses, dalgalar hâlinde yayılır. Kaynağından çıkan ses, çevresindeki molekülleri titreştirir ve bu titreşim molekülden mole- küle aktarılır. Yani sesin yayılabilmesi için ortamda molekül bulunması gerekir. Örneğin ses, havada ve suda yayılabilir çünkü bu ortamlar moleküllerden oluşur. Uzayda yok denecek kadar az madde vardır, dolayısıyla moleküller birbirinden çok uzaktadır. Bu yüzden uzayda oluşan ses, moleküller arasında iletilemez ve yayılamaz. Bu metin aşağıdaki sorulardan hangisine cevap olarak yazılmıştır? A) Uzay boşluğundaki moleküllerin sesi duyulur mu? B) Ses, uzayda neden yayılmaz",
+   "text": "19. Ses, dalgalar hâlinde yayılır. Kaynağından çıkan ses, çevresindeki molekülleri titreştirir ve bu titreşim molekülden mole- küle aktarılır. Yani sesin yayılabilmesi için ortamda molekül bulunması gerekir. Örneğin ses, havada ve suda yayılabilir çünkü bu ortamlar moleküllerden oluşur. Uzayda yok denecek kadar az madde vardır, dolayısıyla moleküller birbirinden çok uzaktadır. Bu yüzden uzayda oluşan ses, moleküller arasında iletilemez ve yayılamaz. Bu metin aşağıdaki sorulardan hangisine cevap olarak yazılmıştır? A) Uzay boşluğundaki moleküllerin sesi duyulur mu? B) Ses, uzayda neden yayılmaz? C) Ses uzay boşluğunda niçin sonsuza kadar kalamaz? D) Ses dalgaları moleküllerden mi oluşur?",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "metnin hangi soruya cevap olarak yazıldığını belirleme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p11|q20",
@@ -488,13 +587,18 @@
     41.1,
     528.8
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Paragraf: Ana Düşünce ve Konu",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "20. İnsanların deneyimledikleri farklı durumlar karşısında sabit bir algısı olduğunu düşünmek hatadır. Çünkü insanların algılarını çeşitli yollarla etkilemek mümkündür. Bu etkileme yollarının başında ise karşılaşılan durumun kişiye sunulma biçimi gelmektedir. Aşağıdaki deneylerin hangisinde sunuş biçiminin, insan algısı üzerindeki etkisi örneklenmiştir? A) Yetkililerin, metro istasyonlarında yolculara klasik müzik dinletmeleri durumunda onlardaki taşkınlık ve gürültü çıkar- ma, etrafa zarar verme gibi birçok olumsuz davranış türünün önemli ölçüde azalması B) Bir kalemin ortasından ısırılarak b",
+   "text": "20. İnsanların deneyimledikleri farklı durumlar karşısında sabit bir algısı olduğunu düşünmek hatadır. Çünkü insanların algılarını çeşitli yollarla etkilemek mümkündür. Bu etkileme yollarının başında ise karşılaşılan durumun kişiye sunulma biçimi gelmektedir. Aşağıdaki deneylerin hangisinde sunuş biçiminin, insan algısı üzerindeki etkisi örneklenmiştir? A) Yetkililerin, metro istasyonlarında yolculara klasik müzik dinletmeleri durumunda onlardaki taşkınlık ve gürültü çıkar- ma, etrafa zarar verme gibi birçok olumsuz davranış türünün önemli ölçüde azalması B) Bir kalemin ortasından ısırılarak bir süre ağızda tutulması durumunda yüzdeki gülme kaslarının harekete geçmesi ve bu yapay gülümsemeden kaynaklı olumlu sinyallerin beyne ulaşması ile kişinin daha mutlu bir ruh hâline girmesi C) Araştırmacıların bir dolu bardak suyun yarısını boşalttıklarında durumu gözlemleyenlerin yüzde 69’unun, bardağı yarısı boş olarak değerlendirmesi buna karşılık boş bardağı yarısına kadar su ile doldurduklarında gözlemcilerin yüzde 88’inin bardağı yarısı dolu olarak değerlendirmesi D) Bulundukları ortama bırakılan şekerleri yarım saat boyunca yememeleri hâlinde kendilerine o şekerlerin yanında başka şekerler de verileceğinin söylendiği çocuklardan, verilen süre içinde kendini kontrol edip şekere dokunmayan- ların şekerleri yiyenlere göre yıllar sonra daha mutlu ve başarılı bir yaşam sürdüklerinin belirlenmesi",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "sunuş biçiminin algıya etkisini örnekleyen deneyi uzun seçeneklerden bulma",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p12|q21",
@@ -512,13 +616,18 @@
     41.1,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Dil Bilgisi: Cümlenin Ögeleri",
    "level": "LGS",
    "rank": 3,
    "osym": "",
    "text": "21. Cümlede yüklemin bildirdiği işi yapan veya o durumda bulunan ögeye “özne” denir. Buna göre aşağıdaki cümlelerin hangisinde özne yanlış gösterilmiştir? A) Çocukluk tüm insanların gizli hazinesidir. Özne B) Son yıllarda hızla gelişen teknoloji kimi riskleri beraberinde getiriyor. Özne C) Hayatımızın en önemli gününü bir şölene çevirmek en büyük hayalimizdir. Özne D) Çiçek dikiminde görevlendirilmek üzere işçiler alınacaktır. Özne",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "verilen tanıma göre öznenin yanlış gösterildiği cümleyi bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p12|q22",
@@ -536,13 +645,18 @@
     41.1,
     267.9
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Paragraf: Paragraf Tamamlama",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "22. Bir araştırmada beş yaşındaki çocuklardan oluşan iki gruba bir çocuk programı izletildi. Gruplardan birinin odasına ilgi çekici birçok oyuncak kondu. Oyuncak bulunmayan odadaki çocuklar programın %87’sini izlerken oyuncak bulunan odadaki çocuklar sadece %47’sini izlediler. Fakat bu iki gruptaki çocuklar, programın ne kadarını hatırladıklarını ve anladıklarını ölçen bir teste tabi tutulduklarında iki grup da yüksek puanlar aldı. Bu durum karşısında şaşkına dönen araştırmacılar şöyle bir açıklama yaptılar: “- - - -” Bu parçanın sonuna anlam akışına göre aşağıdakilerden hangisi getirilmelidir",
+   "text": "22. Bir araştırmada beş yaşındaki çocuklardan oluşan iki gruba bir çocuk programı izletildi. Gruplardan birinin odasına ilgi çekici birçok oyuncak kondu. Oyuncak bulunmayan odadaki çocuklar programın %87’sini izlerken oyuncak bulunan odadaki çocuklar sadece %47’sini izlediler. Fakat bu iki gruptaki çocuklar, programın ne kadarını hatırladıklarını ve anladıklarını ölçen bir teste tabi tutulduklarında iki grup da yüksek puanlar aldı. Bu durum karşısında şaşkına dönen araştırmacılar şöyle bir açıklama yaptılar: “- - - -” Bu parçanın sonuna anlam akışına göre aşağıdakilerden hangisi getirilmelidir? A) Çocukların bir hedefe odaklanabilmeleri için bulundukları ortamın mümkün olduğunca dikkatlerini dağıtacak unsur- lardan arındırılması gerektiğini tespit ettik. B) Oyuncakların bulunduğu odadaki çocukların, dikkatlerini oyuncaklarla oynama ve programı izleme arasında kolay- lıkla bölüştürebildikleri sonucuna ulaştık. C) Anlaşılan o ki öğrenmenin niteliği, öğrenene ait özellikler kadar içinde bulunulan ortamdaki televizyon, oyuncak ve diğer insanlar gibi dış uyarıcılardan da etkilenmektedir. D) Hatırlama, sezme, anlama ve hayal kurma becerileri dikkate bağlı olarak gelişmektedir.",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "araştırma sonucunu açıklayan cümleyi parçanın sonuna getirme",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p12|q23",
@@ -552,7 +666,7 @@
     23.8,
     478.3,
     574.2,
-    754.7
+    762.1
    ],
    "num": [
     27.8,
@@ -560,13 +674,18 @@
     41.1,
     495.1
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Paragraf: Yardımcı Düşünce",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "23. • Bal arıları, bitki varlığının devamı için önemli bir katkı sağlar. • Bal arılarının toplu ölümü günümüzün önemli problemlerindendir. • Bal arılarının yok olması ile ilgili araştırmalar yapılmaktadır. Aşağıdaki metinlerin hangisinde bu cümlelerde ifade edilenlerin tümüne değinilmiştir? A) Arılar, taşıdıkları polenlerle 130 binden fazla bitkinin üremesine katkıda bulunuyor. Ancak suni gübre, tarım ilaç- larının yoğun kullanımı ve iklim değişikliği nedeniyle arılar yaşamını hızla yitiriyor. Arıların sayısının azalmasıyla birlikte pek çok bitkinin yok olma tehlikesiyle karşı karşıya kalacağı",
+   "text": "23. • Bal arıları, bitki varlığının devamı için önemli bir katkı sağlar. • Bal arılarının toplu ölümü günümüzün önemli problemlerindendir. • Bal arılarının yok olması ile ilgili araştırmalar yapılmaktadır. Aşağıdaki metinlerin hangisinde bu cümlelerde ifade edilenlerin tümüne değinilmiştir? A) Arılar, taşıdıkları polenlerle 130 binden fazla bitkinin üremesine katkıda bulunuyor. Ancak suni gübre, tarım ilaç- larının yoğun kullanımı ve iklim değişikliği nedeniyle arılar yaşamını hızla yitiriyor. Arıların sayısının azalmasıyla birlikte pek çok bitkinin yok olma tehlikesiyle karşı karşıya kalacağı belirtiliyor. B) Arıların yaşamı tehdit altında. Zorlu kış şartları, hastalık yapıcı organizmalar ve küresel ısınma gibi sebepler arıların sayısını her geçen gün azaltıyor. Bir biyoteknoloji şirketi, arıların bağışıklık sistemini kuvvetlendirmek ve ölümlerini azaltmak için farklı ürünler geliştirmeye başladı. C) Bal arıları çiçek tozlarını taşıdığı için bitkilerin çoğalmasında önemli bir rol oynuyor. Ne var ki son yıllarda birçok ülkede bal arısı topluluklarında işçi arılar aniden yok oluyor. Araştırmacılar, bu sorunu çözmek amacıyla 5 bin bal arısına minik algılayıcılar takarak bu arıların gittiği yerleri belirleyecek ve arıların sayılarının azalma nedenlerini tespit etmeye çalışacak. D) Dünya Doğayı Koruma Vakfı, bal arılarının popülasyonunu korumak amacıyla daha önce yerleşim için kullanılan ancak artık kullanılmayan bölgelerin, bal arıları için sığınaklara dönüştürülebileceğini belirtiyor. Bazı araştırmacılar polen taşıyan böceklere yaşam alanı sunan, doğal yaşam dostu çiftçilik ve bahçeciliğin de bal arılarına olumlu etkisi olabileceğini söylüyor.",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "verilen üç yargının tümüne değinen metni uzun seçeneklerden bulma",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p13|q24",
@@ -584,11 +703,11 @@
     41.1,
     316.8
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Görsel Okuma: Görsel-Metin İlişkisi",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "24 ve 25. soruları aşağıdaki parçaya göre cevaplayınız. “Glisemik indeks” karbonhidrat içeren gıdaların, kan şekerini yükseltme oranını ölçen bir değerdir. Glisemik indeksi düşük olan gıdalar tüketildikten sonra kan şekeri yavaş yavaş doğal düzeyin üzerine çıkıp orta düzeye yaklaşır, iki saat içinde de doğal düzeye iner. Bu gıdalar yavaş sindirildiği için uzun süre tok tutar. Kişiyi şeker, tansiyo ‖ 24. Bu metne göre “ceviz” ve “mısır” ın, kan şekeri üzerindeki etkisi aşağıdakilerin hangisinde doğru gösterilmiştir? A) B) Mısır Mısır Kan Şekeri Düzeyi Kan Şekeri Düzeyi Ceviz Ceviz Yüksek Yüksek Orta Orta Doğal Doğal Saat Saat 0 0 1 2 1 2 C) D) Mısır Mısır Kan Şekeri Düzeyi Kan Şekeri Düzeyi Ceviz Ceviz Yüksek Yüksek Orta Orta Doğal Doğal Saat Saat 0 0 1 2 1 2",
+   "text": "24 ve 25. soruları aşağıdaki parçaya göre cevaplayınız. “Glisemik indeks” karbonhidrat içeren gıdaların, kan şekerini yükseltme oranını ölçen bir değerdir. Glisemik indeksi düşük olan gıdalar tüketildikten sonra kan şekeri yavaş yavaş doğal düzeyin üzerine çıkıp orta düzeye yaklaşır, iki saat içinde de doğal düzeye iner. Bu gıdalar yavaş sindirildiği için uzun süre tok tutar. Kişiyi şeker, tansiyon ve kalp hastalıklarına karşı korur; bağışıklık sistemini güçlendirir. Yüksek glisemik indeksli gıdalar tüketildiğinde ise kan şeke- ri yarım saat içinde en yüksek düzeye ulaşır, bir saat dolmadan da doğal düzeyin altına düşer. Bu gıdalar kan şeke- rinde dalgalanmalara yol açar ve uzun vadede vücutta yağlanmaya, şeker ve kalp hastalıklarına neden olur. Aşağıdaki tabloda bazı gıdalar, glisemik değerlerine göre sınıflandırılmıştır. GLİSEMİK DEĞERİ DÜŞÜK GIDALAR GLİSEMİK DEĞERİ YÜKSEK GIDALAR Çilek Brokoli Ceviz Elma Karpuz Ekmek Patates Mısır ‖ 24. Bu metne göre “ceviz” ve “mısır” ın, kan şekeri üzerindeki etkisi aşağıdakilerin hangisinde doğru gösterilmiştir? A) B) Mısır Mısır Kan Şekeri Düzeyi Kan Şekeri Düzeyi Ceviz Ceviz Yüksek Yüksek Orta Orta Doğal Doğal Saat Saat 0 0 1 2 1 2 C) D) Mısır Mısır Kan Şekeri Düzeyi Kan Şekeri Düzeyi Ceviz Ceviz Yüksek Yüksek Orta Orta Doğal Doğal Saat Saat 0 0 1 2 1 2",
    "answer": "C",
    "solved": false,
    "pre": [
@@ -608,7 +727,14 @@
      ]
     }
    ],
-   "shared": "24-25"
+   "shared": "24-25",
+   "skill": "metin ve tabloya göre ceviz ile mısırın kan şekeri grafiğini seçme",
+   "topics2": [
+    "Görsel Okuma: Grafik ve Tablo Okuma"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p13|q25",
@@ -618,7 +744,7 @@
     23.8,
     674.1,
     376.6,
-    754.7
+    764.6
    ],
    "num": [
     27.8,
@@ -626,11 +752,11 @@
     41.1,
     690.9
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Paragraf: Metinden Çıkarılabilecek/Çıkarılamayacak Yargı",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "24 ve 25. soruları aşağıdaki parçaya göre cevaplayınız. “Glisemik indeks” karbonhidrat içeren gıdaların, kan şekerini yükseltme oranını ölçen bir değerdir. Glisemik indeksi düşük olan gıdalar tüketildikten sonra kan şekeri yavaş yavaş doğal düzeyin üzerine çıkıp orta düzeye yaklaşır, iki saat içinde de doğal düzeye iner. Bu gıdalar yavaş sindirildiği için uzun süre tok tutar. Kişiyi şeker, tansiyo ‖ 25. Bu metinden aşağıdaki yargıların hangisi çıkarılamaz? A) Patates, vücuttaki yağ oranının artmasına neden olabilir. B) Elma, kan şekerinde ani değişikliklere yol açmaz. C) Brokoli, yavaş sindirilen bir besin olduğu için uzun süreli tokluk sağlar. D) Karpuz, kişinin hastalıklara karşı direncini artırır.",
+   "text": "24 ve 25. soruları aşağıdaki parçaya göre cevaplayınız. “Glisemik indeks” karbonhidrat içeren gıdaların, kan şekerini yükseltme oranını ölçen bir değerdir. Glisemik indeksi düşük olan gıdalar tüketildikten sonra kan şekeri yavaş yavaş doğal düzeyin üzerine çıkıp orta düzeye yaklaşır, iki saat içinde de doğal düzeye iner. Bu gıdalar yavaş sindirildiği için uzun süre tok tutar. Kişiyi şeker, tansiyon ve kalp hastalıklarına karşı korur; bağışıklık sistemini güçlendirir. Yüksek glisemik indeksli gıdalar tüketildiğinde ise kan şeke- ri yarım saat içinde en yüksek düzeye ulaşır, bir saat dolmadan da doğal düzeyin altına düşer. Bu gıdalar kan şeke- rinde dalgalanmalara yol açar ve uzun vadede vücutta yağlanmaya, şeker ve kalp hastalıklarına neden olur. Aşağıdaki tabloda bazı gıdalar, glisemik değerlerine göre sınıflandırılmıştır. GLİSEMİK DEĞERİ DÜŞÜK GIDALAR GLİSEMİK DEĞERİ YÜKSEK GIDALAR Çilek Brokoli Ceviz Elma Karpuz Ekmek Patates Mısır ‖ 25. Bu metinden aşağıdaki yargıların hangisi çıkarılamaz? A) Patates, vücuttaki yağ oranının artmasına neden olabilir. B) Elma, kan şekerinde ani değişikliklere yol açmaz. C) Brokoli, yavaş sindirilen bir besin olduğu için uzun süreli tokluk sağlar. D) Karpuz, kişinin hastalıklara karşı direncini artırır.",
    "answer": "D",
    "solved": false,
    "pre": [
@@ -650,7 +776,14 @@
      ]
     }
    ],
-   "shared": "24-25"
+   "shared": "24-25",
+   "skill": "olumsuz kök: metin ve glisemik tablodan çıkarılamayan yargıyı bulma",
+   "topics2": [
+    "Görsel Okuma: Grafik ve Tablo Okuma"
+   ],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p14|q26",
@@ -668,13 +801,18 @@
     41.1,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Paragraf: Ana Düşünce ve Konu",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "26. I. Başarılı insanlar, ara vermeden mücadele edenlerdir. II. Ne kadar çok bilirsen o kadar az emin olursun. III. Matematikte zekâdan önce sabır gelir. Numaralanmış cümlelerden hangileri, Çoğu kişiye göre matematikten anlamak doğuştan sahip olunan bir yetenektir. Bu anlayışa göre matematiksel yeteneğe ya sahipsinizdir ya da değilsinizdir. Oysa bazı araştırmalara göre bu alanda gösterilen performans; yetenekten çok, matematiğe karşı takınılan tavırla ilgili. Çabalamaya istekli hele bir de gayretliyseniz matematikte ustalık kazanmanız pekâlâ mümkün. paragrafının ana fikrini desteklemektedir? A",
+   "text": "26. I. Başarılı insanlar, ara vermeden mücadele edenlerdir. II. Ne kadar çok bilirsen o kadar az emin olursun. III. Matematikte zekâdan önce sabır gelir. Numaralanmış cümlelerden hangileri, Çoğu kişiye göre matematikten anlamak doğuştan sahip olunan bir yetenektir. Bu anlayışa göre matematiksel yeteneğe ya sahipsinizdir ya da değilsinizdir. Oysa bazı araştırmalara göre bu alanda gösterilen performans; yetenekten çok, matematiğe karşı takınılan tavırla ilgili. Çabalamaya istekli hele bir de gayretliyseniz matematikte ustalık kazanmanız pekâlâ mümkün. paragrafının ana fikrini desteklemektedir? A) Yalnız I B) I ve III C) II ve III D) I, II ve III",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "numaralı cümlelerden paragrafın ana fikrini destekleyenleri belirleme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p14|q27",
@@ -692,13 +830,18 @@
     41.1,
     312.8
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Paragraf: Metinden Çıkarılabilecek/Çıkarılamayacak Yargı",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "27. Öğrenmenin aşamalarından bazıları şunlardır: • Bilmeme hâli: Neyi bilmediğini bilmez. • Öğrenmenin devam etmesi: Ne olduğunu bilir ancak yapamaz. • Ustalık: Otomatik olarak yapar. Aşağıdakilerden hangisi, bu metinde sözü edilen öğrenme aşamalarından herhangi birine örnek olamaz? A) Telefonun video kırpma özelliğinin bilinmesine karşın bu özelliğin kullanılamaması B) Bir türkünün, notalara bakılmaksızın bağlama ile kolayca çalınması C) Babasının oltayla balık tuttuğunu gören bir çocuğun balık tutmaya çalışması D) Bilgisayarın varlığından haberi olmayan birinin, onu açma konusunda da bilgisi",
+   "text": "27. Öğrenmenin aşamalarından bazıları şunlardır: • Bilmeme hâli: Neyi bilmediğini bilmez. • Öğrenmenin devam etmesi: Ne olduğunu bilir ancak yapamaz. • Ustalık: Otomatik olarak yapar. Aşağıdakilerden hangisi, bu metinde sözü edilen öğrenme aşamalarından herhangi birine örnek olamaz? A) Telefonun video kırpma özelliğinin bilinmesine karşın bu özelliğin kullanılamaması B) Bir türkünün, notalara bakılmaksızın bağlama ile kolayca çalınması C) Babasının oltayla balık tuttuğunu gören bir çocuğun balık tutmaya çalışması D) Bilgisayarın varlığından haberi olmayan birinin, onu açma konusunda da bilgisinin olmaması",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: öğrenme aşamalarından hiçbirine örnek olmayan durumu bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p14|q28",
@@ -716,13 +859,18 @@
     41.1,
     548.6
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Paragraf: Ana Düşünce ve Konu",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "28. Aşağıdaki parçalardan hangisi “Gün batımından sonra neden uykumuz gelir?” sorusuna cevap vermektedir? A) Yaşımız ilerledikçe vücudumuzda melatonin hormonu daha az salgılanıyor. Bu nedenle uykuda geçirdiğimiz zaman azalıyor. Bebekken neredeyse günün tamamını uyuyarak geçiriyoruz. 6-12 yaşlarındayken günde 9-10 saat uyuyo- ruz. Ninelerimizin ve dedelerimizin yaşına geldiğimizdeyse uykuda geçirdiğimiz süre azalıyor. B) Bilim insanları uykuyu çeşitli evrelere ayırmıştır. Bu evreleri uykuda sırasıyla deneyimlemeye başlarız. Derin uyku evresinden sonra hafif uyku evresine kısa süreli bir dönüş y",
+   "text": "28. Aşağıdaki parçalardan hangisi “Gün batımından sonra neden uykumuz gelir?” sorusuna cevap vermektedir? A) Yaşımız ilerledikçe vücudumuzda melatonin hormonu daha az salgılanıyor. Bu nedenle uykuda geçirdiğimiz zaman azalıyor. Bebekken neredeyse günün tamamını uyuyarak geçiriyoruz. 6-12 yaşlarındayken günde 9-10 saat uyuyo- ruz. Ninelerimizin ve dedelerimizin yaşına geldiğimizdeyse uykuda geçirdiğimiz süre azalıyor. B) Bilim insanları uykuyu çeşitli evrelere ayırmıştır. Bu evreleri uykuda sırasıyla deneyimlemeye başlarız. Derin uyku evresinden sonra hafif uyku evresine kısa süreli bir dönüş yapar ve sonra REM uykusuna geçeriz. Her bir döngü ortalama 90 dakika sürer ve bir gecede dört ya da beş kere tekrarlanır. C) REM uykusunun en dikkat çekici yanı, rüyalarımıza ev sahipliği yapması. Aslında uykumuzun herhangi bir aşama- sında rüya görebiliyoruz ama REM uykusunda rüya görme olasılığımız daha fazla. Çünkü bu evrede beynimiz çok etkin. D) Melatonin hormonunun salınımı akşam gün ışığının ortadan kalkmasıyla artmaya başlıyor. Gece saat 02.00-04.00 arasında en yüksek seviyeye ulaşıyor. Güneşin doğuşuyla da bu seviye tekrar düşmeye başlıyor. İşte bu yüzden akşamları uyku gereksinimimiz doğuyor ve sabah uyandığımızda güne başlamaya hazır hissediyoruz.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "verilen soruya cevap olan parçayı seçeneklerden belirleme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p15|q29",
@@ -740,13 +888,20 @@
     41.1,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Sözel Mantık: Sözel Mantık ve Muhakeme",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "29. Aşağıda Arda, Beril, Ceylin ve Didem adlı kişilerin aldığı bilgisayarların özellikleri verilmiştir. Adı Ağırlığı Fiyatı Depolama Alanı Batarya Ömrü Ekran Boyutu K 1,9 kg 3.500 TL 256 GB 8 saat 39,60 cm L 1,7 kg 2.700 TL 128 GB 7 saat 35,56 cm M 1,4 kg 3.900 TL 256 GB 10 saat 35,56 cm N 2 kg 2.900 TL 128 GB 6 saat 39,60 cm Her biri farklı bir bilgisayar alan bu kişilerin satın aldığı bilgisayarların özellikleri şu şekildedir: • Arda, rahat taşınabilen ve depolama alanı en geniş olan bilgisayarı; • Beril, şarjı mümkün olduğunca uzun süre dayanan ve en büyük ekranlı bilgisayarı; • Didem, fiya",
+   "text": "29. Aşağıda Arda, Beril, Ceylin ve Didem adlı kişilerin aldığı bilgisayarların özellikleri verilmiştir. Adı Ağırlığı Fiyatı Depolama Alanı Batarya Ömrü Ekran Boyutu K 1,9 kg 3.500 TL 256 GB 8 saat 39,60 cm L 1,7 kg 2.700 TL 128 GB 7 saat 35,56 cm M 1,4 kg 3.900 TL 256 GB 10 saat 35,56 cm N 2 kg 2.900 TL 128 GB 6 saat 39,60 cm Her biri farklı bir bilgisayar alan bu kişilerin satın aldığı bilgisayarların özellikleri şu şekildedir: • Arda, rahat taşınabilen ve depolama alanı en geniş olan bilgisayarı; • Beril, şarjı mümkün olduğunca uzun süre dayanan ve en büyük ekranlı bilgisayarı; • Didem, fiyatı en uygun olan bilgisayarı almıştır. Bu bilgilere göre aşağıdakilerden hangisi yanlıştır? A) Arda ile Beril’in aldığı bilgisayarların depolama alanları aynıdır. B) Beril’in bilgisayarı Ceylin’in bilgisayarından daha hafiftir. C) Ceylin’in bilgisayarının ekran boyutu Didem’inkinden büyüktür. D) Didem’in bilgisayarının batarya ömrü Arda’nınkinden fazladır.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "tablodaki özellikleri koşullarla eşleyip yanlış olan yargıyı bulma",
+   "topics2": [
+    "Görsel Okuma: Grafik ve Tablo Okuma"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p15|q30",
@@ -764,13 +919,18 @@
     41.0,
     445.7
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Dil Bilgisi: Cümlenin Ögeleri",
    "level": "LGS",
    "rank": 3,
    "osym": "",
    "text": "30. Yer tamlayıcısı (dolaylı tümleç); cümlede yönelme, bulunma, ayrılma bildiren ve yüklemi yer anlamıyla tamamlayan ögedir. Buna göre aşağıdaki cümlelerin hangisinde yer tamlayıcısı yoktur? A) Arkeologlar kazı çalışmalarına katılmak için Göbeklitepe’ye gitti. B) Yazar, uzun zamandır ailesiyle birlikte bahçeli bir evde yaşıyor. C) Müzeyi, her gün 09.30-18.00 saatleri arasında gezebilirsiniz. D) Örümcek ağının ipeği, örümceğin içinde sıvı hâlde bulunur.",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "verilen tanıma göre yer tamlayıcısı bulunmayan cümleyi seçme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p15|q31",
@@ -788,13 +948,18 @@
     41.0,
     620.2
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Yazım ve Noktalama: Noktalama İşaretleri",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "31. ABD’de bulunan Steward Gözlemevindeki gök bilimciler Dünya’nın yörüngesinde dolanan bir gök cismi keşfettiler. Tıpkı Ay gibi, Dünya’nın çevresinde döndüğü için bu gök cismine “Mini Ay” dendi. Resmî adıysa “2020 CD3” oldu. Gök cisminin çapının 1,9 ila 3,5 metre arasında olduğu belirlendi. Yani yaklaşık bir otomobil kadar! Bu parçada, aşağıda işlevi verilen noktalama işaretlerinden hangisinin örneği yoktur? A) Uzun cümlelerde yüklemden uzak düşmüş olan özneyi belirtmek için virgül kullanılır. B) Özel olarak vurgulanmak istenen sözler tırnak içine alınır. C) Sevinç, kıvanç, acı, korku, şaşma ",
+   "text": "31. ABD’de bulunan Steward Gözlemevindeki gök bilimciler Dünya’nın yörüngesinde dolanan bir gök cismi keşfettiler. Tıpkı Ay gibi, Dünya’nın çevresinde döndüğü için bu gök cismine “Mini Ay” dendi. Resmî adıysa “2020 CD3” oldu. Gök cisminin çapının 1,9 ila 3,5 metre arasında olduğu belirlendi. Yani yaklaşık bir otomobil kadar! Bu parçada, aşağıda işlevi verilen noktalama işaretlerinden hangisinin örneği yoktur? A) Uzun cümlelerde yüklemden uzak düşmüş olan özneyi belirtmek için virgül kullanılır. B) Özel olarak vurgulanmak istenen sözler tırnak içine alınır. C) Sevinç, kıvanç, acı, korku, şaşma gibi duyguları anlatan cümle veya ibarelerin sonuna ünlem işareti konur. D) Kısaltmalara getirilen ekleri ayırmak için kesme işareti konur.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: parçada örneği bulunmayan noktalama işlevini belirleme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p16|q32",
@@ -812,13 +977,18 @@
     41.1,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Görsel Okuma: Görsel-Metin İlişkisi",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "32. Bir uçak pistinde birbirinden farklı renklerde birçok ışık bulunur. Bu ışıklar pilota ne yapması gerektiği ve pistin durumu hakkında bilgi verir. Örneğin pistin başlangıcında bulunan dörtlü iki grup yeşil ışık, pistin uçağın inişi için müsait oldu- ğunu belirtir. Pistin ortasındaki beyaz ışıklar, uçağın pistte doğru konumda olup olmadığını belirtir. Uçağın gövdesi tam olarak bu ışıkların üstünde olmalıdır. Pistin ortasından sağa ayrılan yeşil ışıklar iniş yapan uçağın yolcu indireceği alana gideceği yolu gösterir. Dörtlü, iki grup kırmızı ışık, pistin sonunu haber verir. Pistin kenarlarınd",
+   "text": "32. Bir uçak pistinde birbirinden farklı renklerde birçok ışık bulunur. Bu ışıklar pilota ne yapması gerektiği ve pistin durumu hakkında bilgi verir. Örneğin pistin başlangıcında bulunan dörtlü iki grup yeşil ışık, pistin uçağın inişi için müsait oldu- ğunu belirtir. Pistin ortasındaki beyaz ışıklar, uçağın pistte doğru konumda olup olmadığını belirtir. Uçağın gövdesi tam olarak bu ışıkların üstünde olmalıdır. Pistin ortasından sağa ayrılan yeşil ışıklar iniş yapan uçağın yolcu indireceği alana gideceği yolu gösterir. Dörtlü, iki grup kırmızı ışık, pistin sonunu haber verir. Pistin kenarlarında beyaz ve sarı renkli ışıklar bulunur. Beyaz ışıklar, pistin kullanılabilir kısımlarını; sarı ışıklar ise pistin sonuna 600 metre kaldığını ifade eder. Eğer uçak kalkıyorsa bu sarı ışıklardan önce yerle temasını kesmelidir. İniş yapıyorsa da bu ışıklara gelmeden durmuş olmalıdır. 1 2 Yeşil ışık Kırmızı ışık Sarı ışık Mavi ok Beyaz ışık Siyah ok Yukarıdaki metne göre bu görseldeki pist ve uçakla ilgili, I. Uçağın kalktığı varsayılırsa havalanmasına 600 metre kalmıştır. II. İniş yaptığı varsayılırsa uçak, siyah ok ile gösterilen rotayı takip etmelidir. III. 1 numaralı ışıklar, pistin iniş için müsait olduğunu, 2 numaralı ışıklar pistin sonunu belirtir. IV. Mavi ok ile belirtilen ışıklar, uçağın yolcu indirebileceği alanları gösterir. ifadelerinden hangileri doğrudur? A) Yalnız I B) I ve IV C) II ve III D) III ve IV",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "metindeki pist ışığı bilgilerini görselle eşleyip doğru öncülleri bulma",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p16|q33",
@@ -828,7 +998,7 @@
     23.8,
     519.7,
     574.2,
-    754.7
+    755.9
    ],
    "num": [
     27.8,
@@ -836,13 +1006,18 @@
     41.1,
     536.6
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Paragraf: Ana Düşünce ve Konu",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "33. Bedeninizin, yürüyüşünüzden kalp atışınıza kadar pek çok özellik bakımından başkalarının bedeninden farklı olması, güvenlik sektörünü harekete geçirmiştir. Çünkü günümüzde kötü niyetli yazılım satın almış, beceriksiz bir fırsatçı bile mevcut birçok güvenlik yöntemine rağmen internetteki hesaplarınızı kolayca ele geçirebiliyor; kredi kartı bilgilerinize hatta daha fazlasına ulaşabiliyor. Özellikle kişinin parolası doğum tarihiyse ya da bir yıl içinde yirmi farklı sitede kul- lanıldıysa... Bu sorun, internete bağlı çalışan şirketlerin de müşterilerin de tahammül sınırlarını zorluyor. Bu nokt",
+   "text": "33. Bedeninizin, yürüyüşünüzden kalp atışınıza kadar pek çok özellik bakımından başkalarının bedeninden farklı olması, güvenlik sektörünü harekete geçirmiştir. Çünkü günümüzde kötü niyetli yazılım satın almış, beceriksiz bir fırsatçı bile mevcut birçok güvenlik yöntemine rağmen internetteki hesaplarınızı kolayca ele geçirebiliyor; kredi kartı bilgilerinize hatta daha fazlasına ulaşabiliyor. Özellikle kişinin parolası doğum tarihiyse ya da bir yıl içinde yirmi farklı sitede kul- lanıldıysa... Bu sorun, internete bağlı çalışan şirketlerin de müşterilerin de tahammül sınırlarını zorluyor. Bu noktada sorunun çözümü, her seferinde akılda tutulması daha zor parolalar oluşturmak değil, bedenimiz oluyor. Bu metinde anlatılanları aşağıdakilerden hangisi en doğru şekilde özetler? A) Güvenlik sektörü, kötü niyetli kişilerin internet ortamındaki zararlı faaliyetlerini engellemek için çözüm arayışına girmiştir. B) Güvenlik sektörü, hem kullanımı kolay hem de çok güvenli olduğu için insan bedenini parolaya dönüştürmek iste- mektedir. C) İnternete bağlı çalışan şirketler, müşterilerini akılda tutulması kolay ama ele geçirilmesi zor bir parola kullanma ko- nusunda uyarmaktadır. D) İnsanların beden özellikleri gibi çok özel bilgilerinin, kötü niyetli yazılımların hedefi olması güvenlik sektörünü hare- kete geçirmiştir.",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "metinde anlatılanları en doğru özetleyen cümleyi seçme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p17|q34",
@@ -860,13 +1035,18 @@
     41.1,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Paragraf: Metinden Çıkarılabilecek/Çıkarılamayacak Yargı",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "34. Çocukluk ve ergenlik boyunca artış gösteren, yetişkinlikte en yüksek seviyeye ulaşan göz kırpmanın öncelikli amaçla- rından biri, gözü sürekli olarak nemli tutma çabasıdır. Gözün ön tarafında bulunan ve dış dünya ile temas eden bölüm, bebeklerde yetişkinlere kıyasla daha küçük olduğu için bebek gözü daha geç kurur yani daha geç nemlendirme ge- rektirir. Bebeklerin uzun uyku süreleri de gözlerinin daha uzun süre nemli kalmasına olanak sağlar. Yetişkinler, yüksek dikkat veya görsel takip gerektiren durumlarda daha az göz kırpma eğilimindedir. Ayrıca bebeklerin dış dünyayı sürekli anlamlandır",
+   "text": "34. Çocukluk ve ergenlik boyunca artış gösteren, yetişkinlikte en yüksek seviyeye ulaşan göz kırpmanın öncelikli amaçla- rından biri, gözü sürekli olarak nemli tutma çabasıdır. Gözün ön tarafında bulunan ve dış dünya ile temas eden bölüm, bebeklerde yetişkinlere kıyasla daha küçük olduğu için bebek gözü daha geç kurur yani daha geç nemlendirme ge- rektirir. Bebeklerin uzun uyku süreleri de gözlerinin daha uzun süre nemli kalmasına olanak sağlar. Yetişkinler, yüksek dikkat veya görsel takip gerektiren durumlarda daha az göz kırpma eğilimindedir. Ayrıca bebeklerin dış dünyayı sürekli anlamlandırma ve tanımaya odaklanma çabalarının da göz kırpma sayısını azalttığı düşünülmektedir. Bu parçadan, I. Göz kırpmaya etki eden birçok faktörün bulunduğuna II. Bir işe odaklanıldığında göz kırpma sayısının yükseldiğine III. Yaş ilerledikçe gözü nemli tutma ihtiyacının arttığına yargılarından hangilerine ulaşılabilir? A) Yalnız I B) I ve III C) II ve III D) I, II ve III",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "göz kırpma parçasından ulaşılabilen yargıları öncüllerden belirleme",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p17|q35",
@@ -884,13 +1064,18 @@
     41.1,
     295.8
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Cümlede Anlam: Cümle Yorumlama",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "35. Nitelik ve nicelik bakımından çok iyi bir okur kitlesine sahip olduğumu düşünüyorum. Beni okuyanlar, gündelik ve edebi- yat dışı okumalardan uzak duranlardır. Sıradan değildir onlar; kitap değil, yazar okumayı öğrenmişlerdir. Böyle bir okur kitlesini hak ettiğime inanıyorum çünkü kalemimin ucunu gelgeç modalar için yontmadım. Bu parçadaki altı çizili sözle anlatılmak istenen aşağıdakilerden hangisidir? A) Metni oluştururken okurun beklentilerini gözetmemek B) Yapıtı geleceğe taşıyacak unsurlara önem vermemek C) Herhangi bir sanat anlayışına bağlı olmamak D) Eseri geçici beğenilere göre olu",
+   "text": "35. Nitelik ve nicelik bakımından çok iyi bir okur kitlesine sahip olduğumu düşünüyorum. Beni okuyanlar, gündelik ve edebi- yat dışı okumalardan uzak duranlardır. Sıradan değildir onlar; kitap değil, yazar okumayı öğrenmişlerdir. Böyle bir okur kitlesini hak ettiğime inanıyorum çünkü kalemimin ucunu gelgeç modalar için yontmadım. Bu parçadaki altı çizili sözle anlatılmak istenen aşağıdakilerden hangisidir? A) Metni oluştururken okurun beklentilerini gözetmemek B) Yapıtı geleceğe taşıyacak unsurlara önem vermemek C) Herhangi bir sanat anlayışına bağlı olmamak D) Eseri geçici beğenilere göre oluşturmamak",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "altı çizili mecazlı sözle yazarın anlatmak istediğini bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p17|q36",
@@ -908,13 +1093,18 @@
     41.1,
     472.6
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Sözcükte Anlam: Bağlamdan Anlam Çıkarma",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "36. Edison altmış yedi yaşındayken bütün hayatını adadığı atölyesi yanar. O sırada yanında bulunan oğlu, babasının tepkisinin ne olacağını merak eder. Edison, oğluna “Anneni çağır, o da bizimle beraber izlesin.” der. Ertesi sabah kah- valtıda ailesini toplar ve “Şu anda bütün hatalarımız yanmış durumda.” der. Edison bu olaydan üç hafta sonra ses kayıt sisteminin çekirdeğini oluşturan gramofonu icat eder. Bu olay, - - - - insan hayatındaki yerini göstermesi bakımından manidardır. Bu parçada boş bırakılan yere düşüncenin akışına göre aşağıdakilerden hangisi getirilmelidir? A) iyimserliğin B) alç",
+   "text": "36. Edison altmış yedi yaşındayken bütün hayatını adadığı atölyesi yanar. O sırada yanında bulunan oğlu, babasının tepkisinin ne olacağını merak eder. Edison, oğluna “Anneni çağır, o da bizimle beraber izlesin.” der. Ertesi sabah kah- valtıda ailesini toplar ve “Şu anda bütün hatalarımız yanmış durumda.” der. Edison bu olaydan üç hafta sonra ses kayıt sisteminin çekirdeğini oluşturan gramofonu icat eder. Bu olay, - - - - insan hayatındaki yerini göstermesi bakımından manidardır. Bu parçada boş bırakılan yere düşüncenin akışına göre aşağıdakilerden hangisi getirilmelidir? A) iyimserliğin B) alçak gönüllülüğün C) yardımseverliğin D) şefkatin",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "olay anlatımındaki boşluğa düşüncenin akışına uygun sözcüğü getirme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p17|q37",
@@ -924,7 +1114,7 @@
     23.8,
     610.1,
     574.2,
-    754.7
+    759.5
    ],
    "num": [
     27.8,
@@ -932,13 +1122,18 @@
     41.1,
     627.0
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Paragraf: Yardımcı Düşünce",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "37. Rivayete göre önce eau admirable (hayranlık verici su), daha sonra da “eau de Cologne” (Köln suyu) adıyla pazar- lanmaya başlanan kolonya ilk kez 1709 yılında üretilmiştir. İçeriğindeki maddelerin etkisiyle vücuttaki ısıyı çektiği için ferahlatıcı bir özelliğe sahip olan kolonya, ilk geliştirildiği yıllarda tıbbi amaçla kullanılmıştır. Ağız çalkalamada, yara temizlemede, kas ve eklem ağrılarının ovulmasında faydalanılmış, keskin kokusu sebebi ile bir ayıltıcı olarak çokça tercih edilmiştir. Osmanlı topraklarına girişi II. Abdülhamit Dönemi’nin ilk yıllarına rastlayan ve kozmetik ürünü olar",
+   "text": "37. Rivayete göre önce eau admirable (hayranlık verici su), daha sonra da “eau de Cologne” (Köln suyu) adıyla pazar- lanmaya başlanan kolonya ilk kez 1709 yılında üretilmiştir. İçeriğindeki maddelerin etkisiyle vücuttaki ısıyı çektiği için ferahlatıcı bir özelliğe sahip olan kolonya, ilk geliştirildiği yıllarda tıbbi amaçla kullanılmıştır. Ağız çalkalamada, yara temizlemede, kas ve eklem ağrılarının ovulmasında faydalanılmış, keskin kokusu sebebi ile bir ayıltıcı olarak çokça tercih edilmiştir. Osmanlı topraklarına girişi II. Abdülhamit Dönemi’nin ilk yıllarına rastlayan ve kozmetik ürünü olarak da kullanılan bu parfüm Türk geleneğinin, türlü şekerlemeler eşliğinde sunulan en gözde ikram ürünlerinden biri olmuştur. Bu parçada kolonya ile ilgili aşağıdakilerden hangisine değinilmemiştir? A) Kullanım alanlarına B) Türk kültüründeki yerine C) İçeriğinde neler bulunduğuna D) Hangi isimlerle anıldığına",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: parçada kolonya ile ilgili değinilmeyen bilgiyi bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p18|q38",
@@ -956,13 +1151,18 @@
     41.1,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Görsel Okuma: Grafik ve Tablo Okuma",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "38. Türkiye, küresel ısınmanın sonuçlarını en çok SON 49 YILIN hisseden ülkeler arasında yer alıyor. EN SICAK 6 YILI (Ortalama sıcaklık) 2010 15,6 oC Türkiye’nin 2000-2019 Yılları Arası 2018 15,5 oC Ortalama Sıcaklığı 2014 14,9 oC 2019 14,8 oC 14,1 °C 2001 14,5 oC 2016 14,4 oC °C 2000-2019 ARASI ORTALAMA SICAKLIK DEĞERLERİ 20 15,6 15,5 14,8 14,2 14,2 14,9 14,3 14,4 14,2 14,5 15 13,6 13,6 13,5 13,7 13,7 14,1 14,1 14,1 13,5 13,2 10 5 Yıllar 0 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 ",
+   "text": "38. Türkiye, küresel ısınmanın sonuçlarını en çok SON 49 YILIN hisseden ülkeler arasında yer alıyor. EN SICAK 6 YILI (Ortalama sıcaklık) 2010 15,6 oC Türkiye’nin 2000-2019 Yılları Arası 2018 15,5 oC Ortalama Sıcaklığı 2014 14,9 oC 2019 14,8 oC 14,1 °C 2001 14,5 oC 2016 14,4 oC °C 2000-2019 ARASI ORTALAMA SICAKLIK DEĞERLERİ 20 15,6 15,5 14,8 14,2 14,2 14,9 14,3 14,4 14,2 14,5 15 13,6 13,6 13,5 13,7 13,7 14,1 14,1 14,1 13,5 13,2 10 5 Yıllar 0 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2012 2013 2014 2015 2016 2017 2018 2019 2011 Bu görselden, I. Türkiye’de 2000-2019 yılları arasında ortalama sıcaklık değerinin en düşük olduğu yıl 2011’dir. II. 2019’da Türkiye’de son 49 yılın dördüncü en sıcak yılı yaşanmıştır. III. 2000-2019 yılları arasındaki ortalama sıcaklık, 2001’in ortalama sıcaklığından fazladır. yargılarından hangileri çıkarılabilir? A) Yalnız I B) I ve II C) II ve III D) I, II ve III",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "sıcaklık grafiği ve tablosundan çıkarılabilecek yargıları öncüllerden belirleme",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p18|q39",
@@ -980,13 +1180,18 @@
     41.1,
     631.8
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Sözcükte Anlam: Bağlamdan Anlam Çıkarma",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "39. İnsan beyninin karar verme sürecine ilişkin çığır açıcı bilgiler; insana, kendi zihninin işleyişine ilişkin bir içgörü sağlaya- rak onu daha doğru kararlar verme yönünde eğitiyor. Altı çizili ifadelerin bu cümleye kazandırdığı anlam aşağıdakilerin hangisinde sırasıyla verilmiştir? A) Var olduğu bilinmeyen bir şeyi ortaya çıkarma / Bir konudaki duyguları diğer bir kişiyle aynı olma B) Bir alanda yeni bir yöntem başlatma / Kendi duygularını, kendi kendini anlayabilme yeteneği C) Yeni bir şey ortaya koyma / Aynı düşüncede, aynı görüşte olma D) Değişen koşullara uyabilmek için yeni metotlar ku",
+   "text": "39. İnsan beyninin karar verme sürecine ilişkin çığır açıcı bilgiler; insana, kendi zihninin işleyişine ilişkin bir içgörü sağlaya- rak onu daha doğru kararlar verme yönünde eğitiyor. Altı çizili ifadelerin bu cümleye kazandırdığı anlam aşağıdakilerin hangisinde sırasıyla verilmiştir? A) Var olduğu bilinmeyen bir şeyi ortaya çıkarma / Bir konudaki duyguları diğer bir kişiyle aynı olma B) Bir alanda yeni bir yöntem başlatma / Kendi duygularını, kendi kendini anlayabilme yeteneği C) Yeni bir şey ortaya koyma / Aynı düşüncede, aynı görüşte olma D) Değişen koşullara uyabilmek için yeni metotlar kullanma / Kendine özgü bir nitelik taşıma",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "altı çizili ifadelerin cümleye kattığı anlamları sırasıyla bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p19|q40",
@@ -1004,13 +1209,18 @@
     41.1,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Cümlede Anlam: Neden-Sonuç, Amaç-Sonuç, Koşul",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "40. Amerikan Havacılık ve Uzay Dairesi (NASA), geçtiğimiz aylarda İstanbul Teknik Üniversitesiyle birlikte Burdur ilimizde bulunan Salda Gölü’nde bir saha çalışması yaptı. (I) Salda Gölü’nün önemi; yapısında mikropları ve organik maddeleri koruma özelliği olan karbonat minerali bulunan, yeryüzündeki tek göl olmasından kaynaklanıyor. (II) İşte bu özelliği nedeniyle yapılan çalışmanın ardından NASA, 30 Temmuz 2020’de “Perseverance” adlı bir uzay aracını Mars’a fırlattı. (III) Şubat 2021’de Mars’a inmesi öngörülen uzay aracı, Jezero kraterini inceleyecek; buradan kaya ve toprak örnekleri toplayac",
+   "text": "40. Amerikan Havacılık ve Uzay Dairesi (NASA), geçtiğimiz aylarda İstanbul Teknik Üniversitesiyle birlikte Burdur ilimizde bulunan Salda Gölü’nde bir saha çalışması yaptı. (I) Salda Gölü’nün önemi; yapısında mikropları ve organik maddeleri koruma özelliği olan karbonat minerali bulunan, yeryüzündeki tek göl olmasından kaynaklanıyor. (II) İşte bu özelliği nedeniyle yapılan çalışmanın ardından NASA, 30 Temmuz 2020’de “Perseverance” adlı bir uzay aracını Mars’a fırlattı. (III) Şubat 2021’de Mars’a inmesi öngörülen uzay aracı, Jezero kraterini inceleyecek; buradan kaya ve toprak örnekleri toplayacak. (IV) Salda Gölü’nün jeolojik yapısı ışığında yapılan bu çalışmalar sonucunda Mars’taki yaşam izlerinin aydınlanması umuluyor. NASA’nın bu parçada sözü edilen araştırmasının asıl amacı numaralanmış cümlelerin hangisinde verilmiştir? A) I B) II C) III D) IV",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "araştırmanın asıl amacının verildiği numaralı cümleyi belirleme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p19|q41",
@@ -1028,13 +1238,18 @@
     41.1,
     374.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Paragraf: Başlık",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "41. Üç doğa kâşifi, aşağıdaki bilgileri internette sürekli takip ettikleri forum (toplu tartışma) sitesinde yer alan bir başlık altında paylaşmıştır. • Ülkemizde de bulunan fener balıkları denizlerin derinliklerinde yaşıyor. Bu balıklar, avlanmak için sırtlarında bulunan uzun dikeni kullanıyor. Bu dikenin ucunda ışık üreten bakteriler bulunuyor. Fener balığı bu özel dikeni tıpkı bir olta gibi kullanarak çeşitli yönlere hareket ettirebiliyor. Dikenin ucundaki ışığı besin sanıp ona yaklaşan balıklarsa fener balığına av oluyor. • Orkide peygamberdeveleri Güneydoğu Asya’da yaşıyor. Minik böceklerl",
+   "text": "41. Üç doğa kâşifi, aşağıdaki bilgileri internette sürekli takip ettikleri forum (toplu tartışma) sitesinde yer alan bir başlık altında paylaşmıştır. • Ülkemizde de bulunan fener balıkları denizlerin derinliklerinde yaşıyor. Bu balıklar, avlanmak için sırtlarında bulunan uzun dikeni kullanıyor. Bu dikenin ucunda ışık üreten bakteriler bulunuyor. Fener balığı bu özel dikeni tıpkı bir olta gibi kullanarak çeşitli yönlere hareket ettirebiliyor. Dikenin ucundaki ışığı besin sanıp ona yaklaşan balıklarsa fener balığına av oluyor. • Orkide peygamberdeveleri Güneydoğu Asya’da yaşıyor. Minik böceklerle beslenen orkide peygamberdevelerinin avlanmak için uyguladığı yöntem, kendilerini orkideye benzetmek. Bir dalın, yaprağın ya da çiçeğin üzerine konan peygamberdevesi normalden biraz farklı durunca tıpkı bir orkideye benziyor. Bu sayede onu orkide sanıp yaklaşan böcekleri kolayca avlıyor. • Yaşayan kaya adı verilen ve Doğu Afrika’da görülen bir balık türü, avını kendine çekebilmek için ölü taklidi yapıyor. Bu balık, kendini dibe bırakıyor ve avı tuzağa düşene kadar bu biçimde bekliyor. Ölü olduğunu sanan küçük balıklar ona yaklaşınca da saldırıya geçiyor ve onları yakalıyor. Bu bilgilere göre aşağıdakilerden hangisi sözü edilen forum sitesindeki başlık olmaya en uygundur? A) Tropik Suların Garip Sakinleri B) Saklanmayı Seven Hayvanlar C) Şaşırtıcı Avlanma Yöntemleri D) Hayvanlar Kendini Nasıl Savunur?",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "üç bilgi metninin ortak konusuna uygun forum başlığını seçme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p20|q42",
@@ -1052,13 +1267,20 @@
     41.1,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Metin ve Söz Sanatları: Söz Sanatları",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "42. • Seslenme bildiren bir söz kullanılmıştır. • Koşula bağlı bir durum vardır. • Karşıtlıktan yararlanılmıştır. • Abartma yapılmıştır. Aşağıdaki dizelerin hangisinde bu özelliklerin tümüne yer verilmiştir? A) Suları yakacak bir damla olsan Umman cûşa gelir (coşar), taşar yiğidim Bu soylu yol tuzaklarla doludur Kimi koşar, kimi düşer yiğidim B) Nadanlara (kötülere) kulak asma Gariplere sakın küsme İnsanlıktan ümit kesme Yüreğinle yürü dostum C) İşkence yaptıkça bana gülerdi Bunda yalan yoktur herkes de gördü Bir çekirdek verdim dört bostan verdi Benim sadık yârim kara topraktır D) Konuşmak bi",
+   "text": "42. • Seslenme bildiren bir söz kullanılmıştır. • Koşula bağlı bir durum vardır. • Karşıtlıktan yararlanılmıştır. • Abartma yapılmıştır. Aşağıdaki dizelerin hangisinde bu özelliklerin tümüne yer verilmiştir? A) Suları yakacak bir damla olsan Umman cûşa gelir (coşar), taşar yiğidim Bu soylu yol tuzaklarla doludur Kimi koşar, kimi düşer yiğidim B) Nadanlara (kötülere) kulak asma Gariplere sakın küsme İnsanlıktan ümit kesme Yüreğinle yürü dostum C) İşkence yaptıkça bana gülerdi Bunda yalan yoktur herkes de gördü Bir çekirdek verdim dört bostan verdi Benim sadık yârim kara topraktır D) Konuşmak bize mahsus Olsa da bir güzel süs Ya hayır de yahut sus Dili incitme gönül",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "seslenme, koşul, karşıtlık ve abartmanın tümünün bulunduğu dizeleri seçme",
+   "topics2": [
+    "Cümlede Anlam: Neden-Sonuç, Amaç-Sonuç, Koşul"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p20|q43",
@@ -1076,13 +1298,18 @@
     41.1,
     445.3
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Paragraf: Paragrafın Yapısı",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "43. (I) Bakteri, virüs, mantar, parazit gibi hastalık yapıcı mikroorganizmaların tehdidi altında olduğumuz bir dünya- da yaşıyoruz. (II) İnsanoğlu bütün bu tehditlere karşı koyabilecek çok güçlü bir savunma mekanizmasına sahiptir. (III) Bu sistemin ilk aşaması olan doğuştan bağışıklık, istilacı mikroorganizmaların saldırılarını engellemeye yardımcı olan yengi tepkisini başlatıyor yani savunmaya geçiyor. (IV) Bağışıklığın bu aşaması, antikorlar ve yeni hücreler ürete- rek enfeksiyonlu hücreleri yok ediyor. Bu parçada numaralanmış cümlelerin hangisinden sonra “Eğer mikroorganizmalar bu aşamayı g",
+   "text": "43. (I) Bakteri, virüs, mantar, parazit gibi hastalık yapıcı mikroorganizmaların tehdidi altında olduğumuz bir dünya- da yaşıyoruz. (II) İnsanoğlu bütün bu tehditlere karşı koyabilecek çok güçlü bir savunma mekanizmasına sahiptir. (III) Bu sistemin ilk aşaması olan doğuştan bağışıklık, istilacı mikroorganizmaların saldırılarını engellemeye yardımcı olan yengi tepkisini başlatıyor yani savunmaya geçiyor. (IV) Bağışıklığın bu aşaması, antikorlar ve yeni hücreler ürete- rek enfeksiyonlu hücreleri yok ediyor. Bu parçada numaralanmış cümlelerin hangisinden sonra “Eğer mikroorganizmalar bu aşamayı geçerse sistemin diğer evresi olan kazanılmış bağışıklık devreye giriyor.” cümlesi getirilebilir? A) I B) II C) III D) IV",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "verilen cümlenin hangi numaralı cümleden sonra getirileceğini bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p20|q44",
@@ -1100,13 +1327,18 @@
     41.1,
     613.6
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Sözcükte Anlam: Deyimler ve Atasözleri",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "44. Bir sorunla karşılaştığımızda -belirsizliği sevmediğimizden belki- durumun hemen çözümlenmesini isteriz. Bizi zorlayan durumun birçok çözümü olsa da biz ilk aşamada başkalarının denediği yollardan gitmek isteriz. Hâlbuki çok daha güzel bir yol olabilir. Bu konuyla ilgili Cevdet Kudret “Bir soruna yeni bir çözüm üretmektense daha önce üretilmiş çözümü kullanmak kolayımıza gelir çünkü çoğumuz düşünce mirasyedisiyizdir.” der. Aşağıdakilerin hangisinde kullanılan deyim bu metindeki altı çizili sözle ilişkilendirilebilir? A) Hazıra konmak gibi bir huyu vardı ama bunu kimse onaylamıyordu. B) Sır",
+   "text": "44. Bir sorunla karşılaştığımızda -belirsizliği sevmediğimizden belki- durumun hemen çözümlenmesini isteriz. Bizi zorlayan durumun birçok çözümü olsa da biz ilk aşamada başkalarının denediği yollardan gitmek isteriz. Hâlbuki çok daha güzel bir yol olabilir. Bu konuyla ilgili Cevdet Kudret “Bir soruna yeni bir çözüm üretmektense daha önce üretilmiş çözümü kullanmak kolayımıza gelir çünkü çoğumuz düşünce mirasyedisiyizdir.” der. Aşağıdakilerin hangisinde kullanılan deyim bu metindeki altı çizili sözle ilişkilendirilebilir? A) Hazıra konmak gibi bir huyu vardı ama bunu kimse onaylamıyordu. B) Sırt sırta vererek bütün zorlukların üstesinden geldiler. C) Yıllardır har vurup harman savurmasaydı şimdi sıkıntı yaşamazdı. D) Alp, arkadaşlarının yemek paralarını kendi cebinden verdi.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "altı çizili sözle anlamca ilişkilendirilebilecek deyimi seçme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p21|q45",
@@ -1124,13 +1356,18 @@
     41.1,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Paragraf: Düşünceyi Geliştirme Yolları",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "45. Aynı yoldan, aynı hızla gidilmesine rağmen dönüş yolculuğunun gidişten kısa sürdüğü hissedilebilir. İlk olarak 1950’ler- de tespit edilen bu duruma “dönüş yolculuğu etkisi” denir. Dönüş yolculuğu etkisi, gidiş esnasında aşinalık kazanılan yolun dönüşte daha kısa algılanması temeline dayanıyor. Zaman algısına yönelik çalışmalar da bu temele dayanak oluşturuyor. İlk defa tecrübe edilen bir durumda bilinmedik uyaranların etkisiyle zaman daha yavaş akıyormuş gibi algı- lanır. Dolayısıyla dönüş yolculuğunun süresine dair tahminler, gidiş yolcuğunun süresine dair tahminlere kıyasla gerçek yolcul",
+   "text": "45. Aynı yoldan, aynı hızla gidilmesine rağmen dönüş yolculuğunun gidişten kısa sürdüğü hissedilebilir. İlk olarak 1950’ler- de tespit edilen bu duruma “dönüş yolculuğu etkisi” denir. Dönüş yolculuğu etkisi, gidiş esnasında aşinalık kazanılan yolun dönüşte daha kısa algılanması temeline dayanıyor. Zaman algısına yönelik çalışmalar da bu temele dayanak oluşturuyor. İlk defa tecrübe edilen bir durumda bilinmedik uyaranların etkisiyle zaman daha yavaş akıyormuş gibi algı- lanır. Dolayısıyla dönüş yolculuğunun süresine dair tahminler, gidiş yolcuğunun süresine dair tahminlere kıyasla gerçek yolculuk süresine daha yakındır. Bu metinle ilgili aşağıdakilerden hangisi söylenemez? A) Bir kavramın tanımlaması yapılmıştır. B) Ele alınan düşüncenin gerekçelerine yer verilmiştir. C) Karşılaştırmadan yararlanılmıştır. D) Öne sürülen fikirler örneklendirilmiştir.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: metinde kullanılmayan düşünceyi geliştirme yolunu bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p21|q46",
@@ -1148,13 +1385,18 @@
     41.1,
     265.6
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Paragraf: Metinden Çıkarılabilecek/Çıkarılamayacak Yargı",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "46. • ABD’de bulunan Mount Weather, felaket durumlarında devreye giren bir acil durum yerleşkesidir. 1958 yılında Sovyet Rusya’nın, Sputnik adlı uydusunu uzaya fırlatmasının ardından savunma amaçlı kurulmuştur. Yalnızca üst düzey devlet görevlilerinin girebildiği bu yerleşke, hem yer altında hem de yer üstünde bulundurduğu alanlarıyla yüksek güvenlik sağlamaktadır. • Fransa’da yer alan Lascaux Mağarası, insanlık tarihinde bilinen ilk duvar resimlerine sahip. 1940’ta keşfedilen mağaradaki resimlere vücut ısısı ve solunumdan kaynaklanan nem ve karbondioksit zarar verdiği için insanların buraya g",
+   "text": "46. • ABD’de bulunan Mount Weather, felaket durumlarında devreye giren bir acil durum yerleşkesidir. 1958 yılında Sovyet Rusya’nın, Sputnik adlı uydusunu uzaya fırlatmasının ardından savunma amaçlı kurulmuştur. Yalnızca üst düzey devlet görevlilerinin girebildiği bu yerleşke, hem yer altında hem de yer üstünde bulundurduğu alanlarıyla yüksek güvenlik sağlamaktadır. • Fransa’da yer alan Lascaux Mağarası, insanlık tarihinde bilinen ilk duvar resimlerine sahip. 1940’ta keşfedilen mağaradaki resimlere vücut ısısı ve solunumdan kaynaklanan nem ve karbondioksit zarar verdiği için insanların buraya girmesine izin verilmiyor. 1979 yılında UNESCO tarafından Dünya Mirası Listesi’ne alınan mağarada altı yüzden fazla duvar resmi bulunuyor. • Surtsey Adası, üç yıl süren volkanik patlamalar sonucunda 1963 yılında oluştu. Bu adada insan müdahalesi gerçekleşmeden oluşan ekosistem gözlemleniyor. Bunun için de adaya sadece bilim insanları kabul ediliyor. Fakat detaylı bir taramadan geçtikten sonra... Çünkü adaya dışarıdan herhangi bir tohumun getirilmemesi çok önemli. Bu metinlerde sözü edilen yerlerin ortak özelliği aşağıdakilerden hangisidir? A) İnsanların çoğu tarafından bilinmemesi B) Turistik ziyaretin mümkün olmaması C) Bilimsel çalışmalar için kullanılması D) Kültürel değere sahip olması",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "üç metinde sözü edilen yerlerin ortak özelliğini belirleme",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p21|q47",
@@ -1172,13 +1414,18 @@
     41.1,
     569.9
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Paragraf: Metinden Çıkarılabilecek/Çıkarılamayacak Yargı",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "47. Nesnelerin interneti; bilgi üretebilen ve internet üzerinden bunu paylaşabilen tüm bilgi işlem cihazlarını, mekanik ve di- jital makineleri birbirine bağlayan teknolojiye verilen isimdir. Bu teknoloji, her bir cihaza farklı bir kimlik atayarak onların birbirleriyle veri paylaşımı yapmalarını mümkün kılar. Bu sistem, günümüzde sanayide kullanılan büyük makinelerden küçük ev aletlerine kadar pek çok alanda yer almaktadır. Neredeyse tüm sektörler daha verimli çalışmak için nesnelerin interneti uygulamalarından yararlanmaktadır. Bu parçaya göre, I. Ahmet Bey’in, pamuk tarlasındaki sulama siste",
+   "text": "47. Nesnelerin interneti; bilgi üretebilen ve internet üzerinden bunu paylaşabilen tüm bilgi işlem cihazlarını, mekanik ve di- jital makineleri birbirine bağlayan teknolojiye verilen isimdir. Bu teknoloji, her bir cihaza farklı bir kimlik atayarak onların birbirleriyle veri paylaşımı yapmalarını mümkün kılar. Bu sistem, günümüzde sanayide kullanılan büyük makinelerden küçük ev aletlerine kadar pek çok alanda yer almaktadır. Neredeyse tüm sektörler daha verimli çalışmak için nesnelerin interneti uygulamalarından yararlanmaktadır. Bu parçaya göre, I. Ahmet Bey’in, pamuk tarlasındaki sulama sistemini iş yerindeki bilgisayar üzerinden çalıştırması II. Meliha Hanım’ın, çamaşır makinesinin üzerindeki göstergeyi kullanarak suyun sıcaklığını ayarlaması III. Mehmet Bey’in, evindeki fırın ve süpürgeyi cep telefonuna indirdiği bir program üzerinden kontrol etmesi durumlarından hangileri nesnelerin internetine örnek olabilir? A) Yalnız I B) Yalnız II C) I ve III D) II ve III",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "tanıma göre nesnelerin internetine örnek olan durumları öncüllerden seçme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p22|q48",
@@ -1196,13 +1443,18 @@
     41.1,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Paragraf: Ana Düşünce ve Konu",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "48. Aşağıdakilerden hangisi “Müzik aleti çalmak beyin fonksiyonlarını olumlu yönde etkiler mi?” sorusuna cevap ver- mektedir? A) Beyinde gri madde denen bir doku vardır. Bu maddenin miktarı arttıkça insanın görsel ve işitsel algısı gelişmektedir. Yapılan araştırmalarda enstrüman çalan kişilerin beyinlerindeki bu maddenin diğer insanlara kıyasla daha fazla olduğu anlaşılmıştır. B) İşitsel gelişimin çok erken başlaması nedeniyle hamileliğin altıncı ayından itibaren bebeklerin, müziği algılayabil- dikleri ve farklı melodileri ayırt edebildikleri belirtiliyor. Dolayısıyla müziğin pek çok alanda et",
+   "text": "48. Aşağıdakilerden hangisi “Müzik aleti çalmak beyin fonksiyonlarını olumlu yönde etkiler mi?” sorusuna cevap ver- mektedir? A) Beyinde gri madde denen bir doku vardır. Bu maddenin miktarı arttıkça insanın görsel ve işitsel algısı gelişmektedir. Yapılan araştırmalarda enstrüman çalan kişilerin beyinlerindeki bu maddenin diğer insanlara kıyasla daha fazla olduğu anlaşılmıştır. B) İşitsel gelişimin çok erken başlaması nedeniyle hamileliğin altıncı ayından itibaren bebeklerin, müziği algılayabil- dikleri ve farklı melodileri ayırt edebildikleri belirtiliyor. Dolayısıyla müziğin pek çok alanda etkilerini de erken yaşta görmek mümkün oluyor. C) Yakın zamanda yapılan çalışmalara göre özellikle anne ile bebeğin beraber ritim tutarak hareket etmeleri ve yük- sek sesle şarkı söylemeleri gibi müzikal davranışlar, anne ile bebek arasındaki bağın güçlenmesinde önemli bir rol oynuyor. D) Müziğin matematiksel yapısı nedeniyle insanlara müzik dinletmenin matematik yetilerinin gelişmesine katkı sağladı- ğı düşüncesi yaygın olsa da birçok çalışmada bu konuda büyük bir etkinin varlığı henüz tespit edilememiştir.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "müzik aletiyle ilgili soruya cevap veren parçayı seçme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p22|q49",
@@ -1220,13 +1472,18 @@
     41.1,
     295.6
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Cümlede Anlam: Cümle Yorumlama",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "49. Medya okuryazarlığı, kitle iletişim araçlarının verdiği mesajları doğru kavrayabilmeyi ve gerçek dünya ile medya dün- yası arasındaki sınırı fark edebilmeyi sağlar. Medya okuryazarlığının bireylere kazandırdığı bazı beceriler şunlardır: I. Erişim becerisi: Bilgiye gazete, televizyon vb. medya araçlarından ulaşabilmektir. II. Çözümleme becerisi: Bilgilerin doğruluğunu, yanlışlığını, eksikliğini veya fazlalığını tespit edebilmektir. III. Değerlendirme becerisi: Bilgilerin özünü, önemini, nitelik ve niceliğini belirleyebilmektir. IV. Üretim becerisi: Bilgi ve mesajları kişinin kendisinin üret",
+   "text": "49. Medya okuryazarlığı, kitle iletişim araçlarının verdiği mesajları doğru kavrayabilmeyi ve gerçek dünya ile medya dün- yası arasındaki sınırı fark edebilmeyi sağlar. Medya okuryazarlığının bireylere kazandırdığı bazı beceriler şunlardır: I. Erişim becerisi: Bilgiye gazete, televizyon vb. medya araçlarından ulaşabilmektir. II. Çözümleme becerisi: Bilgilerin doğruluğunu, yanlışlığını, eksikliğini veya fazlalığını tespit edebilmektir. III. Değerlendirme becerisi: Bilgilerin özünü, önemini, nitelik ve niceliğini belirleyebilmektir. IV. Üretim becerisi: Bilgi ve mesajları kişinin kendisinin üretebilmesi ve yayabilmesidir. Bu metne göre, numaralanmış medya okuryazarlığı becerilerine örnek olabilecek davranışlar aşağıdakilerin hangisinde doğru eşleştirilmiştir? A) I. İnternette bir konuyla ilgili araştırma yapmak Bir haberde yer alan fotoğraftaki hileleri saptamak II. Yeni bir haber sitesi kurmak III. IV. Bazı televizyon programlarının çocuklar üzerindeki etkisi hakkında yorum yapmak B) I. İnternette bir konuyla ilgili araştırma yapmak II. Bir haberde yer alan fotoğraftaki hileleri saptamak Bazı televizyon programlarının çocuklar üzerindeki etkisi hakkında yorum yapmak III. Yeni bir haber sitesi kurmak IV. C) I. Bir haberde yer alan fotoğraftaki hileleri saptamak İnternette bir konuyla ilgili araştırma yapmak II. Bazı televizyon programlarının çocuklar üzerindeki etkisi hakkında yorum yapmak III. Yeni bir haber sitesi kurmak IV. D) I. Bir haberde yer alan fotoğraftaki hileleri saptamak İnternette bir konuyla ilgili araştırma yapmak II. III. Yeni bir haber sitesi kurmak IV. Bazı televizyon programlarının çocuklar üzerindeki etkisi hakkında yorum yapmak",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "medya okuryazarlığı becerilerini örnek davranışlarla doğru eşleştirme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p23|q50",
@@ -1244,11 +1501,11 @@
     41.1,
     312.3
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Sözel Mantık: Sözel Mantık ve Muhakeme",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "50 ve 51. soruları aşağıdaki metne göre cevaplayınız. Bir pazarda A, B, C, D, E, F ve G olarak adlandırılan tezgâhlar karışık olarak yerleştirilmiştir. Bu tezgâhların bazıla- rında meyve, bazılarında sebze satılmaktadır. Tezgâhların sırasına ve bu tezgâhlarda satılan ürünlerin türüne ilişkin bilinenler şunlardır: • Aynı tür ürün satan üç veya daha fazla tezgâh yan yana gelmemiştir. • 2 ve 3. sırad ‖ 50. Buna göre tezgâhların dizilimi aşağıdakilerin hangisinde doğru verilmiştir? A) 1 2 3 4 5 6 7 C F B E A G D B) 1 2 3 4 5 6 7 D A G E B F C C) 1 2 3 4 5 6 7 D A G E C F B D) 1 2 3 4 5 6 7 C B F E A D G",
+   "text": "50 ve 51. soruları aşağıdaki metne göre cevaplayınız. Bir pazarda A, B, C, D, E, F ve G olarak adlandırılan tezgâhlar karışık olarak yerleştirilmiştir. Bu tezgâhların bazıla- rında meyve, bazılarında sebze satılmaktadır. Tezgâhların sırasına ve bu tezgâhlarda satılan ürünlerin türüne ilişkin bilinenler şunlardır: • Aynı tür ürün satan üç veya daha fazla tezgâh yan yana gelmemiştir. • 2 ve 3. sıradaki tezgâhlarda meyve satılmaktadır. • B ve D tezgâhlarında sebze bulunmaktadır. • 4. sırada E tezgâhı vardır. • F tezgâhından hemen önce C, hemen sonra B tezgâhı vardır. • A tezgâhı, G tezgâhından daha öndeki bir sırada yer almaktadır. ‖ 50. Buna göre tezgâhların dizilimi aşağıdakilerin hangisinde doğru verilmiştir? A) 1 2 3 4 5 6 7 C F B E A G D B) 1 2 3 4 5 6 7 D A G E B F C C) 1 2 3 4 5 6 7 D A G E C F B D) 1 2 3 4 5 6 7 C B F E A D G",
    "answer": "C",
    "solved": false,
    "pre": [
@@ -1268,7 +1525,12 @@
      ]
     }
    ],
-   "shared": "50-51"
+   "shared": "50-51",
+   "skill": "koşulları sıraya yerleştirip tezgâhların doğru dizilimini bulma",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p23|q51",
@@ -1286,11 +1548,11 @@
     41.1,
     690.6
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Sözel Mantık: Sözel Mantık ve Muhakeme",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "50 ve 51. soruları aşağıdaki metne göre cevaplayınız. Bir pazarda A, B, C, D, E, F ve G olarak adlandırılan tezgâhlar karışık olarak yerleştirilmiştir. Bu tezgâhların bazıla- rında meyve, bazılarında sebze satılmaktadır. Tezgâhların sırasına ve bu tezgâhlarda satılan ürünlerin türüne ilişkin bilinenler şunlardır: • Aynı tür ürün satan üç veya daha fazla tezgâh yan yana gelmemiştir. • 2 ve 3. sırad ‖ 51. 5. tezgâhta sebze olduğu bilindiğine göre aşağıdaki tezgâhların hangilerinde kesinlikle farklı türde ürün satıl- maktadır? A) A - G B) G - F C) A - F D) B - F",
+   "text": "50 ve 51. soruları aşağıdaki metne göre cevaplayınız. Bir pazarda A, B, C, D, E, F ve G olarak adlandırılan tezgâhlar karışık olarak yerleştirilmiştir. Bu tezgâhların bazıla- rında meyve, bazılarında sebze satılmaktadır. Tezgâhların sırasına ve bu tezgâhlarda satılan ürünlerin türüne ilişkin bilinenler şunlardır: • Aynı tür ürün satan üç veya daha fazla tezgâh yan yana gelmemiştir. • 2 ve 3. sıradaki tezgâhlarda meyve satılmaktadır. • B ve D tezgâhlarında sebze bulunmaktadır. • 4. sırada E tezgâhı vardır. • F tezgâhından hemen önce C, hemen sonra B tezgâhı vardır. • A tezgâhı, G tezgâhından daha öndeki bir sırada yer almaktadır. ‖ 51. 5. tezgâhta sebze olduğu bilindiğine göre aşağıdaki tezgâhların hangilerinde kesinlikle farklı türde ürün satıl- maktadır? A) A - G B) G - F C) A - F D) B - F",
    "answer": "D",
    "solved": false,
    "pre": [
@@ -1310,7 +1572,12 @@
      ]
     }
    ],
-   "shared": "50-51"
+   "shared": "50-51",
+   "skill": "ek koşulla kesinlikle farklı ürün satan tezgâh çiftini bulma",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p24|q52",
@@ -1328,13 +1595,18 @@
     41.1,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Yazım ve Noktalama: Yazım Kuralları",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "52. 12’nci yüzyılda yapılan Harmantepe Kalesi, temizlik ve kazı çalışmalarının ardından restore edilecek. Sakarya Nehri’nin Batı yakası boyunca uzanan, Kültür ve Tabiat Varlıklarını Koruma Kurulu tarafından kültür varlığı olarak tescil edilen kale, kent merkezine 17 km mesafede bulunuyor. Bu metinde aşağıdakilerden hangisiyle ilgili yazım yanlışı yapılmıştır? A) Yer adlarında ilk isimden sonra gelen ve deniz, göl, dağ, boğaz vb. tür bildiren ikinci isimler büyük harfle başlar. B) Sıra sayıları ekle gösterildiklerinde rakamdan sonra sadece kesme işareti ve ek yazılır, ayrıca nokta konmaz. C) Dü",
+   "text": "52. 12’nci yüzyılda yapılan Harmantepe Kalesi, temizlik ve kazı çalışmalarının ardından restore edilecek. Sakarya Nehri’nin Batı yakası boyunca uzanan, Kültür ve Tabiat Varlıklarını Koruma Kurulu tarafından kültür varlığı olarak tescil edilen kale, kent merkezine 17 km mesafede bulunuyor. Bu metinde aşağıdakilerden hangisiyle ilgili yazım yanlışı yapılmıştır? A) Yer adlarında ilk isimden sonra gelen ve deniz, göl, dağ, boğaz vb. tür bildiren ikinci isimler büyük harfle başlar. B) Sıra sayıları ekle gösterildiklerinde rakamdan sonra sadece kesme işareti ve ek yazılır, ayrıca nokta konmaz. C) Düşünce, hayat tarzı vb. anlamlar bildirdiğinde doğu ve batı sözlerinin ilk harfleri büyük yazılır ancak bu sözler yön bildirdiğinde küçük yazılır. D) Saray, köşk, han, köprü, anıt vb. yapı adlarının bütün kelimeleri büyük harfle başlar.",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "metindeki yazım yanlışını ilgili büyük harf kuralıyla eşleştirme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p24|q53",
@@ -1352,13 +1624,18 @@
     41.1,
     395.9
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Yazım ve Noktalama: Noktalama İşaretleri",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "53. Düşüncelerimiz; beynin 86 milyar, dünya nüfusunun yaklaşık on katı, nöron ağından çıkan elektrik sinyallerinin sonucu oluşur. Bu konuda yapılan son çalışmalar, düşüncenin altında yatan elektriksel sinyalleri daha iyi anlamamızı sağlıyor. Basit bir düşünce bile beyinde şaşırtıcı miktarda etkinliğin ortaya çıkmasını sağlıyor. Beynin farklı bölgeleri ateşleniyor, belli bölgelere sinyal gönderiliyor, bu sinyal trafiği de belirli merkezlerden yönetiliyor. Bu metinde virgülün aşağıdaki işlevlerinden hangisinin örneği yoktur? A) Birbiri ardınca sıralanmış cümleleri ayırmak için konur. B) Uzun cüm",
+   "text": "53. Düşüncelerimiz; beynin 86 milyar, dünya nüfusunun yaklaşık on katı, nöron ağından çıkan elektrik sinyallerinin sonucu oluşur. Bu konuda yapılan son çalışmalar, düşüncenin altında yatan elektriksel sinyalleri daha iyi anlamamızı sağlıyor. Basit bir düşünce bile beyinde şaşırtıcı miktarda etkinliğin ortaya çıkmasını sağlıyor. Beynin farklı bölgeleri ateşleniyor, belli bölgelere sinyal gönderiliyor, bu sinyal trafiği de belirli merkezlerden yönetiliyor. Bu metinde virgülün aşağıdaki işlevlerinden hangisinin örneği yoktur? A) Birbiri ardınca sıralanmış cümleleri ayırmak için konur. B) Uzun cümlelerde yüklemden uzak düşmüş olan özneyi belirtmek için konur. C) Cümle içinde ara sözleri veya ara cümleleri ayırmak için ara sözlerin veya ara cümlelerin başına ve sonuna konur. D) Eş görevli sözcük ve sözcük gruplarını ayırmak için konur.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: metinde örneği bulunmayan virgül işlevini belirleme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p25|q54",
@@ -1376,11 +1653,11 @@
     41.1,
     359.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Görsel Okuma: Görsel-Metin İlişkisi",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "54 ve 55. soruları aşağıdaki metne göre cevaplayınız. İSTİKLAL ŞAİRİ: MEHMET AKİF ERSOY Vefatının 86. yılında yâd ediliyor. Ödül olarak verilen parayı 1920 1873 bir hayır kurumuna bağışlamıştır. Birinci Büyük Millet Meclisinde Burdur 20 Aralık’ta İstanbul’da dünyaya geldi. milletvekili oldu. 1936 1885 27 Aralık’ta Beyoğlu’ndaki Mısır 1921 Ortaokulu bitirdikten sonra dönemin Apartmanı’nda hayata gö ‖ 54. Bu metinden Mehmet Akif Ersoy’la ilgili aşağıdakilerin hangisine ulaşılamaz? A) Farklı türlerde eserler kaleme aldığına B) İstiklal Marşı’nı kendi eseri olarak görmediğine C) Birinci Büyük Millet Meclisinde görev yaptığına D) İstiklal Marşı’nda Kurtuluş Savaşı’nın özünü yansıttığına",
+   "text": "54 ve 55. soruları aşağıdaki metne göre cevaplayınız. İSTİKLAL ŞAİRİ: MEHMET AKİF ERSOY Vefatının 86. yılında yâd ediliyor. Ödül olarak verilen parayı 1920 1873 bir hayır kurumuna bağışlamıştır. Birinci Büyük Millet Meclisinde Burdur 20 Aralık’ta İstanbul’da dünyaya geldi. milletvekili oldu. 1936 1885 27 Aralık’ta Beyoğlu’ndaki Mısır 1921 Ortaokulu bitirdikten sonra dönemin Apartmanı’nda hayata gözlerini yumdu. Ankara’nın Hamamönü semtinde bulunan gözde okullarından Mülkiye İdadisine kaydoldu. \"Tacettin Dergâhı\"na yerleşti. Bilgi Notu 1893 Para ödülü verileceği için İstiklal Marşı * \"İstiklal Marşı\" Millî Mücadele’nin amacını ve Mülkiye İdadisini bırakıp Ziraat ve Yarışması'na katılmayan şair, yakın çevresinin milletimizin karakterini ortaya koyan somut bir Baytar (Veteriner) Mektebinde eğitime ısrarı üzerine İstiklal Marşı'nı yazmayı kabul belgedir. Bu marşta Türk milletiyle özdeşleşen başladı. etti. vatanseverlik, bayrak sevgisi, özgürlük, yiğitlik, şehitlik gibi değerler vurgulanmaktadır. 1908 İstiklal Marşı, Mustafa Kemal Atatürk’ün * İlk sayısı 27 Ağustos’ta yayımlanan Mehmet Akif Ersoy, İstiklal Marşı için \"Benim değil, başkanlığını yaptığı Meclis görüşmelerinde \"Sırat-ı Müstakim\" dergisinin başyazarı Türk milletinin eseridir.\" diyerek millî marşımızı 6 şiirle birlikte Meclisin seçimine sunuldu ve \"Safahat\" adlı eserine almamıştır. oldu. 12 Mart'ta millî marş olarak kabul edildi. ‖ 54. Bu metinden Mehmet Akif Ersoy’la ilgili aşağıdakilerin hangisine ulaşılamaz? A) Farklı türlerde eserler kaleme aldığına B) İstiklal Marşı’nı kendi eseri olarak görmediğine C) Birinci Büyük Millet Meclisinde görev yaptığına D) İstiklal Marşı’nda Kurtuluş Savaşı’nın özünü yansıttığına",
    "answer": "A",
    "solved": false,
    "pre": [
@@ -1400,7 +1677,14 @@
      ]
     }
    ],
-   "shared": "54-55"
+   "shared": "54-55",
+   "skill": "olumsuz kök: Mehmet Akif infografiğinden ulaşılamayan bilgiyi bulma",
+   "topics2": [
+    "Paragraf: Metinden Çıkarılabilecek/Çıkarılamayacak Yargı"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p25|q55",
@@ -1418,11 +1702,11 @@
     41.1,
     508.3
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Cümlede Anlam: Cümle Yorumlama",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "54 ve 55. soruları aşağıdaki metne göre cevaplayınız. İSTİKLAL ŞAİRİ: MEHMET AKİF ERSOY Vefatının 86. yılında yâd ediliyor. Ödül olarak verilen parayı 1920 1873 bir hayır kurumuna bağışlamıştır. Birinci Büyük Millet Meclisinde Burdur 20 Aralık’ta İstanbul’da dünyaya geldi. milletvekili oldu. 1936 1885 27 Aralık’ta Beyoğlu’ndaki Mısır 1921 Ortaokulu bitirdikten sonra dönemin Apartmanı’nda hayata gö ‖ 55. “İstiklal Marşı” ndan alınan aşağıdaki dizelerin hangisinde bu metindeki altı çizili değer vurgulanmıştır? A) Korkma, sönmez bu şafaklarda yüzen al sancak; Sönmeden yurdumun üstünde tüten en son ocak. O benim milletimin yıldızıdır, parlayacak; O benimdir, o benim milletimindir ancak. B) Ben ezelden beridir hür yaşadım, hür yaşarım. Hangi çılgın bana zincir vuracakmış? Şaşarım! Kükremiş sel gibiyim, bendimi çiğner, aşarım. Yırtarım dağları, enginlere sığmam, taşarım. C) Garbın âfâkını sarm",
+   "text": "54 ve 55. soruları aşağıdaki metne göre cevaplayınız. İSTİKLAL ŞAİRİ: MEHMET AKİF ERSOY Vefatının 86. yılında yâd ediliyor. Ödül olarak verilen parayı 1920 1873 bir hayır kurumuna bağışlamıştır. Birinci Büyük Millet Meclisinde Burdur 20 Aralık’ta İstanbul’da dünyaya geldi. milletvekili oldu. 1936 1885 27 Aralık’ta Beyoğlu’ndaki Mısır 1921 Ortaokulu bitirdikten sonra dönemin Apartmanı’nda hayata gözlerini yumdu. Ankara’nın Hamamönü semtinde bulunan gözde okullarından Mülkiye İdadisine kaydoldu. \"Tacettin Dergâhı\"na yerleşti. Bilgi Notu 1893 Para ödülü verileceği için İstiklal Marşı * \"İstiklal Marşı\" Millî Mücadele’nin amacını ve Mülkiye İdadisini bırakıp Ziraat ve Yarışması'na katılmayan şair, yakın çevresinin milletimizin karakterini ortaya koyan somut bir Baytar (Veteriner) Mektebinde eğitime ısrarı üzerine İstiklal Marşı'nı yazmayı kabul belgedir. Bu marşta Türk milletiyle özdeşleşen başladı. etti. vatanseverlik, bayrak sevgisi, özgürlük, yiğitlik, şehitlik gibi değerler vurgulanmaktadır. 1908 İstiklal Marşı, Mustafa Kemal Atatürk’ün * İlk sayısı 27 Ağustos’ta yayımlanan Mehmet Akif Ersoy, İstiklal Marşı için \"Benim değil, başkanlığını yaptığı Meclis görüşmelerinde \"Sırat-ı Müstakim\" dergisinin başyazarı Türk milletinin eseridir.\" diyerek millî marşımızı 6 şiirle birlikte Meclisin seçimine sunuldu ve \"Safahat\" adlı eserine almamıştır. oldu. 12 Mart'ta millî marş olarak kabul edildi. ‖ 55. “İstiklal Marşı” ndan alınan aşağıdaki dizelerin hangisinde bu metindeki altı çizili değer vurgulanmıştır? A) Korkma, sönmez bu şafaklarda yüzen al sancak; Sönmeden yurdumun üstünde tüten en son ocak. O benim milletimin yıldızıdır, parlayacak; O benimdir, o benim milletimindir ancak. B) Ben ezelden beridir hür yaşadım, hür yaşarım. Hangi çılgın bana zincir vuracakmış? Şaşarım! Kükremiş sel gibiyim, bendimi çiğner, aşarım. Yırtarım dağları, enginlere sığmam, taşarım. C) Garbın âfâkını sarmışsa çelik zırhlı duvar, Benim iman dolu göğsüm gibi serhaddim var. Ulusun, korkma! Nasıl böyle bir imanı boğar, Medeniyyet dediğin tek dişi kalmış canavar? D) Kim bu cennet vatanın uğruna olmaz ki feda? Şüheda fışkıracak toprağı sıksan, şüheda! Cânı, cânânı, bütün varımı alsın da Huda, Etmesin tek vatanımdan beni dünyada cüda.",
    "answer": "A",
    "solved": false,
    "pre": [
@@ -1442,7 +1726,12 @@
      ]
     }
    ],
-   "shared": "54-55"
+   "shared": "54-55",
+   "skill": "altı çizili değerin vurgulandığı İstiklal Marşı dizelerini seçme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p26|q56",
@@ -1460,13 +1749,18 @@
     41.1,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Sözcükte Anlam: Bağlamdan Anlam Çıkarma",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "56. I. Oturmanın sırası değil şimdi. II. Konya treni şimdi geçti. III. Anahtarları alıp şimdi döneceğim. Günlük dilde çokça kullanılan ve zaman vurgusu taşıyan “şimdi” benim için dilimizdeki en ilginç sözcüklerden biri- dir. Neden mi? Çünkü bu sözcük kullanıldığı yere göre geçmişe, içinde bulunulan zamana ve geleceğe gönderme yapar. Örneğin “- - - -” dediğimde “az önce” anlamını taşır ve geçmişe göndermede bulunur. Buna karşılık “- - - -” dersem “az sonra” anlamını karşılar ve geleceği işaret eder. “- - - -” dediğimde ise içinde bulunduğum zamanı kastetmiş olurum. Numaralanmış cümleler bu meti",
+   "text": "56. I. Oturmanın sırası değil şimdi. II. Konya treni şimdi geçti. III. Anahtarları alıp şimdi döneceğim. Günlük dilde çokça kullanılan ve zaman vurgusu taşıyan “şimdi” benim için dilimizdeki en ilginç sözcüklerden biri- dir. Neden mi? Çünkü bu sözcük kullanıldığı yere göre geçmişe, içinde bulunulan zamana ve geleceğe gönderme yapar. Örneğin “- - - -” dediğimde “az önce” anlamını taşır ve geçmişe göndermede bulunur. Buna karşılık “- - - -” dersem “az sonra” anlamını karşılar ve geleceği işaret eder. “- - - -” dediğimde ise içinde bulunduğum zamanı kastetmiş olurum. Numaralanmış cümleler bu metinde boş bırakılan yerlere aşağıdakilerin hangisinde verilen sıralamayla getiril- melidir? A) II - I - III B) II - III - I C) III - I - II D) III - II - I",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "şimdi sözcüğünün zaman anlamlarına göre cümleleri boşluklara sıralama",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p26|q57",
@@ -1484,13 +1778,18 @@
     41.1,
     264.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Cümlede Anlam: Cümle Yorumlama",
    "level": "LGS",
    "rank": 3,
    "osym": "",
    "text": "57. Dinle Evlat, Nicedir yazmayı dilerdim sana. Kısmet bugüneymiş meğer. Kalemimi, kâğıdımı hazır ettim; sen de kulaklarını iyice aça- sın! Birinden girip diğerinden çıkmasın sözlerim! Ümit ederim ki güzelce bir dinlensin, demlensin cümleler zihninde. Her bir hücrene tek tek işlesin anlattıklarım. Tecrübe dediğin şey hafife alınmaz. Bildiklerim ve yaşadıklarım sana mirasım olsun. Bu metindeki altı çizili cümleyle anlatılmak istenen aşağıdakilerden hangisidir? A) Yeni deneyimler kazanmak B) Kararlarda aceleci olmamak C) Verilen öğütleri özümsemek D) Anlatılanlara dikkat kesilmek",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "mektuptaki altı çizili cümleyle anlatılmak isteneni bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p26|q58",
@@ -1508,13 +1807,18 @@
     41.1,
     455.2
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Paragraf: Paragraf Tamamlama",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "RUK&=^rdaW==$_ilim=insanları=bazen=amaçladıklarından=tamamen=farklı=buluşlara=imza=atabilirK=Örneğin=İskenderiyeli=eeronI=inJ=sanları=eğlendirmek=için=geliştirdiği=buhar=makinesinin=önemli=bir=güç=kaynağı=olabileceğini=fark=etti=ve=bu=güçten==yararlanarak=kapıları=açıp=kapatacak=bir=düzenek=hazırladıK=bzgi&W==$_u=olayın=bir=benzerini=de=mercy=ppencer=yaşadıK=ppencer=bir=gün=gemilerinI=çevrelerinde=herhangi=bir=araç==olup=olmadığını=tespit=etmelerini=sağlayacak=bir=cihaz=üzerinde=çalışırken=cebindeki=çikolatanın=eridiğini=fark==ettiK=İşte=o=anI=yeni=bir=fırın=türünün=Jmikrodalga=fırınınJ=yanınd",
+   "text": "RUK&=^rdaW==$_ilim=insanları=bazen=amaçladıklarından=tamamen=farklı=buluşlara=imza=atabilirK=Örneğin=İskenderiyeli=eeronI=inJ=sanları=eğlendirmek=için=geliştirdiği=buhar=makinesinin=önemli=bir=güç=kaynağı=olabileceğini=fark=etti=ve=bu=güçten==yararlanarak=kapıları=açıp=kapatacak=bir=düzenek=hazırladıK=bzgi&W==$_u=olayın=bir=benzerini=de=mercy=ppencer=yaşadıK=ppencer=bir=gün=gemilerinI=çevrelerinde=herhangi=bir=araç==olup=olmadığını=tespit=etmelerini=sağlayacak=bir=cihaz=üzerinde=çalışırken=cebindeki=çikolatanın=eridiğini=fark==ettiK=İşte=o=anI=yeni=bir=fırın=türünün=Jmikrodalga=fırınınJ=yanında=durduğunu=anladıK=bge&=W==_u=duruma=benzer=bir=örnek=de=ben=vermek=istiyorumW=J=J=J=J=_u=konuşmanın=sonuna=aşağıdakilerden=hangisi=getirilmelidir\\=^F&tilliam=phepherdI=OO=^ğustos=NUSR=tarihinde=çok=miktarda=amonyum=bikarbonat=ile=normal=sabunu=karıştırarak==şeker=pekmezi=kıvamında=bir=sabun=ürettiK=dünümüzde=sıvı=sabun=adı=verilen=bu=sabununI=insanların=kullanımına==sunulması=NVUM’leri=bulmuşturK==_F&^ydınlatma=ile=ilgili=çalışmalar=yapan=mercy=phaw=bir=geceI=arabasıyla=evine=doğru=giderken=farların=ışığının=bir==kedinin=gözünde=parladığını=gördüK=_u=durum=phaw’ınI=iyi=aydınlatılmamış=yolların=kenarlarında=araba=farlarının==yansımasıyla=parlayan=ve=kedigözü=olarak=adlandırılan=pratik=bir=yöntemi=icat=etmesini=sağladıK=`F&^stım=hastası=olan=pusie=jaisonI=babasına=astım=spreyinin=neden=saç=spreyi=şişesine=benzeyen=küçük=bir=şişede==bulunmadığını=sordu=çünkü=o=dönemde=kullanılan=astım=spreyleri=büyük=boyutlu=cam=bir=püskürteç=içerisinde=yer==alıyorduK=_ir=firmaI=NVTM=yılında=jaison’ın=bu=hayalini=gerçekleştirdiK=aF&tilhelm=oöntgenI=laboratuvarında=boş=bir=cam=tüpün=içine=yerleştirilen=çeşitli=parçalar=üzerinde=elektriğin=etkilerini==gözlemlerken=fosfor=kaplı=levhada=bir=ışıltının=ortaya=çıktığını=gördüK=_u=görüntünün=bir=el=iskeleti=olduğunu=anlayınca==çok=şaşırdıK=_öylece=ileride=kendi=adıyla=anılacak=olan=röntgen=ışınlarını=bulmuş=olduK",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "konuşmanın sonuna tesadüfi buluş örneğine uygun parçayı getirme",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p27|q59",
@@ -1532,13 +1836,20 @@
     41.1,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Metin ve Söz Sanatları: Söz Sanatları",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "59. Türkçe dersinde öğrencilerden betimleme paragrafı yazmaları istendiğinde bir öğrenci şu cümleleri yazar: “İhtiyar Ali Çavuş’un yüzündeki çizgiler iyice belirginleşmişti. Saçları da erkenden beyazlamıştı. Çenesi oldukça sivri ve uzundu. Teni öyle beyazdı ki sinirlendiği ya da utandığı zamanlar yüzünün kızardığı hemen belli olurdu.” Öğrenciye verilen tavsiye: “- - - -” Bu tavsiyeden sonra öğrenci, paragrafı şu şekilde değiştirmiştir: “Yılların ağırlığını omuzlarında taşıyan Ali Çavuş’un yüzü susuzluktan çatlamış kurak toprakları andırırdı. Saçına çok- tan kırlar düşmüştü. Çenesi, yüzünün alt",
+   "text": "59. Türkçe dersinde öğrencilerden betimleme paragrafı yazmaları istendiğinde bir öğrenci şu cümleleri yazar: “İhtiyar Ali Çavuş’un yüzündeki çizgiler iyice belirginleşmişti. Saçları da erkenden beyazlamıştı. Çenesi oldukça sivri ve uzundu. Teni öyle beyazdı ki sinirlendiği ya da utandığı zamanlar yüzünün kızardığı hemen belli olurdu.” Öğrenciye verilen tavsiye: “- - - -” Bu tavsiyeden sonra öğrenci, paragrafı şu şekilde değiştirmiştir: “Yılların ağırlığını omuzlarında taşıyan Ali Çavuş’un yüzü susuzluktan çatlamış kurak toprakları andırırdı. Saçına çok- tan kırlar düşmüştü. Çenesi, yüzünün altında yayından fırlayacak bir ok gibi dururdu. Ay misali parlayan teni sinirlendiği veya utandığı anlarda nara döner, duygularını hemen ele verirdi. Bu parçaya göre, öğrenciye verilen tavsiye aşağıdakilerden hangisi olabilir? A) Olayları, mekânları ve şahısları âdeta bir kameraman gibi gözlemleyerek okuyucuya aktarmalısın. B) Hikâyendeki kahramanların iç dünyasına ışık tut ki okuyucular kendilerini onların yerine koyabilsin. C) Güçlü bir kalem olmak istiyorsan yıldızların ışıltısını “parlak” sözcüğünü kullanmadan anlatabilmelisin. D) Betimlemelerinin daha iyi anlaşılabilmesi için sanatlı söyleyişten uzak, sade bir anlatımı tercih etmelisin.",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "iki betimleme arasındaki farka göre öğrenciye verilen tavsiyeyi bulma",
+   "topics2": [
+    "Paragraf: Anlatım Biçimleri"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p27|q60",
@@ -1556,11 +1867,11 @@
     41.1,
     537.9
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Sözel Mantık: Sözel Mantık ve Muhakeme",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "60 ve 61. soruları aşağıdaki parçaya göre cevaplayınız. Aşağıdaki tabloda bir tartışmaya katılan öğrenciler yaka numaralarıyla birlikte verilmiştir. Yaka 1 2 3 4 5 6 7 8 9 Numarası Öğrenci Ahmet Beril Cenk Damla Ersin Fatih Gizem Hakan İdil Ankara, Bolu ve İstanbul adlı üçer kişilik gruplara ayrılan bu öğrencilerle ilgili bilinenler şunlardır: • Tartışmada ilk olarak Ankara grubundaki öğrenciler,  ‖ 60. Buna göre; I. Beril, II. Hakan, III. İdil adlı öğrencilerden hangileri Bolu grubundadır? A) Yalnız I B) Yalnız III C) I ve II D) II ve III",
+   "text": "60 ve 61. soruları aşağıdaki parçaya göre cevaplayınız. Aşağıdaki tabloda bir tartışmaya katılan öğrenciler yaka numaralarıyla birlikte verilmiştir. Yaka 1 2 3 4 5 6 7 8 9 Numarası Öğrenci Ahmet Beril Cenk Damla Ersin Fatih Gizem Hakan İdil Ankara, Bolu ve İstanbul adlı üçer kişilik gruplara ayrılan bu öğrencilerle ilgili bilinenler şunlardır: • Tartışmada ilk olarak Ankara grubundaki öğrenciler, son olarak da İstanbul grubundaki öğrenciler konuşmuştur. • Grup üyelerinin her biri, kendi grubunda yaka numarası sırasına göre küçükten büyüğe söz almıştır. • Ersin, kendi grubu içinde söz alan ilk öğrencidir. • Fatih, tüm konuşmacılar arasında söz alan son öğrencidir. • Ahmet ve Gizem, Ankara grubundadır. ‖ 60. Buna göre; I. Beril, II. Hakan, III. İdil adlı öğrencilerden hangileri Bolu grubundadır? A) Yalnız I B) Yalnız III C) I ve II D) II ve III",
    "answer": "D",
    "solved": false,
    "pre": [
@@ -1580,7 +1891,12 @@
      ]
     }
    ],
-   "shared": "60-61"
+   "shared": "60-61",
+   "skill": "konuşma sırası koşullarıyla Bolu grubundaki öğrencileri belirleme",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p27|q61",
@@ -1590,7 +1906,7 @@
     23.9,
     669.6,
     363.4,
-    754.7
+    760.1
    ],
    "num": [
     27.9,
@@ -1598,11 +1914,11 @@
     41.1,
     686.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Sözel Mantık: Sözel Mantık ve Muhakeme",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "60 ve 61. soruları aşağıdaki parçaya göre cevaplayınız. Aşağıdaki tabloda bir tartışmaya katılan öğrenciler yaka numaralarıyla birlikte verilmiştir. Yaka 1 2 3 4 5 6 7 8 9 Numarası Öğrenci Ahmet Beril Cenk Damla Ersin Fatih Gizem Hakan İdil Ankara, Bolu ve İstanbul adlı üçer kişilik gruplara ayrılan bu öğrencilerle ilgili bilinenler şunlardır: • Tartışmada ilk olarak Ankara grubundaki öğrenciler,  ‖ 61. Bu bilgilere göre, aşağıdakilerden hangisi kesin olarak doğrudur? A) İstanbul grubunda söz alan ikinci konuşmacı Cenk’tir. B) Ankara grubunda söz alan üçüncü konuşmacı Gizem’dir. C) İstanbul grubunda söz alan ilk konuşmacı Beril’dir. D) Ankara grubunda söz alan ikinci konuşmacı Damla’dır.",
+   "text": "60 ve 61. soruları aşağıdaki parçaya göre cevaplayınız. Aşağıdaki tabloda bir tartışmaya katılan öğrenciler yaka numaralarıyla birlikte verilmiştir. Yaka 1 2 3 4 5 6 7 8 9 Numarası Öğrenci Ahmet Beril Cenk Damla Ersin Fatih Gizem Hakan İdil Ankara, Bolu ve İstanbul adlı üçer kişilik gruplara ayrılan bu öğrencilerle ilgili bilinenler şunlardır: • Tartışmada ilk olarak Ankara grubundaki öğrenciler, son olarak da İstanbul grubundaki öğrenciler konuşmuştur. • Grup üyelerinin her biri, kendi grubunda yaka numarası sırasına göre küçükten büyüğe söz almıştır. • Ersin, kendi grubu içinde söz alan ilk öğrencidir. • Fatih, tüm konuşmacılar arasında söz alan son öğrencidir. • Ahmet ve Gizem, Ankara grubundadır. ‖ 61. Bu bilgilere göre, aşağıdakilerden hangisi kesin olarak doğrudur? A) İstanbul grubunda söz alan ikinci konuşmacı Cenk’tir. B) Ankara grubunda söz alan üçüncü konuşmacı Gizem’dir. C) İstanbul grubunda söz alan ilk konuşmacı Beril’dir. D) Ankara grubunda söz alan ikinci konuşmacı Damla’dır.",
    "answer": "B",
    "solved": false,
    "pre": [
@@ -1622,7 +1938,12 @@
      ]
     }
    ],
-   "shared": "60-61"
+   "shared": "60-61",
+   "skill": "grup ve konuşma sırası koşullarından kesin olarak doğru yargıyı bulma",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p28|q62",
@@ -1640,13 +1961,18 @@
     41.0,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Yazım ve Noktalama: Noktalama İşaretleri",
    "level": "LGS",
    "rank": 3,
    "osym": "",
    "text": "62. NASA, Ay’a 6 Kasım’da ( ) Artemis 1 ( ) adlı roketini fırlattı ( ) 50 yıl aradan sonra Ay’a fırlatılan roketin üzerindeki kapsül ( ) Ay çevresinde yapacağı üç haftalık testten sonra Dünya’ya dönecek ( ) Bu parçada yay ayraçla gösterilen yerlere sırasıyla aşağıdakilerin hangisinde verilen noktalama işaretleri ge- tirilmelidir? A) (-) (-) (:) (,) (.) B) (“) (”) (.) (,) (.) C) (,) (,) (.) (;) (!) D) (“) (”) (.) (;) (...)",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "ayraçla gösterilen yerlere sırasıyla uygun noktalama işaretlerini getirme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p28|q63",
@@ -1664,13 +1990,18 @@
     41.1,
     397.1
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Dil Bilgisi: Cümlenin Ögeleri",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "63. Cümlede iş, oluş, hareket, durum bildiren; haber veren ögeye yüklem denir. Yüklem, cümlenin temel ögelerindendir. Bu açıklamadan hareketle, (I) UNESCO Dünya Kültür Mirası Listesi’nde yer alan Divriği Ulu Camii’ndeki binlerce motif, matematikle sanatı bir arada sunuyor. (II) Anadolu mimarisinin en seçkin örneklerinden olan bu tarihî yapı, taş bezemeleriyle öne çıkıyor. (III) Süsleme biçimlerinin uyumuyla özgün bir niteliğe sahip olan eser, ziyaretçilerini kendisine hayran bırakıyor. (IV) Matematik ve sanatta, bir bütünün parçaları arasındaki uyum açısından en mükemmel boyutları ortaya koyan",
+   "text": "63. Cümlede iş, oluş, hareket, durum bildiren; haber veren ögeye yüklem denir. Yüklem, cümlenin temel ögelerindendir. Bu açıklamadan hareketle, (I) UNESCO Dünya Kültür Mirası Listesi’nde yer alan Divriği Ulu Camii’ndeki binlerce motif, matematikle sanatı bir arada sunuyor. (II) Anadolu mimarisinin en seçkin örneklerinden olan bu tarihî yapı, taş bezemeleriyle öne çıkıyor. (III) Süsleme biçimlerinin uyumuyla özgün bir niteliğe sahip olan eser, ziyaretçilerini kendisine hayran bırakıyor. (IV) Matematik ve sanatta, bir bütünün parçaları arasındaki uyum açısından en mükemmel boyutları ortaya koyan “altın oran” eserin tamamında göze çarpıyor. metninde numaralanmış cümlelerin hangisinde yüklem yanlış gösterilmiştir? A) I B) II C) III D) IV",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "numaralı cümlelerden yüklemin yanlış gösterildiğini bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p29|q64",
@@ -1688,13 +2019,18 @@
     41.1,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Görsel Okuma: Görsel-Metin İlişkisi",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "64. Dünyada Bilinen Kuzey Atlas Okyanusu En Büyük Tek Parça 1 M Gök Taşı: Hint E Okyanusu T R Güney Namibya E Atlas Hoba Gök Taşı Okyanusu 3 METRE Gök Taşının Yapısındaki 60 ton ağırlığındaki gök taşının, Namibya'ya 80 bin yıl önce düştüğü tahmin ediliyor. Bazı Maddeler Namibya’nın kuzeyinde yer alan Grootfontein kasabası DEMİR yakınlarındaki Hoba, dünyaya %80 1920 yılında bir tarlada tesadüfen bulundu. düşmüş gök cisimleri arasında en iyi korunmuş olanlardan NİKEL %16 birine ev sahipliği yapıyor. Bileşenlerinden ötürü her zaman aynı KOBALT %0,76 sıcaklığı muhafaza ediyor. Bu bilgilendirici gö",
+   "text": "64. Dünyada Bilinen Kuzey Atlas Okyanusu En Büyük Tek Parça 1 M Gök Taşı: Hint E Okyanusu T R Güney Namibya E Atlas Hoba Gök Taşı Okyanusu 3 METRE Gök Taşının Yapısındaki 60 ton ağırlığındaki gök taşının, Namibya'ya 80 bin yıl önce düştüğü tahmin ediliyor. Bazı Maddeler Namibya’nın kuzeyinde yer alan Grootfontein kasabası DEMİR yakınlarındaki Hoba, dünyaya %80 1920 yılında bir tarlada tesadüfen bulundu. düşmüş gök cisimleri arasında en iyi korunmuş olanlardan NİKEL %16 birine ev sahipliği yapıyor. Bileşenlerinden ötürü her zaman aynı KOBALT %0,76 sıcaklığı muhafaza ediyor. Bu bilgilendirici görselde sözü edilen gök taşı ile ilgili aşağıdakilerden hangisi söylenebilir? A) Keşfedilmesinde bilinçli bir çaba söz konusu değildir. B) Düştüğü bölgenin ikliminden dolayı zarar görmemiştir. C) Bulunduğu yere başka bir ülkeden getirilmiştir. D) Dünyada keşfedilen ilk gök taşıdır.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "bilgilendirici görseldeki gök taşı bilgilerinden söylenebilecek yargıyı bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p29|q65",
@@ -1712,13 +2048,18 @@
     41.1,
     493.6
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Paragraf: Metinden Çıkarılabilecek/Çıkarılamayacak Yargı",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "65. Yapay zekâ uygulamaları, hayatın her alanında kullanılmaya başlandı. Bu uygulamaların birinde, merak ettiğiniz bir konuyla ilgili bilgi istediğinizde yapay zekâ size yazılı cevaplar veriyor. Yapay zekânın bu özelliğinden tam olarak fayda- lanabilmek için soruların veya istenen bilgilerin sınırlarının belirginleştirilmesi gerekiyor. Örneğin “Bugün hava nasıl?” sorusu yerine “Bu sabah Ankara’da hava nasıl?” sorusunu sorduğunuzda daha net bir yanıt alabilirsiniz. Yapay zekâ, mecazlı ifadeleri de net bir şekilde algılayamıyor. Bu nedenle “Yahya Kemal Beyatlı kaç yılında hayata gözlerini yum- d",
+   "text": "65. Yapay zekâ uygulamaları, hayatın her alanında kullanılmaya başlandı. Bu uygulamaların birinde, merak ettiğiniz bir konuyla ilgili bilgi istediğinizde yapay zekâ size yazılı cevaplar veriyor. Yapay zekânın bu özelliğinden tam olarak fayda- lanabilmek için soruların veya istenen bilgilerin sınırlarının belirginleştirilmesi gerekiyor. Örneğin “Bugün hava nasıl?” sorusu yerine “Bu sabah Ankara’da hava nasıl?” sorusunu sorduğunuzda daha net bir yanıt alabilirsiniz. Yapay zekâ, mecazlı ifadeleri de net bir şekilde algılayamıyor. Bu nedenle “Yahya Kemal Beyatlı kaç yılında hayata gözlerini yum- du?” yerine “Yahya Kemal Beyatlı kaç yılında öldü?” sorusunu sormanız yapay zekânın size daha net cevap vermesini sağlayacaktır. Ayrıca yapay zekâ, kabalıktan da hoşlanmıyor; sorularınızı veya istediğiniz bilgileri emredici bir üslupla ifade ettiğinizde size beklediğiniz şekilde kesin bilgiler veremiyor. Bu parçaya göre yapay zekânın aşağıdakilerden hangisine doğru bilgi vermesi beklenir? A) Osmanlı Devleti’nde “Muhteşem” lakabıyla tanınan padişah kimdir? B) Türk edebiyatından okuyucunun yüreğine işleyen bir roman önerir misin? C) Bana İstanbul’da yöresel yemekleriyle ünlü bir lokanta ismi ver hemen! D) A Millî Takımımızın rakiplerinin kimler olduğunu öğrenmek istiyorum.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "parçadaki üç ölçüte göre yapay zekânın doğru yanıtlayacağı soruyu seçme",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p30|q66",
@@ -1736,13 +2077,18 @@
     41.1,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Paragraf: Düşünceyi Geliştirme Yolları",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "66. Son zamanlarda geliştirilen yapay zekâ modelleri, görüntüleri tanımak ve konuşmak da dâhil olmak üzere etkileyici birçok başarıya sahip. Ancak yapay zekânın, insan benzeri davranışlar sergileme konusundaki başarısı tam anlamıyla insanlar gibi düşünebileceğini göstermiyor. İnsanların dünyayı nasıl algıladığını inceleyen araştırmacılar, yapay zekâ sistemlerinin düşünme ve öğrenme biçiminin insanınkinden temel olarak farklı olduğunu vurguluyor. Gerçek şu ki yapay zekânın insan gibi düşünebilmesi için üzerinde uzun süre çalışılması gerekiyor. Bu parçanın anlatımıyla ilgili, I. Örneklendirmeye ",
+   "text": "66. Son zamanlarda geliştirilen yapay zekâ modelleri, görüntüleri tanımak ve konuşmak da dâhil olmak üzere etkileyici birçok başarıya sahip. Ancak yapay zekânın, insan benzeri davranışlar sergileme konusundaki başarısı tam anlamıyla insanlar gibi düşünebileceğini göstermiyor. İnsanların dünyayı nasıl algıladığını inceleyen araştırmacılar, yapay zekâ sistemlerinin düşünme ve öğrenme biçiminin insanınkinden temel olarak farklı olduğunu vurguluyor. Gerçek şu ki yapay zekânın insan gibi düşünebilmesi için üzerinde uzun süre çalışılması gerekiyor. Bu parçanın anlatımıyla ilgili, I. Örneklendirmeye yer verilmiştir. II. Karşılaştırmadan yararlanılmıştır. III. Tanımlama yapılmıştır. yargılarından hangileri doğrudur? A) Yalnız II B) I ve II C) I ve III D) II ve III",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "parçanın anlatımında kullanılan düşünceyi geliştirme yollarını öncüllerden seçme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p30|q67",
@@ -1760,13 +2106,17 @@
     41.1,
     278.8
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Sözcükte Anlam: Deyimler ve Atasözleri",
    "level": "LGS",
    "rank": 3,
    "osym": "",
    "text": "67. Geçen gün, eski usul sulama sistemiyle çiftçilik yapan bir dostumla sohbet ettim. Damla sulama sisteminin verimliliği artıracağını, su israfını da önleyeceğini söyledim. Uzun uzun anlattım, onu ikna etmeye çalıştım. Ne kadar konuşsam da dinletemedim. Bu metindeki çiftçinin tutumunu aşağıdaki deyimlerden hangisi karşılar? A) Ağzını bıçak açmamak B) Kılı kırk yarmak C) Bin dereden su getirmek D) Ayak diremek",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "metindeki çiftçinin direnen tutumunu karşılayan deyimi seçme",
+   "topics2": [],
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p31|q68",
@@ -1784,13 +2134,20 @@
     41.1,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Görsel Okuma: Görsel-Metin İlişkisi",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "68. Bir öğretmen, öğrencilerinden aşağıda verilen ölçütlere göre bir paragraf yazmalarını istemiştir. • Konuyu doğrudan yansıtan bir başlık olmalıdır. • Konu merak uyandıracak biçimde ele alınmalıdır. • Konuyla ilişkili bir görsel kullanılmalıdır. • Metinde konu, başlık ve görsel uyumuna dikkat edilmelidir. Buna göre aşağıdakilerden hangisi öğretmenin istediği nitelikte değildir? A) Elektrik Üreten Bitkiler Çok yakın bir gelecekte evlerimizin çatıları kiremit yerine yeşil bitkilerle kaplana- cak. Çatıların elektrik üretmek amacıyla tasarlanmış olduğunu hayal edebiliyor musunuz? Aslında hayal d",
+   "text": "68. Bir öğretmen, öğrencilerinden aşağıda verilen ölçütlere göre bir paragraf yazmalarını istemiştir. • Konuyu doğrudan yansıtan bir başlık olmalıdır. • Konu merak uyandıracak biçimde ele alınmalıdır. • Konuyla ilişkili bir görsel kullanılmalıdır. • Metinde konu, başlık ve görsel uyumuna dikkat edilmelidir. Buna göre aşağıdakilerden hangisi öğretmenin istediği nitelikte değildir? A) Elektrik Üreten Bitkiler Çok yakın bir gelecekte evlerimizin çatıları kiremit yerine yeşil bitkilerle kaplana- cak. Çatıların elektrik üretmek amacıyla tasarlanmış olduğunu hayal edebiliyor musunuz? Aslında hayal değil gerçek. Bilim insanları, klorofillerdeki fotosentez proteinlerini kullanarak güneş ışığını elektrik akımına dönüştürmeyi başardı. B) Bitkiler de Hisseder Bitkiler çevrelerinde olup bitenin ne kadarının farkında? Acaba çalılar birisinin kendilerine değip geçtiğini biliyor mu? Peki ya çimler, üzerlerine basıldığının farkında mı? Bitkilerin bizimkilere benzeyen duyu organları olmasa da onlar yine de hisseder ve çevrelerinde olup bitenleri algılar. C) Mühendislere İlham Veren Kozalak İlkbahar ve yaz aylarında yere düşen kozalaklar hepinizin dikkatini çekmiştir. Peki kozalakların nemli ortamda kapandığını, kuru ortamda ise açıldığını biliyor muydu- nuz? Bu durum mühendislerin de dikkatini çekmiştir. Mühendisler kozalağın bu yapısını taklit ederek yeni malzemeler geliştirmeye çalışmışlardır. D) Bal Arılarından Gelen Sağlık: Propolis Propolisin başka adlarının da olduğunu biliyor muydunuz? Belki ilk kez duydunuz ama halk arasında eğir mumu, arı mumu, kirebolu, laden gibi adlarla biliniyor. Propolis terimi bize bitkilerle bal arılarının müthiş bir uyumla ürettiği bir ürünü anlatıyor. Bal arıları propolisi, bitkilerin kendilerini korumak için salgıladığı reçi- nemsi maddeden üretiyor.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: başlık, konu ve görsel ölçütlerine uymayan paragrafı bulma",
+   "topics2": [
+    "Paragraf: Başlık"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p32|q69",
@@ -1808,13 +2165,18 @@
     41.1,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Dil Bilgisi: Fiilde Çatı",
    "level": "LGS",
    "rank": 3,
    "osym": "",
    "text": "69. I. Güneş, ömrünün sonunda bir kara deliğe dönüşecek. II. Alçalan hava; bulut ve yağmur oluşumunu engeller. III. Kalpten çıkan kan, oksijeni bütün dokulara taşır. IV. Rüzgâr, türbinin kanatlarını hareket ettirerek mekanik enerjiyi elektrik enerjisine çevirir. Numaralanmış cümlelerin hangisinde fiil, nesnesine göre farklı çatıdadır? A) I B) II C) III D) IV",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "nesnesine göre farklı çatıda olan yüklemli cümleyi bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p32|q70",
@@ -1832,13 +2194,20 @@
     41.1,
     229.1
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Sözel Mantık: Sözel Mantık ve Muhakeme",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "70. Gökhan Öğretmen öğrencilerine birim karelerden oluşan bir çizim alanı vermiştir. Öğrencilerin bu çizim alanında birim kareleri oluşturan dikey çizgileri rakamlarla, yatay çizgileri ise harflerle adlandırmalarını istemiştir. Daha sonra Gökhan Öğretmen bu çizgilerin kesişim noktalarını öğrencilerin çizgilere verdikleri adlarla tanımlayabileceklerini söylemiştir. Örneğin E çizgisiyle 5 çizgisinin kesiştiği nokta E5 noktasıdır. Verilen kesişim noktaları arasında düz çizgi ( ) varsa kesişim noktalarını düz, kesik çizgi ( ) varsa kesik çizgiyle birleştirmelerini söylemiştir. Buna göre Gökhan Öğr",
+   "text": "70. Gökhan Öğretmen öğrencilerine birim karelerden oluşan bir çizim alanı vermiştir. Öğrencilerin bu çizim alanında birim kareleri oluşturan dikey çizgileri rakamlarla, yatay çizgileri ise harflerle adlandırmalarını istemiştir. Daha sonra Gökhan Öğretmen bu çizgilerin kesişim noktalarını öğrencilerin çizgilere verdikleri adlarla tanımlayabileceklerini söylemiştir. Örneğin E çizgisiyle 5 çizgisinin kesiştiği nokta E5 noktasıdır. Verilen kesişim noktaları arasında düz çizgi ( ) varsa kesişim noktalarını düz, kesik çizgi ( ) varsa kesik çizgiyle birleştirmelerini söylemiştir. Buna göre Gökhan Öğretmen C3 D4 C5 B4 A3 B2 C1 D2 şeklinde kesişim noktaları ve birleştirme çizgileri tanımladığında ortaya çıkan çizim alanı ve şekil aşağıdakilerden hangisidir? A) 6 B) F 5 E 4 D 3 C 2 B 1 A A B C D E F 1 2 3 4 5 6 C) F D) 6 E 5 D 4 C 3 B 2 A 1 1 2 3 4 5 6 A B C D E F",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "kesişim noktası ve çizgi kurallarına göre oluşan şekli seçme",
+   "topics2": [
+    "Görsel Okuma: Görsel-Metin İlişkisi"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p33|q71",
@@ -1856,13 +2225,17 @@
     41.1,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Sözcükte Anlam: Bağlamdan Anlam Çıkarma",
    "level": "LGS",
    "rank": 3,
    "osym": "",
    "text": "71. Deneyap Atölyeleri’nin temel amacı, ülkemizin kalkınması için olmazsa olmaz görülen Millî Teknoloji Hamlesi’nin itici gücünü oluşturarak teknoloji üretme yetkinliği yüksek, genç bireyler yetiştirmektir. Altı çizili sözcüğün bu cümlede kazandığı anlam aşağıdakilerden hangisidir? A) Vaktinde hazır olmasını sağlamak B) Eğitim, öğretim vermek C) Besleyip büyütmek D) Tamamlayıp bitirmek",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "altı çizili sözcüğün cümlede kazandığı anlamı bulma",
+   "topics2": [],
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p33|q72",
@@ -1880,13 +2253,18 @@
     41.1,
     252.3
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Cümlede Anlam: Örtülü Anlam ve Çıkarım",
    "level": "LGS",
    "rank": 3,
    "osym": "",
    "text": "72. 19. yüzyılın sonlarında ince, esnek bir tahta olan kontrplaktan üretilen yapbozlar yüksek maliyeti nedeniyle ilgi görme- diğinden 20. yüzyılın başlarında mukavva yapbozlar üretilmiştir. Bu cümleden aşağıdaki yargıların hangisine kesin olarak ulaşılır? A) Yapbozlar ilk kez 19. yüzyıl sonlarında üretilmiştir. B) Mukavvadan yapılan yapbozlar kontrplaktan yapılanlara göre kalitelidir. C) Mukavva yapbozların maliyeti kontrplaktan yapılan yapbozlardan düşüktür. D) Kontrplak yapbozlar 20. yüzyılda üretilmemiştir.",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "cümleden kesin olarak ulaşılabilen örtülü yargıyı bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p33|q73",
@@ -1904,13 +2282,18 @@
     41.0,
     450.2
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Paragraf: Metinden Çıkarılabilecek/Çıkarılamayacak Yargı",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "73. Sanal ortamda ağ sayfası oluşturan, sosyal paylaşım gruplarında arkadaş topluluğu kuran kişiler doğruluğuna bakma- dan yüzlerce, binlerce sayfayı, fotoğrafı, resmi, görüntüyü kendi sayfalarına olduğu gibi anında aktarmaktadır. Günlük “blog (kişisel sayfa)” yazarlarının bir bölümü de aynı yolu izliyor. Bunlara bir de kişiler, tarihî olaylar, ülkeler, inançlar ve benzeri daha pek çok konuda yanlış bilgileri sanal ortama bilerek, isteyerek aktaranları eklediğimizde sanal ortam ne yazık ki gittikçe bilgi çöplüğüne dönüşüyor. Bu metne göre “sanal ortam” la ilgili aşağıdakilerden hangisi söylene",
+   "text": "73. Sanal ortamda ağ sayfası oluşturan, sosyal paylaşım gruplarında arkadaş topluluğu kuran kişiler doğruluğuna bakma- dan yüzlerce, binlerce sayfayı, fotoğrafı, resmi, görüntüyü kendi sayfalarına olduğu gibi anında aktarmaktadır. Günlük “blog (kişisel sayfa)” yazarlarının bir bölümü de aynı yolu izliyor. Bunlara bir de kişiler, tarihî olaylar, ülkeler, inançlar ve benzeri daha pek çok konuda yanlış bilgileri sanal ortama bilerek, isteyerek aktaranları eklediğimizde sanal ortam ne yazık ki gittikçe bilgi çöplüğüne dönüşüyor. Bu metne göre “sanal ortam” la ilgili aşağıdakilerden hangisi söylenemez? A) Zamanla bilgi kirliliği meydana gelmektedir. B) Bilgilerin kolay ve hızlı bir şekilde paylaşılmasını sağlamaktadır. C) Sosyal paylaşım sitelerinde bazı bilgiler gizli kalmaktadır. D) Bazen bilinçli olarak kişisel sayfalarda yanlış bilgiler yayımlanmaktadır.",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: sanal ortamla ilgili metne göre söylenemeyeni bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_meb_kitap_t3|p34|q74",
@@ -1928,13 +2311,18 @@
     41.1,
     54.4
    ],
-   "topic": "3. Tema: Bilim ve Teknoloji",
+   "topic": "Görsel Okuma: Grafik ve Tablo Okuma",
    "level": "LGS",
    "rank": 3,
    "osym": "",
-   "text": "74. Bir ülkede; sadece internet bankacılığı kullanan, sadece mobil bankacılık kullanan ve hem internet bankacılığı hem de mobil bankacılık kullanan müşterilerin 2022, 2023, 2024 yıllarındaki yüzdeleri aşağıdaki grafiklerde gösterilmiştir. Hem İnternet Bankacılığı Sadece Mobil Bankacılık Sadece İnternet Bankacılığı Hem de Mobil Bankacılık Kullanan Müşteriler Kullanan Müşteriler Kullanan Müşteriler % % % 60 60 60 60 50 50 50 50 40 40 40 40 30 30 30 30 30 25 25 25 20 20 20 15 10 10 10 Yıl Yıl Yıl 2022 2023 2024 2022 2023 2024 2022 2023 2024 Uyarı: Grafiklerde bulunan herhangi bir yıldaki toplam m",
+   "text": "74. Bir ülkede; sadece internet bankacılığı kullanan, sadece mobil bankacılık kullanan ve hem internet bankacılığı hem de mobil bankacılık kullanan müşterilerin 2022, 2023, 2024 yıllarındaki yüzdeleri aşağıdaki grafiklerde gösterilmiştir. Hem İnternet Bankacılığı Sadece Mobil Bankacılık Sadece İnternet Bankacılığı Hem de Mobil Bankacılık Kullanan Müşteriler Kullanan Müşteriler Kullanan Müşteriler % % % 60 60 60 60 50 50 50 50 40 40 40 40 30 30 30 30 30 25 25 25 20 20 20 15 10 10 10 Yıl Yıl Yıl 2022 2023 2024 2022 2023 2024 2022 2023 2024 Uyarı: Grafiklerde bulunan herhangi bir yıldaki toplam müşteri sayısı; o yıldaki sadece internet bankacılığı, sadece mobil bankacılık ve hem internet bankacılığı hem de mobil bankacılık kullanan müşteri sayısının toplamından oluşmaktadır. Bu bilgilere göre, aşağıdakilerden hangisi kesinlikle söylenebilir? A) 2022 yılında sadece internet bankacılığı kullanan müşteri sayısı, 2024 yılında sadece internet bankacılığı kullanan müşteri sayısından fazladır. B) 2023 yılında, sadece internet bankacılığı kullanan müşteri sayısı ile hem internet bankacılığı hem de mobil banka- cılık kullanan müşteri sayısı aynıdır. C) 2023 yılında sadece mobil bankacılık kullanan müşteri sayısı, 2022 yılında sadece internet bankacılığı kullanan müşteri sayısından fazladır. D) 2023 yılı ile 2024 yılında hem internet bankacılığı hem de mobil bankacılık kullanan müşteri sayısı aynıdır.",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "yüzde grafiklerinden kesinlikle söylenebilecek sayı karşılaştırmasını bulma",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   }
  ],
  "answers_filled": true

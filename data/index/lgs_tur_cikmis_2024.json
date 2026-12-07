@@ -34,13 +34,18 @@
     46.5,
     57.1
    ],
-   "topic": "",
+   "topic": "Sözcükte Anlam: Gerçek, Mecaz ve Terim Anlam",
    "level": "LGS",
    "rank": 3,
    "osym": "2024 LGS",
    "text": "1. • Tamirci, benim arabamı tamir etmeyi bırakıp yeni gelen müşteriyle ilgilendi. • Bırak, insanlar nasıl düşünüyorsa öyle yaşasın. • Evindeki tadilat bitene kadar antika eşyalarını komşusuna bıraktı. • Kalfasının artık işinin ehli olduğuna karar veren usta, elindeki işi ona bıraktı. “Bırakmak” sözcüğü bu cümlelerde aşağıdaki anlamlarından hangisiyle kullanılmamıştır? A) Bir işi başka bir zamana ertelemek B) Bakılmak, korunmak için vermek C) Bir iş için birini görevlendirmek D) Birinin bir şey yapmasına engel olmamak",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: bırakmak sözcüğünün cümlelerde kullanılmadığı anlamını bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2024|p2|q2",
@@ -58,13 +63,18 @@
     51.0,
     338.6
    ],
-   "topic": "",
+   "topic": "Sözcükte Anlam: Deyimler ve Atasözleri",
    "level": "LGS",
    "rank": 3,
    "osym": "2024 LGS",
-   "text": "2. Aşağıdaki metinlerin hangisinde, yay ayraç içinde verilen deyimle ilişkilendirilebilir bir durum vardır? A) Trabzon’dan yola çıktım. Gurbet değildi beni asıl yoran, arkamda bıraktıklarımdı. Çok zordu onlardan ayrılmak. Bedenim oradan ayrılıyor fakat yüreğim orada kalıyordu. (ayağına bağ olmak) B) Yıl 1971, mevsim sonbahar. Sonbaharın sarı yaprakları savrulurken rüzgârla, otobüsümüz terminalden çıktı. Kırşehir’den, Almanya’ya gitmek için ayrıldım. Bir meçhule doğru yol alıyorum şimdi. (elinden bir şey gelmemek) C) Kütahya’dan yola çıktı aracımız. Zorlu bir yolculuk olacağı şimdiden belli. Yo",
+   "text": "2. Aşağıdaki metinlerin hangisinde, yay ayraç içinde verilen deyimle ilişkilendirilebilir bir durum vardır? A) Trabzon’dan yola çıktım. Gurbet değildi beni asıl yoran, arkamda bıraktıklarımdı. Çok zordu onlardan ayrılmak. Bedenim oradan ayrılıyor fakat yüreğim orada kalıyordu. (ayağına bağ olmak) B) Yıl 1971, mevsim sonbahar. Sonbaharın sarı yaprakları savrulurken rüzgârla, otobüsümüz terminalden çıktı. Kırşehir’den, Almanya’ya gitmek için ayrıldım. Bir meçhule doğru yol alıyorum şimdi. (elinden bir şey gelmemek) C) Kütahya’dan yola çıktı aracımız. Zorlu bir yolculuk olacağı şimdiden belli. Yolculukta ne çıkar insanın karşısına bilinmez. Ne çıkarsa çıksın, sonuna kadar gitmek için düştük yollara. (göze almak) D) Sirkeci Garı’ndayım. Tren gitmek için hevesliymiş gibi heyecanlı ve acı acı çalıyor düdüğünü. İnsanlar toplanmış, gözler yaşlı. Son kucaklaşmalar, son vedalar... Ayrılık acısı düşmüş yüreklere. (burnunda tütmek)",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "ayraçtaki deyimle ilişkilendirilebilen durumu anlatan metni bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2024|p2|q3",
@@ -82,13 +92,18 @@
     46.3,
     622.8
    ],
-   "topic": "",
+   "topic": "Cümlede Anlam: Neden-Sonuç, Amaç-Sonuç, Koşul",
    "level": "LGS",
    "rank": 3,
    "osym": "2024 LGS",
    "text": "3. (I) Doğduğumuz andan itibaren çevremizden duyduğumuz, okuyarak öğrendiğimiz tüm sözcükler bizim servetimiz- dir. (II) Bu servet, düşüncelerimizin gelişmesini ve hayatımızı nitelikli bir şekilde sürdürmemizi sağladığından en değerli varlığımızdır. (III) Doğru kararlar alabilmek, gerçeğe ulaşma yolunda sorulacak sorulara işe yarar cevaplar verebilmek için bu birikime ihtiyaç vardır. (IV) Yani ne kadar sözcüğünüz varsa o kadar geniş düşünür ve özgürleşir- siniz. Bu parçadaki numaralanmış cümlelerin hangisinde koşul anlamı vardır? A) I B) II C) III D) IV",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "numaralı cümlelerden koşul anlamı taşıyanı bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2024|p3|q4",
@@ -106,13 +121,18 @@
     50.5,
     55.2
    ],
-   "topic": "",
+   "topic": "Dil Bilgisi: Anlatım Bozuklukları",
    "level": "LGS",
    "rank": 3,
    "osym": "2024 LGS",
    "text": "4. Aşağıdaki cümlelerin hangisinde anlatım bozuk- luğu yoktur? A) Sözlerini ya duymazdan geleceksin ya da gülüp geçeceksin. B) O kadar çok emek harcadım bu taşlı tarlaya, yine de verim alamadım. C) Azimli insanların umutları asla tükenmez, daima artar. D) Her sabah deniz kenarına iner ve birkaç saat yürüyüş yapardım.",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: anlatım bozukluğu olmayan cümleyi bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2024|p3|q5",
@@ -130,13 +150,18 @@
     44.3,
     312.7
    ],
-   "topic": "",
+   "topic": "Cümlede Anlam: Cümle Yorumlama",
    "level": "LGS",
    "rank": 3,
    "osym": "2024 LGS",
-   "text": "5. I. Döngüsel ekonomi modeli, kullanılmış malzeme- lerin dönüştürülmesini içeriyor. II. Döngüsel ekonomi modeli Anadolu topraklarında yüzyıllardır bir yaşam kültürü olarak uygulanıyor. III. Birleşmiş Milletler, döngüsel ekonomi modelini kalkınma planına dâhil etmiştir. Bu cümlelerin anlamca doğru bir biçimde birleş- tirilmiş hâli aşağıdakilerden hangisidir? A) Birleşmiş Milletlerin, kalkınma planına dâhil ettiği, kullanılmış malzemelerin dönüştürülmesini içeren döngüsel ekonomi modeli, Anadolu topraklarında yüzyıllardır bir yaşam kültürü olarak uygulanıyor. B) Anadolu topraklarında yüzyıllard",
+   "text": "5. I. Döngüsel ekonomi modeli, kullanılmış malzeme- lerin dönüştürülmesini içeriyor. II. Döngüsel ekonomi modeli Anadolu topraklarında yüzyıllardır bir yaşam kültürü olarak uygulanıyor. III. Birleşmiş Milletler, döngüsel ekonomi modelini kalkınma planına dâhil etmiştir. Bu cümlelerin anlamca doğru bir biçimde birleş- tirilmiş hâli aşağıdakilerden hangisidir? A) Birleşmiş Milletlerin, kalkınma planına dâhil ettiği, kullanılmış malzemelerin dönüştürülmesini içeren döngüsel ekonomi modeli, Anadolu topraklarında yüzyıllardır bir yaşam kültürü olarak uygulanıyor. B) Anadolu topraklarında yüzyıllardır kullanılmış malzemelerin dönüştürülmesini bir yaşam kültürü olarak içeren döngüsel ekonomi modelini, Birleş- miş Milletler, kalkınma planına dâhil etmiştir. C) Birleşmiş Milletlerin, kalkınma planına dâhil ettiği, Anadolu topraklarında kullanılmış malzemelerin dönüştürülmesini içeren döngüsel ekonomi mo- deli, yüzyıllardır bir yaşam kültürü olarak uygula- nıyor. D) Anadolu topraklarında yüzyıllardır bir yaşam kül- türü olarak uygulandığından Birleşmiş Milletlerin kalkınma planına dâhil edilen döngüsel ekonomi modeli, kullanılmış malzemelerin dönüştürülme- sini içeriyor.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "üç cümlenin anlamca doğru birleştirilmiş hâlini seçme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2024|p3|q6",
@@ -154,13 +179,18 @@
     326.9,
     55.2
    ],
-   "topic": "",
+   "topic": "Cümlede Anlam: Cümle Yorumlama",
    "level": "LGS",
    "rank": 3,
    "osym": "2024 LGS",
    "text": "6. Zaman, içinde birçok fırsatın bulunduğu şey; fırsat ise içinde çok fazla zamanın bulunmadığı şeydir. Aşağıdakilerden hangisi bu cümleye anlamca en yakındır? A) İnsanlar, büyük fırsatlar beklerken yanlarından gelip geçen küçük fırsatları kaçırır. B) Fırsat teknesi size gelmiyorsa siz ona doğru yüzün. C) Eline geçen fırsatları değerlendirebilenler yeni fırsatlar yakalar. D) Fırsat, kapınıza geldiğinde kapıyı iki kez çalar zannetmeyin.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "zaman-fırsat cümlesine anlamca en yakın cümleyi bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2024|p3|q7",
@@ -178,13 +208,18 @@
     326.9,
     350.1
    ],
-   "topic": "",
+   "topic": "Cümlede Anlam: Cümle Yorumlama",
    "level": "LGS",
    "rank": 3,
    "osym": "2024 LGS",
-   "text": "7. Bugün geldiğimiz noktada biz sosyal medyayı değil, sosyal medya bizi kullanıyor; böylece kendi ha- yatına bir başkası kadar yabancı olan “...mış gibi yapanlar topluluğu” hâline dönüştük. Bu cümledeki altı çizili sözle anlatılmak istenene aşağıdaki sosyal medya davranışlarından hangi- si örnek olamaz? A) Kişinin kendi aldığı çiçeklerin, ona hediye olarak geldiğini gösteren fotoğraflar paylaşması B) Kedileri sevmeyen birinin, kedileri severken çek- tirdiği fotoğraflarını paylaşması C) Mutsuz bir ruh hâlindeki kişinin, yaptığı bir etkin- likten keyif aldığında bununla ilgili video paylaş- ması",
+   "text": "7. Bugün geldiğimiz noktada biz sosyal medyayı değil, sosyal medya bizi kullanıyor; böylece kendi ha- yatına bir başkası kadar yabancı olan “...mış gibi yapanlar topluluğu” hâline dönüştük. Bu cümledeki altı çizili sözle anlatılmak istenene aşağıdaki sosyal medya davranışlarından hangi- si örnek olamaz? A) Kişinin kendi aldığı çiçeklerin, ona hediye olarak geldiğini gösteren fotoğraflar paylaşması B) Kedileri sevmeyen birinin, kedileri severken çek- tirdiği fotoğraflarını paylaşması C) Mutsuz bir ruh hâlindeki kişinin, yaptığı bir etkin- likten keyif aldığında bununla ilgili video paylaş- ması D) Özünde bencil olan birinin, yardımlaşmayla ilgili sürekli özlü sözler paylaşması",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: altı çizili söze örnek olamayacak sosyal medya davranışını bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2024|p4|q8",
@@ -202,13 +237,20 @@
     46.3,
     55.5
    ],
-   "topic": "",
+   "topic": "Paragraf: Metinden Çıkarılabilecek/Çıkarılamayacak Yargı",
    "level": "LGS",
    "rank": 3,
    "osym": "2024 LGS",
-   "text": "8. Bir ortaokulda bir öğretmen ilkbahara girerken öğrencilerine birtakım etkinlikleri ödev vermiştir. Verilen ödevdeki bu etkinliklerde, I. Gözlem yapılması gerekmektedir. II. Uygulama yapılacaktır. III. Bir tasarı gerçekleştirilecektir. Aşağıdaki etkinliklerin hangisinde numaralanmış bu şartların tamamı sağlanmıştır? A) Minyatür heykel yapma: Kâğıt hamurundan, herhangi bir nesnenin heykelciğini yapabilirsiniz. Bunun için gazete kâğıdı, su, tutkal ve renkli kâğıtlara ihtiyaç vardır. Gazete kâğıtlarını suyla hamur kıvamına getirip içine tutkal koyduğunuzda hamurunuz hazır demektir. Heykelciğini",
+   "text": "8. Bir ortaokulda bir öğretmen ilkbahara girerken öğrencilerine birtakım etkinlikleri ödev vermiştir. Verilen ödevdeki bu etkinliklerde, I. Gözlem yapılması gerekmektedir. II. Uygulama yapılacaktır. III. Bir tasarı gerçekleştirilecektir. Aşağıdaki etkinliklerin hangisinde numaralanmış bu şartların tamamı sağlanmıştır? A) Minyatür heykel yapma: Kâğıt hamurundan, herhangi bir nesnenin heykelciğini yapabilirsiniz. Bunun için gazete kâğıdı, su, tutkal ve renkli kâğıtlara ihtiyaç vardır. Gazete kâğıtlarını suyla hamur kıvamına getirip içine tutkal koyduğunuzda hamurunuz hazır demektir. Heykelciğiniz bittikten sonra da renkli kâğıtlarla süsleyin. B) Ses haritası çıkarma: Bir yürüyüş rotası hazırlayın ve bunun krokisini bir kâğıda çizin. Bu kâğıttan, fotokopiyle yedi adet çoğaltın. Ardından bu rotada yürüyün ve yol boyunca nerede, hangi sesi (rüzgâr, kuş, böcek vb.) duyu- yorsanız krokiye kaydedin. Bunu yedi gün boyunca tekrarlayıp ses haritasını oluşturun. C) Yaprak boyama: Doğa, eski kültürlere esin ve malzeme kaynağı olmuştur. Eski kültürlerde insanlar kendilerini ifade etmek için doğal malzemeleri bolca kullanırlar. Siz de dökülmüş yaprak toplayıp akrilik boyayla yaprakların üzerine desenler çizerek kendinizi ifade etmeye çalışın. D) Koku belirleme: Koku konusunda hafızanızı geliştirirseniz binlerce kokuyu ayırt edebilirsiniz. Çam, vanilya, yase- min, lavanta, hanımeli gibi... Bir doğa yürüyüşüne çıkarak keşfettiğiniz kokuların bir listesini yapın.",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "gözlem, uygulama ve tasarı şartlarının tamamını sağlayan etkinliği seçme",
+   "topics2": [
+    "Sözel Mantık: Sözel Mantık ve Muhakeme"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2024|p4|q9",
@@ -226,13 +268,18 @@
     46.3,
     419.3
    ],
-   "topic": "",
+   "topic": "Paragraf: Ana Düşünce ve Konu",
    "level": "LGS",
    "rank": 3,
    "osym": "2024 LGS",
    "text": "9. Gönül, kaptan köprüsüne çık... Çayır kokusunu alan bir tay gibi kokla açık denizleri Çevirmesin senin kafanı geri geride kalanlara doğru giden dümen suyunun köpüklü izleri... Bu şiirde anlatılmak istenen aşağıdakilerden hangisidir? A) İnsan, yaşadıklarına takılmadan yaşayacaklarına odaklanmalı. B) Hayat yolculuğunda ne gelecek ne de geçmiş vardır, sadece şimdi vardır. C) Geleceğe umutla yürümek isteyen insanlar hayatı ciddiye almalıdır. D) Mutluluğu yakalayabilmek için, hüzünlü anıları düşünmemek gerekir.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "şiirde anlatılmak istenen ana düşünceyi bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2024|p5|q10",
@@ -250,13 +297,18 @@
     46.3,
     55.5
    ],
-   "topic": "",
+   "topic": "Metin ve Söz Sanatları: Metin Türleri",
    "level": "LGS",
    "rank": 3,
    "osym": "2024 LGS",
-   "text": "10. Kentlerin henüz mahalle kültürünü yitirmediği zamanlarda kedilerle insanlar arasında adı konmamış bir ortak yaşam söz konusuydu. Geleneksel mimarinin vazgeçilmez unsuru olan tek katlı evlerin avluları, çatıları, evlerin arasında kıvrılarak kaybolan Arnavut kaldırımlı sokaklar, birkaç meyve ağacının olduğu bahçeler kedilerin dolaşma alanıydı. Açık sofalar, teraslar ve pencereler de evlere giriş noktalarıydı. Tek katlı evler yerini çok katlı beton yığınlarına bırak- tıkça kedilerle insanların yolu ayrıldı. Bu metnin türüyle ilgili aşağıdakilerden hangisi doğrudur? A) Bir konuyla ilgili tespi",
+   "text": "10. Kentlerin henüz mahalle kültürünü yitirmediği zamanlarda kedilerle insanlar arasında adı konmamış bir ortak yaşam söz konusuydu. Geleneksel mimarinin vazgeçilmez unsuru olan tek katlı evlerin avluları, çatıları, evlerin arasında kıvrılarak kaybolan Arnavut kaldırımlı sokaklar, birkaç meyve ağacının olduğu bahçeler kedilerin dolaşma alanıydı. Açık sofalar, teraslar ve pencereler de evlere giriş noktalarıydı. Tek katlı evler yerini çok katlı beton yığınlarına bırak- tıkça kedilerle insanların yolu ayrıldı. Bu metnin türüyle ilgili aşağıdakilerden hangisi doğrudur? A) Bir konuyla ilgili tespitler bilimsel gerçekliğe uygun olarak anlatılmıştır. B) Anlatılmak istenenler bir olay örgüsü çerçevesinde dile getirilmiştir. C) Düşünceler öznel bir üslupla, kanıtlama amacı güdülmeden açıklanmıştır. D) Geçmişte yaşanan ve toplumda derin izler bırakan bir olay aktarılmıştır.",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "metnin türüyle (deneme) ilgili doğru özelliği belirleme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2024|p5|q11",
@@ -274,13 +326,20 @@
     46.5,
     385.7
    ],
-   "topic": "",
+   "topic": "Paragraf: Düşünceyi Geliştirme Yolları",
    "level": "LGS",
    "rank": 3,
    "osym": "2024 LGS",
-   "text": "11. Genç nesillerin, Yunus Emre Divanı ve Safahat gibi klasiklerimizi okuyup anlayabilmesi için “Dilimizin Zenginlikle- ri” projesi hayata geçirilmiştir. Proje kapsamında, öğrencilere sözlük kullanmayı teşvik edici eserler okutulmuş ve öğrencilerden kendi sözlüklerini oluşturmaları istenmiştir. Öğrenciler; Fuzuli’nin, Yunus Emre’nin, Mehmet Akif’in ve daha birçok büyük şairin kullandığı sözcükleri öğrenerek onların anlam dünyalarının içine girebilme imkânı bulmuş- tur. Bu projeyle öğrenciler sözlük kullanma alışkanlığı da kazanmıştır. Bu parçayla ilgili, I. Nesnel yargılara yer verilmiştir. II",
+   "text": "11. Genç nesillerin, Yunus Emre Divanı ve Safahat gibi klasiklerimizi okuyup anlayabilmesi için “Dilimizin Zenginlikle- ri” projesi hayata geçirilmiştir. Proje kapsamında, öğrencilere sözlük kullanmayı teşvik edici eserler okutulmuş ve öğrencilerden kendi sözlüklerini oluşturmaları istenmiştir. Öğrenciler; Fuzuli’nin, Yunus Emre’nin, Mehmet Akif’in ve daha birçok büyük şairin kullandığı sözcükleri öğrenerek onların anlam dünyalarının içine girebilme imkânı bulmuş- tur. Bu projeyle öğrenciler sözlük kullanma alışkanlığı da kazanmıştır. Bu parçayla ilgili, I. Nesnel yargılara yer verilmiştir. II. Karşılaştırma yapılmıştır. III. Niteleyici sözcükler kullanılmıştır. IV. Tanık göstermeye başvurulmuştur. yargılarından hangileri doğrudur? A) I ve II B) I ve III C) II ve IV D) III ve IV",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "parçayla ilgili nesnellik, karşılaştırma, niteleme, tanık gösterme yargılarını değerlendirme",
+   "topics2": [
+    "Cümlede Anlam: Öznel ve Nesnel Yargı"
+   ],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2024|p6|q12",
@@ -298,13 +357,18 @@
     46.3,
     55.5
    ],
-   "topic": "",
+   "topic": "Paragraf: Paragraf Tamamlama",
    "level": "LGS",
    "rank": 3,
    "osym": "2024 LGS",
-   "text": "12. Bir metinde yer alan bilgi, durum veya olaylar arasında mantıksal tutarlılık bulunmaması anlatım açısından kusur sayılmaktadır. Bu açıklamaya göre, Arkasından vuran ışık, yüz hatlarını seçmemi engelliyordu ama söyleyeceklerini duymama ve anlamama engel olacak bir şey yoktu. Tüm dikkatimi ona vermiştim. - - - -. parçası aşağıdakilerden hangisiyle tamamlanırsa metnin anlatımı kusurlu olur? A) Elini cebinden çıkardı. “Sana mühim bir haberim var, evlat.” dedi. Sesinden, yüzünün asıldığı belli oluyordu B) Bir iki kere öksürdü. Derin derin soludu. “Sana mühim bir haberim var, evlat.” dedi. Oturd",
+   "text": "12. Bir metinde yer alan bilgi, durum veya olaylar arasında mantıksal tutarlılık bulunmaması anlatım açısından kusur sayılmaktadır. Bu açıklamaya göre, Arkasından vuran ışık, yüz hatlarını seçmemi engelliyordu ama söyleyeceklerini duymama ve anlamama engel olacak bir şey yoktu. Tüm dikkatimi ona vermiştim. - - - -. parçası aşağıdakilerden hangisiyle tamamlanırsa metnin anlatımı kusurlu olur? A) Elini cebinden çıkardı. “Sana mühim bir haberim var, evlat.” dedi. Sesinden, yüzünün asıldığı belli oluyordu B) Bir iki kere öksürdü. Derin derin soludu. “Sana mühim bir haberim var, evlat.” dedi. Oturduğu yerde ayağını salla- masından, çok heyecanlı olduğu anlaşılıyordu C) Ceketini çıkardı, katladı, koluna astı. Kravatını, serbest olan eliyle biraz gevşetti. “Sana mühim bir haberim var, evlat.” dedi D) Gözlerinden bir sevinç dalgası geçti, dudağının kenarındaki bir gülümsemeyle “Sana mühim bir haberim var, evlat.” dedi",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: mantıksal tutarsızlık yaratarak anlatımı kusurlu kılan tamamlamayı bulma",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2024|p6|q13",
@@ -322,13 +386,18 @@
     46.3,
     346.4
    ],
-   "topic": "",
+   "topic": "Paragraf: Metinden Çıkarılabilecek/Çıkarılamayacak Yargı",
    "level": "LGS",
    "rank": 3,
    "osym": "2024 LGS",
-   "text": "13. Milleti millet yapan unsurların başında dil gelir. Ana dilini geliştirip zenginleştiremeyen, yabancı dillerin istilalarından koruyamayan milletler ne millî bir kültür oluşturabilir ne de oluşmuş kültürlerini koruyabilirler. Yozlaşma ve yaban- cılaşma dille sınırlı kalmayarak zamanla bütün değerlerin yok olmasına ve millî birliğin, telafisi imkânsız zararlar görmesine sebep olur. Bilim, sanat ve eğitimde kendi dilini ihmal edip kullanmayan ve kendi diline sahip çıkması gerektiğini evlatlarına öğretemeyen bir millet yok olmaya mahkûmdur. Bu metinden aşağıdaki yargıların hangisine ulaşılamaz?",
+   "text": "13. Milleti millet yapan unsurların başında dil gelir. Ana dilini geliştirip zenginleştiremeyen, yabancı dillerin istilalarından koruyamayan milletler ne millî bir kültür oluşturabilir ne de oluşmuş kültürlerini koruyabilirler. Yozlaşma ve yaban- cılaşma dille sınırlı kalmayarak zamanla bütün değerlerin yok olmasına ve millî birliğin, telafisi imkânsız zararlar görmesine sebep olur. Bilim, sanat ve eğitimde kendi dilini ihmal edip kullanmayan ve kendi diline sahip çıkması gerektiğini evlatlarına öğretemeyen bir millet yok olmaya mahkûmdur. Bu metinden aşağıdaki yargıların hangisine ulaşılamaz? A) Milletler dilini koruyabilmek için sanatta, millî kültüre ait unsurları işlemelidir. B) Dilindeki yabancılaşmayı önleyemeyen bir milletin varlığı tehlikeye düşer. C) Varlığını sürdürmek isteyen milletler dil bilincini genç nesillere aktarmalıdır. D) Dil, bir milletin bireyleri arasındaki bağı kuvvetlendiren bir unsurdur.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: dil ile ilgili metinden ulaşılamayacak yargıyı bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2024|p7|q14",
@@ -346,13 +415,18 @@
     46.3,
     55.5
    ],
-   "topic": "",
+   "topic": "Görsel Okuma: Grafik ve Tablo Okuma",
    "level": "LGS",
    "rank": 3,
    "osym": "2024 LGS",
-   "text": "14. Grafiklerde, dünya su kaynaklarının dağılımı gösterilmiştir. Tatlı su %2,5 Yüzey/Diğer tatlı sular %1 Yaşayan canlılar %0,26 Nehirler %0,49 Bataklıklar %2,6 Diğer tuzlu Yer altı sular %1 suları Atmosfer %3 Göller %30 Nemli toprak %3,65 %21 Tuzlu su (Okyanus Donmuş ve deniz) Buzul toprak %96,5 %69 %69 Toplam Küresel Su Tatlı Su Yüzey/Diğer Tatlı Sular Bu grafikler aşağıdaki haber metinlerinden hangisini desteklemez? A) Buzulların bulunduğu bölgelerde sıcaklıklar sürekli arttığından buzulların oranı yıldan yıla düşmektedir. Eriyen buzulların okyanus ve denizlere karışması tatlı su kaynakları",
+   "text": "14. Grafiklerde, dünya su kaynaklarının dağılımı gösterilmiştir. Tatlı su %2,5 Yüzey/Diğer tatlı sular %1 Yaşayan canlılar %0,26 Nehirler %0,49 Bataklıklar %2,6 Diğer tuzlu Yer altı sular %1 suları Atmosfer %3 Göller %30 Nemli toprak %3,65 %21 Tuzlu su (Okyanus Donmuş ve deniz) Buzul toprak %96,5 %69 %69 Toplam Küresel Su Tatlı Su Yüzey/Diğer Tatlı Sular Bu grafikler aşağıdaki haber metinlerinden hangisini desteklemez? A) Buzulların bulunduğu bölgelerde sıcaklıklar sürekli arttığından buzulların oranı yıldan yıla düşmektedir. Eriyen buzulların okyanus ve denizlere karışması tatlı su kaynaklarının her yıl biraz daha azalmasına neden olmaktadır. B) Tatlı su, dünyanın her yerinde sıvı hâlde ve kullanılabilecek durumda değildir. Tatlı suların %69’u buzullarda katı hâlde iken, %30’u yer altı suları, geri kalan kısmı yüzey suları ve diğer tatlı sular olarak bulunur. C) Yeryüzündeki canlılığın en önemli kaynağı olan su, dünyamızda farklı yerlerde ve farklı oranlarda bulunur. Bu suyun büyük bir kısmı okyanus ve denizlerde tuzlu su hâlindedir. Ancak canlılar büyük ölçüde tatlı suya gereksi- nim duyar ve dünyadaki suyun çok az bir miktarı tatlı sudur. D) Tatlı su kaynaklarının çoğunu buzullar, yüzeydeki tatlı suların çoğunu da donmuş topraklar oluşturmaktadır. Za- ten kısıtlı olan tatlı su kaynaklarının bu nedenle daha da kısıtlanmış olması insanlar için büyük bir sorundur.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: su dağılımı grafiklerinin desteklemediği haber metnini bulma",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2024|p8|q15",
@@ -370,13 +444,20 @@
     46.3,
     55.5
    ],
-   "topic": "",
+   "topic": "Görsel Okuma: Grafik ve Tablo Okuma",
    "level": "LGS",
    "rank": 3,
    "osym": "2024 LGS",
-   "text": "15. Tablo 1’de, rüzgâr türlerinin hızına göre küçükten büyüğe doğru sıralaması verilmiştir. Tablo 1 Hafif Rüz- Tatlı Rüz- Orta Rüz- Sert Rüz- Kuvvetli Fırtınamsı Kuvvetli Tam Fırtına gâr gâr gâr gâr Rüzgâr Rüzgâr Fırtına Fırtına Rüzgâr türbinlerinin dönüş hızı, rüzgârın hızına bağlıdır. Dönüş hızı arttıkça birim zamanda üretilen elektrik mikta- rı da artmaktadır. Bir bölgenin elektrik ihtiyacını rüzgâr gücünden karşılamak amacıyla, bölgeye rüzgâr türbinleri kurulmuştur. Bu rüzgâr türbinleri, rüzgârın hızı “tatlı rüzgâr” seviyesinin altındaysa yeterli güç olmadığı için çalışma- maktadır. Bununl",
+   "text": "15. Tablo 1’de, rüzgâr türlerinin hızına göre küçükten büyüğe doğru sıralaması verilmiştir. Tablo 1 Hafif Rüz- Tatlı Rüz- Orta Rüz- Sert Rüz- Kuvvetli Fırtınamsı Kuvvetli Tam Fırtına gâr gâr gâr gâr Rüzgâr Rüzgâr Fırtına Fırtına Rüzgâr türbinlerinin dönüş hızı, rüzgârın hızına bağlıdır. Dönüş hızı arttıkça birim zamanda üretilen elektrik mikta- rı da artmaktadır. Bir bölgenin elektrik ihtiyacını rüzgâr gücünden karşılamak amacıyla, bölgeye rüzgâr türbinleri kurulmuştur. Bu rüzgâr türbinleri, rüzgârın hızı “tatlı rüzgâr” seviyesinin altındaysa yeterli güç olmadığı için çalışma- maktadır. Bununla birlikte rüzgârın hızı “fırtına” düzeyine ulaştığı andan itibaren sistem, kendisini korumaya alarak frenleri devreye sokar ve birim zamanda üretilen elektrik miktarını “fırtınamsı rüzgâr” seviyesine sabitler. Eğer rüzgârın hızı “kuvvetli fırtına” düzeyinin üzerine çıkarsa rüzgâr türbini kendini kapatır ve elektrik üretmez. Tablo 2’de rüzgâr türbinlerinin olduğu bu bölgede, bir günün belli saat aralıklarında esen rüzgâr türleri verilmiştir. Tablo 2 Saat Aralıkları 11.00-11.30 12.00-12.30 13.00-13.30 14.00-14.30 15.00-15.30 16.00-16.30 17.00-17.30 Rüzgâr Hafif Tam Kuvvetli Orta Fırtınamsı Fırtına Fırtına Türleri Rüzgâr Fırtına Rüzgâr Rüzgâr Rüzgâr Verilenlere göre rüzgâr türbinlerinin Tablo 2’deki saat aralıklarında birim zamanda ürettikleri elektrik miktarı- nı gösteren grafik aşağıdakilerden hangisi olabilir? A) B) Elektrik Üretimi (kWh) Elektrik Üretimi (kWh) 6 6 5 5 4 4 3 3 2 2 1 1 Saat Saat 0 0 11.00-11.30 12.00-12.30 13.00-13.30 14.00-14.30 15.00-15.30 16.00-16.30 17.00-17.30 11.00-11.30 12.00-12.30 13.00-13.30 14.00-14.30 15.00-15.30 16.00-16.30 17.00-17.30 Aralıkları Aralıkları C) D) Elektrik Üretimi (kWh) Elektrik Üretimi (kWh) 6 6 5 5 4 4 3 3 2 2 1 1 Saat Saat 0 0 Aralıkları Aralıkları",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "rüzgâr türbini koşullarını tabloya uygulayıp doğru üretim grafiğini seçme",
+   "topics2": [
+    "Sözel Mantık: Sözel Mantık ve Muhakeme"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2024|p9|q16",
@@ -394,13 +475,20 @@
     46.3,
     55.5
    ],
-   "topic": "",
+   "topic": "Görsel Okuma: Görsel-Metin İlişkisi",
    "level": "LGS",
    "rank": 3,
    "osym": "2024 LGS",
-   "text": "16. Yan flütte bazı notaları çalmak için sağ ve sol elin işaret, orta ve yüzük parmakları kullanılmaktadır. Çalınmak iste- nen notaya göre bu parmaklarla yan flüt üzerindeki kapaklara basılmaktadır. Eğer bir notayı çalmak için birden fazla kapağa basılması gerekiyorsa bunlara aynı anda basılmalıdır. Görselde hangi kapağa, hangi parmakla basılacağı gösterilmiştir. 1. parmak 3. parmak (İşaret parmağı) (Yüzük parmağı) 2. parmak 2. parmak (Orta parmak) (Orta parmak) 1. parmak 3. parmak (İşaret parmağı) (Yüzük parmağı) Sol el Sağ el Aşağıdaki tabloda, bazı notaları çalarken yan flütteki kapaklara b",
+   "text": "16. Yan flütte bazı notaları çalmak için sağ ve sol elin işaret, orta ve yüzük parmakları kullanılmaktadır. Çalınmak iste- nen notaya göre bu parmaklarla yan flüt üzerindeki kapaklara basılmaktadır. Eğer bir notayı çalmak için birden fazla kapağa basılması gerekiyorsa bunlara aynı anda basılmalıdır. Görselde hangi kapağa, hangi parmakla basılacağı gösterilmiştir. 1. parmak 3. parmak (İşaret parmağı) (Yüzük parmağı) 2. parmak 2. parmak (Orta parmak) (Orta parmak) 1. parmak 3. parmak (İşaret parmağı) (Yüzük parmağı) Sol el Sağ el Aşağıdaki tabloda, bazı notaları çalarken yan flütteki kapaklara basmak için kullanılan el ve parmaklar belirtilmiştir. Notalar Kullanılan El ve Parmaklar Do Sol el 1. parmak Re Sol el 2 ve 3. parmak Mi Sol el 1 ve 2. parmak, sağ el 1 ve 2. parmak Fa Sol el 1 ve 3. parmak, sağ el 1. parmak Sol Sol el 1, 2 ve 3. parmak La Sol el 2. parmak, sağ el 1. parmak Si Sol el 1 ve 3. parmak Buna göre aşağıdaki yan flüt görsellerinden hangisi “re, mi, fa, si” notalarından herhangi birini göstermemek- tedir? UYARI: Görseli verilen yan flütlerdeki kapakların içinin boyalı olması parmakla basıldığını göstermektedir. A) Sol el Sağ el B) Sol el Sağ el C) Sol el Sağ el D) Sol el Sağ el",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: parmak tablosuna göre verilen notaları göstermeyen flüt görselini bulma",
+   "topics2": [
+    "Görsel Okuma: Grafik ve Tablo Okuma"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2024|p10|q17",
@@ -418,13 +506,18 @@
     45.7,
     55.2
    ],
-   "topic": "",
+   "topic": "Yazım ve Noktalama: Yazım Kuralları",
    "level": "LGS",
    "rank": 3,
    "osym": "2024 LGS",
    "text": "17. Konya’nın Hadim İlçesi, Türkiye’de kiraz I hasadının en geç yapıldığı yerlerdendir. Burada yetişti- rilen “Ziraat 900” cinsi kirazlar Orta Doğu , II Avrupa Birliği ve Asya Ülkeleri başta olmak III üzere birçok ülkede Türk Kirazı olarak biliniyor. IV Bu parçadaki numaralanmış sözlerden hangisi- nin yazımı doğrudur? A) I B) II C) III D) IV",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "numaralı sözlerden yazımı doğru olanı bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2024|p10|q18",
@@ -442,13 +535,18 @@
     326.9,
     55.2
    ],
-   "topic": "",
+   "topic": "Yazım ve Noktalama: Noktalama İşaretleri",
    "level": "LGS",
    "rank": 3,
    "osym": "2024 LGS",
-   "text": "18. Şehir, kendi kimliğini belirlemek ve kendini daha iyi tanımak için aynaya baktığı zaman insanla karşı- laşır. Çünkü tüllerin arkasında durup ona ruhunu katan, şeklini veren, estetik duygularını yansıtan kişiler vardır. Bazen onca insanın arasında öne çıkan kişiler olur, varlıklarıyla şehrin tarihine damga vururlar. İstanbul denince Fatih Sultan Mehmet’i, Samsun denince Mustafa Kemal Atatürk’ü anmadan geçemeyeceğimiz gibi. Bu parçada virgülün (,) aşağıdaki işlevlerinden hangisinin kullanımı yoktur? A) Sıralı cümleleri birbirinden ayırmak için konur. B) Uzun cümlelerde yüklemden uzak düşmüş ",
+   "text": "18. Şehir, kendi kimliğini belirlemek ve kendini daha iyi tanımak için aynaya baktığı zaman insanla karşı- laşır. Çünkü tüllerin arkasında durup ona ruhunu katan, şeklini veren, estetik duygularını yansıtan kişiler vardır. Bazen onca insanın arasında öne çıkan kişiler olur, varlıklarıyla şehrin tarihine damga vururlar. İstanbul denince Fatih Sultan Mehmet’i, Samsun denince Mustafa Kemal Atatürk’ü anmadan geçemeyeceğimiz gibi. Bu parçada virgülün (,) aşağıdaki işlevlerinden hangisinin kullanımı yoktur? A) Sıralı cümleleri birbirinden ayırmak için konur. B) Uzun cümlelerde yüklemden uzak düşmüş olan özneyi belirtmek için konur. C) Birbiri ardınca sıralanan eş görevli kelime ve kelime gruplarının arasına konur. D) Cümle içinde ara sözleri veya ara cümleleri ayır- mak için ara sözlerin veya ara cümlelerin başına ve sonuna konur.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: parçada kullanılmayan virgül işlevini bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2024|p11|q19",
@@ -466,13 +564,18 @@
     45.7,
     55.2
    ],
-   "topic": "",
+   "topic": "Dil Bilgisi: Fiilimsiler",
    "level": "LGS",
    "rank": 3,
    "osym": "2024 LGS",
    "text": "19. “İlkbahar, Yaz, Sonbahar, Kış” oyununda oyuncu- lardan birisi hakem seçilir. Hakemin görevi oyunu yönetmek, yani mevsimlerin isimlerini söylemektir. I Ebe olmak üzere iki oyuncu seçilir. Ebelerin amacı hakemin söylediği mevsimlerdeki oyuncuları II yakalamaktır. Oyuncular ikişerli grup oluşturarak III bir mevsim adı seçerler ve her grup bir köşeye IV çekilir. Bu parçadaki numaralanmış sözcüklerden han- gisi fiilimsi değildir? A) I B) II C) III D) IV",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: numaralı sözcüklerden fiilimsi olmayanı bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2024|p11|q20",
@@ -490,13 +593,18 @@
     326.9,
     55.2
    ],
-   "topic": "",
+   "topic": "Dil Bilgisi: Cümle Türleri",
    "level": "LGS",
    "rank": 3,
    "osym": "2024 LGS",
    "text": "20. Anadolu kültürü, tüm dünyaya barışı ve huzuru ge- tirmeyi hedefleyen Türkiye Yüzyılı’nın temel daya- nak noktasıdır. Bu cümlenin türüyle ilgili aşağıdakilerden hangi- si yanlıştır? A) Anlamına göre olumlu cümledir. B) Yüklemin yerine göre kurallı cümledir. C) Yüklemin türüne göre fiil cümlesidir. D) Yapısına göre fiilimsi bulunan cümledir.",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "verilen cümlenin türüyle ilgili yanlış bilgiyi bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   }
  ],
  "answers_filled": true

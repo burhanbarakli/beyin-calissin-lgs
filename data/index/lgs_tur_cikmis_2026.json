@@ -34,13 +34,18 @@
     45.7,
     55.2
    ],
-   "topic": "",
+   "topic": "Sözcükte Anlam: Bağlamdan Anlam Çıkarma",
    "level": "LGS",
    "rank": 3,
    "osym": "2026 LGS",
-   "text": "1. Cahit Zarifoğlu, gördüğü gerçeklerle ilgili ne varsa düşüncelerini korkusuzca ifade etmiştir. Bu yüzden eleştirilecek yer varsa eleştirisini - - - - yapmaktan geri durmamıştır. Zarifoğlu, - - - - bir yazardır aynı zamanda. Çünkü yazılarının tamamı okunduğunda günümüz şartlarının nasıl olacağını yaşadığı dönemden okumuş gibidir. Özellikle med- ya, çocuk eğitimi ve ailelerin tutumu konularındaki görüşleri, günümüzde yaşanan olayları çok önceden sezdiğini gösteren önemli kanıtlardır. Bu metinde boş bırakılan yerlere düşüncenin akışına göre sırasıyla aşağıdakilerden hangisi getirilmelidir? A) c",
+   "text": "1. Cahit Zarifoğlu, gördüğü gerçeklerle ilgili ne varsa düşüncelerini korkusuzca ifade etmiştir. Bu yüzden eleştirilecek yer varsa eleştirisini - - - - yapmaktan geri durmamıştır. Zarifoğlu, - - - - bir yazardır aynı zamanda. Çünkü yazılarının tamamı okunduğunda günümüz şartlarının nasıl olacağını yaşadığı dönemden okumuş gibidir. Özellikle med- ya, çocuk eğitimi ve ailelerin tutumu konularındaki görüşleri, günümüzde yaşanan olayları çok önceden sezdiğini gösteren önemli kanıtlardır. Bu metinde boş bırakılan yerlere düşüncenin akışına göre sırasıyla aşağıdakilerden hangisi getirilmelidir? A) cesaretle - öngörülü B) saygıyla - öz güvenli C) fedakârca - ağırbaşlı D) tarafsızca - özverili",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "metindeki boşluklara akışa uygun sözcükleri sırasıyla getirme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2026|p2|q2",
@@ -58,13 +63,18 @@
     45.7,
     415.1
    ],
-   "topic": "",
+   "topic": "Sözcükte Anlam: Söz Öbekleri",
    "level": "LGS",
    "rank": 3,
    "osym": "2026 LGS",
    "text": "2. Çocukluk yıllarımda zihnimi tanımadığım diyarlara doğru yola çıkararak dünyaya başka bir gözle bak- mamı sağlayan kişi, dedemden başkası değildi. Yeni bir işe başlarken hep ona danışır, onun tecrübelerin- den faydalanırdım. Doktor olmamda dedemin etkisi çok fazladır. Altı çizili ifadenin bu metne kattığı anlam aşağı- dakilerden hangisidir? A) Sorunlarına çözüm bulmak B) Farklı düşünmesini sağlamak C) Vereceği kararları etkilemek D) Deneyiminden yararlanmak",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "altı çizili ifadenin metne kattığı anlamı bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2026|p2|q3",
@@ -82,13 +92,18 @@
     326.9,
     55.2
    ],
-   "topic": "",
+   "topic": "Cümlede Anlam: Örtülü Anlam ve Çıkarım",
    "level": "LGS",
    "rank": 3,
    "osym": "2026 LGS",
    "text": "3. Yazar, meslektaşlarında giderek daha az rastladı- ğım başka bir meziyete sahip. Yazdığını okurken Türkçenin gerçek tadını alıyor, kaleminin insan zihninde uyandırdığı lezzet şölenini yaşıyorum. Bu sebeple yazdıklarını işlediği temaların da ötesinde önemsiyorum. Bu metinde altı çizili sözle aşağıdakilerden han- gisine gönderme yapılmıştır? A) Üslubunun içerik seçiminden iyi olmasına B) Kullandığı dilin seçtiği temalara uygun olmasına C) Sözcük seçimiyle duygularını kolayca aktarıyor olmasına D) Etkileyici bir üsluba sahip olmasına",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "altı çizili sözle yazarın hangi özelliğine gönderme yapıldığını bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2026|p2|q4",
@@ -106,13 +121,18 @@
     326.9,
     363.1
    ],
-   "topic": "",
+   "topic": "Cümlede Anlam: Cümle Yorumlama",
    "level": "LGS",
    "rank": 3,
    "osym": "2026 LGS",
    "text": "4. Bir aydını tanımanın en iyi yolu, onun hangi tarih- sel ve toplumsal zeminden bize seslendiğini tespit etmektir. Aşağıdakilerden hangisi bu cümleye anlamca en yakındır? A) Tarihsel ve toplumsal bağlılıkları bir düşünürün kişiliği hakkında doğru bilgiler verir. B) Tarihsel ve toplumsal atmosfer düşünürlerin ger- çek değerini ortaya çıkarır. C) Düşünürlerin kimliğini belirleyen, tarihsel ve top- lumsal olaylara karşı sergiledikleri tutumdur. D) Düşünürler bulunduğu çağa tarihsel ve toplumsal açıdan yön veren insanlardır.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "verilen cümleye anlamca en yakın cümleyi bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2026|p3|q5",
@@ -130,13 +150,18 @@
     45.7,
     55.2
    ],
-   "topic": "",
+   "topic": "Paragraf: Ana Düşünce ve Konu",
    "level": "LGS",
    "rank": 3,
    "osym": "2026 LGS",
-   "text": "5. Çağımızın en parlak aynası gibi görünen sosyal medya, aslında gerçeği çoğu kez eğip büken bir yanılsamalar perdesidir. Bir tıkla milyonlara ulaşan, kaynağı sorgulanmayan her söz benliğimize sızar; hakikat, söylentilerin gürültüsü içinde âdeta boğulur. Bilginin ışık gibi yayılması onun doğruluğunu garanti etmez aksine çoğu zaman hakikatin gölgelenmesine hizmet eder ve bilgi çarpıtılmış olur. Bunu önle- yebilmek, teknolojik bariyerler inşa etmekle değil toplumdaki bireylere eleştirel düşünme becerisi kazandırmakla mümkün olacaktır. Fakat bilinçlenmiş toplumlarla sorumluluk bilinci olan sosyal",
+   "text": "5. Çağımızın en parlak aynası gibi görünen sosyal medya, aslında gerçeği çoğu kez eğip büken bir yanılsamalar perdesidir. Bir tıkla milyonlara ulaşan, kaynağı sorgulanmayan her söz benliğimize sızar; hakikat, söylentilerin gürültüsü içinde âdeta boğulur. Bilginin ışık gibi yayılması onun doğruluğunu garanti etmez aksine çoğu zaman hakikatin gölgelenmesine hizmet eder ve bilgi çarpıtılmış olur. Bunu önle- yebilmek, teknolojik bariyerler inşa etmekle değil toplumdaki bireylere eleştirel düşünme becerisi kazandırmakla mümkün olacaktır. Fakat bilinçlenmiş toplumlarla sorumluluk bilinci olan sosyal medya şirketlerinin adımları birleşmedikçe sosyal medya güvenin değil, kuşkunun merkezi olmaya devam edecektir. Bu metinde asıl anlatılmak istenen aşağıdakiler- den hangisidir? A) Sosyal medyada yapılan paylaşımların inandırıcı- lığını bilginin sunulma biçimi belirler. B) Sosyal medya şirketlerinin bilgi kirliliğinin artma- sında ve yayılmasında önemli bir etkisi bulunur. C) Sosyal medyada yapılan paylaşımların hızı, in- sanların doğru bilgiye ulaşmasını zorlaştırır. D) Sosyal medyadaki bilgilerin güvenilirliği, bilinçli bir toplum ile sosyal medya kuruluşlarının iş birliğiyle sağlanır.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "uzun metinde asıl anlatılmak istenen düşünceyi bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2026|p3|q6",
@@ -154,13 +179,18 @@
     326.9,
     55.2
    ],
-   "topic": "",
+   "topic": "Paragraf: Anlatım Biçimleri",
    "level": "LGS",
    "rank": 3,
    "osym": "2026 LGS",
-   "text": "6. Bugünkü yazısıyla okurlarına pusula oluyor yazar. Karşısındaki kişiyi kendisine yakın hissettirmek, aradaki bağı güçlü kılmak için seslenme ifadesi kullanıyor. Hakikate ulaşmak için soru sormaktan çekinmiyor. Verdiği öğütle gençlerin zihin dünyasına giriyor. Bunlarla başarıya ulaşıyor. Bu metin, aşağıdakilerden hangisini değerlendir- mek için yazılmış olabilir? A) Gönül, insanların kalbinde oluşan duyguların kay- nağıdır. Bu kaynağın temelinde ise güven vardır. O, her yerde hemen ortaya çıkmaz. Sevgili genç, bazen derdimize kuyudan gönül ararız fakat bu- lamayız. Çünkü biz de kimseye gönlüm",
+   "text": "6. Bugünkü yazısıyla okurlarına pusula oluyor yazar. Karşısındaki kişiyi kendisine yakın hissettirmek, aradaki bağı güçlü kılmak için seslenme ifadesi kullanıyor. Hakikate ulaşmak için soru sormaktan çekinmiyor. Verdiği öğütle gençlerin zihin dünyasına giriyor. Bunlarla başarıya ulaşıyor. Bu metin, aşağıdakilerden hangisini değerlendir- mek için yazılmış olabilir? A) Gönül, insanların kalbinde oluşan duyguların kay- nağıdır. Bu kaynağın temelinde ise güven vardır. O, her yerde hemen ortaya çıkmaz. Sevgili genç, bazen derdimize kuyudan gönül ararız fakat bu- lamayız. Çünkü biz de kimseye gönlümüzü kuyu yapmamışızdır. B) Sözün adressiz bir mektup olduğuna inanırım. Söz söylenir, göğe kanatlanır ve gideceği yere varır mı? Evet, zamanı gelince illaki muhatabını bulur. Eli kalem tutan herkesin bunu yapması gerekir. Yeter ki söylenecek söz olsun, yeter ki sözler iyi olsun. C) Diyorum ki, zamanımızı daha verimli kullanabil- mek için ne yapmamız gerekir? Değerli arkadaş- lar, dünyamıza sıkı sıkı hapsettiğimiz, gitmelerine müsaade etmediğimiz bize katkısı olmayan iş ve davranışlardan vazgeçelim. Uzun yollara, uzak uçurumlara armağan edelim onları. Gün, geceye gelmeden yorgunluğumuzu eksiltelim. D) Sorular senin zamanda yapacağın yolculuktur. Ey oğul, sorular en önemli yol göstericindir senin! Yola çıktığında merakını giderebilmek, kendini geliştirebilmek ve etrafına faydalı bir insan olabil- mek için soru sormaktan çekinme. Daha sağlıklı, huzurlu yarınlara ulaşabilmek için onlara ihtiyacın olacak.",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "seslenme, soru ve öğüt özelliklerini taşıyan değerlendirilen metni seçme",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2026|p4|q7",
@@ -178,13 +208,20 @@
     46.3,
     55.5
    ],
-   "topic": "",
+   "topic": "Görsel Okuma: Görsel-Metin İlişkisi",
    "level": "LGS",
    "rank": 3,
    "osym": "2026 LGS",
-   "text": "7. Kurallar, toplumun belirli değer ve normlarına dayalı olarak geliştirilen düzenlemelerdir. Kuralların yalnızca var ol- ması yeterli değildir. Kuralların aynı zamanda bireylerin davranışlarını yönlendirebilmesi gerekmektedir. Bu nedenle kuralların her birinde; olumsuz yerine olumlu ifadelere, öznel yerine nesnel ifadelere yer verilmeli ve kuralın amacı mutlaka belirtilmelidir. Aşağıdaki afişlerin hangisinde kuralların tamamı bu bilgilere göre düzenlenmiştir? A) B) OTEL KURALLARI LABORATUVAR KURALLARI Doğayı korumak için enerjiyi tasar- Cildinizin tahriş olmaması için › › ruflu kullanın. kimy",
+   "text": "7. Kurallar, toplumun belirli değer ve normlarına dayalı olarak geliştirilen düzenlemelerdir. Kuralların yalnızca var ol- ması yeterli değildir. Kuralların aynı zamanda bireylerin davranışlarını yönlendirebilmesi gerekmektedir. Bu nedenle kuralların her birinde; olumsuz yerine olumlu ifadelere, öznel yerine nesnel ifadelere yer verilmeli ve kuralın amacı mutlaka belirtilmelidir. Aşağıdaki afişlerin hangisinde kuralların tamamı bu bilgilere göre düzenlenmiştir? A) B) OTEL KURALLARI LABORATUVAR KURALLARI Doğayı korumak için enerjiyi tasar- Cildinizin tahriş olmaması için › › ruflu kullanın. kimyasallara çıplak elle dokunmayın. Klimayı çalıştırabilmek için balkon İş güvenliğini sağlamak için labora- › › kapısını kapatın. tuvara koruyucu ekipmanla girin. Sağlığınız için havuza girmeden Verimli çalışmak için deney › › önce duş alın. ekipmanlarını düzenli bırakın. C) D) SPOR SALONU KURALLARI YEMEKHANE KURALLARI Yemek israfını önlemek için yemekleri Sağlıklı yaşamak için en etkili yol › › tüketebileceğiniz oranda alın. olan yürüyüş bandını kullanın. Sizden sonra kullanacak kişilerin de Salon hijyenini sağlamak için temiz › › temiz bulabilmesi için masaları temiz ayakkabı ve havlu kullanın. bırakın. Spor aletlerini korumak için aletleri › Bulaşık yıkayan görevlilerin işini amacına uygun kullanın. › kolaylaştırdığı için peçete ve plastik bardaklarınızı çöpe atın.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "olumlu, nesnel ve amaç bildiren kurallarla düzenlenmiş afişi seçme",
+   "topics2": [
+    "Cümlede Anlam: Öznel ve Nesnel Yargı"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2026|p5|q8",
@@ -202,13 +239,18 @@
     45.7,
     55.2
    ],
-   "topic": "",
+   "topic": "Paragraf: Metinden Çıkarılabilecek/Çıkarılamayacak Yargı",
    "level": "LGS",
    "rank": 3,
    "osym": "2026 LGS",
-   "text": "8. Behçet Necatigil, şiirle iç içe geçen kırk yılı boyunca orta hâlli bir vatandaşın başından geçebilecek du- rumları anlatmaya çalıştı. Zamanını onların gerçek yaşantılarını duyurmaya harcadı. Çok şiir yazıp şiirleriyle çok hayata dokunmuş olsa da “Kitaplar- da Ölmek” şiirinde insan hayatına bakış açısını şu dizelerle anlattı: “Adı, soyadı Açılır parantez Doğduğu yıl, çizgi, öldüğü yıl, bitti Kapanır parantez.” Bu dizelerine bakıp da şairin parantezinin kapandı- ğını sanmayın. Onun şiir parantezi hiç kapanmadı ve kapanmayacak. Bu metinden, “Behçet Necatigil” ile ilgili aşağıdakilerin hangisin",
+   "text": "8. Behçet Necatigil, şiirle iç içe geçen kırk yılı boyunca orta hâlli bir vatandaşın başından geçebilecek du- rumları anlatmaya çalıştı. Zamanını onların gerçek yaşantılarını duyurmaya harcadı. Çok şiir yazıp şiirleriyle çok hayata dokunmuş olsa da “Kitaplar- da Ölmek” şiirinde insan hayatına bakış açısını şu dizelerle anlattı: “Adı, soyadı Açılır parantez Doğduğu yıl, çizgi, öldüğü yıl, bitti Kapanır parantez.” Bu dizelerine bakıp da şairin parantezinin kapandı- ğını sanmayın. Onun şiir parantezi hiç kapanmadı ve kapanmayacak. Bu metinden, “Behçet Necatigil” ile ilgili aşağıdakilerin hangisine ulaşılamaz? A) Şiirlerinde günlük hayatı yansıtmıştır. B) Şiirleriyle okuyucularda izler bırakmıştır. C) Şiirleriyle kalıcılığı yakalamıştır. D) Şiirlerinde okurların beklentisini gözetmiştir.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: şairle ilgili metinden ulaşılamayacak yargıyı bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2026|p5|q9",
@@ -218,7 +260,7 @@
     30.7,
     360.7,
     292.8,
-    746.3
+    751.8
    ],
    "num": [
     34.7,
@@ -226,13 +268,18 @@
     45.7,
     380.4
    ],
-   "topic": "",
+   "topic": "Metin ve Söz Sanatları: Metin Türleri",
    "level": "LGS",
    "rank": 3,
    "osym": "2026 LGS",
-   "text": "9. I. Metin Yıldızlar birer ikişer sayılmaya başladığında o ki- tapçıdan nasıl çıktım bilmiyorum. Sanki bir el “Yeter artık, ayrıl şu rafların arasından!” diyerek beni çekip aldı. Nihayet yuvama döndüğümde annemin sobada pişirdiği somun ekmeklerin kokusu beni karşıladı. Çocukluğumun eşsiz güzelliklerinin hâlâ bu evde yaşıyor olması beni mutlu ediyordu. Dünyam bun- dan ibaretti benim: Çocukluğumu hatırlatan anlar ve kitaplar. II. Metin Gün doğumunu seyrederken elimdeki dolma kalemin artık olmadığını fark etmiştim. Günün ilk ışıklarına dek yazmak benim için bir alışkanlık değil, mecburiyet hâlin",
+   "text": "9. I. Metin Yıldızlar birer ikişer sayılmaya başladığında o ki- tapçıdan nasıl çıktım bilmiyorum. Sanki bir el “Yeter artık, ayrıl şu rafların arasından!” diyerek beni çekip aldı. Nihayet yuvama döndüğümde annemin sobada pişirdiği somun ekmeklerin kokusu beni karşıladı. Çocukluğumun eşsiz güzelliklerinin hâlâ bu evde yaşıyor olması beni mutlu ediyordu. Dünyam bun- dan ibaretti benim: Çocukluğumu hatırlatan anlar ve kitaplar. II. Metin Gün doğumunu seyrederken elimdeki dolma kalemin artık olmadığını fark etmiştim. Günün ilk ışıklarına dek yazmak benim için bir alışkanlık değil, mecburiyet hâline gelmişti. Kendimi bu seyre öylesine kaptırmıştım ki bana kalan birkaç saatlik uyku vaktini de elimden düşen dolma kalemi de fark etmemiştim. Yükselen kuş sesleri, bana rengârenk çiçeklerin açtığı bir bahçeden geçercesine bir ya- şama arzusuyla hayat sürmem gerektiğini söylüyor gibiydi. Numaralanmış metinlerin sadece birinde bulun- mayan hikâye unsuru aşağıdakilerden hangisi- dir? A) Yer B) Kişi C) Olay D) Zaman",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "iki metinden yalnız birinde bulunmayan hikâye unsurunu belirleme",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2026|p5|q10",
@@ -250,13 +297,18 @@
     326.9,
     55.2
    ],
-   "topic": "",
+   "topic": "Paragraf: Metinden Çıkarılabilecek/Çıkarılamayacak Yargı",
    "level": "LGS",
    "rank": 3,
    "osym": "2026 LGS",
-   "text": "10. Yaşamımızda birçok sorunla karşılaşmamız ve farklı şeylere ihtiyaç duymamız her zaman olası. Bunlar bizi çözüm arayışına yönlendirir. Bu arayışta ilk seçenek olarak yeni bir ürün veya hizmet satın alabiliriz. Diğer bir seçenekse kendi çözümümüzü üretip etkili bir yöntem geliştirmek. Birinci yolu tercih etmek risksiz ve kolay olacaktır. İkinci yolu tercih etmek ise zorluklar karşısında sabırlı olmayı ve çok çalışmayı gerektirecek sonunda da kişisel gelişimi sağlayacaktır. Bu metne göre aşağıdakilerden hangisi yaşadığı problemi ikinci yolu tercih ederek çözen birinin davranışına örnek olamaz",
+   "text": "10. Yaşamımızda birçok sorunla karşılaşmamız ve farklı şeylere ihtiyaç duymamız her zaman olası. Bunlar bizi çözüm arayışına yönlendirir. Bu arayışta ilk seçenek olarak yeni bir ürün veya hizmet satın alabiliriz. Diğer bir seçenekse kendi çözümümüzü üretip etkili bir yöntem geliştirmek. Birinci yolu tercih etmek risksiz ve kolay olacaktır. İkinci yolu tercih etmek ise zorluklar karşısında sabırlı olmayı ve çok çalışmayı gerektirecek sonunda da kişisel gelişimi sağlayacaktır. Bu metne göre aşağıdakilerden hangisi yaşadığı problemi ikinci yolu tercih ederek çözen birinin davranışına örnek olamaz? A) Köpeğinin barınma ihtiyacını karşılamak iste- yen birinin, evdeki boş karton kutularla kulübe yapması B) Arabasının tekerleği patlayan birinin çağırdığı ustanın, tekerleğe plastik eriterek yama yapması C) Ayakkabısının tabanı kopan bir dağcının, ayak- kabısının tabanını bir bandanayla bağlayarak sabitlemesi D) Eşinin eşyalarını taşımakta zorlanan birinin, eşya taşımak için eski tişörtlerini kullanarak çanta dikmesi",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: kendi çözümünü üretme yoluna örnek olamayacak davranışı bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2026|p5|q11",
@@ -274,13 +326,18 @@
     327.2,
     506.1
    ],
-   "topic": "",
+   "topic": "Paragraf: Metinden Çıkarılabilecek/Çıkarılamayacak Yargı",
    "level": "LGS",
    "rank": 3,
    "osym": "2026 LGS",
-   "text": "11. Biraz temizlik yaptıktan sonra kütüphanemi düzen- lemeye başladım. Odanın her yeri kitap. Bu duruma biraz köpürsem de kitaplarımı ayırmaya devam ettim. Damla, her zamanki gibi sade bir kahve yapıp yanıma geldi. Yerde oturduğumu görünce üst üste koyduğum kitapların üzerine kahveyi bırakıyordu ki kahve dökülüverdi, ne yapacağını bilemedi. Anlayış- la karşılayıp gülümsedim. Kitaplarıma olan sevgimi bilen Damla, gülümseyişime hayret etti. Çekmece- deki bezlerden birini alıp aceleyle kitabı sildi. Aldım elinden, baktım hemen hangi kitap acaba diye. Ye- ğenim Efe’nin hediye ettiği “Küçük Ağa” ro",
+   "text": "11. Biraz temizlik yaptıktan sonra kütüphanemi düzen- lemeye başladım. Odanın her yeri kitap. Bu duruma biraz köpürsem de kitaplarımı ayırmaya devam ettim. Damla, her zamanki gibi sade bir kahve yapıp yanıma geldi. Yerde oturduğumu görünce üst üste koyduğum kitapların üzerine kahveyi bırakıyordu ki kahve dökülüverdi, ne yapacağını bilemedi. Anlayış- la karşılayıp gülümsedim. Kitaplarıma olan sevgimi bilen Damla, gülümseyişime hayret etti. Çekmece- deki bezlerden birini alıp aceleyle kitabı sildi. Aldım elinden, baktım hemen hangi kitap acaba diye. Ye- ğenim Efe’nin hediye ettiği “Küçük Ağa” romanıymış. Aşağıdakilerden hangisi bu metnin anlatıcısının duygu durumlarından biri değildir? A) Hoşgörü B) Merak C) Öfke D) Şaşırma",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: anlatıcının duygu durumlarından olmayanı bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2026|p6|q12",
@@ -298,13 +355,20 @@
     45.7,
     55.2
    ],
-   "topic": "",
+   "topic": "Paragraf: Anlatım Biçimleri",
    "level": "LGS",
    "rank": 3,
    "osym": "2026 LGS",
-   "text": "12. XX. yüzyılın öncesinde insanlar, ihtiyacı kadar üretip tüketen bir anlayışa sahipti. XX. yüzyıl küresel çapta çok önemli değişmelere sahne oldu. Böylelikle küre- sel tüketim medeniyeti doğmuş oldu. - - - - Bu parça aşağıdakilerin hangisiyle tamamlanırsa metnin anlatım biçimi değişmez? A) Bu medeniyet tarihe, geleneğe ve değerlere ya- bancılaşıp bilim ve teknolojiyi, bir araç olmaktan çıkararak nihai bir amaç hâline getirdi. Bununla birlikte toplumda birçok taşın yerini değiştirdi. Ya- pılan köklü değişiklikler toplumda yaralar açmaz mı? B) Bu medeniyet, yalnızca beslenme alışkanlıkları- nı",
+   "text": "12. XX. yüzyılın öncesinde insanlar, ihtiyacı kadar üretip tüketen bir anlayışa sahipti. XX. yüzyıl küresel çapta çok önemli değişmelere sahne oldu. Böylelikle küre- sel tüketim medeniyeti doğmuş oldu. - - - - Bu parça aşağıdakilerin hangisiyle tamamlanırsa metnin anlatım biçimi değişmez? A) Bu medeniyet tarihe, geleneğe ve değerlere ya- bancılaşıp bilim ve teknolojiyi, bir araç olmaktan çıkararak nihai bir amaç hâline getirdi. Bununla birlikte toplumda birçok taşın yerini değiştirdi. Ya- pılan köklü değişiklikler toplumda yaralar açmaz mı? B) Bu medeniyet, yalnızca beslenme alışkanlıkları- nızı değil giydiğiniz elbiseden oturduğunuz eve kadar gereksiz tüketim algısını zihinlerinize kazı- dı. Algıyı kırmak için sistemin dayattığı yönlendir- melerle savaşmalısınız. C) Bu medeniyetle beraber insanların yaşam biçim- leri değişti. Yaşanan değişimde, teknolojik geliş- melerin insan yaşamına getirdiği makineleşmenin çok büyük bir etkisi vardır. D) Bu medeniyetten öncekiler bu küresel tüketim medeniyetinden farklı olarak dengeli bir yaşam anlayışına sahipti. Bu anlayış, tüketim çılgınlığını reddeden bir bakış açısına sahip değil miydi?",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "parçayı anlatım biçimini değiştirmeden sürdüren tamamlamayı seçme",
+   "topics2": [
+    "Paragraf: Paragraf Tamamlama"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2026|p6|q13",
@@ -322,13 +386,20 @@
     326.9,
     55.2
    ],
-   "topic": "",
+   "topic": "Paragraf: Düşünceyi Geliştirme Yolları",
    "level": "LGS",
    "rank": 3,
    "osym": "2026 LGS",
-   "text": "13. Hafif bir rüzgâr... Belli belirsiz bulutlar... Kara bir bulut gelip konabilir göğün kalbine. Bir damla düşe- cek gibi toprağa. Rüzgâr hâlâ hafif. Yağmur geldi, geldi de tam kalbimin üstüne düştü o kadar susuz toprak dururken. Hafifçe sendeledim, göğe çevirdim yüzümü. Güneş yoktu. Hiç görünmüyordu güneş. Öyle bir baktım ki bulutlara, bir şiir başlayabilirdi o an. Bir ırmak, akışını değiştirmek için bütün gücünü toplayabilirdi. Yağmur tanesine dokunduğumda içim buz gibi olsa da elimi göğsüme götürdüğümde orası sıcak geldi biraz da olsa. Bu metnin dil ve anlatımıyla ilgili aşağıdakiler- den h",
+   "text": "13. Hafif bir rüzgâr... Belli belirsiz bulutlar... Kara bir bulut gelip konabilir göğün kalbine. Bir damla düşe- cek gibi toprağa. Rüzgâr hâlâ hafif. Yağmur geldi, geldi de tam kalbimin üstüne düştü o kadar susuz toprak dururken. Hafifçe sendeledim, göğe çevirdim yüzümü. Güneş yoktu. Hiç görünmüyordu güneş. Öyle bir baktım ki bulutlara, bir şiir başlayabilirdi o an. Bir ırmak, akışını değiştirmek için bütün gücünü toplayabilirdi. Yağmur tanesine dokunduğumda içim buz gibi olsa da elimi göğsüme götürdüğümde orası sıcak geldi biraz da olsa. Bu metnin dil ve anlatımıyla ilgili aşağıdakiler- den hangisi söylenemez? A) Tanımlamaya başvurulmuştur. B) Karşılaştırmaya yer verilmiştir. C) Niteleyici sözcükler kullanılmıştır. D) Farklı duyulardan yararlanılmıştır.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: metnin dil ve anlatımıyla ilgili söylenemeyecek özelliği bulma",
+   "topics2": [
+    "Paragraf: Anlatım Biçimleri"
+   ],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2026|p7|q14",
@@ -346,13 +417,18 @@
     46.3,
     55.5
    ],
-   "topic": "",
+   "topic": "Görsel Okuma: Grafik ve Tablo Okuma",
    "level": "LGS",
    "rank": 3,
    "osym": "2026 LGS",
-   "text": "14. Kıtaların orman alanlarında yıllara göre artış ve azalışlar meydana gelmektedir. Aşağıdaki grafikte 1990-2000, 2000-2010, 2010-2020 yılları arasında kıtalara ait orman alanlarının değişimi göste- rilmiştir. 3 2,4 2 1,2 1,2 1 0,8 0,4 0,3 0,2 0,2 0 -0,1 -0,2-0,2 -0,3 Milyon Hektar -1 -2 -2,6 -3 -3,3 -3,4 -4 -3,9 -5 -5,1-5,2 -6 Kıta Asya Okyanusya Avrupa Kuzey Güney Afrika Amerika Amerika 1990-2000 2000-2010 2010-2020 Bu grafikten aşağıdaki yargıların hangisine ulaşılabilir? A) 1990-2000 yılları arasında; Güney Amerika kıtasındaki orman alanı, Afrika kıtasındaki orman alanından azdır. B) Asya",
+   "text": "14. Kıtaların orman alanlarında yıllara göre artış ve azalışlar meydana gelmektedir. Aşağıdaki grafikte 1990-2000, 2000-2010, 2010-2020 yılları arasında kıtalara ait orman alanlarının değişimi göste- rilmiştir. 3 2,4 2 1,2 1,2 1 0,8 0,4 0,3 0,2 0,2 0 -0,1 -0,2-0,2 -0,3 Milyon Hektar -1 -2 -2,6 -3 -3,3 -3,4 -4 -3,9 -5 -5,1-5,2 -6 Kıta Asya Okyanusya Avrupa Kuzey Güney Afrika Amerika Amerika 1990-2000 2000-2010 2010-2020 Bu grafikten aşağıdaki yargıların hangisine ulaşılabilir? A) 1990-2000 yılları arasında; Güney Amerika kıtasındaki orman alanı, Afrika kıtasındaki orman alanından azdır. B) Asya kıtasında, 2000-2010 yılları arasındaki orman alanı artmışken 2010-2020 yılları arasındaki orman alanı azalmıştır. C) Okyanusya kıtasında, 1990-2000 yılları arasındaki orman alanı azalmışken 2010-2020 yılları arasındaki orman alanı artmıştır. D) 1990-2020 yılları arasında; Avrupa kıtasındaki orman alanı, Kuzey Amerika kıtasındaki orman alanından fazladır.",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "orman alanı değişim grafiğinden ulaşılabilecek yargıyı bulma",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2026|p8|q15",
@@ -370,13 +446,20 @@
     46.3,
     55.5
    ],
-   "topic": "",
+   "topic": "Görsel Okuma: Grafik ve Tablo Okuma",
    "level": "LGS",
    "rank": 3,
    "osym": "2026 LGS",
-   "text": "15. Bir ülke ihracat gelirlerini artırmak için demir yolu, kara yolu ve deniz yolu alanında yatırımlar yapmıştır. Yapılan ya- tırımlara göre 1970 yılında gerçekleştirilen toplam yatırım miktarındaki en büyük pay demir yoluna aitken deniz yolu ve kara yoluna yapılan yatırım miktarları eşittir. 1990 yılında kara yolundan daha fazla yatırım yapılan deniz yoluna, 2010 yılında kara yolundan daha az miktarda yatırım yapılmıştır. Ayrıca bir alan hariç diğer alanlarda en büyük yatı- rım miktarına 2025 yılında ulaşılmıştır. Bu bilgilerden hareketle, söz konusu ülkenin verilen yıllara göre demir yolu, k",
+   "text": "15. Bir ülke ihracat gelirlerini artırmak için demir yolu, kara yolu ve deniz yolu alanında yatırımlar yapmıştır. Yapılan ya- tırımlara göre 1970 yılında gerçekleştirilen toplam yatırım miktarındaki en büyük pay demir yoluna aitken deniz yolu ve kara yoluna yapılan yatırım miktarları eşittir. 1990 yılında kara yolundan daha fazla yatırım yapılan deniz yoluna, 2010 yılında kara yolundan daha az miktarda yatırım yapılmıştır. Ayrıca bir alan hariç diğer alanlarda en büyük yatı- rım miktarına 2025 yılında ulaşılmıştır. Bu bilgilerden hareketle, söz konusu ülkenin verilen yıllara göre demir yolu, kara yolu ve deniz yolu yatırım miktarlarını gösteren tablo aşağıdakilerden hangisi olabilir? A) 1970 Yılı Yatırım 1990 Yılı Yatırım 2010 Yılı Yatırım 2025 Yılı Yatırım Yatırım Miktarı Miktarı Miktarı Miktarı Alanı (Milyar Dolar) (Milyar Dolar) (Milyar Dolar) (Milyar Dolar) Demir Yolu 4 34 79 73 Kara Yolu 1 4 6 14 Deniz Yolu 1 5 9 10 B) 1970 Yılı Yatırım 1990 Yılı Yatırım 2010 Yılı Yatırım 2025 Yılı Yatırım Yatırım Miktarı Miktarı Miktarı Miktarı Alanı (Milyar Dolar) (Milyar Dolar) (Milyar Dolar) (Milyar Dolar) Demir Yolu 6 38 91 93 Kara Yolu 3 7 9 16 Deniz Yolu 3 8 8 10 C) 1970 Yılı Yatırım 1990 Yılı Yatırım 2010 Yılı Yatırım 2025 Yılı Yatırım Yatırım Miktarı Miktarı Miktarı Miktarı Alanı (Milyar Dolar) (Milyar Dolar) (Milyar Dolar) (Milyar Dolar) Demir Yolu 7 30 77 82 Kara Yolu 7 7 11 10 Deniz Yolu 8 9 10 18 D) 1970 Yılı Yatırım 1990 Yılı Yatırım 2010 Yılı Yatırım 2025 Yılı Yatırım Yatırım Miktarı Miktarı Miktarı Miktarı Alanı (Milyar Dolar) (Milyar Dolar) (Milyar Dolar) (Milyar Dolar) Demir Yolu 5 33 64 75 Kara Yolu 2 5 8 16 Deniz Yolu 2 8 6 7",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "yatırım koşullarını tablolara uygulayıp uygun tabloyu seçme",
+   "topics2": [
+    "Sözel Mantık: Sözel Mantık ve Muhakeme"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2026|p9|q16",
@@ -394,13 +477,20 @@
     46.3,
     55.5
    ],
-   "topic": "",
+   "topic": "Görsel Okuma: Görsel-Metin İlişkisi",
    "level": "LGS",
    "rank": 3,
    "osym": "2026 LGS",
-   "text": "16. Yelkenli bir teknenin yelken sistemi ve bu sistemin tam açık hâli (tam yelken) aşağıdaki görselde verilmiştir. Üst kısım Üst kısım FLOK 1. seviye 1. seviye ANA YELKEN 2. seviye 2. seviye 3. seviye Alt kısım Alt kısım Bu sistemde rüzgâr belirli bir şiddetin üstüne çıktığında yelkenlinin yana yatmaması -zarar görmemesi- için sistemde yer alan flok ile ana yelkenin her ikisinin veya bunlardan birinin alanının küçültülmesi gerekir. Bu müdahale işlemi- ne “camadan” denir. Müdahale yapılırken flokun ve ana yelkenin alt kısmı sabit kalır. Flokun üst kısmı 1. seviyeye indiğinde “küçülür”, 2. seviy",
+   "text": "16. Yelkenli bir teknenin yelken sistemi ve bu sistemin tam açık hâli (tam yelken) aşağıdaki görselde verilmiştir. Üst kısım Üst kısım FLOK 1. seviye 1. seviye ANA YELKEN 2. seviye 2. seviye 3. seviye Alt kısım Alt kısım Bu sistemde rüzgâr belirli bir şiddetin üstüne çıktığında yelkenlinin yana yatmaması -zarar görmemesi- için sistemde yer alan flok ile ana yelkenin her ikisinin veya bunlardan birinin alanının küçültülmesi gerekir. Bu müdahale işlemi- ne “camadan” denir. Müdahale yapılırken flokun ve ana yelkenin alt kısmı sabit kalır. Flokun üst kısmı 1. seviyeye indiğinde “küçülür”, 2. seviyeye indiğinde “tam kapalı” hâle gelir. Ana yelkenin üst kısmı ise 1. seviyeye indiğinde “küçülür”, 2. seviyeye indiğinde “daha fazla küçülür”, 3. seviyeye indiğinde “tam kapalı” hâle gelir. Yelkenli bir teknenin zarar görmemesi için, belirli rüzgâr şiddet aralığında yelken sisteminin durumu ve yelken sis- temine yapılan müdahalelerin isimleri Tablo 1’de; günün belli saat aralıklarında yelkenli bir teknenin maruz kaldığı rüzgâr şiddetleri Tablo 2’de verilmiştir. Tablo 1 Tablo 2 Rüzgâr Şiddet Flokun Ana Yelkenin Rüzgâr Müdahale Adı Saat Aralığı (Knot) Durumu Durumu Şiddeti Aralığı (Knot) 0-15 Tam açık Tam açık Tam yelken 12.00-14.00 23 16-20 Tam açık Küçülür 1. camadan 15.00-17.00 29 21-25 Küçülür Daha fazla küçülür 2. camadan 18.00-20.00 26 26-30 Tam açık Tam kapalı 3. camadan 31+ Tam kapalı Tam kapalı 4. camadan 21.00-23.00 32 Bu bilgilere göre aşağıdakilerin hangisinde, verilen saatte yelken sistemine yapılan müdahaleden dolayı yelkenli zarar görmüştür? A) B) C) D)",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "iki tabloya göre yanlış yelken müdahalesi yapılan saati görselden bulma",
+   "topics2": [
+    "Görsel Okuma: Grafik ve Tablo Okuma"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2026|p10|q17",
@@ -418,13 +508,18 @@
     45.7,
     55.2
    ],
-   "topic": "",
+   "topic": "Yazım ve Noktalama: Yazım Kuralları",
    "level": "LGS",
    "rank": 3,
    "osym": "2026 LGS",
    "text": "17. İnsan yaş aldıkça birbaşına kalıp bazı şeyleri I sebepli sebepsiz özlüyor; bazen yavaş yavaş, ba- zen birdenbire. Ben de yeni zamanlara, II yeni zamanlarla birarada gelen yeni yaşama III hâllerine birtürlü ısınamadığım için hep IV geçmişte, özellikle de gençlik yıllarımda dolaşıp duruyorum. Bu metinde numaralanmış sözcüklerin hangisin- de yazım yanlışı yoktur? A) I B) II C) III D) IV",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "numaralı sözcüklerden yazım yanlışı olmayanı bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2026|p10|q18",
@@ -442,13 +537,18 @@
     45.8,
     410.9
    ],
-   "topic": "",
+   "topic": "Yazım ve Noktalama: Noktalama İşaretleri",
    "level": "LGS",
    "rank": 3,
    "osym": "2026 LGS",
    "text": "18. Reşat Nuri Güntekin( ) Muhsin Ertuğrul’a yazdığı mektupta şöyle der( ) “Kardeşim Muhsin( ) tiyatroya dönüştürdüğün ‘Yaprak Dökümü’ romanımı benim bile kolayca tanıyamayacağım bir hâle getirmişsin( )” Bu cümlede yay ayraçla ( ) gösterilen yerlere sırasıyla aşağıdakilerden hangisi getirilmelidir? A) (,) (;) (:) (.) B) (;) (:) (,) (!) C) (;) (;) (:) (!) D) (,) (:) (,) (.)",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "cümledeki boşluklara sırasıyla uygun noktalama işaretlerini getirme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2026|p10|q19",
@@ -466,13 +566,18 @@
     326.9,
     55.2
    ],
-   "topic": "",
+   "topic": "Dil Bilgisi: Cümlenin Ögeleri",
    "level": "LGS",
    "rank": 3,
    "osym": "2026 LGS",
    "text": "19. (I) Gümüşhane’de iki hafta geçirdikten sonra ülkenin orta bölgelerine geçmenin vakti gelmişti. (II) Bir otobüse bindikten sonra yaklaşık dokuz saat süre- cek yolculuğun nasıl geçeceğini merak ediyordum. (III) Şehirden ayrılırken otobüsün penceresi, uçsuz bucaksız orman manzarasıyla çevrili bir tabloya dönüşmüştü. (IV) Ormanın koyu yeşil rengi, beni ve oğlum Kağan’ı büyülemişti. Bu parçada numaralanmış cümlelerin hangisinde yer tamlayıcısı bulunmaktadır? A) I B) II C) III D) IV",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "numaralı cümlelerden yer tamlayıcısı bulunanı belirleme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2026|p10|q20",
@@ -482,7 +587,7 @@
     305.8,
     324.1,
     573.6,
-    746.3
+    760.6
    ],
    "num": [
     309.8,
@@ -490,13 +595,18 @@
     327.1,
     343.7
    ],
-   "topic": "",
+   "topic": "Dil Bilgisi: Fiilde Çatı",
    "level": "LGS",
    "rank": 3,
    "osym": "2026 LGS",
-   "text": "20. (I) TRT’de yayımlanan “Kervan: Kadim Bir Medeni- yetin Yol Hikâyesi” belgeseli, 13. yüzyılda Anadolu Selçuklu Devleti zamanında Anadolu’nun farklı şehirlerinde inşa edilen tarihî kervansarayları ele alıyor. (II) Anadolu’dan yolu geçen tüccarlar ve sey- yahlar yüzyıllarca bu coğrafyanın farklı noktalarındaki kervansaraylarda konakladılar. (III) Anadolu Selçuklu Devleti’nin yurt edinme, toprağa hükmetme, dünyayı imar etme gayretlerinin eseri kervansaraylar, bulun- dukları bölgenin ticari yaşamını da etkiledi. (IV) 19. yüzyılın sonlarına doğru sahada yapılan araştırmalar, bu kervansarayların ",
+   "text": "20. (I) TRT’de yayımlanan “Kervan: Kadim Bir Medeni- yetin Yol Hikâyesi” belgeseli, 13. yüzyılda Anadolu Selçuklu Devleti zamanında Anadolu’nun farklı şehirlerinde inşa edilen tarihî kervansarayları ele alıyor. (II) Anadolu’dan yolu geçen tüccarlar ve sey- yahlar yüzyıllarca bu coğrafyanın farklı noktalarındaki kervansaraylarda konakladılar. (III) Anadolu Selçuklu Devleti’nin yurt edinme, toprağa hükmetme, dünyayı imar etme gayretlerinin eseri kervansaraylar, bulun- dukları bölgenin ticari yaşamını da etkiledi. (IV) 19. yüzyılın sonlarına doğru sahada yapılan araştırmalar, bu kervansarayların bütüncül bir imar planına göre inşa edildiğini ortaya çıkardı. Bu parçada numaralanmış cümlelerdeki fiiller- den hangisi nesnesine göre farklı bir çatıdadır? A) I B) II C) III D) IV TÜRKÇE TESTİ BİTTİ. T.C. İNKILAP TARİHİ VE ATATÜRKÇÜLÜK TESTİNE GEÇİNİZ.",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "numaralı cümlelerden fiili nesnesine göre farklı çatıda olanı bulma",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   }
  ],
  "answers_filled": true

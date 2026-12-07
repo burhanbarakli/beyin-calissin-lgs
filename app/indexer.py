@@ -472,7 +472,8 @@ def index_book(path: Path, progress=None) -> dict:
                 "level": meta["level"],
                 "rank": meta["rank"],
                 "osym": f"{year.group(0)} LGS" if year else "",
-                "text": text_q[:600],
+                # Türkçede soru kökü uzun metnin sonundadır: metin kesilmesin
+                "text": text_q[:2500] if meta["subject"] == "tur" else text_q[:600],
                 "answer": "",
                 "solved": False,
             })
@@ -492,7 +493,7 @@ def index_book(path: Path, progress=None) -> dict:
             if p["from"] <= q["n"] <= p["to"] and p["page"] <= q["page"] <= p["page"] + 1:
                 q["pre"] = [{"page": p["page"], "bbox": p["bbox"], "head": p["head"]}]
                 q["shared"] = f"{p['from']}-{p['to']}"
-                q["text"] = (p["text"][:400] + " ‖ " + q["text"])[:900]
+                q["text"] = p["text"][:1500] + " ‖ " + q["text"]
     return {"book": meta, "pages": doc.page_count, "key_pages": key_pages, "questions": questions,
             "answers_filled": bool(key)}
 

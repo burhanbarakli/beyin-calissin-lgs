@@ -34,13 +34,18 @@
     44.3,
     55.7
    ],
-   "topic": "",
+   "topic": "Sözcükte Anlam: Gerçek, Mecaz ve Terim Anlam",
    "level": "LGS",
    "rank": 3,
    "osym": "2019 LGS",
    "text": "1. I. Tedirgin etmek, sataşmak II. İnsanın içine işlemek, duygulandırmak, etkilemek III. İlişkin olmak, ilgili olmak, değinmek “Dokunmak” sözcüğü aşağıdaki cümlelerin han- gisinde numaralanmış anlamlarından herhangi biriyle kullanılmamıştır? A) Masamın üzerindeki evraklara kimse dokunma- sın. B) Bugün ona dokunmayın, keyfi yerinde değil. C) Bu konuya dokunduklarını pek görmedim eleştir- menlerin. D) Hiçbir şiirin bana bu kadar dokunduğunu hatırla- mıyorum.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: çok anlamlı sözcüğün numaralı anlamlarıyla kullanılmadığı cümleyi bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2019|p2|q2",
@@ -58,13 +63,18 @@
     50.5,
     482.6
    ],
-   "topic": "",
+   "topic": "Sözcükte Anlam: Deyimler ve Atasözleri",
    "level": "LGS",
    "rank": 3,
    "osym": "2019 LGS",
    "text": "2. Aşağıdaki cümlelerin hangisinde “tecrübe” yi anlatan bir söz kullanılmamıştır? A) Bizim takımın teknik direktörü eski kurttur, maç- larda takıma iyi taktik veriyor. B) Sütten ağzı yandı, yoğurdu üfleyerek yiyor; artık arkadaş seçiminde daha dikkatli. C) Ben insan sarrafı oldum, beni kolay kolay kandı- ramazlar. D) İnce eleyip sık dokuduğundan işlerinde başarılı oluyor.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: tecrübe anlatan deyim/atasözü bulunmayan cümleyi seçme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2019|p2|q3",
@@ -82,13 +92,18 @@
     326.9,
     55.7
    ],
-   "topic": "",
+   "topic": "Dil Bilgisi: Anlatım Bozuklukları",
    "level": "LGS",
    "rank": 3,
    "osym": "2019 LGS",
    "text": "3. Birden çok yüklemli cümlelerde öznenin bütün yüklemlerle uyumlu olması gerekir. Aksi takdirde özne eksikliğinden kaynaklanan anlatım bozukluğu meydana gelir. Aşağıdakilerin hangisinde bu açıklamayı örnek- leyen bir anlatım bozukluğu vardır? A) Tarlaya tohumlar ekimde atılacak, ürün haziran- da toplanacak. B) Bu hastalığın tedavisi bulunmalı, insanlığa tehdit olmaktan çıkarılmalı. C) Yazarın her kitabını okuyorum ve takdir ediyo- rum. D) Her akşam bizimle ilgilenir, yemek getirirdi.",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "ortak öznenin yüklemlerle uyumsuzluğundan doğan anlatım bozukluğunu bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2019|p3|q4",
@@ -106,13 +121,18 @@
     46.3,
     55.5
    ],
-   "topic": "",
+   "topic": "Görsel Okuma: Görsel-Metin İlişkisi",
    "level": "LGS",
    "rank": 3,
    "osym": "2019 LGS",
    "text": "4. Kaligrafi sanatı, yazıya ahenkli ve anlamlı şekiller verme sanatıdır ve içinde birçok tekniği barındırır. Sanatçılar eserlerinde bu teknikleri kullanarak kendi tasarımlarını oluşturabilir. Harfin yapısına ve kendi isteklerine göre çizgi tekniklerinin yönlerini değiştirebilir. Görselde kaligrafi sanatında kullanılan bazı çizgi teknikleri verilmiştir. Buna göre aşağıdaki sözcüklerden hangisi “kuyruk, çengel, çentik, tırnak” teknikleri kullanılarak yazılmıştır? A) B) C) D)",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "görseldeki kaligrafi tekniklerini tanıyıp dört tekniği içeren sözcüğü bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2019|p4|q5",
@@ -130,13 +150,20 @@
     50.5,
     58.7
    ],
-   "topic": "",
+   "topic": "Görsel Okuma: Görsel-Metin İlişkisi",
    "level": "LGS",
    "rank": 3,
    "osym": "2019 LGS",
-   "text": "5. Bilim insanları, tarihî mağaralardan birinin duvarında yukarıdaki şekilleri buluyorlar. Bu şekillerin bilinme- yen bir yazı sistemi olduğuna karar veriyorlar. Bu yazı sisteminde her şeklin bir sözcük olduğu ve söz- cüklerin soldan sağa dizildiği sonucuna varıyorlar. Bu bilgilere göre aşağıdaki şiirlerden hangisi mağara duvarında bulunan sembollerin düzeni- ne uygun yazılmıştır? A) Bu bir türkü Toprak çanaklarda Güneşi içenlerin türküsü B) Görmek koklamak hissetmek Alabildiğine koşmak Alabildiğine koşmak gökyüzüne C) Kuşlar kanat çırpıyor Süzülüyor gökyüzünde Gökyüzünde süzülüyor kuşlar D) S",
+   "text": "5. Bilim insanları, tarihî mağaralardan birinin duvarında yukarıdaki şekilleri buluyorlar. Bu şekillerin bilinme- yen bir yazı sistemi olduğuna karar veriyorlar. Bu yazı sisteminde her şeklin bir sözcük olduğu ve söz- cüklerin soldan sağa dizildiği sonucuna varıyorlar. Bu bilgilere göre aşağıdaki şiirlerden hangisi mağara duvarında bulunan sembollerin düzeni- ne uygun yazılmıştır? A) Bu bir türkü Toprak çanaklarda Güneşi içenlerin türküsü B) Görmek koklamak hissetmek Alabildiğine koşmak Alabildiğine koşmak gökyüzüne C) Kuşlar kanat çırpıyor Süzülüyor gökyüzünde Gökyüzünde süzülüyor kuşlar D) Sözlerin özlem kokulu Beni yüreklendirir Beni yüreklendirir sözlerin",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "sembollerin tekrar düzenini şiir dizelerindeki sözcük tekrarıyla eşleştirme",
+   "topics2": [
+    "Sözel Mantık: Sözel Mantık ve Muhakeme"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2019|p4|q6",
@@ -154,13 +181,18 @@
     326.9,
     55.2
    ],
-   "topic": "",
+   "topic": "Metin ve Söz Sanatları: Metin Türleri",
    "level": "LGS",
    "rank": 3,
    "osym": "2019 LGS",
-   "text": "6. Deneme, bir konu üzerinde yazarın kesin yargılara varmadan, kanıtlama amacı gütmeden kişisel görüş- lerini ifade ettiği yazı türüdür. Aşağıdakilerden hangisi bu açıklamayı örneklen- diren bir metindir? A) Bir melodi duyduğumuzda beynimizde, farklı işlevleri olan birçok bölge etkinleşir. Bir müzik aleti çaldığımızda ise bu etki çok daha belirgindir. Çünkü bir müzik aleti çalabilmek için kas hareket- lerinin kontrollü ve uyum hâlinde olması gerekir. Bunun için de beyin daha aktif çalışır. B) Herkes kendi hayatından bilir ki her gün birbirini görmenin tadı başka, ayrılıp kavuşmanın tadı başkad",
+   "text": "6. Deneme, bir konu üzerinde yazarın kesin yargılara varmadan, kanıtlama amacı gütmeden kişisel görüş- lerini ifade ettiği yazı türüdür. Aşağıdakilerden hangisi bu açıklamayı örneklen- diren bir metindir? A) Bir melodi duyduğumuzda beynimizde, farklı işlevleri olan birçok bölge etkinleşir. Bir müzik aleti çaldığımızda ise bu etki çok daha belirgindir. Çünkü bir müzik aleti çalabilmek için kas hareket- lerinin kontrollü ve uyum hâlinde olması gerekir. Bunun için de beyin daha aktif çalışır. B) Herkes kendi hayatından bilir ki her gün birbirini görmenin tadı başka, ayrılıp kavuşmanın tadı başkadır. Ayrılıklar benim yakınlarıma sevgimi ta- zeler, ev hayatımın tadını artırır. Unutulmamalı ki sevginin kolları, birbirimizi dünyanın bir ucundan bir ucuna kucaklayabilecek kadar uzundur. C) Şefika Kutluer adına 1-21 Aralık tarihleri ara- sında uluslararası festival düzenleniyor. “Sihirli Flüt” unvanlı, Türk sanatçı Şefika Kutluer adına düzenlenen bu festivale bu yıl ABD, Çin, Porte- kiz, Slovakya, Polonya, Avusturya ve Filistin’den sanatçılar katılacak. D) On yıl kadar önce, annemin gençlik arkadaşı Bedia Muvahhit’le karşılaşmıştım bir lokantada. Yanına gittim, eğildim “Bedia Teyze, yetmişimi aştım.” diye fısıldadım kulağına. Bu münasebet- siz lafımla onun da yetmişini çoktan aştığını söy- lemek istediğimi hemen anladı. “Sus kız! Herkese ilan edeceksin.” diye beni şakadan azarladı.",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "verilen tanıma göre deneme türünü örnekleyen metni seçme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2019|p5|q7",
@@ -178,13 +210,18 @@
     45.7,
     55.0
    ],
-   "topic": "",
+   "topic": "Görsel Okuma: Görsel-Metin İlişkisi",
    "level": "LGS",
    "rank": 3,
    "osym": "2019 LGS",
-   "text": "7. Miyop, gözün uzaktaki cisimleri net olarak göremediği bir göz hastalığıdır. Uzağı yani geleceği göremeyen şirketler de “pazarlama miyobu” olarak adlandırılmıştır. Pazarlama miyopluğunun nedeni şirketlerin pazara ve müşterilere eski usul yaklaşmaya devam etmeleridir. Bunun en açık belirtisi de reklamlarında, ürünün müşterilere fayda sağla- yacak özelliklerini ön plana çıkarmamalarıdır. Bu metne göre, aşağıdaki reklam afişlerinden hangisi “pazarlama miyopluğu” yaşayan bir firmaya ait olabilir? A) B) Tanınmış Markadan Yepyeni Tasarım KIRKLARELİ BARTIN KASTAMONU SİNOP EDİRNE TEKİRDAĞ ZONGULDAK ",
+   "text": "7. Miyop, gözün uzaktaki cisimleri net olarak göremediği bir göz hastalığıdır. Uzağı yani geleceği göremeyen şirketler de “pazarlama miyobu” olarak adlandırılmıştır. Pazarlama miyopluğunun nedeni şirketlerin pazara ve müşterilere eski usul yaklaşmaya devam etmeleridir. Bunun en açık belirtisi de reklamlarında, ürünün müşterilere fayda sağla- yacak özelliklerini ön plana çıkarmamalarıdır. Bu metne göre, aşağıdaki reklam afişlerinden hangisi “pazarlama miyopluğu” yaşayan bir firmaya ait olabilir? A) B) Tanınmış Markadan Yepyeni Tasarım KIRKLARELİ BARTIN KASTAMONU SİNOP EDİRNE TEKİRDAĞ ZONGULDAK İSTANBUL ARTVİN ARDAHAN KARABÜK SAMSUN KOCAELİ RİZE DÜZCE YALOVA ORDU TRABZON SAKARYA ÇANKIRI AMASYA BOLU GİRESUN KARS ÇORUM TOKAT BAYBURT ÇANAKKALE BURSA BİLECİK GÜMÜŞHANE ERZURUM IĞDIR ANKARA KIRIKKALE BALIKESİR AĞRI ESKİŞEHİR YOZGAT ERZİNCAN SİVAS KÜTAHYA KIRŞEHİR TUNCELİ BİNGÖL MUŞ MANİSA UŞAK AFYON NEVŞEHİR VAN KAYSERİ ELAZIĞ İZMİR MALATYA BİTLİS AKSARAY DİYARBAKIR ISPARTA KONYA SİİRT AYDIN NİĞDE K.MARAŞ DENİZLİ BATMAN ADIYAMAN ŞIRNAK HAKKARİ BURDUR ADANA MUĞLA MARDİN ŞANLIURFA ANTALYA KARAMAN OSMANİYE GAZİANTEP İÇEL KİLİS HATAY C) D) Tabletiniz Takım elbiselerimizde Her An Yanınızda gün boyu kırışmama garantisi",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "metindeki kavrama göre ürün faydasını öne çıkarmayan reklam afişini bulma",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2019|p6|q8",
@@ -202,13 +239,20 @@
     45.7,
     55.2
    ],
-   "topic": "",
+   "topic": "Sözcükte Anlam: Deyimler ve Atasözleri",
    "level": "LGS",
    "rank": 3,
    "osym": "2019 LGS",
    "text": "8. Ön yargı, kişinin bir kimse veya bir şeyle ilgili pe- şinen varsaydığı olumlu veya olumsuz tutumların tümüdür. Buna göre aşağıdakilerin hangisinde ön yargılı bir tutumdan söz edilemez? A) Emanete hıyanet olmaz. B) Kişi arkadaşından bellidir. C) İnsan yedisinde ne ise yetmişinde de odur. D) Çok havlayan köpek ısırmaz.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: ön yargılı tutum içermeyen atasözünü bulma",
+   "topics2": [
+    "Cümlede Anlam: Cümle Yorumlama"
+   ],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2019|p6|q9",
@@ -226,13 +270,18 @@
     45.7,
     324.4
    ],
-   "topic": "",
+   "topic": "Cümlede Anlam: Örtülü Anlam ve Çıkarım",
    "level": "LGS",
    "rank": 3,
    "osym": "2019 LGS",
    "text": "9. Anadolu’yu köy köy dolaşmış bir gezgin olarak Maç- ka’yı her zaman özlerim. Bu cümleyi dile getiren kişi için aşağıdakilerden hangisi kesin olarak söylenir? A) Anadolu’da en son Maçka’yı gezmiştir. B) Anadolu’nun dışında başka bir yer dolaşmamış- tır. C) Gezdiği yerler içinde aklında sadece Maçka kalmıştır. D) Maçka’yı tekrar görmek istemektedir.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "verilen cümleyi söyleyen kişi için kesin söylenebilecek yargıyı bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2019|p6|q10",
@@ -250,13 +299,17 @@
     45.7,
     567.2
    ],
-   "topic": "",
+   "topic": "Dil Bilgisi: Fiilimsiler",
    "level": "LGS",
    "rank": 3,
    "osym": "2019 LGS",
    "text": "10. “Dedesinin elini öptü.” cümlesinde “öptü” sözcüğü çekimli fiil dir ve cümlenin yüklemidir. “Dedesinin öpülesi ellerini hatırladı.” cümlesinde ise “öpülesi” sözcüğü fiil anlamını korumakla birlikte kendisinden sonra gelen ismi nitelediği için sıfat-fiil dir. Buna göre aşağıdakilerin hangisinde sıfat-fiil kullanılmıştır? A) Meyvesiz ağaca kimse taş atmaz. B) Menfaatleri için küçülmeyen insan büyüktür. C) Hayat ancak yaşayarak tecrübe edilir. D) Öğrenmenin sınırlarını genellikle kendiniz koyar- sınız.",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "verilen açıklamaya göre sıfat-fiil kullanılan cümleyi seçme",
+   "topics2": [],
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2019|p6|q11",
@@ -274,13 +327,18 @@
     327.2,
     55.2
    ],
-   "topic": "",
+   "topic": "Dil Bilgisi: Cümle Türleri",
    "level": "LGS",
    "rank": 3,
    "osym": "2019 LGS",
    "text": "11. “Lavanta kokulu Kuyucak köyü, ziyaretçileri büyü- lüyor.” cümlesi; “büyülüyor” yüklemi fiil olduğu için yüklemin türüne göre fiil cümlesi , yüklem sonda olduğu için yüklemin yerine göre kurallı cümle dir. Bu bilgiye göre aşağıdakilerden hangisi kurallı bir fiil cümlesidir? A) Güneşli, güzel günlerin hayalini kuruyorum. B) Adım atmaya mecalsiz bir ihtiyar oluyor böyle anlarda zaman. C) Soframıza bereket katan şey sıcak bir tebessüm- dür. D) Yapraklarından utanan solgun bir gül taşıyorum göğsümde.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "yüklemin türü ve yerine göre kurallı fiil cümlesini seçme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2019|p6|q12",
@@ -298,13 +356,18 @@
     327.0,
     415.7
    ],
-   "topic": "",
+   "topic": "Yazım ve Noktalama: Noktalama İşaretleri",
    "level": "LGS",
    "rank": 3,
    "osym": "2019 LGS",
-   "text": "12. • Başka bir kimseden veya yazıdan olduğu gibi aktarılan sözler tırnak içine alınır. Tırnak içindeki alıntının sonunda bulunan işaret tırnak içinde kalır. • Özel olarak vurgulanmak istenen sözler tırnak içine alınır. • Cümle içerisinde eserlerin ve yazıların adları ile bölüm başlıkları tırnak içine alınır. Bunlara getiri- len çekim ekleri tırnağın dışında kalır. Bu açıklamalara göre aşağıdakilerin hangisin- de tırnak işaretinin kullanımıyla ilgili yanlışlık yapılmıştır? A) İnsanın “sevgi” açlığı, maddi değerlere bağımlılı- ğını artırıyor. B) Çoğu arkadaşım Attila İlhan’ın “Ben Sana Mec- bur",
+   "text": "12. • Başka bir kimseden veya yazıdan olduğu gibi aktarılan sözler tırnak içine alınır. Tırnak içindeki alıntının sonunda bulunan işaret tırnak içinde kalır. • Özel olarak vurgulanmak istenen sözler tırnak içine alınır. • Cümle içerisinde eserlerin ve yazıların adları ile bölüm başlıkları tırnak içine alınır. Bunlara getiri- len çekim ekleri tırnağın dışında kalır. Bu açıklamalara göre aşağıdakilerin hangisin- de tırnak işaretinin kullanımıyla ilgili yanlışlık yapılmıştır? A) İnsanın “sevgi” açlığı, maddi değerlere bağımlılı- ğını artırıyor. B) Çoğu arkadaşım Attila İlhan’ın “Ben Sana Mec- burum” şiirini ezbere biliyor. C) Atatürk’ün “Bilgi kuvvettir.” sözü günümüz çağı- nın anahtarıdır. D) Kurtuluş Savaşı’nı anlatan “Küçük Ağa’yı” okudu- ğumda çok etkilendim.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "kurallara göre tırnak işaretinin yanlış kullanıldığı cümleyi bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2019|p7|q13",
@@ -322,13 +385,18 @@
     45.7,
     55.2
    ],
-   "topic": "",
+   "topic": "Yazım ve Noktalama: Yazım Kuralları",
    "level": "LGS",
    "rank": 3,
    "osym": "2019 LGS",
    "text": "13. Ay ve gün adları belirli bir tarih bildiriyorsa büyük harfle, bildirmiyorsa küçük harfle başlar. Bu açıklamaya göre, I. 2018’de ziyaret ettiğim Kuzey Ege’nin sevimli köyü Assos’u gezmek için Mart belki de en doğru zaman. II. Macar bir mimarın grafik resimlerinden oluşan “Türkiye’deki Macar İzleri” başlıklı sergi 2017’nin Eylül ayına kadar ziyaret edilebilecek. III. Şebiarus töreni için 15 Aralık çarşamba günü Konya’ya gideceğim. cümlelerinin hangilerinde yazım yanlışı vardır? A) Yalnız I. B) Yalnız II. C) I ve III. D) II ve III.",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "ay ve gün adlarının büyük-küçük yazımında yanlış olan cümleleri bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2019|p7|q14",
@@ -346,13 +414,18 @@
     45.7,
     511.2
    ],
-   "topic": "",
+   "topic": "Paragraf: Paragraf Tamamlama",
    "level": "LGS",
    "rank": 3,
    "osym": "2019 LGS",
-   "text": "14. Koca bir ömür yaşamış tecrübeli insanlar, gençlerin umursamaz hareketlerini gördükçe onlara “- - - -.” diye nasihat etmekten geri durmazlar. Ama kaç genç bu sözün önemini kavrayabilir? Hâlbuki hayat ilerle- dikten sonra insanların duydukları birçok pişmanlık, gençlikte bile bile kaybettikleri imkânlar yüzünden- dir. “O zamanlar niçin daha çok okumadım? Niçin daha çok çalışmadım?” diye dizlerini döven insan- lara hayatta çok rastlanıyor. Bu insanların neden bu kadar üzüldüklerini gençler anlamasa bile feleğin çemberinden geçmiş yaşlılar çok iyi anlıyor. Bu metinde boş bırakılan yere düşünce",
+   "text": "14. Koca bir ömür yaşamış tecrübeli insanlar, gençlerin umursamaz hareketlerini gördükçe onlara “- - - -.” diye nasihat etmekten geri durmazlar. Ama kaç genç bu sözün önemini kavrayabilir? Hâlbuki hayat ilerle- dikten sonra insanların duydukları birçok pişmanlık, gençlikte bile bile kaybettikleri imkânlar yüzünden- dir. “O zamanlar niçin daha çok okumadım? Niçin daha çok çalışmadım?” diye dizlerini döven insan- lara hayatta çok rastlanıyor. Bu insanların neden bu kadar üzüldüklerini gençler anlamasa bile feleğin çemberinden geçmiş yaşlılar çok iyi anlıyor. Bu metinde boş bırakılan yere düşüncenin akışı- na göre aşağıdakilerden hangisi getirilmelidir? A) Büyüklerin sözünü dinleyin B) Elinizdeki olanakların kıymetini bilin C) Geçmişe takılıp kalmayın, geleceğe odaklanın D) Hayatta hep mutlu olmaya çalışın",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "metindeki boşluğa düşüncenin akışına uygun nasihat sözünü getirme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2019|p7|q15",
@@ -370,13 +443,18 @@
     326.9,
     55.2
    ],
-   "topic": "",
+   "topic": "Paragraf: Ana Düşünce ve Konu",
    "level": "LGS",
    "rank": 3,
    "osym": "2019 LGS",
    "text": "15. Doğup büyüdüğüm mahallede herkes birbirini tanır- dı. Kimse aç uyumaz; kimsenin düğünü, cenazesi unutulmazdı. Pek az küslük olur, kalpler kolay kolay kırılmazdı. Bugüne kıyasla masal gibi bir yerdi ma- hallemiz. Şüphesiz, burası eserlerimdeki konuya ve karakterlere yön verdi. Bu metin aşağıdaki sorulardan hangisine cevap vermek amacıyla yazılmıştır? A) Nasıl bir çocukluk geçirdiniz? B) Çocukluğunuzun geçtiği yerler eserlerinizi nasıl etkiledi? C) Usta bir yazar, yaşadığı yeri eserlerinde ne ölçü- de anlatmalıdır? D) Günümüzdeki toplumsal ilişkileri nasıl değerlen- diriyorsunuz?",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "metnin hangi soruya cevap olarak yazıldığını belirleme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2019|p7|q16",
@@ -386,7 +464,7 @@
     305.2,
     408.8,
     571.1,
-    746.3
+    751.6
    ],
    "num": [
     309.2,
@@ -394,13 +472,18 @@
     326.9,
     428.4
    ],
-   "topic": "",
+   "topic": "Paragraf: Metinden Çıkarılabilecek/Çıkarılamayacak Yargı",
    "level": "LGS",
    "rank": 3,
    "osym": "2019 LGS",
-   "text": "16. Sosyal medya devi bazı şirketler, kendi üyeleri- nin verilerini işleyip kullanabilmek için bazı özel programlar geliştiriyor. Kişilerle ilgili elde ettikleri verilerden yola çıkarak da onları etkilemeye çalışı- yor. 2013’te açıklanan bir araştırmaya göre bu tür programlar, kullanıcılarının karakterini beğendiği içeriklerden yola çıkarak doğru tahmin edebiliyor. Şirketler bu tip programlar sayesinde sizi, sosyal medya hesabınızdaki 9 beğeninize bakarak bir iş arkadaşınız kadar, 65 beğeninize bakarak bir akra- banız kadar, 225 beğeninize bakarak ebeveyniniz kadar tanıyabiliyor. Beğendiğiniz ",
+   "text": "16. Sosyal medya devi bazı şirketler, kendi üyeleri- nin verilerini işleyip kullanabilmek için bazı özel programlar geliştiriyor. Kişilerle ilgili elde ettikleri verilerden yola çıkarak da onları etkilemeye çalışı- yor. 2013’te açıklanan bir araştırmaya göre bu tür programlar, kullanıcılarının karakterini beğendiği içeriklerden yola çıkarak doğru tahmin edebiliyor. Şirketler bu tip programlar sayesinde sizi, sosyal medya hesabınızdaki 9 beğeninize bakarak bir iş arkadaşınız kadar, 65 beğeninize bakarak bir akra- banız kadar, 225 beğeninize bakarak ebeveyniniz kadar tanıyabiliyor. Beğendiğiniz içeriklere daya- narak yaşınızı, cinsiyetinizi, kültür seviyenizi, siyasi görüşlerinizi hatta o anki ruh hâlinizi sadece bir tıkla tespit edebiliyor. Bu parçaya göre sosyal medya kullanımı, I. Kişilerin internet şifrelerinin ele geçirilmesi II. İnsanların, zamanlarını verimsiz kullanması III. İnsanları yönlendirebilecek haber ve yayınlara yer verilmesi IV. Kişiye özel reklamlar sunulması durumlarından hangilerini ortaya çıkarabilir? A) I ve II. B) I ve III. C) II ve IV. D) III ve IV.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "öncüllerden metne göre sosyal medyanın doğurabileceği durumları seçme",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2019|p8|q17",
@@ -418,13 +501,20 @@
     46.0,
     55.5
    ],
-   "topic": "",
+   "topic": "Görsel Okuma: Grafik ve Tablo Okuma",
    "level": "LGS",
    "rank": 3,
    "osym": "2019 LGS",
-   "text": "17. 2018 Yılı Ülkelere Göre Mavi Bayraklı Plaj Sayısı Grafiği • Türkiye 2018’de sıralamadaki yerini korumuştur. Plaj Sayısı • 2018’de Fransa, İtalya’yı geçerek son sıradan kurtulmuştur. 590 • Yunanistan 2018’de liderliğini kaybetmiştir. 519 • İspanya 2018’de Yunanistan’ı geçerek bir sıra yükselmiştir. 459 399 368 Ülkeler İtalya Fransa Türkiye Yunanistan İspanya Bu bilgilere göre 2017 yılına ait “Ülkelere Göre Mavi Bayraklı Plaj Sayısı” nı gösteren grafik aşağıdakilerden hangisi olabilir? A) B) Plaj Sayısı Plaj Sayısı Ülkeler Ülkeler İtalya Fransa Türkiye Yunanistan İspanya Fransa İspanya Türki",
+   "text": "17. 2018 Yılı Ülkelere Göre Mavi Bayraklı Plaj Sayısı Grafiği • Türkiye 2018’de sıralamadaki yerini korumuştur. Plaj Sayısı • 2018’de Fransa, İtalya’yı geçerek son sıradan kurtulmuştur. 590 • Yunanistan 2018’de liderliğini kaybetmiştir. 519 • İspanya 2018’de Yunanistan’ı geçerek bir sıra yükselmiştir. 459 399 368 Ülkeler İtalya Fransa Türkiye Yunanistan İspanya Bu bilgilere göre 2017 yılına ait “Ülkelere Göre Mavi Bayraklı Plaj Sayısı” nı gösteren grafik aşağıdakilerden hangisi olabilir? A) B) Plaj Sayısı Plaj Sayısı Ülkeler Ülkeler İtalya Fransa Türkiye Yunanistan İspanya Fransa İspanya Türkiye İtalya Yunanistan C) D) Plaj Sayısı Plaj Sayısı Ülkeler Ülkeler Fransa İtalya Türkiye İspanya Yunanistan İtalya Fransa Yunanistan Türkiye İspanya",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "sıralama değişim bilgilerinden önceki yılın sütun grafiğini bulma",
+   "topics2": [
+    "Sözel Mantık: Sözel Mantık ve Muhakeme"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2019|p9|q18",
@@ -442,13 +532,18 @@
     46.3,
     55.0
    ],
-   "topic": "",
+   "topic": "Görsel Okuma: Görsel-Metin İlişkisi",
    "level": "LGS",
    "rank": 3,
    "osym": "2019 LGS",
-   "text": "18. Türk Dil Kurumunun e-sözlüğünde yer alan “testi” sözcüğüyle ilgili bazı açıklamalar aşağıda verilmiştir. testi Köken: Farsça destî Geniş gövdeli, dar boğazlı, emzikli veya emziksiz olabilen, toprak, cam, metal vb. maddeler- den yapılan su kabı. Çeşme başında dizleri üstüne çökmüş bir ihtiyar kadın, testisini dolduran genç kıza bakıyordu. testi kırılmadan testi kırılsa da kulpu elde kalır - testiyi kıran da bir, suyu getiren de “testi” Sözcüğünün Parmak Alfabesiyle Gösterilişi t e s t i Buna göre “testi” sözcüğünün açıklamalarında, sözlüklerde bulunması beklenen; I. Sözcüğün tanımlanması ve",
+   "text": "18. Türk Dil Kurumunun e-sözlüğünde yer alan “testi” sözcüğüyle ilgili bazı açıklamalar aşağıda verilmiştir. testi Köken: Farsça destî Geniş gövdeli, dar boğazlı, emzikli veya emziksiz olabilen, toprak, cam, metal vb. maddeler- den yapılan su kabı. Çeşme başında dizleri üstüne çökmüş bir ihtiyar kadın, testisini dolduran genç kıza bakıyordu. testi kırılmadan testi kırılsa da kulpu elde kalır - testiyi kıran da bir, suyu getiren de “testi” Sözcüğünün Parmak Alfabesiyle Gösterilişi t e s t i Buna göre “testi” sözcüğünün açıklamalarında, sözlüklerde bulunması beklenen; I. Sözcüğün tanımlanması ve tanıma uygun kullanımının örneklendirilmesi, II. Sözcüğün, içinde kullanıldığı deyim ve atasözlerine yer verilmesi, III. Kimi kavramların ifade ettiği anlamların resimle gösterilmesi, IV. Sözcüğün ortaya çıktığı dil ve o dildeki hâli ile ilgili bilgi verilmesi, V. Sözcüğün yöresel kullanımlarının belirtilmesi niteliklerinden hangileri örneklenmiştir? A) I, II ve IV. B) I, II ve V. C) II, III ve IV. D) III, IV ve V.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "sözlük maddesinde örneklenen nitelikleri öncüllerden seçme",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2019|p10|q19",
@@ -466,13 +561,18 @@
     46.3,
     55.0
    ],
-   "topic": "",
+   "topic": "Görsel Okuma: Grafik ve Tablo Okuma",
    "level": "LGS",
    "rank": 3,
    "osym": "2019 LGS",
-   "text": "19. Bazen ilacımızı zamanında içmeyi unutuyor, bazen de içtiğimizi unutup aynı ilacı tekrar alıyoruz. Bu soruna çözüm amaçlı bir akıllı ilaç kapağı tasarlanmış. Bu kapak telefona indirilen bir uygulamayla çalışıyor. Bu uygulamaya ilacın adı ve dozajı giriliyor. Kullanmanız gereken zamanda ilacın kapağını açmadığınızda telefonunuza “İlacını acilen al.”, aynı ilacı içtiğinizi unutup ikinci kez almaya kalktığınızda telefonunuza “Onu zaten almıştın.” uyarı mesajı geliyor. Akıllı ilaç kapağını zamanında açtığınızda ise “Teşekkür ederim.” mesajı geliyor. Kıvanç Bey sabah alması gereken ilacını “V”, ",
+   "text": "19. Bazen ilacımızı zamanında içmeyi unutuyor, bazen de içtiğimizi unutup aynı ilacı tekrar alıyoruz. Bu soruna çözüm amaçlı bir akıllı ilaç kapağı tasarlanmış. Bu kapak telefona indirilen bir uygulamayla çalışıyor. Bu uygulamaya ilacın adı ve dozajı giriliyor. Kullanmanız gereken zamanda ilacın kapağını açmadığınızda telefonunuza “İlacını acilen al.”, aynı ilacı içtiğinizi unutup ikinci kez almaya kalktığınızda telefonunuza “Onu zaten almıştın.” uyarı mesajı geliyor. Akıllı ilaç kapağını zamanında açtığınızda ise “Teşekkür ederim.” mesajı geliyor. Kıvanç Bey sabah alması gereken ilacını “V”, öğle vakti alması gereken ilacını “Y”, akşam alması gereken ilacını da “Z” şeklinde uygulamaya kaydediyor. Kıvanç Bey’in telefonuna gelen mesajlar aşağıdaki tabloda gösterilmiştir. Sabah Öğle Akşam Pazartesi İlacını acilen al. Onu zaten almıştın. Onu zaten almıştın. Salı Teşekkür ederim. Teşekkür ederim. Teşekkür ederim. Çarşamba Onu zaten almıştın. Teşekkür ederim. Teşekkür ederim. Perşembe Onu zaten almıştın. İlacını acilen al. Teşekkür ederim. Cuma Teşekkür ederim. Teşekkür ederim. Teşekkür ederim. Bu bilgilere göre Kıvanç Bey’in ilaç kullanımıyla ilgili aşağıdakilerden hangisi söylenemez? A) Uygulamanın uyarıları, en çok pazartesi günü işine yaramıştır. B) Çarşamba günü “V” ilacını içtiğini unutmuştur. C) Perşembe günü “Y” ilacını içmeyi uygulama sayesinde hatırlamıştır. D) Uygulamanın uyarılarına en çok “Z” ilacı için ihtiyaç duymuştur.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: uyarı mesajları tablosuna göre söylenemeyecek yargıyı bulma",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2019|p11|q20",
@@ -490,13 +590,20 @@
     46.3,
     55.5
    ],
-   "topic": "",
+   "topic": "Sözel Mantık: Sözel Mantık ve Muhakeme",
    "level": "LGS",
    "rank": 3,
    "osym": "2019 LGS",
-   "text": "20. Trafik kurallarına uymayan sürücülere belirli oranlarda ceza puanı verilir. Bir yıl içinde ceza puanı 100’e ulaşan sürücünün sürücü belgesine el konur. Bazı kural ihlalleri ve ceza puanları şu şekildedir. Kanun Maddesi Trafik Kural İhlalinin Konusu Ceza Puanı 44/b Araç kullanırken sürücü belgesini yanında bulundurmamak 5 47/1-b Kırmızı ışık kuralına uymamak 20 51/2-a Hız sınırlarını %30’dan fazla aşmak 15 Taşıt yolu üzerinde engelli araçları için ayrılmış park yerle- 61/o 10 rinde park etmek 78/1-a Emniyet kemeri bulundurmamak ve kullanmamak 15 Aynur, Meltem, Rıza ve Veysel’in bir yıl için",
+   "text": "20. Trafik kurallarına uymayan sürücülere belirli oranlarda ceza puanı verilir. Bir yıl içinde ceza puanı 100’e ulaşan sürücünün sürücü belgesine el konur. Bazı kural ihlalleri ve ceza puanları şu şekildedir. Kanun Maddesi Trafik Kural İhlalinin Konusu Ceza Puanı 44/b Araç kullanırken sürücü belgesini yanında bulundurmamak 5 47/1-b Kırmızı ışık kuralına uymamak 20 51/2-a Hız sınırlarını %30’dan fazla aşmak 15 Taşıt yolu üzerinde engelli araçları için ayrılmış park yerle- 61/o 10 rinde park etmek 78/1-a Emniyet kemeri bulundurmamak ve kullanmamak 15 Aynur, Meltem, Rıza ve Veysel’in bir yıl içinde aldıkları ceza puanlarıyla ilgili bilinenler şunlardır: • Veysel iki ihlalden toplam 35 ceza puanı almıştır. • Aynur, sadece 78/1-a kanun maddesine uymadığı için ceza puanı almıştır. • Meltem, farklı iki kural ihlalinde bulunmuştur. • Rıza üç kez aynı kural ihlalinde bulunmuştur. • Meltem ile Aynur’un ceza puanları aynıdır. Bu bilgilere göre aşağıdakilerden hangisine kesin olarak ulaşılır? A) Veysel’in kural ihlallerinden biri de 51/2-a kanun maddesine uymamasıdır. B) Aynur ve Rıza aynı kural ihlalinden dolayı ceza puanı almıştır. C) Meltem’in kural ihlallerinden biri de 61/o kanun maddesine uymamasıdır. D) Rıza’nın ceza puanı Veysel’inkinden fazladır.",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "ceza puanı tablosu ve koşullarla kesin olarak ulaşılan yargıyı bulma",
+   "topics2": [
+    "Görsel Okuma: Grafik ve Tablo Okuma"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   }
  ],
  "answers_filled": true

@@ -42,6 +42,8 @@ da olduğu için beyin önerdiği soruyu görselinden seçer; ekranda ve PDF'te 
   - **Yanlış** (çözdü ama yanlış) → beyin **pekiştirme** sorularına ağırlık verir.
 - Konu, soru numarası, cevap girmenize gerek yok; beyin fotoğraftan kendisi bulur.
 - **Not** (isteğe bağlı): beyne serbest talimat. Örn. "LGS tarzı soru ağırlıklı olsun", "çok kolay koyma".
+- **Ders:** **Matematik** ya da **Türkçe** (Beyin Türkçe, 2.11.0). Türkçe seçilince beyin MEB'in Türkçe kaynaklarından
+  (LGS Çalışma Kitabı, 2019-2026 LGS Türkçe, çalışma fasikülleri) aynı soru tipinde sorular önerir. Seçim hatırlanır.
 - **Soru sayısı:** Az / Normal / Çok. Grup başına öğretici-pekiştirme-zorlayıcı sayısıdır (Az 2-2-1, Normal 3-3-2,
   Çok 4-5-3). Beyin üç kaynaktan (soru bankası, basılı kitaplar, öğretmen kitaplığı) bu kadar soru önerir, yarısı
   kadar da yedek getirir.
@@ -132,7 +134,7 @@ PDF'e konan sorular sonraki çalışmalarda tekrar önerilmez.
 - **"Claude Code bulunamadı":** Ayarlar'a `claude` yolunu yazın.
 - **Maliyet:** Claude aboneliğinizden kullanılır; her çalışmanın yaklaşık maliyeti "Önceki
   çalışmalar"da yazar. Sonnet dengeli seçimdir; derin analiz normalin 2-3 katı tutar.
-- **Fen ne zaman?** Şu an yalnızca LGS matematik var; fen kaynakları sonra eklenecek.
+- **Fen ne zaman?** Şu an LGS matematik ve Türkçe var; fen kaynakları sonra eklenecek.
 - **Gizlilik ve veri:** Beyin çalışırken fotoğraflar Claude'a (Anthropic) gönderilir. Fotoğraflar, çalışmalar ve
   PDF'ler bu bilgisayarda kalır, GitHub'a gönderilmez. Ayrıntı: [Kaynaklar ve veri kullanımı](KAYNAKLAR_VE_VERI.md).
 - **Bilgisayar yeniden başlayınca:** Sunucu kendiliğinden açılmaz; klasördeki **`baslat.bat`**'a çift tıklayın.

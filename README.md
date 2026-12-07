@@ -2,7 +2,7 @@
 
 LGS (8. sınıf) öğrencisinin **yapamadığı soruların fotoğrafına** bakıp eksik beceriyi teşhis eden ve
 soru bankasındaki **gerçek sorulardan** öğretici → pekiştirme → zorlayıcı sıralı bir çalışma kâğıdı (PDF)
-hazırlayan yerel web uygulaması. Şu an LGS matematik; fen sonra eklenecek.
+hazırlayan yerel web uygulaması. Şu an LGS matematik ve Türkçe (Beyin Türkçe); fen sonra eklenecek.
 
 "Beyin", uygulamanın çalıştığı bilgisayardaki **Claude Code**'dur (`claude -p`).
 
@@ -28,7 +28,10 @@ hazırlayan yerel web uygulaması. Şu an LGS matematik; fen sonra eklenecek.
 
 ## Soru bankası
 
-`kaynaklar/LGS_Matematik/` — 102 PDF, 1679 soru:
+Türkçe: `kaynaklar/Turkce_Soru_Kitabim/` — MEB'in açık kaynak 8. sınıf Türkçe kitapları, 2246 madde
+(ayrıntı: o klasördeki `README.md`).
+
+Matematik: `kaynaklar/LGS_Matematik/` — 102 PDF, 1679 soru:
 
 | Tür | Kaynak | Soru | Rol |
 |---|---|---|---|

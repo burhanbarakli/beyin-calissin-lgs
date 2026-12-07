@@ -311,11 +311,26 @@ def search(subject=None, exam=None, topic=None, text=None, level=None, kind=None
     } for score, b, q, diff in res[:limit]]
 
 
+STEM_RE = re.compile(r"([^.?!:]{8,260}\?)\s*A\)")
+
+
+def stem_of(t: str) -> str:
+    """Soru kökü: şıklardan ("A)") hemen önceki soru cümlesi (Türkçede uzun metnin sonundadır)."""
+    m = STEM_RE.search(t.partition("‖")[2] or t)
+    return m.group(1).strip() if m else ""
+
+
 def _show_text(t: str) -> str:
-    """Ortak metinli soruda ("metin ‖ soru") önce soru, sonra metnin başı görünsün: kök hemen okunur."""
+    """Önce soru kökü, sonra metnin başı görünsün: ortak metinli ("metin ‖ soru") ve uzun sorularda kök
+    metnin sonunda kalıp kesilmesin."""
     if "‖" in t:
-        passage, _, stem = t.partition("‖")
-        return f"{stem.strip()} [ortak metin: {passage.strip()[:90]}…]"
+        passage, _, q = t.partition("‖")
+        k = stem_of(t)
+        return f"KÖK: {k} | {q.strip()[:120]} [ortak metin: {passage.strip()[:80]}…]" if k else             f"{q.strip()} [ortak metin: {passage.strip()[:90]}…]"
+    if len(t) > 220:
+        k = stem_of(t)
+        if k:
+            return f"KÖK: {k} | {t[:150]}"
     return t
 
 

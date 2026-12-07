@@ -34,13 +34,18 @@
     46.3,
     57.1
    ],
-   "topic": "",
+   "topic": "Sözcükte Anlam: Bağlamdan Anlam Çıkarma",
    "level": "LGS",
    "rank": 3,
    "osym": "2023 LGS",
-   "text": "1. Ressamın “Pamuk Tarlası ve Kargalar” adlı tablosunu getirin gözlerinizin önüne. Pamuğu simgeleyen “beyaz” ve kargaları simgeleyen “kara”, ressamın (I) - - - - yansıması sayılmaz mı? Kara ile beyaz arasındaki (II) - - - - sanatçı- nın oluşturduğu gerilimin bir anlatımıdır. Ne kargadır anlatılmak istenen ne de pamuk tarlası. Sanatçının amacı (III) - - - -. Böylece ressam, yaşadığı karmaşayı resimlerine yansıtmıştır. Bu parçada numaralanmış boşluklara düşüncenin akışına göre, aşağıdakilerden hangisi getirilmelidir? I II III A) iç dünyasının karşıtlık iç çelişkilerine vurgu yapmaktır B) amaçlar",
+   "text": "1. Ressamın “Pamuk Tarlası ve Kargalar” adlı tablosunu getirin gözlerinizin önüne. Pamuğu simgeleyen “beyaz” ve kargaları simgeleyen “kara”, ressamın (I) - - - - yansıması sayılmaz mı? Kara ile beyaz arasındaki (II) - - - - sanatçı- nın oluşturduğu gerilimin bir anlatımıdır. Ne kargadır anlatılmak istenen ne de pamuk tarlası. Sanatçının amacı (III) - - - -. Böylece ressam, yaşadığı karmaşayı resimlerine yansıtmıştır. Bu parçada numaralanmış boşluklara düşüncenin akışına göre, aşağıdakilerden hangisi getirilmelidir? I II III A) iç dünyasının karşıtlık iç çelişkilerine vurgu yapmaktır B) amaçlarının uyumluluk insanları etkisi altına almaktır C) duygu durumunun zıtlık toplumu aydınlatmaktır D) vicdanının etkileyicilik sembollerle hayatı anlatmaktır",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "numaralı boşluklara düşüncenin akışına uygun sözleri getirme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2023|p2|q2",
@@ -58,13 +63,18 @@
     46.3,
     405.8
    ],
-   "topic": "",
+   "topic": "Sözcükte Anlam: Bağlamdan Anlam Çıkarma",
    "level": "LGS",
    "rank": 3,
    "osym": "2023 LGS",
    "text": "2. İlk romanını yayımladığında elli dört yaşında olan yazar, oldukça rağbet gören (beğenilen) I bu eserinden sonra neredeyse her yıl bir kitap yayımlayarak Türk edebiyatının köşe taşlarından (çok önemli) biri olmayı başardı. Yazar, titizlik gösterilerek (ayrıntılı olarak) II III ve sağlığındaki eski baskıları göz önünde bulundurularak (dikkate alınarak) hazırlanan üç muhteşem IV romanıyla yeniden bizlerle. Bu parçada numaralanmış sözlerden hangisinin anlamı yay ayraç( ) içinde verilen açıklamayla uyuşmamak- tadır? A) I B) II C) III D) IV",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: anlamı ayraç içindeki açıklamayla uyuşmayan sözü bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2023|p3|q3",
@@ -82,13 +92,18 @@
     45.7,
     55.2
    ],
-   "topic": "",
+   "topic": "Cümlede Anlam: Cümle Yorumlama",
    "level": "LGS",
    "rank": 3,
    "osym": "2023 LGS",
-   "text": "3. Aslında hepimiz aynı şeyi yapıyoruz. Bizden önceki kuşakların açtıkları edebî damarları genişletiyoruz. Türk edebiyatının bizden önceki kuşaklarının tüm belirgin özellikleri bende ve benim kuşağımdaki di- ğer yazarlarda var. Biz de bunu kendi üslubumuzla harmanlayarak bizden sonrakilere devrediyoruz. Altı çizili cümlenin bu metne kattığı anlam aşağı- dakilerden hangisidir? A) Edebî mirasımızı sonraki kuşağa devretme konu- sunda köprü vazifesi görüyoruz. B) Edebî mirasımızın gizli kalmış değerlerini gün yüzüne çıkarma görevini üstleniyoruz. C) Edebî mirasımızın aslına sadık kalıp onu koru- m",
+   "text": "3. Aslında hepimiz aynı şeyi yapıyoruz. Bizden önceki kuşakların açtıkları edebî damarları genişletiyoruz. Türk edebiyatının bizden önceki kuşaklarının tüm belirgin özellikleri bende ve benim kuşağımdaki di- ğer yazarlarda var. Biz de bunu kendi üslubumuzla harmanlayarak bizden sonrakilere devrediyoruz. Altı çizili cümlenin bu metne kattığı anlam aşağı- dakilerden hangisidir? A) Edebî mirasımızı sonraki kuşağa devretme konu- sunda köprü vazifesi görüyoruz. B) Edebî mirasımızın gizli kalmış değerlerini gün yüzüne çıkarma görevini üstleniyoruz. C) Edebî mirasımızın aslına sadık kalıp onu koru- maya devam ediyoruz. D) Edebî mirasımıza sahip çıkıp ona yeni bir yorum katıyoruz.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "altı çizili cümlenin metne kattığı anlamı bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2023|p3|q4",
@@ -106,13 +121,18 @@
     46.1,
     430.4
    ],
-   "topic": "",
+   "topic": "Cümlede Anlam: Örtülü Anlam ve Çıkarım",
    "level": "LGS",
    "rank": 3,
    "osym": "2023 LGS",
    "text": "4. Yazmaya başladığımda yetişkinleri hedeflemiştim. Geriye dönüp baktığımda ise eserlerimin çocuklarla ilgili olduğunu görüyorum. Sanki çocuklar, oyun oynarken şöyle dedi: “Kutu kutu pense / Elmamı yerse / Feridun Amca / Aramıza gelse.” İşte o günden beri çocukların arasından çıkamadım. Bu durumdan çok mutluyum. Bu parçadaki altı çizili ifadeyle aşağıdakilerden hangisine gönderme yapılmıştır? A) Başlangıçtaki hedefine ulaşmış olmasına B) Çocukların arasında vakit geçiriyor olmasına C) Kitaplarının çocuklara yönelik olmasına D) Çocukların isteklerini gerçekleştirmiş olmasına",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "altı çizili tekerlemeyle neye gönderme yapıldığını bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2023|p3|q5",
@@ -130,13 +150,18 @@
     326.9,
     55.2
    ],
-   "topic": "",
+   "topic": "Cümlede Anlam: Cümle Yorumlama",
    "level": "LGS",
    "rank": 3,
    "osym": "2023 LGS",
    "text": "5. Kelimeler tıpkı gözlükler gibi, netleştiremedikleri her şeyi daha da bulanıklaştırır. Bu cümleyle anlatılmak istenen aşağıdakilerden hangisidir? A) Kelimeleri anlamına uygun kullanmak bilgi gerek- tirir. B) Anlatılmak isteneni açıkça ifade edemeyen keli- meler anlamayı zorlaştırır. C) Birden fazla anlamı olan kelimeler, anlatımı sade- likten uzaklaştırır. D) Kelimeler, gücünü herkes tarafından kolayca anlaşılmasından alır.",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "benzetmeli cümleyle anlatılmak isteneni bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2023|p3|q6",
@@ -154,13 +179,18 @@
     326.9,
     443.6
    ],
-   "topic": "",
+   "topic": "Cümlede Anlam: Örtülü Anlam ve Çıkarım",
    "level": "LGS",
    "rank": 3,
    "osym": "2023 LGS",
    "text": "6. Türkiye’nin sayılı şairlerinden olan sanatçının “Kırık Tar Sesi” adlı şiirini diğer şiirleri kadar başarılı bula- madım. Bu cümleye göre, I. Sanatçı önemli bir şairdir. II. Sanatçının diğer şiirleri başarılıdır. III. Sanatçının “Kırık Tar Sesi” adlı şiiri başarısız- dır. yargılarından hangilerine ulaşılabilir? A) Yalnız I B) Yalnız III C) I ve II D) II ve III",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "verilen cümleden ulaşılabilecek yargıları öncüllerden seçme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2023|p4|q7",
@@ -178,13 +208,18 @@
     45.7,
     55.2
    ],
-   "topic": "",
+   "topic": "Paragraf: Ana Düşünce ve Konu",
    "level": "LGS",
    "rank": 3,
    "osym": "2023 LGS",
-   "text": "7. “Çocuklar İçin Şiir” başlığı altında yayımlanan kimi kitaplarda ne yazık ki “çocuk şiiri” niteliği taşımayan ürünlerle karşılaşıyoruz. Yapmacık uyak yığınları- na eklenecek bir tutam iç ses uyumu, iki gram da imge... İşte size harika (!) bir çocuk şiiri. Ne var ki çocuklar o şiirleri hiç okumuyor, iyi de ediyorlar! Çocuk, kendisi için yazılan bir şiiri okurken kendinin yazdığını sanmalıdır. Bunu sağlamak da özel bir duyarlılığın işidir. Bu metinde anlatılmak istenen aşağıdakilerden hangisidir? A) Çocukların yazdığı şiirler, yetişkinlerin yazdığı çocuk şiirlerinden daha fazla ilgi görmektedi",
+   "text": "7. “Çocuklar İçin Şiir” başlığı altında yayımlanan kimi kitaplarda ne yazık ki “çocuk şiiri” niteliği taşımayan ürünlerle karşılaşıyoruz. Yapmacık uyak yığınları- na eklenecek bir tutam iç ses uyumu, iki gram da imge... İşte size harika (!) bir çocuk şiiri. Ne var ki çocuklar o şiirleri hiç okumuyor, iyi de ediyorlar! Çocuk, kendisi için yazılan bir şiiri okurken kendinin yazdığını sanmalıdır. Bunu sağlamak da özel bir duyarlılığın işidir. Bu metinde anlatılmak istenen aşağıdakilerden hangisidir? A) Çocukların yazdığı şiirler, yetişkinlerin yazdığı çocuk şiirlerinden daha fazla ilgi görmektedir. B) Çocuklara yönelik şiir yazanlar onların dünyala- rından ilham almalıdır. C) Çocuk şiirlerinin başarılı olabilmesi için temasının çocukluk olması gerekmektedir. D) Çocuklar için şiir yazarken şair, kendi çocuklu- ğundan beslenmelidir.",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "metinde anlatılmak istenen ana düşünceyi bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2023|p4|q8",
@@ -202,13 +237,18 @@
     45.7,
     441.1
    ],
-   "topic": "",
+   "topic": "Paragraf: Ana Düşünce ve Konu",
    "level": "LGS",
    "rank": 3,
    "osym": "2023 LGS",
-   "text": "8. Öykücü olmak ne demektir? Tanımlaması güç bir durum. Hele anlatı türlerinin birbirlerinin alanlarına nüfuz ettikleri, birbirlerinin tanımlarını ödünç aldıkları veya tanımlarına el koydukları günümüz edebiyatın- da. Şiir ile öykü, öykü ile roman, roman ile deneme elbette genel hatlarıyla birbirinden ayrılabilir ama öyle metinler var ki bütün bu anlatı türleri bir arada örülmüş. Öylesi metinler ki bunlar, öykünün bittiği yerde roman başlar gibi olurken araya sanki şiir giriyor, tam biterken yeniden öykü boy gösteriyor. Bu nedenle metinlerin bir karşılığını aramak bana doğru gelmiyor. Bu metin",
+   "text": "8. Öykücü olmak ne demektir? Tanımlaması güç bir durum. Hele anlatı türlerinin birbirlerinin alanlarına nüfuz ettikleri, birbirlerinin tanımlarını ödünç aldıkları veya tanımlarına el koydukları günümüz edebiyatın- da. Şiir ile öykü, öykü ile roman, roman ile deneme elbette genel hatlarıyla birbirinden ayrılabilir ama öyle metinler var ki bütün bu anlatı türleri bir arada örülmüş. Öylesi metinler ki bunlar, öykünün bittiği yerde roman başlar gibi olurken araya sanki şiir giriyor, tam biterken yeniden öykü boy gösteriyor. Bu nedenle metinlerin bir karşılığını aramak bana doğru gelmiyor. Bu metinde yazarın asıl eleştirdiği durum aşağı- dakilerden hangisidir? A) Türleri keskin çizgilerle ayırma çabası B) Öykünün her türün içinde erimesi C) Tür özelliklerinin anlaşılmasının güçlüğü D) Türü tanımlamada metin yapılarının esas alınma- sı",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "metinde yazarın asıl eleştirdiği durumu bulma",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2023|p4|q9",
@@ -226,13 +266,18 @@
     326.9,
     55.2
    ],
-   "topic": "",
+   "topic": "Paragraf: Yardımcı Düşünce",
    "level": "LGS",
    "rank": 3,
    "osym": "2023 LGS",
-   "text": "9. Hiçbir kitabımda ön söz yoktur. Bu konuda görüşüm nettir. İçtenlik bulamam büyük büyük iddialar içeren ön sözlerde. Yararı olmaz demiyorum ön sözlerin. Bizi kitaba yaklaştıran, bildiklerimize yeni bilgiler ekleyen yönleri vardır. Bunların yanında okuyucuya âdeta tepeden bakan, okuyucunun kitaba ilişkin olu- şacak beğenilerini daha işin başında kendi yargıla- rıyla kuşatan itici bir yanı da vardır ön sözlerin. Bu metne göre, aşağıdakilerden hangisi yazarın “ön sözler” ile ilgili görüşlerinden biri değildir? A) Okuru küçük gören bir nitelik taşımaktadır. B) Okurun esere olan bakışını etkileme",
+   "text": "9. Hiçbir kitabımda ön söz yoktur. Bu konuda görüşüm nettir. İçtenlik bulamam büyük büyük iddialar içeren ön sözlerde. Yararı olmaz demiyorum ön sözlerin. Bizi kitaba yaklaştıran, bildiklerimize yeni bilgiler ekleyen yönleri vardır. Bunların yanında okuyucuya âdeta tepeden bakan, okuyucunun kitaba ilişkin olu- şacak beğenilerini daha işin başında kendi yargıla- rıyla kuşatan itici bir yanı da vardır ön sözlerin. Bu metne göre, aşağıdakilerden hangisi yazarın “ön sözler” ile ilgili görüşlerinden biri değildir? A) Okuru küçük gören bir nitelik taşımaktadır. B) Okurun esere olan bakışını etkilemektedir. C) Samimiyetten uzak bir yapısı bulunmaktadır. D) Eserdeki içeriğin anlaşılmasını zorlaştırmaktadır.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: yazarın ön sözlerle ilgili görüşlerinden olmayanı bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2023|p4|q10",
@@ -250,13 +295,18 @@
     326.9,
     435.1
    ],
-   "topic": "",
+   "topic": "Paragraf: Düşünceyi Geliştirme Yolları",
    "level": "LGS",
    "rank": 3,
    "osym": "2023 LGS",
    "text": "10. Müzik; milletleri meydana getiren, şekillendiren ve büyük medeniyetlere dönüştüren bir kültür ögesidir. İnsanların çeşitli duygularının ifadesi olan müzik, üretildiği coğrafyanın tüm kültürel unsurlarını diğer sanatlardan farklı olarak herkesin anlayacağı bir sadelikte ve en çarpıcı hâliyle yansıtır. Bu metinde aşağıdaki düşünceyi geliştirme yol- larından hangileri kullanılmıştır? A) Karşılaştırma - örneklendirme B) Benzetme - tanımlama C) Karşılaştırma - tanımlama D) Benzetme - örneklendirme",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "metinde kullanılan düşünceyi geliştirme yollarını belirleme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2023|p5|q11",
@@ -274,13 +324,18 @@
     46.0,
     55.2
    ],
-   "topic": "",
+   "topic": "Paragraf: Anlatım Biçimleri",
    "level": "LGS",
    "rank": 3,
    "osym": "2023 LGS",
-   "text": "11. Sabaha kadar yürürdük. Birkaç nöbetçi kulübesi vardı, bir ona bir öbürüne uğrardık. Bir uçtan öbür uca gecenin zifirî karanlığında devriye gezer, turlar- dık. Ben gökyüzünü bu kadar yalın, bu kadar açık ve tabii ki milyonlarca yıldızla birlikte ilk kez kendi köyümde görmüştüm, bir de bu kasabada. Yazını da kışını da görmüştüm buranın, aynıydı. Geceleri tarif edilemez bir soğuktu yaşadığımız, gündüzleri sıcak. Çöl böyle bir şey olmalıydı. Bu metinle ilgili aşağıdakilerden hangisi söyle- nemez? A) Olaya dayalı anlatım yapılmıştır. B) Hayalî unsurlara yer verilmiştir. C) Gözlemden yararlanılm",
+   "text": "11. Sabaha kadar yürürdük. Birkaç nöbetçi kulübesi vardı, bir ona bir öbürüne uğrardık. Bir uçtan öbür uca gecenin zifirî karanlığında devriye gezer, turlar- dık. Ben gökyüzünü bu kadar yalın, bu kadar açık ve tabii ki milyonlarca yıldızla birlikte ilk kez kendi köyümde görmüştüm, bir de bu kasabada. Yazını da kışını da görmüştüm buranın, aynıydı. Geceleri tarif edilemez bir soğuktu yaşadığımız, gündüzleri sıcak. Çöl böyle bir şey olmalıydı. Bu metinle ilgili aşağıdakilerden hangisi söyle- nemez? A) Olaya dayalı anlatım yapılmıştır. B) Hayalî unsurlara yer verilmiştir. C) Gözlemden yararlanılmıştır. D) Bir saptamada bulunulmuştur.",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: metinle ilgili söylenemeyecek anlatım özelliğini bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2023|p5|q12",
@@ -298,13 +353,18 @@
     45.9,
     408.9
    ],
-   "topic": "",
+   "topic": "Paragraf: Paragrafın Yapısı",
    "level": "LGS",
    "rank": 3,
    "osym": "2023 LGS",
-   "text": "12. (I) Nesiller boyunca bizden “Çok gezen mi bilir, çok okuyan mı?” ikilemini çözmemiz beklendi. (II) Ataları- mız, durağan bir hayat yaşamayıp hayatları boyunca çok okuyup çok gezmeyi bir arada sürdürmüş. (III) Pek çok bilgiye, âlime, kitaba uzun ve zahmetli bu yolculukları göze alarak ulaşmışlar. (IV) Hem çok okuyup hem de çokça gezerek medeniyetlerini inşa etmişler. Bu parçada numaralanmış cümlelerin hangi- sinden sonra “Bir yerde akmadan bekleyen suyu değil akıp giden suyu tercih eden atalarımız, ilim için şehirden şehre, medreseden medreseye yolculuk etmiş.” cümlesi getirilirse metnin an",
+   "text": "12. (I) Nesiller boyunca bizden “Çok gezen mi bilir, çok okuyan mı?” ikilemini çözmemiz beklendi. (II) Ataları- mız, durağan bir hayat yaşamayıp hayatları boyunca çok okuyup çok gezmeyi bir arada sürdürmüş. (III) Pek çok bilgiye, âlime, kitaba uzun ve zahmetli bu yolculukları göze alarak ulaşmışlar. (IV) Hem çok okuyup hem de çokça gezerek medeniyetlerini inşa etmişler. Bu parçada numaralanmış cümlelerin hangi- sinden sonra “Bir yerde akmadan bekleyen suyu değil akıp giden suyu tercih eden atalarımız, ilim için şehirden şehre, medreseden medreseye yolculuk etmiş.” cümlesi getirilirse metnin anlam bütünlü- ğü bozulmaz? A) I B) II C) III D) IV",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "verilen cümlenin anlam bütünlüğünü bozmadan getirileceği yeri bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2023|p5|q13",
@@ -322,13 +382,20 @@
     326.9,
     55.2
    ],
-   "topic": "",
+   "topic": "Paragraf: Anlatım Biçimleri",
    "level": "LGS",
    "rank": 3,
    "osym": "2023 LGS",
-   "text": "13. Çoğu insanın her sabah uyandığında kendine gelmek için yaptığı rutin davranışlar olur. Sanırım bende de alışkanlığa dönüşmeye aday bir rutin baş- ladı. Yüz yıkamak, kahve içmek, gerinmek, banyo yapmak gibi rutinlerden değil bahsettiğim. - - - - Bu parça aşağıdakilerin hangisiyle devam ettiri- lirse öyküleyici bir metne dönüşür? A) Alışılmadık, sıra dışı sözcükleriyle aklıma takılan tekerlemeler... Sahi neden insanlar tekerleme söyleme ihtiyacı duyar ki? Hem de benim sa- bah uyanır uyanmaz yaptığım ilk işin tekerleme söylemek olduğunu duysalar beni yadırgarlar mı? Bilemem ama tekerlemelerin",
+   "text": "13. Çoğu insanın her sabah uyandığında kendine gelmek için yaptığı rutin davranışlar olur. Sanırım bende de alışkanlığa dönüşmeye aday bir rutin baş- ladı. Yüz yıkamak, kahve içmek, gerinmek, banyo yapmak gibi rutinlerden değil bahsettiğim. - - - - Bu parça aşağıdakilerin hangisiyle devam ettiri- lirse öyküleyici bir metne dönüşür? A) Alışılmadık, sıra dışı sözcükleriyle aklıma takılan tekerlemeler... Sahi neden insanlar tekerleme söyleme ihtiyacı duyar ki? Hem de benim sa- bah uyanır uyanmaz yaptığım ilk işin tekerleme söylemek olduğunu duysalar beni yadırgarlar mı? Bilemem ama tekerlemelerin dil becerilerini ve zihinsel yetkinlikleri geliştirdiği bir gerçek. B) Hani şu tekerlemeler vardır ya... Kimini hiç söy- leyemediğimiz kimini ise muzaffer bir komutan edasıyla bir çırpıda söyleyiverdiğimiz tekerleme- ler. Hani her gece biri akla takılan, sabahında hatasız söylenmeye çalışılanlar. C) Tekerleme söylemek. Evet evet, yanlış duyma- dınız. Hem de hatasız bir şekilde söylemeden yatağımdan çıkmamak gibi kuralları olan garip, yorucu ve bir o kadar da heyecan verici bir du- rum. Alışkanlığa dönüşmesini engellemek elimde mi değil mi bilmiyorum ama bir yerlerde sonlan- dırmak gerek böyle davranışları. D) Aklımda kalmış tekerlemelerden birini doğru söy- lemeden yatağımdan kalkamıyorum artık. Yine bir gün uyanır uyanmaz başladım birini söyleme- ye. “Şu duvarı badanalamalı mı, badanalama- malı mı?” derken sesimi yükseltmiş olmalıyım ki babam kaşlarını çatmış bir şekilde odaya girdi.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "parçayı öyküleyici metne dönüştüren devam bölümünü seçme",
+   "topics2": [
+    "Paragraf: Paragraf Tamamlama"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2023|p6|q14",
@@ -346,13 +413,20 @@
     46.3,
     55.5
    ],
-   "topic": "",
+   "topic": "Sözel Mantık: Sözel Mantık ve Muhakeme",
    "level": "LGS",
    "rank": 3,
    "osym": "2023 LGS",
-   "text": "14. Bir tatil köyünde su topu turnuvası düzenlenir ve bu turnuvaya 4 takım katılır. Bu turnuvada her takım diğer takım- larla birer maç yapmıştır. Aşağıdaki tabloda takımların kazandığı, berabere kaldığı ve kaybettiği maç sayısı gösteril- miştir. Kazandığı Berabere Kaldığı Kaybettiği Takım Maç Sayısı Maç Sayısı Maç Sayısı Somonlar 1 0 2 Ahtapotlar 1 1 1 Balinalar 2 1 0 Yunuslar 0 2 1 Bu bilgilere göre, aşağıdakilerden hangisi yanlıştır? A) Somonlar, Ahtapotlar’ı yenmiştir. B) Balinalar, Yunuslar’la berabere kalmıştır. C) Balinalar, Somonlar’ı yenmiştir. D) Yunuslar, Ahtapotlar’la berabere kalm",
+   "text": "14. Bir tatil köyünde su topu turnuvası düzenlenir ve bu turnuvaya 4 takım katılır. Bu turnuvada her takım diğer takım- larla birer maç yapmıştır. Aşağıdaki tabloda takımların kazandığı, berabere kaldığı ve kaybettiği maç sayısı gösteril- miştir. Kazandığı Berabere Kaldığı Kaybettiği Takım Maç Sayısı Maç Sayısı Maç Sayısı Somonlar 1 0 2 Ahtapotlar 1 1 1 Balinalar 2 1 0 Yunuslar 0 2 1 Bu bilgilere göre, aşağıdakilerden hangisi yanlıştır? A) Somonlar, Ahtapotlar’ı yenmiştir. B) Balinalar, Yunuslar’la berabere kalmıştır. C) Balinalar, Somonlar’ı yenmiştir. D) Yunuslar, Ahtapotlar’la berabere kalmıştır.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "turnuva sonuç tablosundan maç eşleşmelerini çıkarıp yanlış yargıyı bulma",
+   "topics2": [
+    "Görsel Okuma: Grafik ve Tablo Okuma"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2023|p7|q15",
@@ -370,13 +444,20 @@
     46.3,
     55.5
    ],
-   "topic": "",
+   "topic": "Görsel Okuma: Görsel-Metin İlişkisi",
    "level": "LGS",
    "rank": 3,
    "osym": "2023 LGS",
-   "text": "15. Bisiklet vites kullanımında dikkat edilmesi gereken önemli noktalardan biri, zincirin doğru konumda olmasıdır. Zinci- rin yanlış konumda kullanılarak bisiklete zarar vermemesi için; • zincir, ön dişlilerin en küçük dişlisindeyken arka dişlilerin en büyük üç dişlisinden birinde, • zincir, ön dişlilerin en küçük dişlisinin bir büyüğündeyken arka dişlilerin en büyük ve en küçük hariç diğer tüm dişlilerinden birinde, • zincir, ön dişlilerin en büyük dişlisindeyken arka dişlilerin en küçük dişlisi veya en küçükten bir büyük dişlisinde olmalıdır. Zincir Arka dişliler Ön dişliler Buna göre, aşağı",
+   "text": "15. Bisiklet vites kullanımında dikkat edilmesi gereken önemli noktalardan biri, zincirin doğru konumda olmasıdır. Zinci- rin yanlış konumda kullanılarak bisiklete zarar vermemesi için; • zincir, ön dişlilerin en küçük dişlisindeyken arka dişlilerin en büyük üç dişlisinden birinde, • zincir, ön dişlilerin en küçük dişlisinin bir büyüğündeyken arka dişlilerin en büyük ve en küçük hariç diğer tüm dişlilerinden birinde, • zincir, ön dişlilerin en büyük dişlisindeyken arka dişlilerin en küçük dişlisi veya en küçükten bir büyük dişlisinde olmalıdır. Zincir Arka dişliler Ön dişliler Buna göre, aşağıdaki vites kullanımlarından hangisi bisiklete zarar verir? A) B) C) D)",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "vites kurallarını görsellere uygulayıp bisiklete zarar veren kullanımı bulma",
+   "topics2": [
+    "Sözel Mantık: Sözel Mantık ve Muhakeme"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2023|p8|q16",
@@ -394,13 +475,20 @@
     46.3,
     55.5
    ],
-   "topic": "",
+   "topic": "Görsel Okuma: Grafik ve Tablo Okuma",
    "level": "LGS",
    "rank": 3,
    "osym": "2023 LGS",
-   "text": "16. Bir ülkenin 1971 yılına ait toplam enerji üretiminin kaynaklara göre dağılımı aşağıdaki grafikte gösterilmiştir. Nükleer %1 Doğal gaz Biyoyakıt Hidro %11 %2 %16 Kömür %26 %44 Petrol 1971 yılı ve 2018 yılı karşılaştırıldığında 2018 yılına ait toplam enerji üretiminin kaynaklara göre dağılım grafiğine %4 oranında “diğer kaynaklar” verisi eklenmiştir. Ayrıca yüzde olarak; • petrolün oranı azalırken birinci sıradaki yeri sabit kalmıştır. • doğal gazın ve kömürün oranı artmış ancak sıralamadaki yerleri aynı kalmıştır. • hem hidronun hem de nükleerin oranı artmış ve sıralamadaki yeri değişmiştir",
+   "text": "16. Bir ülkenin 1971 yılına ait toplam enerji üretiminin kaynaklara göre dağılımı aşağıdaki grafikte gösterilmiştir. Nükleer %1 Doğal gaz Biyoyakıt Hidro %11 %2 %16 Kömür %26 %44 Petrol 1971 yılı ve 2018 yılı karşılaştırıldığında 2018 yılına ait toplam enerji üretiminin kaynaklara göre dağılım grafiğine %4 oranında “diğer kaynaklar” verisi eklenmiştir. Ayrıca yüzde olarak; • petrolün oranı azalırken birinci sıradaki yeri sabit kalmıştır. • doğal gazın ve kömürün oranı artmış ancak sıralamadaki yerleri aynı kalmıştır. • hem hidronun hem de nükleerin oranı artmış ve sıralamadaki yeri değişmiştir. • biyoyakıtın oranı azalmış ancak sıralamadaki yeri sabit kalmıştır. Bu bilgilerden hareketle, söz konusu ülkenin 2018 yılına ait toplam enerji üretiminin kaynaklara göre yüzde- lerini veren sütun grafiği aşağıdakilerden hangisi olabilir? A) B) Yüzde (%) Yüzde (%) 30 28 27 23 30 30 25 20 20 20 10 9 10 10 6 6 5 4 4 3 Kaynaklar Kaynaklar 0 0 Petrol Biyoyakıt Kömür Doğal gaz Nükleer Hidro Diğer kaynaklar Petrol Kömür Doğal gaz Biyoyakıt Nükleer Hidro Diğer kaynaklar C) D) Yüzde (%) Yüzde (%) 30 27 28 27 30 30 22 20 20 17 10 11 9 10 10 5 4 4 3 3 Kaynaklar Kaynaklar 0 0",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "oran ve sıralama değişim koşullarına uyan sütun grafiğini seçme",
+   "topics2": [
+    "Sözel Mantık: Sözel Mantık ve Muhakeme"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2023|p9|q17",
@@ -418,13 +506,18 @@
     46.3,
     55.5
    ],
-   "topic": "",
+   "topic": "Görsel Okuma: Grafik ve Tablo Okuma",
    "level": "LGS",
    "rank": 3,
    "osym": "2023 LGS",
-   "text": "17. Dünyada kesme çiçek üretimi yapılan en önemli bölge Avrupa’dır. Hollanda 3,5 milyar dolar ile kesme çiçek üretim gelirinde ilk sırada yer alır. Üretim gelirinde Hollanda’yı hemen ardından takip eden İtalya, kesme çiçek ekili alanlar bakımından Avrupa’da liderdir. Hollanda’nın kesme çiçek ekili alanı 8.241 hektardır. Ekili alan açısından İspanya’nın hemen gerisinde ve son sırada yer alan Fransa, kesme çiçek üretim gelirinde İspanya’dan öndedir. Bu bilgilere göre, ülkelerin kesme çiçek üretim gelirlerini ve ekili alanlarını gösteren tablo aşağıdakilerden hangisi olabilir? A) B) Üretim Geliri",
+   "text": "17. Dünyada kesme çiçek üretimi yapılan en önemli bölge Avrupa’dır. Hollanda 3,5 milyar dolar ile kesme çiçek üretim gelirinde ilk sırada yer alır. Üretim gelirinde Hollanda’yı hemen ardından takip eden İtalya, kesme çiçek ekili alanlar bakımından Avrupa’da liderdir. Hollanda’nın kesme çiçek ekili alanı 8.241 hektardır. Ekili alan açısından İspanya’nın hemen gerisinde ve son sırada yer alan Fransa, kesme çiçek üretim gelirinde İspanya’dan öndedir. Bu bilgilere göre, ülkelerin kesme çiçek üretim gelirlerini ve ekili alanlarını gösteren tablo aşağıdakilerden hangisi olabilir? A) B) Üretim Geliri Ekili Alan Üretim Geliri Ekili Alan Ülkeler Ülkeler (Milyar Dolar) (Hektar) (Milyar Dolar) (Hektar) Hollanda 3,5 8.241 Hollanda 3,5 8.241 İspanya 1 6.140 İspanya 1,2 4.550 Fransa 1,2 4.464 Fransa 1,4 6.200 İtalya 2,1 8.643 İtalya 3 8.740 C) D) Üretim Geliri Ekili Alan Üretim Geliri Ekili Alan Ülkeler Ülkeler (Milyar Dolar) (Hektar) (Milyar Dolar) (Hektar) Hollanda 3,5 8.241 Hollanda 3,5 8.241 İspanya 1,4 5.900 İspanya 1,3 7.250 Fransa 1,5 5.450 Fransa 1,1 5.300 İtalya 2,4 7.500 İtalya 2 8.400",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "metindeki sıralama bilgilerine uygun tabloyu seçme",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2023|p10|q18",
@@ -442,13 +535,18 @@
     46.0,
     55.2
    ],
-   "topic": "",
+   "topic": "Yazım ve Noktalama: Yazım Kuralları",
    "level": "LGS",
    "rank": 3,
    "osym": "2023 LGS",
    "text": "18. (I) Balıkçı teknesi Güneş doğarken balıkçıları alarak yola çıkmış olmalıydı. (II) Limandaki tekneleri dalgın bakışlarıyla gözden geçirdi fırtına Kağan. (III) Aslında o güne kadar hergün onlarca tekne yolcu etmişti. (IV) Oğluna bir an için de olsa bu havada balığa çık- masaydınız demediğine pişman olmuştu. Bu parçadaki numaralanmış cümlelerin hangi- sinde yazım yanlışı yoktur? A) I B) II C) III D) IV",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "numaralı cümlelerden yazım yanlışı olmayanı bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2023|p10|q19",
@@ -466,13 +564,18 @@
     45.9,
     387.6
    ],
-   "topic": "",
+   "topic": "Yazım ve Noktalama: Noktalama İşaretleri",
    "level": "LGS",
    "rank": 3,
    "osym": "2023 LGS",
    "text": "19. Mahalle , dünden bugüne şehrin temel I birimi olagelmiştir. Şehir , mahalle mahalle II kendini inşa etmektedir. Bu bakımdan mahalle , III çekirdeği ve tohumu gibidir bir şehrin. Dolayısıyla mahalle , geçmişten beri şehrin vazgeçilmez bir IV unsuru olmuştur. Bu gerçek , mahallenin her şeye V rağmen değiştirilemeyen ve dokunulamayan yapı- sındandır. Bu parçadaki numaralanmış yerlerden hangile- rinde virgülün(,) kullanım amacı anlam karışıklı- ğını önlemektir? A) I ve IV B) II ve V C) III ve IV D) III ve V",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "anlam karışıklığını önlemek için kullanılan virgülleri bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2023|p10|q20",
@@ -490,13 +593,18 @@
     331.7,
     57.0
    ],
-   "topic": "",
+   "topic": "Dil Bilgisi: Fiilimsiler",
    "level": "LGS",
    "rank": 3,
    "osym": "2023 LGS",
-   "text": "20. Bilgi: Fiilimsiler fiil anlamı taşıdıkları hâlde fiiller gibi çekimlenemez. Cümlede isim, sıfat, zarf görevinde bulunur ve isim-fiil, sıfat-fiil, zarf-fiil olmak üzere üç türe ayrılır. Bir rüzgâr esse şimdi gökyüzünden. Mavinin kokusu delip geçse benliğimi. Umut dolu bir rüyaya yolum düşse yemyeşil kırlarda. Keyifli bir düş olsam çayır- lara kök salan. Bu parçadaki altı çizili fiilimsi türleri aşağıdakile- rin hangisinde bir arada kullanılmıştır? A) Dünyanın dört bir yanından sanatçıların bir araya geldiği günde gökyüzünde süzülmüşüm sessizce. B) Kollarımı savura savura tüm insanlarla birl",
+   "text": "20. Bilgi: Fiilimsiler fiil anlamı taşıdıkları hâlde fiiller gibi çekimlenemez. Cümlede isim, sıfat, zarf görevinde bulunur ve isim-fiil, sıfat-fiil, zarf-fiil olmak üzere üç türe ayrılır. Bir rüzgâr esse şimdi gökyüzünden. Mavinin kokusu delip geçse benliğimi. Umut dolu bir rüyaya yolum düşse yemyeşil kırlarda. Keyifli bir düş olsam çayır- lara kök salan. Bu parçadaki altı çizili fiilimsi türleri aşağıdakile- rin hangisinde bir arada kullanılmıştır? A) Dünyanın dört bir yanından sanatçıların bir araya geldiği günde gökyüzünde süzülmüşüm sessizce. B) Kollarımı savura savura tüm insanlarla birlikte kendimi müziğin ritmine bırakırken eğleniyorum. C) El ele tutuşarak şarkılar söyleyelim neşe içinde doğmuş güne. D) Su gibi akınca zaman, sonbaharı uğurlamanın vaktidir.",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "altı çizili fiilimsi türlerinin bir arada kullanıldığı cümleyi seçme",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   }
  ],
  "answers_filled": true

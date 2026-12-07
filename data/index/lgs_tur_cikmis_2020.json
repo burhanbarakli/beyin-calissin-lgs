@@ -34,13 +34,18 @@
     46.2,
     55.7
    ],
-   "topic": "",
+   "topic": "Sözcükte Anlam: Bağlamdan Anlam Çıkarma",
    "level": "LGS",
    "rank": 3,
    "osym": "2020 LGS",
    "text": "1. Yazar, çocukluk ve ilk gençlik yıllarını yoksulluk içinde geçirmesine rağmen azim ve iradesi sayesinde I her türlü engeli aşmak suretiyle Türk ilim ve kültür II hayatının kendisiyle daima iftihar ettiği örnek bir III ilim insanı olmuştur. Bu cümledeki numaralanmış sözcüklerin anlam- ca karşılıkları aşağıdakilerin hangisinde veril- miştir? I II III A) direnme gücü amacıyla gururlanmak B) kararlılık yoluyla kıvanç duymak C) gayret isteğiyle saygı göstermek D) cesaret şartıyla iltifat etmek",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "cümledeki numaralı sözcüklerin anlamca karşılıklarını eşleştirme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2020|p2|q2",
@@ -58,13 +63,18 @@
     45.7,
     430.2
    ],
-   "topic": "",
+   "topic": "Metin ve Söz Sanatları: Söz Sanatları",
    "level": "LGS",
    "rank": 3,
    "osym": "2020 LGS",
    "text": "2. (I) Bizim memlekette dağ taş, orman ağaç hayatın hikâyesini anlatır. (II) Toprak burada ustanın elinden çıkmış bir çinidir, desen desen. (III) Toprak verimli- dir; kuru çubuk diksen meyve verir, salkım salkım. (IV) Portakallar dallarında birer güneştir, turuncu turuncu. Bu metinde numaralanmış cümlelerin hangilerin- de aynı söz sanatı kullanılmıştır? A) I ve III B) I ve IV C) II ve III D) II ve IV",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "numaralı cümlelerden aynı söz sanatının (benzetme) kullanıldıklarını bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2020|p2|q3",
@@ -82,13 +92,18 @@
     326.9,
     55.7
    ],
-   "topic": "",
+   "topic": "Cümlede Anlam: Cümle Yorumlama",
    "level": "LGS",
    "rank": 3,
    "osym": "2020 LGS",
-   "text": "3. Bir sanatçıya, gazetecilerle yaptığı sohbet sırasında gazetecinin biri “Efendim, uzun süredir yeni bir eser vermiyorsunuz. Yoksa düşüncelerinizin üzerine kar mı yağdı?” diye sordu. Bunun üzerine sanatçı “Kışın yağan kar, toprağı örterek bitkileri şiddetli soğuktan korur. Toprağın altındaki bitki ve hayvanlar ilkbahara hazırlanır. Karlar eridiğinde tüm canlılıklarıyla ha- yatlarına devam eder. Evet, benim düşüncelerimin üzerine kar yağdı.” şeklinde cevap verdi. Bu metinde sanatçının “Evet, benim düşünceleri- min üzerine kar yağdı.” sözüyle anlatmak istediği aşağıdakilerden hangisidir? A) San",
+   "text": "3. Bir sanatçıya, gazetecilerle yaptığı sohbet sırasında gazetecinin biri “Efendim, uzun süredir yeni bir eser vermiyorsunuz. Yoksa düşüncelerinizin üzerine kar mı yağdı?” diye sordu. Bunun üzerine sanatçı “Kışın yağan kar, toprağı örterek bitkileri şiddetli soğuktan korur. Toprağın altındaki bitki ve hayvanlar ilkbahara hazırlanır. Karlar eridiğinde tüm canlılıklarıyla ha- yatlarına devam eder. Evet, benim düşüncelerimin üzerine kar yağdı.” şeklinde cevap verdi. Bu metinde sanatçının “Evet, benim düşünceleri- min üzerine kar yağdı.” sözüyle anlatmak istediği aşağıdakilerden hangisidir? A) Sanatçılar ürettikçe var olur, bu yüzden her za- man ortaya koyacakları bir eserleri olmalıdır. B) Eser üretmekte zorlanan sanatçılar, sanat güçle- rini gittikçe kaybederler. C) Sanatçılar verimsiz bir dönemde gibi görünseler de yeni eserleri için zihinlerinde hazırlık yaparlar. D) Düşünce kısırlığı çeken sanatçılar, düşüncelerini zenginleştirmek için çok iyi gözlem yapmalıdır.",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "sanatçının mecazlı sözüyle anlatmak istediğini metinden yorumlama",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2020|p3|q4",
@@ -106,13 +121,18 @@
     42.8,
     55.2
    ],
-   "topic": "",
+   "topic": "Cümlede Anlam: Cümle Yorumlama",
    "level": "LGS",
    "rank": 3,
    "osym": "2020 LGS",
-   "text": "4. • Kartepe Kayak Merkezi, yüksekliği 1606 metre olan bir tepenin zirvesinin altında kurulmuştur. • Kartepe Kayak Merkezi kış aylarında yoğun bir ziyaretçi akınına uğruyor. Bu iki cümlenin anlamca doğru bir biçimde birleşti- rilmiş hâli aşağıdakilerden hangisidir? A) Kartepe Kayak Merkezi yoğun ziyaretçi akınına uğrayan, yüksekliği 1606 metre olan bir tepenin zirvesinin altında kış aylarında kurulmuştur. B) Yoğun bir ziyaretçi akınına uğrayan Kartepe Ka- yak Merkezi, kış aylarında yüksekliği 1606 metre olan bir tepenin zirvesinin altında kurulmuştur. C) Yüksekliği 1606 metre olan bir tepenin ",
+   "text": "4. • Kartepe Kayak Merkezi, yüksekliği 1606 metre olan bir tepenin zirvesinin altında kurulmuştur. • Kartepe Kayak Merkezi kış aylarında yoğun bir ziyaretçi akınına uğruyor. Bu iki cümlenin anlamca doğru bir biçimde birleşti- rilmiş hâli aşağıdakilerden hangisidir? A) Kartepe Kayak Merkezi yoğun ziyaretçi akınına uğrayan, yüksekliği 1606 metre olan bir tepenin zirvesinin altında kış aylarında kurulmuştur. B) Yoğun bir ziyaretçi akınına uğrayan Kartepe Ka- yak Merkezi, kış aylarında yüksekliği 1606 metre olan bir tepenin zirvesinin altında kurulmuştur. C) Yüksekliği 1606 metre olan bir tepenin zirvesinin altında kurulan Kartepe Kayak Merkezi, kış ayla- rında yoğun bir ziyaretçi akınına uğruyor. D) Bir tepenin zirvesinin altında kurulan Kartepe Ka- yak Merkezi, yüksekliği 1606 metre olduğundan kış aylarında yoğun bir ziyaretçi akınına uğruyor.",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "iki cümlenin anlamca doğru birleştirilmiş hâlini seçme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2020|p3|q5",
@@ -130,13 +150,18 @@
     326.9,
     55.2
    ],
-   "topic": "",
+   "topic": "Paragraf: Yardımcı Düşünce",
    "level": "LGS",
    "rank": 3,
    "osym": "2020 LGS",
-   "text": "5. Bir projenin başarıya ulaşmasında birçok etken vardır. En başta proje kapsamında çalışacak her bir elemanın, yapacağı işle ilgili üst düzey bilgi birikimi- ne sahip olması gerekir. Bu, çıkacak sorunların hızla çözülmesinde ve projenin sorunsuz ilerlemesinde önemli bir etkendir. Proje çalışanlarının birbiriyle uyumlu ve eş zamanlı çalışması da projenin sağlıklı yürümesi için çok önemlidir. Bunlarla birlikte mali- yete ve takvime uygun bir çalışmanın yapılması da gerekir. Aşağıdakilerden hangisi bir projede çalışacak kişilerin bu metinde verilen özelliklerinden değil- dir? A) Liderlik edebilm",
+   "text": "5. Bir projenin başarıya ulaşmasında birçok etken vardır. En başta proje kapsamında çalışacak her bir elemanın, yapacağı işle ilgili üst düzey bilgi birikimi- ne sahip olması gerekir. Bu, çıkacak sorunların hızla çözülmesinde ve projenin sorunsuz ilerlemesinde önemli bir etkendir. Proje çalışanlarının birbiriyle uyumlu ve eş zamanlı çalışması da projenin sağlıklı yürümesi için çok önemlidir. Bunlarla birlikte mali- yete ve takvime uygun bir çalışmanın yapılması da gerekir. Aşağıdakilerden hangisi bir projede çalışacak kişilerin bu metinde verilen özelliklerinden değil- dir? A) Liderlik edebilme B) Planlı çalışabilme C) Ekip çalışması yapabilme D) Alanında uzman olma",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: metinde proje çalışanlarına ait olmayan özelliği bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2020|p4|q6",
@@ -146,7 +171,7 @@
     29.4,
     31.5,
     571.3,
-    746.3
+    760.6
    ],
    "num": [
     35.4,
@@ -154,13 +179,20 @@
     46.4,
     55.2
    ],
-   "topic": "",
+   "topic": "Sözel Mantık: Sözel Mantık ve Muhakeme",
    "level": "LGS",
    "rank": 3,
    "osym": "2020 LGS",
-   "text": "6. Sudenaz Hanım şirkette hafta boyunca yapacağı planlama, denetleme, İş Planı Tablosu personel alımı ve raporlama işleri için şekildeki Yüksek gibi bir tablo hazırlamıştır. Yapacağı işleri tabloya yerleştirirken işlerin etki derecesini ve uygulama kolaylığını göz önünde bulundurmuştur. İşlerin Bunları da şu şekilde belirlemiştir: Etkisi • Planlama: Uygulanması zor ve etkisi yüksek • Raporlama: Uygulanması zor ve etkisi düşük • Personel alımı: Uygulanması kolay ve etkisi yüksek Düşük • Denetleme: Uygulanması kolay ve etkisi düşük Kolay Zor Uygulama Kolaylığı Sudenaz Hanım’ın bir hafta içinde y",
+   "text": "6. Sudenaz Hanım şirkette hafta boyunca yapacağı planlama, denetleme, İş Planı Tablosu personel alımı ve raporlama işleri için şekildeki Yüksek gibi bir tablo hazırlamıştır. Yapacağı işleri tabloya yerleştirirken işlerin etki derecesini ve uygulama kolaylığını göz önünde bulundurmuştur. İşlerin Bunları da şu şekilde belirlemiştir: Etkisi • Planlama: Uygulanması zor ve etkisi yüksek • Raporlama: Uygulanması zor ve etkisi düşük • Personel alımı: Uygulanması kolay ve etkisi yüksek Düşük • Denetleme: Uygulanması kolay ve etkisi düşük Kolay Zor Uygulama Kolaylığı Sudenaz Hanım’ın bir hafta içinde yapacağı işler şunlardır: I. Şirketin son üç aylık durumunu ortaya koymak amacıyla üretim-satış verilerine ilişkin grafik ve tablolar hazırla- mak II. Aksaklık olup olmadığını görmek amacıyla fabrikadaki işleyişi kontrol etmek III. Hangi işin, ne zaman yapılacağına dair bir çizelge hazırlamak IV. Şirketin ihtiyacı doğrultusunda, iş başvurusunda bulunan adayların öz geçmiş formlarını incelemek Bu bilgilere göre Sudenaz Hanım’ın yaptığı İş Planı Tablosu aşağıdakilerden hangisidir? A) B) C) D) MEB ● Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü IV II IV III I IV I III III I II I III II II IV",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "işleri etki-kolaylık ölçütüne göre sınıflayıp iş planı tablosuna yerleştirme",
+   "topics2": [
+    "Görsel Okuma: Görsel-Metin İlişkisi"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2020|p5|q7",
@@ -178,13 +210,18 @@
     46.3,
     55.5
    ],
-   "topic": "",
+   "topic": "Görsel Okuma: Grafik ve Tablo Okuma",
    "level": "LGS",
    "rank": 3,
    "osym": "2020 LGS",
-   "text": "7. Yapılan bir ankette, sorulara verilen cevapların yüzdesi grafiklerde gösterilmiştir. ● Yapay zekâya mı, insan zekâsına mı daha çok güvenirsiniz? ÇALIŞANLAR ÖĞRENCİLER Yapay Yapay zekâya zekâya %27 %26 İnsan İnsan zekâsına zekâsına %74 %73 ● Yapay zekânın günümüzde pek çok işi insanın yerine yapıyor olması sizi endi- şelendiriyor mu? ÇALIŞANLAR ÖĞRENCİLER Evet %41 Hayır %47 Evet %53 Hayır %59 Aşağıdakilerden hangisi bu grafiklerin raporlaştırılmış hâlidir? A) Araştırma sonucuna göre çalışanlar yapay zekâya öğrencilerden çok güvenmektedir. Çalışanlar öğrencilere göre yapay zekânın, işleri ins",
+   "text": "7. Yapılan bir ankette, sorulara verilen cevapların yüzdesi grafiklerde gösterilmiştir. ● Yapay zekâya mı, insan zekâsına mı daha çok güvenirsiniz? ÇALIŞANLAR ÖĞRENCİLER Yapay Yapay zekâya zekâya %27 %26 İnsan İnsan zekâsına zekâsına %74 %73 ● Yapay zekânın günümüzde pek çok işi insanın yerine yapıyor olması sizi endi- şelendiriyor mu? ÇALIŞANLAR ÖĞRENCİLER Evet %41 Hayır %47 Evet %53 Hayır %59 Aşağıdakilerden hangisi bu grafiklerin raporlaştırılmış hâlidir? A) Araştırma sonucuna göre çalışanlar yapay zekâya öğrencilerden çok güvenmektedir. Çalışanlar öğrencilere göre yapay zekânın, işleri insanın yerine yapmasından daha çok endişe duymaktadır. B) Yapılan araştırmaya göre insan zekâsına, çalışanlar öğrencilerden daha çok güvenmektedir. İşleri insanın yerine yapay zekânın yapıyor olmasında ise öğrenciler çalışanlardan daha endişelidir. C) Araştırma sonuçlarına bakıldığında hem çalışanların hem de öğrencilerin yapay zekâya insan zekâsından çok güvendiği görülür. Ancak iki grup arasındaki en büyük fark, işleri insanın yerine yapay zekânın yapmasından öğrencilerin daha çok endişe duymasıdır. D) Öğrenci ve çalışanlarla yapılan bir araştırmanın sonucu her iki kitlenin de insan zekâsına daha çok güvendiğini ortaya koymuştur. Yapay zekânın insanların işini yapmasından duyulan endişenin öğrencilerde daha yüksek olduğu görülmüştür.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "anket pasta grafiklerinin doğru raporlaştırılmış hâlini seçme",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2020|p6|q8",
@@ -202,13 +239,18 @@
     44.3,
     55.2
    ],
-   "topic": "",
+   "topic": "Paragraf: Paragrafın Yapısı",
    "level": "LGS",
    "rank": 3,
    "osym": "2020 LGS",
-   "text": "8. I. Çünkü bu tepelere değil yükle tırmanmak, yürü- yerek çıkmak bile çok ağır bir spor gibi. II. Her birimizin taşıması gereken yük altı yedi kilo var. III. Oduncular, köküne zarar vermeyecek şekilde meşeleri kesiyor ve kızağa yüklüyorlar. IV. Onlar taşınacak ipleri, baltaları ve diğer malze- meleri hazırlamış; bizi bekliyorlar. V. Bu ağırlığın ne demek olduğunu dağa tırmandık- ça daha iyi anlıyorum. VI. Dağdan odun indirecek odun ekibiyle buluşmak için sabah erkenden köyün meydanına geldik. Numaralanmış cümlelerle anlamlı bir metin oluş- turulduğunda hangisi dışarıda kalır? A) II B) III C) ",
+   "text": "8. I. Çünkü bu tepelere değil yükle tırmanmak, yürü- yerek çıkmak bile çok ağır bir spor gibi. II. Her birimizin taşıması gereken yük altı yedi kilo var. III. Oduncular, köküne zarar vermeyecek şekilde meşeleri kesiyor ve kızağa yüklüyorlar. IV. Onlar taşınacak ipleri, baltaları ve diğer malze- meleri hazırlamış; bizi bekliyorlar. V. Bu ağırlığın ne demek olduğunu dağa tırmandık- ça daha iyi anlıyorum. VI. Dağdan odun indirecek odun ekibiyle buluşmak için sabah erkenden köyün meydanına geldik. Numaralanmış cümlelerle anlamlı bir metin oluş- turulduğunda hangisi dışarıda kalır? A) II B) III C) IV D) V",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "numaralı cümlelerle metin kurulduğunda dışarıda kalan cümleyi bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2020|p6|q9",
@@ -226,13 +268,18 @@
     326.9,
     55.2
    ],
-   "topic": "",
+   "topic": "Paragraf: Ana Düşünce ve Konu",
    "level": "LGS",
    "rank": 3,
    "osym": "2020 LGS",
-   "text": "9. Sosyal medyanın gündelik hayata etkisi nasıldır? Aşağıdaki metinlerden hangisi bu soruya veril- miş bir yanıt olamaz? A) Asılsız haber ve içerikler sosyal medya yoluyla bilinçli veya bilinçsizce daha fazla ve hızla yayı- lıyor. Geleneksel medyanın da bunları kaynak almasıyla geniş toplum kitleleri yalan haberlere maruz kalıyor. B) Bugün dilimiz yerine parmaklarımız konuşuyor. Eskiden komşu evlerinde yapılan sohbetler şimdi sosyal medya gruplarına taşındı. Aynı evin içinde bile telefonla haberleşir oldu insanlar. C) Kullanıcı eğilimleri sosyal medya yazılımlarının güncellenmesine sebep oluyo",
+   "text": "9. Sosyal medyanın gündelik hayata etkisi nasıldır? Aşağıdaki metinlerden hangisi bu soruya veril- miş bir yanıt olamaz? A) Asılsız haber ve içerikler sosyal medya yoluyla bilinçli veya bilinçsizce daha fazla ve hızla yayı- lıyor. Geleneksel medyanın da bunları kaynak almasıyla geniş toplum kitleleri yalan haberlere maruz kalıyor. B) Bugün dilimiz yerine parmaklarımız konuşuyor. Eskiden komşu evlerinde yapılan sohbetler şimdi sosyal medya gruplarına taşındı. Aynı evin içinde bile telefonla haberleşir oldu insanlar. C) Kullanıcı eğilimleri sosyal medya yazılımlarının güncellenmesine sebep oluyor. Yazılımcılar her geçen gün yeni uygulamalar geliştiriyor. Bu da sosyal medya şirketleri arasında büyük bir reka- bet doğuruyor. D) Sosyal medya uygulamaları sayesinde gözden uzak olan artık gönülden uzak olmuyor. Araya ne kadar mesafe girerse girsin -isterseniz dünyanın öbür ucuna gidin- fotoğraflarınızı, videolarınızı sevdiklerinizle paylaşabilir hatta onlara canlı yayın yapabilirsiniz.",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: verilen soruya yanıt olamayacak metni bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2020|p7|q10",
@@ -242,7 +289,7 @@
     22.1,
     31.5,
     567.9,
-    746.3
+    760.6
    ],
    "num": [
     28.1,
@@ -250,13 +297,20 @@
     45.7,
     55.2
    ],
-   "topic": "",
+   "topic": "Görsel Okuma: Grafik ve Tablo Okuma",
    "level": "LGS",
    "rank": 3,
    "osym": "2020 LGS",
-   "text": "10. Türkiye’de taşıt plaka kodları, 27 Eylül 1962 tarihinde yayımlanan yönetmelikle düzenlenmiştir. Bu tarihte il niteliğin- de bulunan 67 şehre alfabetik sıraya göre taşıt plaka kodları verilmiştir. Bu tarihten sonra farklı zamanlarda il olan şehirlere de taşıt plaka kodu verilmiştir. İLLERİN PLAKA KODLARI TABLOSU 01 11 21 31 41 51 61 71 81 Adana Bilecik Diyarbakır Hatay Kocaeli Niğde Trabzon Kırıkkale Düzce 02 12 22 32 42 52 62 72 Adıyaman Bingöl Edirne Isparta Konya Ordu Tunceli Batman 03 13 23 33 43 53 63 73 Afyon Bitlis Elazığ İçel Kütahya Rize Şanlıurfa Şırnak 04 14 24 34 44 54 64 74 Ağr",
+   "text": "10. Türkiye’de taşıt plaka kodları, 27 Eylül 1962 tarihinde yayımlanan yönetmelikle düzenlenmiştir. Bu tarihte il niteliğin- de bulunan 67 şehre alfabetik sıraya göre taşıt plaka kodları verilmiştir. Bu tarihten sonra farklı zamanlarda il olan şehirlere de taşıt plaka kodu verilmiştir. İLLERİN PLAKA KODLARI TABLOSU 01 11 21 31 41 51 61 71 81 Adana Bilecik Diyarbakır Hatay Kocaeli Niğde Trabzon Kırıkkale Düzce 02 12 22 32 42 52 62 72 Adıyaman Bingöl Edirne Isparta Konya Ordu Tunceli Batman 03 13 23 33 43 53 63 73 Afyon Bitlis Elazığ İçel Kütahya Rize Şanlıurfa Şırnak 04 14 24 34 44 54 64 74 Ağrı Bolu Erzincan İstanbul Malatya Sakarya Uşak Bartın 05 15 25 35 45 55 65 75 Amasya Burdur Erzurum İzmir Manisa Samsun Van Ardahan 06 16 26 36 46 56 66 76 Ankara Bursa Eskişehir Kars Kahramanmaraş Siirt Yozgat Iğdır 07 17 27 37 47 57 67 77 Antalya Çanakkale Gaziantep Kastamonu Mardin Sinop Zonguldak Yalova 08 18 28 38 48 58 68 78 Artvin Çankırı Giresun Kayseri Muğla Sivas Aksaray Karabük MEB ● Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü 09 19 29 39 49 59 69 79 Aydın Çorum Gümüşhane Kırklareli Muş Tekirdağ Bayburt Kilis 10 20 30 40 50 60 70 80 Balıkesir Denizli Hakk â ri Kırşehir Nevşehir Tokat Karaman Osmaniye Bu bilgilerden aşağıdakilerin hangisine ulaşılamaz? A) Ardahan, Eskişehir’den sonra il olmuştur. B) Şanlıurfa’ya “Şanlı” unvanı 27 Eylül 1962’den sonra verilmiştir. C) Gaziantep “Gazi” unvanını 27 Eylül 1962’deki düzenlemeden önce almıştır. D) Bursa, Manisa’dan önce il olmuştur.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: plaka kodları tablosundan ulaşılamayacak bilgiyi bulma",
+   "topics2": [
+    "Sözel Mantık: Sözel Mantık ve Muhakeme"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2020|p8|q11",
@@ -274,13 +328,18 @@
     46.0,
     55.2
    ],
-   "topic": "",
+   "topic": "Metin ve Söz Sanatları: Metin Türleri",
    "level": "LGS",
    "rank": 3,
    "osym": "2020 LGS",
-   "text": "11. Bizim zamanımızda şiir, hayatımızın içinde yer alan ve ruhumuzu ince söyleyişleriyle besleyen bir türdü. Şiirin etkisi, on beş yirmi sene öncesine göre çok çok azaldı. İnternet üzerinden de dolaşıma girmesi- ne rağmen şiirin etkisi azalmaya devam etmektedir. Bunun temel sebebi, hayatın bugünkü koşullarının heyecan, zevk, merak unsurlarını anlık duygular hâline getirmesidir. Şairin ilham aldığı bir melek yok artık! Melekler hayatımızdan çekildi! Onları haya- tımızdan çekilmeye zorladık. Artık ilhamı, içi boş şeylerden alıyoruz. Bu metnin yazıldığı türle ilgili aşağıdakilerden hangisi doğrud",
+   "text": "11. Bizim zamanımızda şiir, hayatımızın içinde yer alan ve ruhumuzu ince söyleyişleriyle besleyen bir türdü. Şiirin etkisi, on beş yirmi sene öncesine göre çok çok azaldı. İnternet üzerinden de dolaşıma girmesi- ne rağmen şiirin etkisi azalmaya devam etmektedir. Bunun temel sebebi, hayatın bugünkü koşullarının heyecan, zevk, merak unsurlarını anlık duygular hâline getirmesidir. Şairin ilham aldığı bir melek yok artık! Melekler hayatımızdan çekildi! Onları haya- tımızdan çekilmeye zorladık. Artık ilhamı, içi boş şeylerden alıyoruz. Bu metnin yazıldığı türle ilgili aşağıdakilerden hangisi doğrudur? A) Bir kişinin başından geçen olaylar aktarılmıştır. B) Düşünceler bir olay örgüsü çerçevesinde dile getirilmiştir. C) Düşünceler kanıtlama amacı güdülmeden öznel bir üslupla ifade edilmiştir. D) Bir konuyla ilgili tespitler bilimsel gerçekliğe uy- gun olarak anlatılmıştır.",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "metnin yazıldığı türün (deneme) özelliğini doğru belirleme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2020|p8|q12",
@@ -298,13 +357,18 @@
     45.7,
     454.1
    ],
-   "topic": "",
+   "topic": "Metin ve Söz Sanatları: Metin Türleri",
    "level": "LGS",
    "rank": 3,
    "osym": "2020 LGS",
-   "text": "12. Avustralya’da yaşayan Rebecca isimli bir kadın, dünyada sadece 80 kişide görülen “süper otobi- yografik hafıza”ya sahip. Rebecca, bugüne kadar yaşadığı en önemsiz olayları bile gayet net hatır- layabiliyor. Çocukken okuduğu kitapların hemen hepsini cümlesi cümlesine ezbere anlatabiliyor. Çoğu insanın gıpta edebileceği bu yetenek, sonra- dan olumsuz bir duruma dönüşebiliyor. Yeni şeyler öğrenme konusunda zaman zaman güçlükler çeken Rebecca, hatıralarıyla baş etmekte zorlanıyor. Bu özel durum, yeni öğrenmelere yer açan unutmanın ne kadar güzel olduğunu gösteriyor. Bu medya metninin yazılış a",
+   "text": "12. Avustralya’da yaşayan Rebecca isimli bir kadın, dünyada sadece 80 kişide görülen “süper otobi- yografik hafıza”ya sahip. Rebecca, bugüne kadar yaşadığı en önemsiz olayları bile gayet net hatır- layabiliyor. Çocukken okuduğu kitapların hemen hepsini cümlesi cümlesine ezbere anlatabiliyor. Çoğu insanın gıpta edebileceği bu yetenek, sonra- dan olumsuz bir duruma dönüşebiliyor. Yeni şeyler öğrenme konusunda zaman zaman güçlükler çeken Rebecca, hatıralarıyla baş etmekte zorlanıyor. Bu özel durum, yeni öğrenmelere yer açan unutmanın ne kadar güzel olduğunu gösteriyor. Bu medya metninin yazılış amacı aşağıdakiler- den hangisidir? A) Olay yorumlama – Bilgi aktarma B) Bilgi aktarma – İkna etme C) Kültür aktarma – Olay yorumlama D) İkna etme – Kültür aktarma",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "medya metninin yazılış amaçlarını belirleme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2020|p8|q13",
@@ -322,13 +386,18 @@
     326.9,
     55.2
    ],
-   "topic": "",
+   "topic": "Sözel Mantık: Sözel Mantık ve Muhakeme",
    "level": "LGS",
    "rank": 3,
    "osym": "2020 LGS",
-   "text": "13. İlçe çapında düzenlenecek müzik yarışması için A ve B okullarından Ebrar, Gülsüm, Kemal ve Murat seçilmiştir. Birlikte müzik grubu kuracak olan bu isimler; davul, gitar, piyano ve yan flüt çalacaktır. Bu kişilerle ilgili bilinenler şunlardır: • Her bir kişi sadece bir müzik aleti çalacaktır. • Gülsüm davul çalacaktır. • Murat, gitar ve piyanodan birini çalacaktır. • Kemal’in yan flüt ve piyano çalmayacağı bilinmek- tedir. • A okulundan seçilenler davul, yan flüt ve gitardan ikisini çalacaktır. • Kemal ve Gülsüm farklı okuldan seçilmiştir. Bu bilgilere göre aşağıdakilerden hangisi kesin ola",
+   "text": "13. İlçe çapında düzenlenecek müzik yarışması için A ve B okullarından Ebrar, Gülsüm, Kemal ve Murat seçilmiştir. Birlikte müzik grubu kuracak olan bu isimler; davul, gitar, piyano ve yan flüt çalacaktır. Bu kişilerle ilgili bilinenler şunlardır: • Her bir kişi sadece bir müzik aleti çalacaktır. • Gülsüm davul çalacaktır. • Murat, gitar ve piyanodan birini çalacaktır. • Kemal’in yan flüt ve piyano çalmayacağı bilinmek- tedir. • A okulundan seçilenler davul, yan flüt ve gitardan ikisini çalacaktır. • Kemal ve Gülsüm farklı okuldan seçilmiştir. Bu bilgilere göre aşağıdakilerden hangisi kesin olarak söylenir? A) Gülsüm ve Ebrar aynı okula gitmektedir. B) Kemal gitar çalacaktır ve B okulundadır. C) Ebrar A okulundadır ve yan flüt çalacaktır. D) Kemal ve Murat aynı okula gitmektedir.",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "kişi-çalgı-okul koşullarını eşleştirip kesin doğru yargıyı bulma",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2020|p8|q14",
@@ -346,13 +415,18 @@
     326.9,
     442.7
    ],
-   "topic": "",
+   "topic": "Paragraf: Paragraf Tamamlama",
    "level": "LGS",
    "rank": 3,
    "osym": "2020 LGS",
-   "text": "14. Nasıl başladı, ne vakit başladı bilemiyorum ama ilk belirtiler dokuz yaşımda iken ortaya çıktı. Misafirler- le bahçede oturuyorduk. Yaşlı bir adam saati sordu. Aksi gibi, kimsede saat yoktu. Eniştem içeri, saate bakmaya koştu. Ben o sırada: “Üçü yirmi geçiyor.” deyivermiştim. - - - - Boğazdan geçen vapurlara bakıp zamanı bazen dakikası dakikasına kestirmek mümkündü. Görünürde vapur olmadığı anlaşılınca gözler fal taşı gibi açıldı ve hep bir ağızdan “- - - -” dediler. “Bilmem.” dedim. “Dilimin ucuna geliverdi işte.” Rahmetli halam: “Tesadüf a canım!” dedi. “Attı tuttu işte. Olmaz mı böyle ş",
+   "text": "14. Nasıl başladı, ne vakit başladı bilemiyorum ama ilk belirtiler dokuz yaşımda iken ortaya çıktı. Misafirler- le bahçede oturuyorduk. Yaşlı bir adam saati sordu. Aksi gibi, kimsede saat yoktu. Eniştem içeri, saate bakmaya koştu. Ben o sırada: “Üçü yirmi geçiyor.” deyivermiştim. - - - - Boğazdan geçen vapurlara bakıp zamanı bazen dakikası dakikasına kestirmek mümkündü. Görünürde vapur olmadığı anlaşılınca gözler fal taşı gibi açıldı ve hep bir ağızdan “- - - -” dediler. “Bilmem.” dedim. “Dilimin ucuna geliverdi işte.” Rahmetli halam: “Tesadüf a canım!” dedi. “Attı tuttu işte. Olmaz mı böyle şeyler?” Öbürküler de: “Evet, tesadüf.” dediler. “- - - -” diye de eklediler. Bu metinde boş bırakılan yerlerden herhangi bi- rine mantık akışına göre aşağıdakilerden hangisi getirilemez? A) Ama bu kadar olur yani! B) Aslında saati biliyordu. C) Saati tutturmama önce kimse şaşırmadı. D) Peki ama nasıl bildin?",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "olumsuz kök: boşluklardan herhangi birine getirilemeyecek cümleyi bulma",
+   "topics2": [],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2020|p9|q15",
@@ -370,13 +444,20 @@
     46.3,
     55.5
    ],
-   "topic": "",
+   "topic": "Sözel Mantık: Sözel Mantık ve Muhakeme",
    "level": "LGS",
    "rank": 3,
    "osym": "2020 LGS",
-   "text": "15. Görsellerde bir şifreleme sistemine ait çarklar verilmiştir. T A Ş U Z B Ü C S Y 1 1 29 2 29 2 V Ç R V 28 3 3 28 4 4 27 27 Y D P Ü 5 5 26 26 Ö Z U E 25 25 6 6 O A T F 24 7 24 7 B G N 23 8 Ş 23 8 A ÇARKI T ÇARKI 22 9 22 9 M C S Ğ 10 10 21 21 Ç H L R 11 11 20 20 D I K P 12 12 19 19 E İ 18 17 13 Ö 18 17 13 J 14 14 16 15 F O 16 15 J İ G K N I Ğ L H M G F Ğ B A C H E Ç 1 Z 29 2 1 I 29 2 D D 3 28 Y 3 28 4 27 İ 4 Ç 27 E V 5 26 5 26 C J F Ü 25 6 25 6 B K G 24 7 U 24 7 L A 23 8 Ğ 23 8 T G ÇARKI B ÇARKI 22 9 Z M 22 9 H Ş 10 21 10 21 N Y I S 11 20 11 20 O V İ 12 R 19 12 19 Ö Ü 18 17 13 J 18 17 13 P 1",
+   "text": "15. Görsellerde bir şifreleme sistemine ait çarklar verilmiştir. T A Ş U Z B Ü C S Y 1 1 29 2 29 2 V Ç R V 28 3 3 28 4 4 27 27 Y D P Ü 5 5 26 26 Ö Z U E 25 25 6 6 O A T F 24 7 24 7 B G N 23 8 Ş 23 8 A ÇARKI T ÇARKI 22 9 22 9 M C S Ğ 10 10 21 21 Ç H L R 11 11 20 20 D I K P 12 12 19 19 E İ 18 17 13 Ö 18 17 13 J 14 14 16 15 F O 16 15 J İ G K N I Ğ L H M G F Ğ B A C H E Ç 1 Z 29 2 1 I 29 2 D D 3 28 Y 3 28 4 27 İ 4 Ç 27 E V 5 26 5 26 C J F Ü 25 6 25 6 B K G 24 7 U 24 7 L A 23 8 Ğ 23 8 T G ÇARKI B ÇARKI 22 9 Z M 22 9 H Ş 10 21 10 21 N Y I S 11 20 11 20 O V İ 12 R 19 12 19 Ö Ü 18 17 13 J 18 17 13 P 14 14 16 15 P U 16 15 K Ö R T L S O Ş M N Üç harflik bu şifreleme sisteminde, yazılacak sözcüklerin harfleri için önce A çarkından harfin numarası bulunur; sonra sözcüğün birinci harfi için T, ikinci harfi için G, üçüncü harfi için B çarkından o numaraya karşılık gelen harf yazılır. Üçten fazla harfi olan sözcüklerde ise döngü aynı şekilde devam ettirilir. Buna göre “VATAN” sözcüğünün bu şifreleme sistemindeki karşılığı aşağıdakilerden hangisidir? A) RGUTT B) RGUGT C) RTGTU D) RTGGU",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "şifre çarklarındaki kuralı uygulayıp sözcüğün şifreli karşılığını bulma",
+   "topics2": [
+    "Görsel Okuma: Görsel-Metin İlişkisi"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2020|p10|q16",
@@ -394,13 +475,20 @@
     46.3,
     55.5
    ],
-   "topic": "",
+   "topic": "Görsel Okuma: Görsel-Metin İlişkisi",
    "level": "LGS",
    "rank": 3,
    "osym": "2020 LGS",
-   "text": "16. Otomobillerde hibrit teknoloji, çevreci ve ekonomik olması nedeniyle son yıllarda tercih edilmeye başlandı. Hibrit araçlarda fosil yakıtla ve elektrikle çalışan iki ayrı motor bulunur. Hibrit otomobil teknolojisi bu iki motoru, uygun durumlar için “değişmeli” veya “beraber” kullanarak aracın yakıt verimliliğini artırırken zararlı gaz salınımını azaltır. Hibrit Otomobilin Çalışma Sistemi Kalkış: Sadece elektrikli motor çalışır. Normal sürüş: Asıl gücü elektrikli motor sağlarken diğer motor gerektiğinde destek olur. Hızlı sürüş: Benzinli motor asıl gücü sağlarken elektrikli motor destek olur",
+   "text": "16. Otomobillerde hibrit teknoloji, çevreci ve ekonomik olması nedeniyle son yıllarda tercih edilmeye başlandı. Hibrit araçlarda fosil yakıtla ve elektrikle çalışan iki ayrı motor bulunur. Hibrit otomobil teknolojisi bu iki motoru, uygun durumlar için “değişmeli” veya “beraber” kullanarak aracın yakıt verimliliğini artırırken zararlı gaz salınımını azaltır. Hibrit Otomobilin Çalışma Sistemi Kalkış: Sadece elektrikli motor çalışır. Normal sürüş: Asıl gücü elektrikli motor sağlarken diğer motor gerektiğinde destek olur. Hızlı sürüş: Benzinli motor asıl gücü sağlarken elektrikli motor destek olur. Yavaşlama-Frenleme: Benzinli ve elektrikli motor durur. Pilin Şarj Olma Durumları • Benzinli motor çalıştığında düşük düzeyde şarj olur. (Hızlı sürüşte şarj olmaz.) • Frenleme sırasında yüksek düzeyde şarj olur. Yüksek Orta Düşük Benzinli motor Elektrikli motor Pil Uyarı: Simgeler üzerindeki bölmelerin doluluk seviyesi, motorların çalışma seviyesini ve pilin şarj olma durumunu göstermektedir. Bu bilgilerden yola çıkarak benzinli ve elektrikli motorun çalışma seviyeleri ile pilin şarj olma durumunu göstermek isteyen biri, aşağıdakilerin hangisinde yanlışlık yapmış olur? A) Kalkış: B) Normal sürüş: C) Hızlı sürüş: D) Yavaşlama-Frenleme:",
    "answer": "B",
-   "solved": false
+   "solved": false,
+   "skill": "hibrit araç bilgisine göre simgelerde yanlış gösterilen durumu bulma",
+   "topics2": [
+    "Sözel Mantık: Sözel Mantık ve Muhakeme"
+   ],
+   "role": "zorlayici",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2020|p11|q17",
@@ -418,13 +506,18 @@
     46.4,
     55.2
    ],
-   "topic": "",
+   "topic": "Yazım ve Noktalama: Noktalama İşaretleri",
    "level": "LGS",
    "rank": 3,
    "osym": "2020 LGS",
-   "text": "17. Shenzen şehri 1980’lerde uygulanmaya başlanan SEZ (Özel Ekonomik Bölge) projesiyle kurulmuş ve bu projeden sonra gelişmiş bir şehir. Shenzen sokaklarını adımlar ve teknolojik dünyanın enerjisini hissederken hep aynı tipler çıkıyor önünüze: düş- lerinin peşinden koşan girişimciler, ilham peşindeki sanatçılar, kişilik arayışına çıkmış kayıp ruhlar... Bu metindeki noktalama işaretlerinin işlevi aşa- ğıdakilerin hangisinde yanlış verilmiştir? A) İki nokta, kendisiyle ilgili örnek verilecek cümlenin sonuna konmuştur. B) Virgül, birbiri ardınca sıralanan eş görevli kelime ve kelime gruplarının a",
+   "text": "17. Shenzen şehri 1980’lerde uygulanmaya başlanan SEZ (Özel Ekonomik Bölge) projesiyle kurulmuş ve bu projeden sonra gelişmiş bir şehir. Shenzen sokaklarını adımlar ve teknolojik dünyanın enerjisini hissederken hep aynı tipler çıkıyor önünüze: düş- lerinin peşinden koşan girişimciler, ilham peşindeki sanatçılar, kişilik arayışına çıkmış kayıp ruhlar... Bu metindeki noktalama işaretlerinin işlevi aşa- ğıdakilerin hangisinde yanlış verilmiştir? A) İki nokta, kendisiyle ilgili örnek verilecek cümlenin sonuna konmuştur. B) Virgül, birbiri ardınca sıralanan eş görevli kelime ve kelime gruplarının arasında kullanılmıştır. C) Yay ayraç, cümledeki anlamı tamamlayan ve cümlenin dışında kalan ek bilgileri belirtmek ama- cıyla konmuştur. D) Üç nokta, herhangi bir sebepten dolayı açık yazılmak istenmeyen kelime ve bölümlerin yerine konmuştur.",
    "answer": "D",
-   "solved": false
+   "solved": false,
+   "skill": "metindeki noktalama işaretlerinin işlevinin yanlış verildiği seçeneği bulma",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2020|p11|q18",
@@ -442,13 +535,18 @@
     46.4,
     441.1
    ],
-   "topic": "",
+   "topic": "Dil Bilgisi: Cümlenin Ögeleri",
    "level": "LGS",
    "rank": 3,
    "osym": "2020 LGS",
-   "text": "18. Özne; yüklemin bildirdiği işi yapan, yüklemin bildir- diği durumu üzerine alan ögedir. Nesne ise cümlede öznenin yaptığı eylemden etkilenen ögedir. “Selim çantasını masaya bıraktı.” cümlesinde bırakma işini yapan “Selim”dir ve cümlenin öznesidir. Selim’in bırakma işinden etkilenen ise “çanta”dır ve cümlenin nesnesidir. Bu açıklamaya göre aşağıdakilerin hangisinde altı çizili öge cümlenin öznesidir? A) Pencerenin önündeki ağacın çiçekli dalları rengâ- renk bir kelebeği ağırlıyordu. B) Sağlı sollu ırmaklar kasabadaki doğuya meyilli sokakları canlandırmıştı. C) İlkbahar rüzgârıyla neşelenen m",
+   "text": "18. Özne; yüklemin bildirdiği işi yapan, yüklemin bildir- diği durumu üzerine alan ögedir. Nesne ise cümlede öznenin yaptığı eylemden etkilenen ögedir. “Selim çantasını masaya bıraktı.” cümlesinde bırakma işini yapan “Selim”dir ve cümlenin öznesidir. Selim’in bırakma işinden etkilenen ise “çanta”dır ve cümlenin nesnesidir. Bu açıklamaya göre aşağıdakilerin hangisinde altı çizili öge cümlenin öznesidir? A) Pencerenin önündeki ağacın çiçekli dalları rengâ- renk bir kelebeği ağırlıyordu. B) Sağlı sollu ırmaklar kasabadaki doğuya meyilli sokakları canlandırmıştı. C) İlkbahar rüzgârıyla neşelenen martılar sessizliğe bürünen sokağı çınlatıyordu. D) Derme çatma kır bahçesini genç bir dut ağacının gölgesi koruyordu.",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "açıklamaya göre altı çizili ögenin özne olduğu cümleyi seçme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2020|p11|q19",
@@ -466,13 +564,18 @@
     327.6,
     58.0
    ],
-   "topic": "",
+   "topic": "Dil Bilgisi: Fiilimsiler",
    "level": "LGS",
    "rank": 3,
    "osym": "2020 LGS",
-   "text": "19. Açıklama Cümlede durum veya zaman bildiren fiilim- siler zarf-fiildir. Örnekler: Murat Nehri donunca gençler, üzerinde top zaman bildiren zarf-fiil oynuyormuş. Gözlerini kitaptan ayırmadan sorduğum durum bildiren zarf-fiil soruya cevap verdi. (I) Yaz aylarında tamamen kuruyan Kara Muğla De- resi’nin yatağını takip ederek Saburhane Meydanı’na ilerliyorum. (II) Sabur hane’nin sürprizli sokaklarına doğru yol alırken yüzleri ısıtan neşeli ilkbahar güne- şinin ağaçlara can verdiğini hissetmek zor olmuyor. (III) Kim bilir üst üste kaç kat kireç atılmış bembeyaz boyalı evleri keşfetmek için sokak",
+   "text": "19. Açıklama Cümlede durum veya zaman bildiren fiilim- siler zarf-fiildir. Örnekler: Murat Nehri donunca gençler, üzerinde top zaman bildiren zarf-fiil oynuyormuş. Gözlerini kitaptan ayırmadan sorduğum durum bildiren zarf-fiil soruya cevap verdi. (I) Yaz aylarında tamamen kuruyan Kara Muğla De- resi’nin yatağını takip ederek Saburhane Meydanı’na ilerliyorum. (II) Sabur hane’nin sürprizli sokaklarına doğru yol alırken yüzleri ısıtan neşeli ilkbahar güne- şinin ağaçlara can verdiğini hissetmek zor olmuyor. (III) Kim bilir üst üste kaç kat kireç atılmış bembeyaz boyalı evleri keşfetmek için sokak aralarına dalı- yorum. (IV) Evlerin ahşap bölümleri, Saburhaneli kadınların titizliğiyle siline siline özgün ve büyülü bir sanat eserine dönüşmüş sanki. Bu parçada numaralanmış cümlelerin hangisin- de zarf-fiil yoktur? A) I B) II C) III D) IV",
    "answer": "C",
-   "solved": false
+   "solved": false,
+   "skill": "numaralı cümlelerden zarf-fiil bulunmayanı belirleme",
+   "topics2": [],
+   "role": "pekistirme",
+   "broken": false,
+   "labeled": true
   },
   {
    "qid": "lgs_tur_cikmis_2020|p11|q20",
@@ -490,13 +593,17 @@
     327.6,
     476.6
    ],
-   "topic": "",
+   "topic": "Yazım ve Noktalama: Yazım Kuralları",
    "level": "LGS",
    "rank": 3,
    "osym": "2020 LGS",
    "text": "20. (I) Çayın hikâyesi yaklaşık beşbin yıl evvel Çin’de başladı. (II) Efsaneye göre İmparator Shen Nung bir öğle istirahatindeyken hizmetkârları, içmesi için ona bir kapta su kaynatıyorlardı. (III) Bu sırada tatlı bir rüzgâr, sıcak suya birkaç çay yaprağı düşürdü. (IV) İmparator, bu suyu içince öyle beğendi ki çay bir içecek olarak keşfedilmiş oldu. Bu parçadaki numaralanmış cümlelerin hangi- sinde yazım yanlışı vardır? A) I B) II C) III D) IV",
    "answer": "A",
-   "solved": false
+   "solved": false,
+   "skill": "numaralı cümlelerden yazım yanlışı (sayıların yazımı) olanı bulma",
+   "topics2": [],
+   "broken": false,
+   "labeled": true
   }
  ],
  "answers_filled": true
