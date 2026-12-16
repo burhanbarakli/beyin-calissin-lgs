@@ -162,6 +162,7 @@ class Writer:
         page, x, y, w = self.reserve(h + GAP + extra, full=full)
         target = pymupdf.Rect(x, y, x + bbox.width * scale, y + h)
         page.show_pdf_page(target, src, q["page"] - 1, clip=bbox)
+        qbank.cover_masks(page, q, x, y, scale)
         # orijinal numarayı kapat, yenisini yaz
         num = q.get("num")
         if num:
@@ -297,7 +298,7 @@ def flat(q: dict, src: pymupdf.Document, head_text: str | None = None) -> tuple[
     num = q.get("num")
     if num:
         num = [num[0] - qb.x0, num[1] - qb.y0 + dy, num[2] - qb.x0, num[3] - qb.y0 + dy]
-    return {**q, "page": 1, "bbox": [0, 0, page.rect.width, page.rect.height], "num": num}, doc
+    return {**q, "mask": [], "page": 1, "bbox": [0, 0, page.rect.width, page.rect.height], "num": num}, doc
 
 
 def _shared_key(q: dict):

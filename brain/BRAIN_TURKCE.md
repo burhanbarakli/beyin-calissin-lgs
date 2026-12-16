@@ -21,7 +21,7 @@ bağlıysa, yayınevi kitaplarıdır (kitap kimliği `kit_tur_...`; aramada kend
 | `fasikul` — Çalışma Fasikülü | İl ÖDM'lerinin tema fasikülleri (30 kitapçık, ~1600 madde): etkinlik, eşleştirme, doğru/yanlış, boşluk doldurma ve test soruları. Kavramı adım adım öğretir. Bir kısmı cevaplı. | 1 · öğretici |
 | `meb_kitap` — MEB LGS Çalışma Kitabı | 2026 LGS Çalışma Kitabı Türkçe, 8 tema (495 soru), cevaplı. MEB örnek soruları ve kazanım kavrama testleri. | 2-3 · pekiştirme/zorlayıcı |
 | `lgs_cikmis` — LGS Çıkmış | 2019-2026 LGS Türkçe soruları (160 soru), cevaplı. | 3 · zorlayıcı |
-| `yayin_sb` — Yayınevi Soru Bankası | Öğretmen kitaplığı: Paraf Mor (fiilimsiler, sözcükte anlam), Yanıt (cümlede ve parçada anlam, sözel mantık), Paraf Paragraf ve Sözel Mantık. Konu konu testler, cevaplı, etiketli. | 1-3 · her rol (etikete bak) |
+| `yayin_sb` — Yayınevi Soru Bankası | Öğretmen kitaplığı: Paraf Mor (fiilimsiler, sözcükte anlam), Yanıt (cümlede ve parçada anlam, sözel mantık), Paraf Paragraf ve Sözel Mantık, Palme Konu Kitabı (6 tema, bütün konular), PDF Yayınları Ders Föyü (bütün konular, çoğu temel düzey), Model Dikkat 540 (yeni nesil, son tekrar). Konu konu testler, cevaplı, etiketli. | 1-3 · her rol (etikete bak) |
 | `yayin_deneme` — Yayınevi Denemesi | Elit Karma: Paraf, Yanıt ve VİP'in 20'şer soruluk Türkçe denemeleri, cevaplı. | 2-3 · pekiştirme/zorlayıcı |
 | `mebi_derleme` — MEBİ Deneme Derlemesi | "500'e Giden Yol": MEBİ denemelerinin Türkçe soruları konu konu (259 soru), cevaplı. MEB üslubunda; LGS'ye en yakın kaynaklardan. | 3 · zorlayıcı |
 

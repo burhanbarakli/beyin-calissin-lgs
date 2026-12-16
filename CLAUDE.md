@@ -95,6 +95,7 @@ adımları izle. Soru bankası komutları için: `python -m app.qbank --help`. K
 - `app/kitaplik_tur.py` — öğretmen kitaplığındaki Türkçe yayınevi kitapları (`<kitaplik_dir>/türkçe/` +
   `katalog.json`) → soru indeksi `<kitaplik_dir>/veri/index/kit_tur_*.json` (Drive'da, GitHub'a gitmez). qbank bu
   dizini de okur (yol `kitaplik:türkçe/...`). `indeksle`, `etiketle` (Claude konu/zorluk), `ozet`.
+  Kitap düzenine göre katalogda `mode`: yok (metinli test kitabı), `baslikli`, `renkli`, `tarama`; alanlar dosyanın başında.
 - `app/indexer.py` — kaynak PDF'lerden yapay zekâsız soru indeksi (sayfa, kırpma kutusu, konu, seviye, cevap
   anahtarı) → `data/index/*.json`. Metni bozuk PDF'lerde soruları renkli numara kutularından bulur.
 - `app/qbank.py` — soru bankası sorgu/CLI aracı (beyin bunu kullanır), birleşik zorluk hesabı;

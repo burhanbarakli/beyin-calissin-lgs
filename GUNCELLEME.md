@@ -8,6 +8,25 @@ En yeni sürüm en üstte. Kurulu sürüm `VERSION` dosyasında ve arayüzde ba�
 
 ---
 
+## 2.13.0 · 15 Aralık 2026 · Öğretmen kitaplığına üç yeni Türkçe kitap
+
+**Yeni**
+- Öğretmen kitaplığının `türkçe` klasörüne eklenen üç kitap okundu ve Beyin Türkçe'ye katıldı, **1543 yeni soru**:
+  Palme 8. Sınıf Türkçe Konu Kitabı (937), PDF Yayınları Türkçe Planlı Ders Föyü (486), Model Dikkat 540 Son Tekrar
+  kitabının Türkçe bölümü (120). Hepsi kitabın kendi cevabıyla cevaplı. Yayınevi Türkçe sorularının toplamı 2537 oldu.
+- Claude her soruya konu, beceri, rol ve 1-5 zorluk verdi: 31 soru 1, 312 soru 2, 1007 soru 3, 176 soru 4, 17 soru 5 zorlukta.
+- PDF Yayınları kitabında cevap sorunun altında basılıdır; soru görselinde ve çalışma kâğıdında bu cevap kapatılır.
+- `app/kitaplik_tur.py` iki yeni kitap düzenini de okur: numaraları renkli basılmış kitap (`mode: renkli`) ve metni
+  olmayan taranmış kitap (`mode: tarama`, Tesseract ile).
+
+**Düzeltmeler**
+- Kitaptaki baskı hataları düzeltildi: yanlış basılmış iki soru numarası ve cevap tablosundaki bir yanlış harf.
+
+**Yapmanız gereken:** Güncellemeden sonra sunucuyu yeniden başlatın; Google Drive açık olsun. Kitapların PDF'i, soruları
+ve cevapları özel Drive'da durur, GitHub'a gitmez.
+
+---
+
 ## 2.12.0 · 7 Aralık 2026 · Öğretmen kitaplığında Türkçe kitaplar
 
 **Yeni**

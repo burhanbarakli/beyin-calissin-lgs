@@ -411,6 +411,17 @@ def parts(q: dict) -> list[tuple[int, "pymupdf.Rect"]]:
     return out + [(q["page"], pymupdf.Rect(q["bbox"]))]
 
 
+def cover_masks(page, q: dict, x: float, y: float, scale: float = 1.0) -> None:
+    """Sorunun altında basılı cevabı ("mask", kaynak sayfa koordinatı) beyazla kapatır; (x, y) = kırpımın sol üstü."""
+    b = pymupdf.Rect(q["bbox"])
+    for m in q.get("mask", []):
+        r = pymupdf.Rect(m) & b
+        if not r.is_empty:
+            page.draw_rect(pymupdf.Rect(x + (r.x0 - b.x0) * scale, y + (r.y0 - b.y0) * scale,
+                                        x + (r.x1 - b.x0) * scale, y + (r.y1 - b.y0) * scale),
+                           color=None, fill=(1, 1, 1), overlay=True)
+
+
 def stack_parts(q: dict, src) -> "pymupdf.Document":
     """Parçaları alt alta tek sayfalık PDF'e dizer (vektör)."""
     ps = parts(q)
@@ -420,6 +431,8 @@ def stack_parts(q: dict, src) -> "pymupdf.Document":
     y = 0
     for pno, r in ps:
         page.show_pdf_page(pymupdf.Rect(0, y, r.width, y + r.height), src, pno - 1, clip=r)
+        if (pno, r) == ps[-1]:
+            cover_masks(page, q, 0, y)
         y += r.height + 6
     return doc
 
@@ -428,10 +441,10 @@ def crop_png(qid: str, dpi: int = 130) -> Path | None:
     q = get_question(qid)
     if not q:
         return None
-    h = hashlib.md5(f"{qid}|{dpi}|{q['bbox']}|{q.get('pre')}".encode()).hexdigest()[:16]
+    h = hashlib.md5(f"{qid}|{dpi}|{q['bbox']}|{q.get('pre')}{q.get('mask', '')}".encode()).hexdigest()[:16]
     out = CROP_DIR / f"{h}.png"
     if not out.exists():
-        if q.get("pre"):
+        if q.get("pre") or q.get("mask"):
             stack_parts(q, _doc(q["book"]["path"]))[0].get_pixmap(dpi=dpi).save(out)
         else:
             page = _doc(q["book"]["path"])[q["page"] - 1]
