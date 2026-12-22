@@ -191,7 +191,7 @@ class Writer:
         page.insert_image(pymupdf.Rect(x, y + 11, x + wimg, y + 11 + h), filename=path)
         page.draw_rect(pymupdf.Rect(x, y + 11, x + wimg, y + 11 + h), color=(0.8, 0.8, 0.8), width=0.5)
 
-    def answer_key(self, rows: list[tuple[int, str, str]], title="Cevap Anahtarı"):
+    def answer_key(self, rows: list[tuple[int, str, str]], title="Cevap Anahtarı", kitap: list[tuple[str, str]] = ()):
         self.new_page(divider=False)
         p = self.page
         self.text(p, (M, M + 18), title, 14, True)
@@ -202,7 +202,16 @@ class Writer:
         for i, (n, ans, _) in enumerate(rows):
             c, r = i % cols, i // cols
             self.text(p, (M + c * cw, y + r * 16), f"{n}.  {ans or '?'}", 11, bool(ans))
-        y += ((len(rows) - 1) // cols + 1) * 16 + 24
+        y += ((len(rows) - 1) // cols + 1) * 16 + (24 if rows else 0)
+        if kitap:                              # kitap sorularının cevapları (Claude çözdü, ikinci uzman denetledi)
+            self.text(p, (M, y), "Kitaplardan Ek Sorular", 10, True)
+            y += 15
+            for ref, ans in kitap:
+                self.text(p, (M, y), f"{ans or '?'}   {ref}", 10, bool(ans))
+                y += 14
+            y += 12
+        if not rows:
+            return
         self.text(p, (M, y), "Kaynaklar", 10, True)
         y += 14
         for n, _, src in rows:
@@ -246,7 +255,7 @@ class Writer:
             p.draw_rect(pymupdf.Rect(M + 8, y - 8, M + 16, y), color=(0.4, 0.4, 0.4), width=0.7)
             ref = r.get("ref", "")
             self.text(p, (M + 22, y), self.fit(ref, 10, A4.width - 2 * M - 22, True), 10, True)
-            line = " · ".join(x for x in (role, r.get("why", "")) if x)
+            line = role                        # "why" yazılmaz: öğretmen notudur, cevabı ya da çözüm yolunu ele verebilir
             if len(ref) > 18:                  # uzun kitaplık adresi: açıklama alt satıra
                 y += 12
                 self.text(p, (M + 22, y), self.fit(line, 9, A4.width - 2 * M - 22), 9, False, (0.3, 0.3, 0.3))
@@ -381,7 +390,10 @@ def build(items: list[dict], title: str, student: str, out_name: str | None = No
 
     if book_refs:
         w.ref_list(book_refs)
-    w.answer_key(rows)
+    def kitap_cevap(r):
+        m = re.search(r"[Cc]evap\s*:?\s*([A-D])\b", r.get("why") or "")     # eski çalışmalarda cevap açıklamadaydı
+        return (r.get("answer") or (m.group(1) if m else "")).strip()
+    w.answer_key(rows, kitap=[(r.get("ref", ""), kitap_cevap(r)) for r in book_refs or []])
     safe = re.sub(r"[^\w\-çğıöşüÇĞİÖŞÜ ]+", "", out_name or title).strip().replace(" ", "_")[:60] or "calisma"
     out = config.OUTPUT_DIR / f"{datetime.now().strftime('%Y%m%d-%H%M')}_{safe}.pdf"
     w.save(out)

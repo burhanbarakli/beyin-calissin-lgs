@@ -42,7 +42,7 @@ yükleyip beyin çalıştırdığı için `ogrenci/` ve `data/` **onun güncel v
 4. **Sadece kodu güncelle:**
    - Klasör bir git deposuysa (`.git` var):
      `git fetch origin` ardından
-     `git checkout origin/main -- app brain docs .claude/agents kaynaklar/Fenomen kaynaklar/Ankara kaynaklar/Turkce_Soru_Kitabim README.md CLAUDE.md GUNCELLEME.md VERSION requirements.txt baslat.bat config.example.json`
+     `git checkout origin/main -- app brain docs .claude/agents kaynaklar/Fenomen kaynaklar/Ankara kaynaklar/Turkce_Soru_Kitabim README.md CLAUDE.md GUNCELLEME.md VERSION requirements.txt baslat.bat beyin.ico config.example.json`
      (`git pull` KULLANMA — kullanıcının veri değişiklikleriyle çakışır.)
    - Git deposu değilse (ZIP ile kurulmuş): repoyu geçici bir klasöre indir (`git clone` ya da ZIP) ve yalnızca
      yukarıdaki kod yollarını bu klasörün üzerine kopyala. `ogrenci/`, `data/`, `kaynaklar/`, `config.json`'a dokunma.
@@ -92,6 +92,8 @@ adımları izle. Soru bankası komutları için: `python -m app.qbank --help`. K
 - `kaynaklar/Ankara/ankara_8_mat_gsb_2025.tsv` — aynı biçimde Ankara Yayıncılık 2025 8. Sınıf Matematik Güçlendiren
   Soru Bankası indeksi (1009 soru, kitap kodu `Ankara`). `app/fenomen.py` iki kitap setini birlikte okur;
   `qbank fenomen --book Ankara`. Güncellemede bu klasörü de kopyala.
+- `app/kitaplik.py` — öğretmen kitaplığı (Matematik): `ara` (`--seviye`, `--oncelikli` = öğretmenin istediği zor kaynaklar,
+  `ONCELIKLI` listesi ve config `oncelikli_kitaplar`), `kitap-zorluk` (kitapların zorluk derecesi), `soru` (kırpım).
 - `app/kitaplik_tur.py` — öğretmen kitaplığındaki Türkçe yayınevi kitapları (`<kitaplik_dir>/türkçe/` +
   `katalog.json`) → soru indeksi `<kitaplik_dir>/veri/index/kit_tur_*.json` (Drive'da, GitHub'a gitmez). qbank bu
   dizini de okur (yol `kitaplik:türkçe/...`). `indeksle`, `etiketle` (Claude konu/zorluk), `ozet`.

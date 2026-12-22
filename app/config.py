@@ -118,6 +118,8 @@ def find_claude() -> str | None:
     local = os.environ.get("LOCALAPPDATA", "")
     if local:
         roots += glob.glob(os.path.join(local, "Packages", "Claude_*", "LocalCache", "Roaming", "Claude", "claude-code"))
+        # yeni masaüstü uygulaması: her güncellemede sürüm klasörü değişir, eskisi silinir
+        roots += glob.glob(os.path.join(local, "Claude-Data", "*", "claude-code"))
     candidates = []
     for r in roots:
         candidates += glob.glob(os.path.join(r, "*", "claude.exe")) + glob.glob(os.path.join(r, "*", "*", "claude.exe"))

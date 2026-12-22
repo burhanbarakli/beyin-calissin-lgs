@@ -338,8 +338,11 @@ def siniflandir(log=print) -> list[dict]:
 def load() -> list[dict]:
     rows = json.loads(INDEX.read_text(encoding="utf-8")) if INDEX.exists() else []
     sev = json.loads(SEVIYE.read_text(encoding="utf-8")) if SEVIYE.exists() else {}
+    puan = json.loads(ZORLUK.read_text(encoding="utf-8")) if ZORLUK.exists() else {}
     for r in rows:
-        r["seviye"], r["seviye_kaynak"] = sev.get(f"{r['kitap']}|{r['sayfa']}|{r['soru']}", ("karma", "yok"))
+        key = f"{r['kitap']}|{r['sayfa']}|{r['soru']}"
+        r["seviye"], r["seviye_kaynak"] = sev.get(key, ("karma", "yok"))
+        r["z"] = puan.get(key)                 # 1-5 zorluk (yoksa None)
     return rows
 
 
@@ -452,10 +455,11 @@ def zorluk_etiketle(model: str = "sonnet", workers: int = 6, limit: int = 0, log
 def seviyelendir(log=print) -> dict:
     """Her kayda zorluk seviyesi verir → veri/seviye.json {"kitap|sayfa|soru": [seviye, kaynak]}."""
     from .fenomen import load as basili, PDFS
-    etiket = {}
+    etiket, sayfa_z = {}, {}
     for q in basili():
         if q.get("pdf_kitap"):
             z = q["zorluk"]
+            sayfa_z.setdefault((q["pdf_kitap"], q["pdf_sayfa"]), []).append(z)
             etiket[(q["pdf_kitap"], q["pdf_sayfa"], q["soru"])] = "kolay" if z <= 2 else "pekistirme" if z == 3 else "zor"
     basili_id = {bid for bid, _ in PDFS.values()}
     llm = json.loads(ZORLUK.read_text(encoding="utf-8")) if ZORLUK.exists() else {}
@@ -483,8 +487,12 @@ def seviyelendir(log=print) -> dict:
                 sev, kay = etiket[key], "etiket"
             elif z:
                 sev, kay = ("kolay" if z <= 2 else "pekistirme" if z == 3 else "zor"), "claude"
-            elif bid in basili_id:
-                sev, kay = "karma", "yok"
+            elif key[:2] in sayfa_z:           # sayfa kaydı ya da OCR'ın yanlış okuduğu numara: sayfadaki elle puanların ortalaması
+                zs = sayfa_z[key[:2]]
+                o = sum(zs) / len(zs)
+                sev, kay = ("kolay" if o < 2.5 else "pekistirme" if o < 3.5 else "zor"), "sayfa"
+            elif bid in basili_id:             # kapak, içindekiler, kazanım listesi, cevap anahtarı
+                sev, kay = "karma", "soru_yok"
             elif bas_of.get(r["sayfa"]):
                 sev, kay = bas_of[r["sayfa"]], "baslik"
             elif kitap_sev:
@@ -519,12 +527,61 @@ def yayinevi(r: dict) -> str:
     return re.split(r"[\s.]+", fold(r["ad"]).strip())[0]
 
 
-def ara(topic=None, text=None, book=None, limit=20, topic_all=None, hepsi=False, seviye=None) -> list[dict]:
+KITAP_ZORLUK = DATA / "kitap_zorluk.json"
+DERECELER = [(3.7, "çok zor"), (3.4, "zor"), (3.0, "orta-zor"), (2.5, "orta"), (0, "kolay")]
+
+
+def kitap_zorluk() -> list[dict]:
+    """Her kitabın zorluk derecesi: sorularının 1-5 zorluk ortalaması (basılı Fenomen/Ankara'da elle verilen puan).
+    veri/kitap_zorluk.json'a yazar; en zordan kolaya."""
+    from .fenomen import load as basili
+    by, elle, ad = {}, {}, {}
+    for r in load():
+        ad[r["kitap"]] = r["ad"]
+        by.setdefault(r["kitap"], []).append(r["z"])
+    for q in basili():
+        if q.get("pdf_kitap"):
+            elle.setdefault(q["pdf_kitap"], []).append(q["zorluk"])
+    out = []
+    for bid, zs in by.items():
+        toplam, zs = len(zs), elle.get(bid) or [z for z in zs if z]
+        if not zs:
+            continue
+        ort = sum(zs) / len(zs)
+        out.append({"kitap": bid, "ad": ad[bid], "kayit": len(elle.get(bid) or []) or toplam, "puanli": len(zs),
+                    "ortalama": round(ort, 2), "zor_yuzde": round(100 * sum(z >= 4 for z in zs) / len(zs)),
+                    "en_zor": sum(z == 5 for z in zs), "derece": next(d for alt, d in DERECELER if ort >= alt)})
+    out.sort(key=lambda k: -k["ortalama"])
+    KITAP_ZORLUK.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    return out
+
+
+@lru_cache(maxsize=1)
+def _kitap_ort() -> dict:
+    rows = json.loads(KITAP_ZORLUK.read_text(encoding="utf-8")) if KITAP_ZORLUK.exists() else []
+    return {k["kitap"]: k["ortalama"] for k in rows}
+
+
+# Öğretmenin zorlayıcı/pekiştirme için özellikle istediği kitaplar: (grup adı, kitap kimliğinde geçen parça).
+# config.json -> "oncelikli_kitaplar": ["parça", ...] ile yenisi eklenir. Fenomen 8B basılı kitaptır: `qbank fenomen --book 8B`.
+ONCELIKLI = [("Okyanus Master", "okyanus_8_sinif_matematik_master"), ("Newton Allstar", "allstar"),
+             ("Mozaik", "mozaik"), ("Sinan Kuzucu", "kuzucu")]
+
+
+def oncelik_grubu(bid: str) -> str | None:
+    for ad, parca in ONCELIKLI + [(x, fold(x)) for x in config.get().get("oncelikli_kitaplar") or []]:
+        if parca in bid or parca.replace(" ", "_") in bid:
+            return ad
+    return None
+
+
+def ara(topic=None, text=None, book=None, limit=20, topic_all=None, hepsi=False, seviye=None, oncelikli=False) -> list[dict]:
     """topic: konu adında (VEYA); topic_all: hepsi; text: OCR metninde geçen kelimeler. Sorunun kendi metnindeki
     eşleşme 3 puan, sayfanın geri kalanındaki 1 puan; çok eşleşen öne.
     Öğrencinin basılı kitaplarının PDF'leri (Fenomen 8A/8B, Ankara Güçlendiren) `qbank fenomen` ile önerildiği için
     burada çıkmaz (hepsi=True ya da --book ile çıkar). Sonuçlar yayınevlerine yayılır: kitap başına en fazla 2,
-    yayınevi başına en fazla 4 kayıt."""
+    yayınevi başına en fazla 4 kayıt.
+    oncelikli=True: yalnızca ONCELIKLI kitaplar; sonuç gruplara eşit paylaştırılır (kitap başına en fazla 4)."""
     from .fenomen import PDFS
     basili = {bid for bid, _ in PDFS.values()}
     any_t, all_t, txt = _terms(topic), _terms(topic_all), _terms(text)
@@ -533,6 +590,10 @@ def ara(topic=None, text=None, book=None, limit=20, topic_all=None, hepsi=False,
         if book and fold(book) not in r["kitap"] and fold(book) not in fold(r["ad"]):
             continue
         if not book and not hepsi and r["kitap"] in basili:
+            continue
+        if r.get("seviye_kaynak") == "soru_yok":
+            continue
+        if oncelikli and not oncelik_grubu(r["kitap"]):
             continue
         if seviye and r.get("seviye") not in (seviye, "karma"):
             continue                           # "karma" (bilinmeyen) her seviyede çıkar, sona düşer
@@ -552,9 +613,21 @@ def ara(topic=None, text=None, book=None, limit=20, topic_all=None, hepsi=False,
             if not score:
                 continue
         res.append((score, r["guven"], r))
-    res.sort(key=lambda x: (-x[0], seviye is not None and x[2].get("seviye") == "karma", -x[1]))
+    # eşit eşleşmede: zor aranıyorsa daha zor soru, sonra daha zor kitap öne
+    ort = _kitap_ort() if seviye == "zor" else {}
+    res.sort(key=lambda x: (-x[0], seviye is not None and x[2].get("seviye") == "karma",
+                            -(x[2].get("z") or 0) if ort else 0, -ort.get(x[2]["kitap"], 0), -x[1]))
     # tek yayınevi sonuçları doldurmasın: kitap başına en fazla 2, yayınevi başına en fazla 4 (tek kitap aranırken yok)
     out, per, pub = [], Counter(), Counter()
+    if oncelikli:                              # her gruptan sırayla birer: tek yayınevi listeyi doldurmasın
+        sira = []
+        for x in res:
+            g, b = oncelik_grubu(x[2]["kitap"]), x[2]["kitap"]
+            if per[b] < 4:
+                per[b] += 1
+                pub[g] += 1
+                sira.append((pub[g], x[2]))
+        return [r for _, r in sorted(sira, key=lambda x: x[0])][:limit]
     for _, _, r in res:
         if not book and (per[r["kitap"]] >= 2 or pub[yayinevi(r)] >= 4):
             continue
@@ -660,12 +733,68 @@ def _sayfa_kelimeleri(bid: str, pno: int, dpi: int):
     return ws, tekil, iki, g
 
 
+def _ankara_numaralari(bid: str, pno: int, dpi: int, okunan=()) -> list[tuple] | None:
+    """Ankara Güçlendiren'de numaralar küçük ve pembedir, Tesseract sık kaçırır. Yerleri renkten bulunur; hangi numara
+    oldukları basılı kitap indeksinden (sayfadaki sorular). Sayı tutmazsa None. Sıra sütun sütun ya da satır satır
+    olabilir (altta tam genişlikte soru varsa): Tesseract'ın okuduğu numaralarla (okunan) daha çok uyuşan seçilir."""
+    import numpy as np
+    from .fenomen import load as basili, PDFS
+    if bid != PDFS["Ankara"][0]:
+        return None
+    nolar = sorted(q["soru"] for q in basili() if q.get("pdf_kitap") == bid and q["pdf_sayfa"] == pno)
+    r = next(x for x in load() if x["kitap"] == bid)
+    d = pymupdf.open(kitap_dir() / r["dosya"])
+    pix = d[pno - 1].get_pixmap(dpi=dpi)
+    d.close()
+    a = np.frombuffer(pix.samples, np.uint8).reshape(pix.height, pix.width, pix.n)[:, :, :3].astype(np.int16)
+    H, W = a.shape[:2]
+    pembe = (abs(a - np.array([217, 46, 137])) < 38).all(2)      # turuncu büyüteç/soru işareti simgeleri dışarıda kalır
+    kutular = []
+    for f0, f1 in ((.06, .13), (.48, .58)):
+        x0, serit = int(f0 * W), pembe[:, int(f0 * W):int(f1 * W)]
+        obek = []
+        for y in np.where(serit.any(1))[0]:
+            if not H * .05 < y < H * .93:
+                continue
+            if obek and y - obek[-1][1] <= 3:
+                obek[-1][1] = int(y)
+            else:
+                obek.append([int(y), int(y)])
+        for y0, y1 in obek:
+            xs = np.where(serit[y0:y1 + 1].any(0))[0]
+            if dpi * .07 <= y1 - y0 <= dpi * .14 and dpi * .05 <= xs.max() - xs.min() <= dpi * .2:
+                kutular.append((int(xs.min()) + x0, y0, int(xs.max()) + x0, y1, ""))
+    if not nolar or len(kutular) != len(nolar):
+        return None
+    satir = sorted(kutular, key=lambda w: (round(w[1] / (dpi * .15)), w[0]))
+    def uyum(sira):
+        return sum(1 if n == m else -1 for n, w in zip(nolar, sira) for m, v, _ in okunan
+                   if abs(v[1] - w[1]) < dpi * .1 and abs(v[0] - w[0]) < dpi * .15)
+    if satir != kutular:
+        a_, b_ = uyum(kutular), uyum(satir)
+        if a_ == b_:
+            return None                        # hangi sıra doğru belli değil: eski yöntem
+        kutular = kutular if a_ > b_ else satir
+    return [(n, w, 9) for n, w in zip(nolar, kutular)]
+
+
+CIFT = True      # karma düzenli sayfada yan yana iki soruyu ayır (denemede eski davranışla karşılaştırmak için kapatılabilir)
+
+
 def soru_kutusu(bid: str, pno: int, soru: int, dpi: int = 200):
     """Sorunun sayfadaki kutusu (PDF noktası cinsinden pymupdf.Rect) ya da None.
     Kutu soru numarasından başlar; aynı sütundaki sonraki numaraya kadar uzanır ve son yazı satırında (varsa D
     şıkkında) biter."""
     ws, nums, iki, g = _sayfa_kelimeleri(bid, pno, dpi)
     H, W = g.shape
+    renkli = _ankara_numaralari(bid, pno, dpi, nums)
+    if renkli:
+        nums, iki = renkli, any(w[0] > W * 0.45 for _, w, _ in renkli)
+    if CIFT and not iki:
+        # üstü tam genişlikte, altı iki sütunlu sayfa: bu soruyla ardışık numara aynı satırda, öteki sütunun başında
+        sol = [(n, w) for n, w, _ in nums if w[0] < W * 0.14]
+        sag_ = [(n, w) for n, w, _ in nums if W * 0.47 < w[0] < W * 0.58]
+        iki = any(m == n + 1 and soru in (n, m) and abs(v[1] - w[1]) < dpi * 0.08 for n, w in sol for m, v in sag_)
     hit = [(c, w) for n, w, c in nums if n == soru and (iki or w[0] < W * 0.2)]
     if not hit:
         return None
@@ -714,7 +843,7 @@ def soru_kutusu(bid: str, pno: int, soru: int, dpi: int = 200):
 def soru_png(bid: str, pno: int, soru: int, dpi: int = 150) -> Path | None:
     """Sorunun kırpılmış görseli (önbellekte). Bulunamazsa None."""
     PNG_DIR.mkdir(parents=True, exist_ok=True)
-    out = PNG_DIR / f"{bid}_s{pno}_q{soru}_{dpi}.png"
+    out = PNG_DIR / f"{bid}_s{pno}_q{soru}_{dpi}_v2.png"      # v2: kırpma yöntemi değişti, eski önbellek kullanılmaz
     miss = out.with_suffix(".yok")
     if out.exists():
         return out
@@ -760,6 +889,9 @@ def main(argv=None):
     a_.add_argument("--limit", type=int, default=20)
     a_.add_argument("--hepsi", action="store_true", help="öğrencinin basılı kitaplarının PDF'lerini de göster")
     a_.add_argument("--seviye", choices=SEVIYELER, help="kolay (öğretici) / pekistirme / zor (zorlayıcı)")
+    a_.add_argument("--oncelikli", action="store_true",
+                    help="yalnızca öğretmenin istediği zor kaynaklar (Okyanus Master, Newton Allstar, Mozaik...)")
+    sub.add_parser("kitap-zorluk", help="her kitabın zorluk derecesi (en zordan kolaya)")
     sub.add_parser("seviyelendir", help="kayıtlara kolay/pekiştirme/zor seviyesi ver")
     zo = sub.add_parser("zorluk", help="Claude kitaplık sorularının zorluğunu puanlasın (uzun sürer, kaldığı yerden devam)")
     zo.add_argument("--model", default="sonnet"); zo.add_argument("--workers", type=int, default=6)
@@ -778,8 +910,12 @@ def main(argv=None):
         zorluk_etiketle(a.model, a.workers, a.limit)
     elif a.cmd == "ozet":
         ozet()
+    elif a.cmd == "kitap-zorluk":
+        for k in kitap_zorluk():
+            print(f"{k['ad'][:58]:58} | {k['derece']:8} | ortalama {k['ortalama']:.2f} | zor %{k['zor_yuzde']:3} | "
+                  f"5'lik {k['en_zor']:3} | {k['kayit']} kayıt")
     elif a.cmd == "ara":
-        rows = ara(a.topic, a.text, a.book, a.limit, a.topic_all, a.hepsi, a.seviye)
+        rows = ara(a.topic, a.text, a.book, a.limit, a.topic_all, a.hepsi, a.seviye, a.oncelikli)
         if not rows:
             print("Eşleşen sayfa yok; terimleri genişletin." if INDEX.exists() else
                   f"Kitaplığa ulaşılamadı ({DATA}): Google Drive açık mı? Diğer kaynaklarla devam edin.")
@@ -789,6 +925,7 @@ def main(argv=None):
                                                 "?" if r.get("seviye_kaynak") in ("baslik", "kitap") else "")
             print(f"{ref(r):55} | {r['konu'][:55]}{' | ek konu: ' + r['ek_konu'][0] if r['ek_konu'] else ''}"
                   f" | seviye: {sev}"
+                  + (f" | zorluk: {r['z']}/5" if r.get("z") else "")
                   + (f"\n    öz (OCR): {oz}" if oz else "")
                   + (f"\n    görsel: python -m app.kitaplik soru {r['kitap']} {r['sayfa']} {r['soru']}" if r.get("soru")
                      else f"\n    görsel: python -m app.kitaplik sayfa {r['kitap']} {r['sayfa']}"))

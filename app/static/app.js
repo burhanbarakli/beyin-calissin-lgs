@@ -241,7 +241,7 @@ const matchBadge = (x) => x.match ? `<span class="badge match m${x.match}" title
 const fenomenHtml = (g, gi) => !(g.fenomen || []).length ? "" : `<div class="fenomen"><b>📘 Kitaplardan çöz</b>
   <span class="muted small">(işaretliler PDF'e girer · 8A/8B = Fenomen · Ankara = Güçlendiren: basılı kitaptaki sayfa/soru no · diğerleri öğretmen kitaplığı, s. = PDF sayfası; "sayfa" sayfanın tamamını açar)</span>
   <ul>${g.fenomen.map((f, i) => `<li><label><input type="checkbox" class="ksec" data-k="${gi}:${i}"${S.kitap.has(`${gi}:${i}`) ? " checked" : ""}> <span class="ref">${esc(f.ref)}</span></label>${f.kitap && f.sayfa ? ` <a class="chip" target="_blank" title="Kitaplıktaki sayfanın tamamını aç" href="/api/kitaplik/sayfa?${kitapQs(f)}">sayfa</a>` : ""} <span class="role ${esc(f.role || "")}">${ROLE[f.role] || ""}</span> ${matchBadge(f)}${f.verified ? ' <span class="badge ver" title="Denetçi uzman bu soruyu görselinden çözdü ve uygun buldu">✓ denetlendi</span>' : ""}
-    <span class="muted">${esc(f.why || "")}</span>${f.kitap && f.sayfa && f.soru ? `
+    <span class="muted">${esc(f.why || "")}${f.answer ? ` · Cevap: ${esc(f.answer)}` : ""}</span>${f.kitap && f.sayfa && f.soru ? `
     <a class="kitap-soru" target="_blank" title="Büyütmek için tıklayın" href="/api/kitaplik/soru?${kitapQs(f)}&soru=${f.soru}"><img loading="lazy" alt="${esc(f.ref)}" src="/api/kitaplik/soru?${kitapQs(f)}&soru=${f.soru}"></a>` : ""}</li>`).join("")}</ul></div>`;
 const fenomenRefs = () => (S.cand?.groups || []).flatMap((g, gi) => (g.fenomen || [])
   .map((f, i) => ({ ...f, group: g.title, _k: `${gi}:${i}` })).filter((f) => S.kitap.has(f._k)));

@@ -27,6 +27,8 @@ IMG_EXT = {".jpg", ".jpeg", ".png", ".webp", ".gif"}
 IMG_MAGIC = (b"\xff\xd8", b"\x89PNG", b"RIFF", b"GIF8")
 # her seçenek konu başına {öğretici, pekiştirme, zorlayıcı} hedefi; beyin seçim için daha fazla aday getirir
 SIZES = {"az": (2, 2, 1), "normal": (3, 3, 2), "cok": (4, 5, 3)}
+# Matematik: öğretmen hedef soruya benzer, zor ve çok soru istiyor (kolay, pekiştirme, zor)
+SIZES_MAT = {"az": (2, 2, 3), "normal": (3, 4, 5), "cok": (4, 6, 9)}
 ROLES = ("hatirlatici", "pekistirme", "zorlayici")
 ROLE_NAMES = {"hatirlatici": "kolay", "pekistirme": "pekiştirme", "zorlayici": "zor"}
 
@@ -193,7 +195,8 @@ def brain(req: BrainReq):
     if not images:
         raise HTTPException(400, "Önce yapamadığı sorunun fotoğrafını yükleyin.")
     ders = req.ders if req.ders in BRAIN_FILES else "mat"
-    h, p, z = SIZES.get(req.size, SIZES["normal"])
+    sizes = SIZES_MAT if ders == "mat" else SIZES
+    h, p, z = sizes.get(req.size, sizes["normal"])
     roles = [r for r in ROLES if r in req.roles] or list(ROLES)
     # seçilmeyen tipin hedefi 0: beyin o tipte soru aramaz (daha kısa sürer)
     counts = {r: n if r in roles else 0 for r, n in zip(ROLES, (h, p, z))}

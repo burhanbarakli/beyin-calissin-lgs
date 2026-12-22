@@ -92,6 +92,17 @@ Böyle bir soruda:
 
 ## Zorluk seviyesi: rol ↔ seviye (üç kaynakta aynı)
 
+**Öğretmenin öncelikli zor kaynakları.** Pekiştirme ve zorlayıcı sorular için **önce** şunlara bak, sonra diğerlerine:
+1. Fenomen 8B: `python -m app.qbank fenomen --book 8B --topic "<konu>" --seviye zor`
+2. Okyanus Master, Newton Allstar, Mozaik (soru bankaları ve denemeler), varsa Sinan Kuzucu:
+   `python -m app.kitaplik ara --oncelikli --topic "<konu>" --text "<kelimeler>" --seviye zor --limit 25`
+   (sonuç bu kitaplara eşit paylaştırılır)
+3. MEB kitabı, MEB fasikülü ve MEBİ denemeleri: `python -m app.qbank search ... --seviye zor` ile `--kind meb_kitap`,
+   `--kind meb_fasikul`, `--kind deneme`, `--kind lgs_cikmis`
+
+Öncelik, aramanın sırasını ve **eşit** `match`'te seçimi belirler. Benzerlik her zaman önce gelir: başka kaynaktaki
+`match` 5 soru, bu kitaplardaki `match` 4 sorudan önce seçilir. Diğer kitaplar da aynı seviye etiketiyle aranır.
+
 Öğretmenin seçtiği soru tipleri üç kaynakta aynı seviyeyle aranır: **Öğretici (hatirlatici) ↔ `kolay`**,
 **Pekiştirme ↔ `pekistirme`**, **Zorlayıcı ↔ `zor`**. Her aramaya o rolün seviyesini ekle:
 - Soru bankası: `python -m app.qbank search ... --seviye kolay` (birleşik zorluk: kitap türü + Claude puanı + öğretmen
@@ -99,6 +110,8 @@ Böyle bir soruda:
 - Basılı kitaplar: `python -m app.qbank fenomen ... --seviye zor` (elle verilmiş 1-5 zorluk: 1-2 kolay, 3 pekiştirme, 4-5 zor).
 - Öğretmen kitaplığı: `python -m app.kitaplik ara ... --seviye pekistirme` (Claude'un soru metninden verdiği 1-5 zorluk;
   çıktıda `seviye:`; sonunda `?` olan tahmindir, `karma` bilinmiyor demektir ve her seviyede sona düşer).
+  Çıktıdaki `zorluk: 5/5` sorunun kendi puanıdır; `--seviye zor` aramasında eşit eşleşmede 5'lik sorular ve zorluk
+  derecesi yüksek kitaplar öne gelir (kitap dereceleri: `python -m app.kitaplik kitap-zorluk`).
 Yayınevlerinin zorluk anlayışı farklıdır (bir yayınevinin "orta"sı ötekinin "zor"u olabilir). Seviye etiketi bir
 ön elemedir; sorunun görselini açınca kendi gözünle LGS ölçeğine göre karar ver (6. adımdaki `difficulty`) ve rolü
 buna göre ver. Etiketle görsel çelişirse görsel kazanır.
@@ -189,7 +202,10 @@ Görev dosyası: `<RUN_DIR>/task.json` (yolu prompt'ta verilir). İçinde:
      (`--topic` konu adında, `--text` OCR metninde arar: sorunun kendi metnindeki eşleşme öne çıkar;
      `--topic-all "karekök,üslü"` çok konulu sorular için; `--book nartest` tek yayınevi). Çıktının ilk sütunu
      adrestir: `<Kitap adı> s.<PDF sayfası> S<soru no>`; altındaki `öz (OCR)` satırı sorunun başıdır.
-   - **En az 3 ayrı arama**, her biri kalıbın başka bir yüzüyle. Genel kelimeler ("eşit", "en az") tek başına işe
+   - **Önce öncelikli kitaplar:** pekiştirme/zorlayıcı istendiyse her grup için en az **2 arama** `--oncelikli` ile (biri
+     bağlam, biri kopma adımı kelimeleriyle; sonuç azsa `--text`'siz yalnız `--topic` ile). Uygun görünen **en az 6
+     soruyu** (Okyanus Master, Newton Allstar ve Mozaik'in her birinden en az 1; konuda sorusu yoksa atla) görselinden aç.
+   - **Sonra bütün kitaplık: en az 3 ayrı arama** (`--oncelikli` olmadan), her biri kalıbın başka bir yüzüyle. Genel kelimeler ("eşit", "en az") tek başına işe
      yaramaz, her sayfada geçer. Örnek (birer banknot değiş tokuşlu eşit toplam sorusu):
      1. Bağlam: `--text "banknot,para,lira"` (hedef sorudaki nesneler: otobüs, zil, fayans, bilye…)
      2. Kopma adımı: `--text "artiyor,eksik,kaliyor,fazla"` (öğrencinin kaçırdığı işlemi anlatan kelimeler;
@@ -197,7 +213,7 @@ Görev dosyası: `<RUN_DIR>/task.json` (yolu prompt'ta verilir). İçinde:
      3. Sorulan şey + koşul: `--text "en az,toplam,den fazla"`
    - `ara` sonuçları yayınevlerine yayılır (kitap başına 2, yayınevi başına 4); öğrencinin basılı kitaplarının
      PDF'leri burada çıkmaz. Çıktının son satırı kaç yayınevi geldiğini söyler.
-   - Öz satırlarını tara ve kalıba en çok benzeyen **en az 8 soruyu, en az 4 farklı yayınevinden** (en fazla 12)
+   - Öz satırlarını tara ve kalıba en çok benzeyen **en az 8 soruyu, en az 4 farklı yayınevinden** (öncelikliler dahil en fazla 24)
      görselinden aç: her sonucun altındaki `görsel:` komutu (`python -m app.kitaplik soru <kitap_id> <sayfa> <soru>`;
      sorunun kırpımı, kırpılamazsa sayfanın tamamı) ile PNG yap, Read ile aç. Soruyu oku; teşhisteki kopan adımı
      gerçekten çalıştırıyor mu, konusu doğru mu, kesim tam mı kontrol et. OCR bozuk olabilir: öz kısa ya da
@@ -211,6 +227,8 @@ Görev dosyası: `<RUN_DIR>/task.json` (yolu prompt'ta verilir). İçinde:
      yanlış okumuş olabilir). Ekranda ve PDF'te sorunun kırpılmış görseli gösterilir; kırpımı görmek için
      `python -m app.kitaplik soru <kitap_id> <sayfa> <soru>`. Fenomen 8A/8B ve Ankara Güçlendiren'i burada önerme;
      onlar adım 5b'de basılı adresleriyle önerilir (öğrenci kitabında da bulur). Yalnızca `roles`'taki tipler; 1. dönemde 2. dönem konusu yok.
+   - `soru` komutu "soru kırpılamadı" derse o soru çalışma kâğıdına görselsiz, yalnızca adresle çıkar. Öğrencide olmayan
+     kitaplarda (Fenomen 8A/8B ve Ankara dışındakiler) böyle bir soruyu `recommended` yapma, en fazla yedek bırak.
    - Kitaplık PDF'lerinin metnini ya da görselini `candidates.json` dışında bir yere yazma.
 5d. **Tek havuz: en yakın soruları seç (üç kaynak birlikte).** Soru bankası (adım 3-4), basılı kitaplar (5b) ve
    öğretmen kitaplığından (5c) görselini açıp baktığın her adaya hedef soruya yakınlık puanı ver, `match` (1-5):
@@ -222,10 +240,13 @@ Görev dosyası: `<RUN_DIR>/task.json` (yolu prompt'ta verilir). İçinde:
    Sonra her rol için hedef sayıyı `counts`'tan al (öğretmenin Az/Normal/Çok seçimi: grup başına öğretici /
    pekiştirme / zorlayıcı sayısı) ve **kaynağına bakmadan** en yüksek `match`'li soruları seç:
    - Zorlayıcı: `match` 4-5 (LGS/yeni nesil düzeyi). Pekiştirme: `match` ≥ 3. Öğretici: `match` ≥ 2 (rol kuralı).
-   - Eşit puanda: denetlenebilir (görselli) olan, LGS çıkmış / MEB / yeni nesil olan, kaynak ve yayınevi çeşitliliği
-     (aynı kitaptan en fazla 2) öne. Bir kaynağı kota doldurmak için zorlama: en yakın sorular hangi kaynaktaysa oradan.
+   - Zorlayıcıda `match` ≥ 4 yetmez, soru gerçekten zor olmalı: `difficulty` 4-5. Eşit `match`'te daha zor olan öne.
+   - Eşit puanda: denetlenebilir (görselli) olan, **öncelikli zor kaynaktan** ya da LGS çıkmış / MEB olan, kaynak ve
+     yayınevi çeşitliliği (aynı kitaptan en fazla 3) öne. Bir kaynağı kota doldurmak için zorlama: en yakın sorular hangi kaynaktaysa oradan.
    - Seçtiklerine `recommended: true` yaz; bunların toplamı her rolde hedef sayıyı geçmesin. Hedefin yarısı kadar
-     yedek (`match` ≥ 3, `recommended: false`) ekle; öğretmen ekranda değiştirebilir. Uygun soru hedeften azsa az seç.
+     yedek (`match` ≥ 3, `recommended: false`) ekle; öğretmen ekranda değiştirebilir. Uygun soru hedeften azsa önce
+     bir tur daha ara (başka kelimeler, `ek konu`, `--topic-all`, öncelikli kitaplarda `--text`'siz); yine azsa az seç,
+     benzemeyen soruyla doldurma.
    - Bankadan gelenler `items`'a, kitaplardan gelenler `fenomen`'e yazılır; ikisinde de `match` ve `recommended`
      alanı olsun. Her listeyi `match`'e göre azalan sırada yaz.
 6. **Zorluk.** Her adaya `difficulty` (1-5) ver: 1 = tek adımlı tanım/hatırlatma, 2 = temel uygulama,
@@ -233,6 +254,8 @@ Görev dosyası: `<RUN_DIR>/task.json` (yolu prompt'ta verilir). İçinde:
    `difficulty_note`.
 7. **Cevap.** Seçtiğin 4 şıklı sorunun `answer` alanı boşsa (kazanım testleri) soruyu çöz ve `answer` +
    `"answer_source": "claude"` yaz (emin değilsen boş bırak). Çalışma kâğıdı alıştırmalarına cevap yazma.
+   Kitap sorularında (`fenomen` girdileri) da çözdüğün cevabı aynı biçimde **`answer`** alanına yaz (`"answer": "C"`);
+   PDF'in arkasındaki cevap anahtarında çıkar. Cevabı `why` metnine yazma.
 7b. **İkinci uzman denetimi (her zaman).** Adayları (soru bankası `items` + kitaplık `fenomen` girdileri) seçtikten
    sonra, `candidates.json`'ı yazmadan önce, her grup için **soru-analisti** alt ajanına (Task/Agent aracı,
    `subagent_type: "soru-analisti"`) bir `DENETİM` işi ver: hedef sorunun görsel yolu ve doğru cevabı, çekirdek
@@ -240,6 +263,8 @@ Görev dosyası: `<RUN_DIR>/task.json` (yolu prompt'ta verilir). İçinde:
    `sayfa`, `soru`). Ajan hedef soruyu kendisi çözer, her adayın görselini açıp çözer ve ilişkisini sınıflar. Ajan senin
    gerekçelerini görmesin; yalnızca ölçütleri ve adayları ver. **Grupların hepsini tek mesajda, paralel çağır.**
    - Denetçiye rol kuralını da ver (adım 2). Rol kuralına uymayan soruyu denetçi ya rolünü düşürür ya da reddeder.
+   - Öncelikli zor kaynaklarda `match` ≥ 4 gördüğün her soru denetime girsin (yedek olarak da olsa); denetime
+     göndermeyi unuttuğun için eleme.
    - Denetime önerilenlerin (`recommended: true`) hepsini ve yedekleri ver; ajan her adaya kendi `match` puanını da
      versin. İkiniz arasında fark varsa düşük olanı kullan.
    - `karar: "onay"` olanları tut; `red` olanları çıkar. Önerilen bir soru elenirse yerine en yüksek `match`'li
@@ -250,7 +275,9 @@ Görev dosyası: `<RUN_DIR>/task.json` (yolu prompt'ta verilir). İçinde:
      bir basılı adres denetlenemez: onu yalnızca beceri etiketi ölçütle açıkça örtüşüyorsa tut, `verified` ekleme.
    - Denetim sonucunda bir grupta soru kalmazsa en fazla bir kez yeni aday ara ve yine denetlet.
    - `summary`'de denetimi bir cümleyle anlat: kaç aday, kaç onay, kaç red ve red nedeni. Havuzu da bir cümleyle
-     anlat: her kaynaktan kaç aday (banka / basılı kitap / kitaplık ve yayınevleri) ve önerilenlerin kaçı nereden.
+     anlat: her kaynaktan kaç aday (banka / basılı kitap / kitaplık ve yayınevleri) ve önerilenlerin kaçı nereden. Öncelikli
+     kaynakların (Fenomen 8B, Okyanus Master, Newton Allstar, Mozaik, MEB) her birinden kaç soruya bakıldığını ve kaçının
+     seçildiğini ayrıca yaz; hiç seçilmeyen varsa nedenini söyle.
 8. **Yaz.** Sonucu `<RUN_DIR>/candidates.json` dosyasına yaz (şema aşağıda). Son mesajında 3-5 cümlelik
    Türkçe özet ver.
 
@@ -295,7 +322,7 @@ Görev dosyası: `<RUN_DIR>/task.json` (yolu prompt'ta verilir). İçinde:
       ],
       "fenomen": [
         {"ref": "8B s.17 S1", "kitap": "fenomen8b2024", "sayfa": 17, "soru": 1, "role": "pekistirme",
-         "why": "[doğrudan] eşit toplam için ortak kat", "match": 4, "recommended": true, "verified": true},
+         "why": "[doğrudan] eşit toplam için ortak kat", "answer": "B", "match": 4, "recommended": true, "verified": true},
         {"ref": "Nartest Mod Serisi Soru Bankası 2023 s.45 S3", "kitap": "03_nartest_mod_serisi_8_sinif_matematik_soru_bankasi_2023",
          "sayfa": 45, "soru": 3, "role": "zorlayici", "why": "[doğrudan] birer tane değiş tokuş, eşit toplam, en az",
          "match": 5, "recommended": true, "verified": true},

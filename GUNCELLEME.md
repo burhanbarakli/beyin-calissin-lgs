@@ -8,6 +8,33 @@ En yeni sürüm en üstte. Kurulu sürüm `VERSION` dosyasında ve arayüzde ba�
 
 ---
 
+## 2.14.0 · 22 Aralık 2026 · Öncelikli zor kaynaklar ve kitap zorluk dereceleri
+
+**Yeni**
+- **Öncelikli zor kaynaklar (Matematik):** Beyin pekiştirme ve zor sorular için önce Fenomen 8B, Okyanus Master, Newton
+  Allstar, Mozaik ile MEB kitabı, fasikülü ve denemelerine bakar; sonra bütün kitaplığı tarar. Seçimi yine benzerlik
+  belirler, öncelik eşit benzerlikte işler. Yeni kitap eklemek için `config.json` → `"oncelikli_kitaplar": ["ad"]`.
+  Komut: `python -m app.kitaplik ara --oncelikli ...`
+- **Kitap zorluk dereceleri:** Kitaplıktaki her kitap, sorularının 1-5 puanına göre derecelendi (çok zor, zor, orta-zor,
+  orta, kolay). Zor soru aranırken eşit eşleşmede daha zor soru ve kitap öne gelir. Komut:
+  `python -m app.kitaplik kitap-zorluk` (sonuç özel Drive'da `veri/kitap_zorluk.json`).
+- **Daha çok zor soru (Matematik):** Konu başına hedef Normal'de 4 pekiştirme + 5 zor (önceden 3 + 2), Çok'ta 6 + 9
+  (önceden 5 + 3), Az'da 2 + 3 (önceden 2 + 1). Türkçe değişmedi.
+
+**Düzeltmeler**
+- Basılı kitapların (Fenomen 8A/8B, Ankara Güçlendiren) zorluğu belirsiz görünen 575 kaydı: 543'ü sayfadaki elle verilmiş
+  puanlarla derecelendi, soru olmayan 32 sayfa (kapak, içindekiler, cevap anahtarı) aramadan çıkarıldı.
+- Ankara Güçlendiren'de pembe soru numaraları renginden bulunuyor; daha çok sorunun görseli kesiliyor.
+- Üstü tam genişlikte, altı iki sütunlu sayfalarda (Mozaik, Newton) soru görseline yandaki soru karışmıyor.
+- Kitap sorularının açıklaması çalışma kâğıdına basılmıyor (bazen cevabı ele veriyordu); cevapları arkadaki cevap
+  anahtarına eklendi.
+- Claude uygulaması güncellenince çıkan "Claude Code bulunamadı" hatası: program yeni yeri kendisi bulur.
+
+**Yapmanız gereken:** Güncellemeden sonra programı yeniden başlatın. Kitaplık verisi ortak Drive'dadır, yeniden hesaplamak
+gerekmez. Çalışmalar daha çok soruya bakıldığı için biraz daha uzun sürer.
+
+---
+
 ## 2.13.0 · 15 Aralık 2026 · Öğretmen kitaplığına üç yeni Türkçe kitap
 
 **Yeni**

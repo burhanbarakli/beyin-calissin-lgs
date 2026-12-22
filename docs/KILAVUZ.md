@@ -44,8 +44,8 @@ da olduğu için beyin önerdiği soruyu görselinden seçer; ekranda ve PDF'te 
 - **Not** (isteğe bağlı): beyne serbest talimat. Örn. "LGS tarzı soru ağırlıklı olsun", "çok kolay koyma".
 - **Ders:** **Matematik** ya da **Türkçe** (Beyin Türkçe, 2.11.0). Türkçe seçilince beyin MEB'in Türkçe kaynaklarından
   (LGS Çalışma Kitabı, 2019-2026 LGS Türkçe, çalışma fasikülleri) aynı soru tipinde sorular önerir. Seçim hatırlanır.
-- **Soru sayısı:** Az / Normal / Çok. Grup başına öğretici-pekiştirme-zorlayıcı sayısıdır (Az 2-2-1, Normal 3-3-2,
-  Çok 4-5-3). Beyin üç kaynaktan (soru bankası, basılı kitaplar, öğretmen kitaplığı) bu kadar soru önerir, yarısı
+- **Soru sayısı:** Az / Normal / Çok. Grup başına öğretici-pekiştirme-zorlayıcı sayısıdır (Matematik: Az 2-2-3, Normal 3-4-5, Çok 4-6-9;
+  Türkçe: Az 2-2-1, Normal 3-3-2, Çok 4-5-3). Beyin üç kaynaktan (soru bankası, basılı kitaplar, öğretmen kitaplığı) bu kadar soru önerir, yarısı
   kadar da yedek getirir.
 - **Soru tipi:** Kolay (öğretici) / Pekiştirme / Zor (zorlayıcı). Üç kaynakta da aynı seviyeyle aranır: soru
   bankasında birleşik zorluk, basılı kitaplarda elle verilen zorluk, öğretmen kitaplığında Claude'un her soruya
