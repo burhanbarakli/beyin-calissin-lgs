@@ -224,7 +224,7 @@ class Writer:
 
     def ref_list(self, refs: list[dict], title="Kitaplardan Ek Sorular"):
         """Kitaptan çözülecek sorular: adres (kitap, sayfa, soru no) ve PDF'i öğretmen kitaplığında olanların
-        kırpılmış soru görseli (kitap, sayfa, soru alanları; kırpılamazsa yalnızca adres)."""
+        kırpılmış soru görseli (kitap, sayfa, soru alanları; kırpılamazsa sayfanın tamamı)."""
         from . import kitaplik
         self.new_page(divider=False)
         p = self.page
@@ -233,10 +233,12 @@ class Writer:
                   "Ankara = Ankara Güçlendiren; diğerlerinde s. = PDF sayfası.", 9, False, (0.35, 0.35, 0.35))
         y, last = M + 56, None
         for r in refs:
-            img, h = None, 0
+            img, h, tam = None, 0, False
             if r.get("kitap") and r.get("sayfa") and r.get("soru"):
                 try:
                     img = kitaplik.soru_png(r["kitap"], int(r["sayfa"]), int(r["soru"]))
+                    if not img:                # soru ayrılamadı: sayfanın tamamı basılır
+                        img, tam = kitaplik.sayfa_png(r["kitap"], int(r["sayfa"]), dpi=150), True
                 except Exception:  # noqa: BLE001
                     img = None
             if img:
@@ -255,7 +257,7 @@ class Writer:
             p.draw_rect(pymupdf.Rect(M + 8, y - 8, M + 16, y), color=(0.4, 0.4, 0.4), width=0.7)
             ref = r.get("ref", "")
             self.text(p, (M + 22, y), self.fit(ref, 10, A4.width - 2 * M - 22, True), 10, True)
-            line = role                        # "why" yazılmaz: öğretmen notudur, cevabı ya da çözüm yolunu ele verebilir
+            line = role + (f" · Sayfanın tamamı: yalnızca {r['soru']}. soruyu çöz." if tam else "")                        # "why" yazılmaz: öğretmen notudur, cevabı ya da çözüm yolunu ele verebilir
             if len(ref) > 18:                  # uzun kitaplık adresi: açıklama alt satıra
                 y += 12
                 self.text(p, (M + 22, y), self.fit(line, 9, A4.width - 2 * M - 22), 9, False, (0.3, 0.3, 0.3))

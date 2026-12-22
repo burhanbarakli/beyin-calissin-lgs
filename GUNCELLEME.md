@@ -8,6 +8,18 @@ En yeni sürüm en üstte. Kurulu sürüm `VERSION` dosyasında ve arayüzde ba�
 
 ---
 
+## 2.14.1 · 22 Aralık 2026 · Kitap sorularının görselleri
+
+**Düzeltmeler**
+- Numarası 40'tan büyük kitap sorularının (ör. Fenomen İkiz Sorular s.30 S52, S53) görseli açılmıyordu; açılıyor.
+- Numaraları renkli basılan kitaplarda okunamayan soru numaraları renginden tamamlanıyor: yarım kesilen, altındaki soruyla
+  birleşen ya da hiç açılmayan sorular azaldı.
+- Yine de ayrılamayan soru olursa çalışma kâğıdına yalnızca adres yerine sayfanın tamamı basılıyor.
+
+**Yapmanız gereken:** Güncellemeden sonra programı yeniden başlatın.
+
+---
+
 ## 2.14.0 · 22 Aralık 2026 · Öncelikli zor kaynaklar ve kitap zorluk dereceleri
 
 **Yeni**

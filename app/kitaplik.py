@@ -710,7 +710,7 @@ def _sayfa_kelimeleri(bid: str, pno: int, dpi: int):
                 nums.append((int(m.group(1)), (w[0] + dx, w[1], w[2] + dx, w[3], w[4])))
     # numara bir sütunun sol kenarındadır ve yazı boyundadır; aynı yerdeki tekrarları at
     boy = (dpi * 0.07, dpi * 0.3)
-    nums = [(n, w) for n, w in nums if 0 < n <= 40 and boy[0] <= w[3] - w[1] <= boy[1] and H * 0.04 < w[1] < H * 0.93
+    nums = [(n, w) for n, w in nums if 0 < n <= 99 and boy[0] <= w[3] - w[1] <= boy[1] and H * 0.04 < w[1] < H * 0.93
             and (w[0] < W * 0.2 or W * 0.45 < w[0] < W * 0.62)]
     # '2. ÜNİTE', '3. TEST', '7. HAFTA' gibi başlıklar soru numarası değildir
     bas = re.compile(r"(?i)^(ünite|unite|test|hafta|bölüm|bolum|kazanım|sınıf|sinif)")
@@ -778,6 +778,70 @@ def _ankara_numaralari(bid: str, pno: int, dpi: int, okunan=()) -> list[tuple] |
     return [(n, w, 9) for n, w in zip(nolar, kutular)]
 
 
+def _renk_tamamla(bid: str, pno: int, dpi: int, nums: list) -> list:
+    """Numaraları renkli basılan kitaplarda (Fenomen…) Tesseract'ın kaçırdığı numaraları tamamlar: okunan numaraların
+    rengi, boyu ve hizasıyla aynı olan öbekler bulunur, sırayla numaralanır. Numaralama okunanlarla uyuşmuyorsa (ya da
+    numaralar siyahsa) liste olduğu gibi döner."""
+    import numpy as np
+    r = next(x for x in load() if x["kitap"] == bid)
+    d = pymupdf.open(kitap_dir() / r["dosya"])
+    pix = d[pno - 1].get_pixmap(dpi=dpi)
+    d.close()
+    a = np.frombuffer(pix.samples, np.uint8).reshape(pix.height, pix.width, pix.n)[:, :, :3].astype(np.int16)
+    H, W = a.shape[:2]
+    kenar = lambda w: w[0] < W * .14 or W * .47 < w[0] < W * .58  # noqa: E731
+    def renk(w):
+        k = a[w[1]:w[3], w[0]:w[2]].reshape(-1, 3)
+        k = k[k.max(1) - k.min(1) > 80]
+        return np.median(k, 0) if len(k) > 25 else None
+    adaylar = [(n, w, c, renk(w)) for n, w, c in nums if c >= 2 and kenar(w) and dpi * .07 <= w[3] - w[1] <= dpi * .16]
+    adaylar = [x for x in adaylar if x[3] is not None]
+    if not adaylar:
+        return nums
+    ana = max(adaylar, key=lambda x: sum(x2[2] for x2 in adaylar if abs(x2[3] - x[3]).max() < 40))[3].astype(np.int16)
+    adaylar = [x for x in adaylar if abs(x[3] - ana).max() < 40]
+    boy = float(np.median([w[3] - w[1] for _, w, _, _ in adaylar]))
+    maske = (np.abs(a - ana) < 45).all(2)
+    kutular = []
+    for f0, f1 in ((.03, .14), (.47, .58)):
+        xs = [w[0] for _, w, _, _ in adaylar if f0 * W <= w[0] <= f1 * W]
+        x0 = int(np.median(xs) - boy * .5) if xs else int(f0 * W)
+        x1 = int(x0 + boy * 3) if xs else int(f1 * W)
+        obek = []
+        for y in np.where(maske[:, x0:x1].any(1))[0]:
+            if not H * .05 < y < H * .92:
+                continue
+            if obek and y - obek[-1][1] <= 3:
+                obek[-1][1] = int(y)
+            else:
+                obek.append([int(y), int(y)])
+        for y0, y1 in obek:
+            kx = np.where(maske[y0:y1 + 1, x0:x1].any(0))[0]
+            if .75 * boy <= y1 - y0 <= 1.35 * boy and .25 * boy <= kx.max() - kx.min() <= 2.4 * boy:
+                kutular.append((int(kx.min()) + x0, y0, int(kx.max()) + x0, y1, ""))
+    if not kutular or len(kutular) > 14:
+        return nums
+    # okunmuş bir numaranın yerinde öbek yoksa (numara bir kutuya değiyor, logo numara sanılıyor…) renge güvenme
+    if any(not any(abs(k[1] - w[1]) < dpi * .08 and abs(k[0] - w[0]) < dpi * .2 for k in kutular) for _, w, _, _ in adaylar):
+        return nums
+    en_iyi = None
+    for sira in (kutular, sorted(kutular, key=lambda w: (round(w[1] / (dpi * .15)), w[0]))):
+        for ilk in {n - i for n, w, _, _ in adaylar for i, k in enumerate(sira) if abs(k[1] - w[1]) < dpi * .08}:
+            uyan = sum(c for n, w, c, _ in adaylar for i, k in enumerate(sira)
+                       if abs(k[1] - w[1]) < dpi * .08 and abs(k[0] - w[0]) < dpi * .2 and n == ilk + i)
+            ters = sum(c for n, w, c, _ in adaylar for i, k in enumerate(sira)
+                       if abs(k[1] - w[1]) < dpi * .08 and abs(k[0] - w[0]) < dpi * .2 and n != ilk + i)
+            if ilk > 0 and (en_iyi is None or uyan - 2 * ters > en_iyi[0]):
+                en_iyi = (uyan - 2 * ters, [(ilk + i, k, 9) for i, k in enumerate(sira)])
+    if not en_iyi or en_iyi[0] < 2:
+        return nums
+    yeni = en_iyi[1]
+    # öbeklerin yerindeki yanlış okumalar atılır, başka yerdekiler kalır
+    return yeni + [(n, w, c) for n, w, c in nums
+                   if not any(abs(k[1] - w[1]) < dpi * .1 and abs(k[0] - w[0]) < dpi * .3 for _, k, _ in yeni)
+                   and not any(n == m for m, _, _ in yeni)]
+
+
 CIFT = True      # karma düzenli sayfada yan yana iki soruyu ayır (denemede eski davranışla karşılaştırmak için kapatılabilir)
 
 
@@ -790,11 +854,16 @@ def soru_kutusu(bid: str, pno: int, soru: int, dpi: int = 200):
     renkli = _ankara_numaralari(bid, pno, dpi, nums)
     if renkli:
         nums, iki = renkli, any(w[0] > W * 0.45 for _, w, _ in renkli)
+    else:
+        nums = _renk_tamamla(bid, pno, dpi, nums)
     if CIFT and not iki:
-        # üstü tam genişlikte, altı iki sütunlu sayfa: bu soruyla ardışık numara aynı satırda, öteki sütunun başında
+        # üstü tam genişlikte, altı iki sütunlu sayfa: iki sütunun başında aynı satırda soru numarası varsa (52 | 53 ya da
+        # 65 | 67) sayfa o satırdan aşağısı iki sütunludur
         sol = [(n, w) for n, w, _ in nums if w[0] < W * 0.14]
-        sag_ = [(n, w) for n, w, _ in nums if W * 0.47 < w[0] < W * 0.58]
-        iki = any(m == n + 1 and soru in (n, m) and abs(v[1] - w[1]) < dpi * 0.08 for n, w in sol for m, v in sag_)
+        sag_ = [(n, w, c) for n, w, c in nums if W * 0.47 < w[0] < W * 0.58]
+        bas_y = [min(v[1], w[1]) for n, w in sol for m, v, c in sag_
+                 if abs(v[1] - w[1]) < dpi * 0.08 and n < m <= n + 4]
+        iki = bool(bas_y) and any(n == soru and w[1] >= min(bas_y) - dpi * 0.08 for n, w, _ in nums)
     hit = [(c, w) for n, w, c in nums if n == soru and (iki or w[0] < W * 0.2)]
     if not hit:
         return None
@@ -843,7 +912,7 @@ def soru_kutusu(bid: str, pno: int, soru: int, dpi: int = 200):
 def soru_png(bid: str, pno: int, soru: int, dpi: int = 150) -> Path | None:
     """Sorunun kırpılmış görseli (önbellekte). Bulunamazsa None."""
     PNG_DIR.mkdir(parents=True, exist_ok=True)
-    out = PNG_DIR / f"{bid}_s{pno}_q{soru}_{dpi}_v2.png"      # v2: kırpma yöntemi değişti, eski önbellek kullanılmaz
+    out = PNG_DIR / f"{bid}_s{pno}_q{soru}_{dpi}_v3.png"      # v3: kırpma yöntemi değişti, eski önbellek kullanılmaz
     miss = out.with_suffix(".yok")
     if out.exists():
         return out

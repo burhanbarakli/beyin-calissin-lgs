@@ -148,7 +148,7 @@ def kitaplik_sayfa(kitap: str, sayfa: int):
 def kitaplik_soru(kitap: str, sayfa: int, soru: int):
     """Kitaplıktaki bir sorunun kırpılmış görseli; kırpılamazsa sayfanın tamamı."""
     from . import kitaplik
-    if not any(r["kitap"] == kitap for r in kitaplik.load()) or not 0 < sayfa < 2000 or not 0 < soru <= 40:
+    if not any(r["kitap"] == kitap for r in kitaplik.load()) or not 0 < sayfa < 2000 or not 0 < soru <= 99:
         raise HTTPException(404)
     try:
         p = kitaplik.soru_png(kitap, sayfa, soru) or kitaplik.sayfa_png(kitap, sayfa, dpi=130)

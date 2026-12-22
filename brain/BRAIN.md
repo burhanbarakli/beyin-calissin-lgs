@@ -227,8 +227,8 @@ Görev dosyası: `<RUN_DIR>/task.json` (yolu prompt'ta verilir). İçinde:
      yanlış okumuş olabilir). Ekranda ve PDF'te sorunun kırpılmış görseli gösterilir; kırpımı görmek için
      `python -m app.kitaplik soru <kitap_id> <sayfa> <soru>`. Fenomen 8A/8B ve Ankara Güçlendiren'i burada önerme;
      onlar adım 5b'de basılı adresleriyle önerilir (öğrenci kitabında da bulur). Yalnızca `roles`'taki tipler; 1. dönemde 2. dönem konusu yok.
-   - `soru` komutu "soru kırpılamadı" derse o soru çalışma kâğıdına görselsiz, yalnızca adresle çıkar. Öğrencide olmayan
-     kitaplarda (Fenomen 8A/8B ve Ankara dışındakiler) böyle bir soruyu `recommended` yapma, en fazla yedek bırak.
+   - `soru` komutu "soru kırpılamadı" derse çalışma kâğıdına sayfanın tamamı basılır (yanında başka sorular da görünür).
+     Böyle bir soruyu ancak `match` 5 ise ve yerine görseli düzgün, aynı yakınlıkta soru yoksa `recommended` yap.
    - Kitaplık PDF'lerinin metnini ya da görselini `candidates.json` dışında bir yere yazma.
 5d. **Tek havuz: en yakın soruları seç (üç kaynak birlikte).** Soru bankası (adım 3-4), basılı kitaplar (5b) ve
    öğretmen kitaplığından (5c) görselini açıp baktığın her adaya hedef soruya yakınlık puanı ver, `match` (1-5):
